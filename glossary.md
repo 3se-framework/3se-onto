@@ -1,8 +1,8 @@
 # 3SE Glossary
 
-*Generated on 2026-11-25 18:24 UTC*
+*Generated on 2026-11-28 20:59 UTC*
 
-This glossary contains **8 3SE domain(s)**, **469 3SE term(s)**, **122 other term(s)**, **25 3SE property(ies)**, **12 other property(ies)**, and **35 reference(s)**.
+This glossary contains **8 3SE domain(s)**, **470 3SE term(s)**, **122 other term(s)**, **26 3SE property(ies)**, **12 other property(ies)**, and **35 reference(s)**.
 
 ## Contents
 
@@ -470,6 +470,7 @@ This glossary contains **8 3SE domain(s)**, **469 3SE term(s)**, **122 other ter
   - [Threatening situation - 3SE](#threatening-situation---3se)
   - [Top-level ontology - 3SE](#top-level-ontology---3se)
   - [Transition - 3SE](#transition---3se)
+  - [Understanding - 3SE](#understanding---3se)
   - [Validation - 3SE](#validation---3se)
   - [Validation case - 3SE](#validation-case---3se)
   - [Validation run - 3SE](#validation-run---3se)
@@ -652,6 +653,7 @@ This glossary contains **8 3SE domain(s)**, **469 3SE term(s)**, **122 other ter
   - [consumes - 3SE](#consumes---3se)
   - [conveys - 3SE](#conveys---3se)
   - [denotes - 3SE](#denotes---3se)
+  - [elaborates - 3SE](#elaborates---3se)
   - [elicits - 3SE](#elicits---3se)
   - [evaluates - 3SE](#evaluates---3se)
   - [exposes - 3SE](#exposes---3se)
@@ -788,7 +790,7 @@ This glossary contains **8 3SE domain(s)**, **469 3SE term(s)**, **122 other ter
 
 ## 3SE Terms
 
-*469 term(s) defined by the 3SE framework.*
+*470 term(s) defined by the 3SE framework.*
 
 ### Abstract model - 3SE
 
@@ -1631,7 +1633,7 @@ graph TD
 | Close match | [concept-1087-2019-06ad7b97372770de](https://www.3se.info/3se-onto/terms/concept-1087-2019-06ad7b97372770de) |
 | Denotes | [entity-3se-06ad9ee61f8977f7](https://www.3se.info/3se-onto/terms/entity-3se-06ad9ee61f8977f7) |
 
-*Created: 2026-10-20 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-10-20 · Modified: 2026-11-28 · Creator: @rcasteran*
 
 ---
 
@@ -3570,18 +3572,18 @@ graph TD
     N2 -.->|allocates| N21
     N2 -.->|allocates| N14
     N2 -.->|allocates| N22
+    N3 -.->|allocates| N22
     N20 -.->|allocates| N17
+    N18 -.->|allocates| N14
+    N13 -.->|allocates| N14
     N21 -.->|allocates| N16
     N22 -.->|allocates| N18
     N22 -.->|allocates| N14
-    N3 -.->|allocates| N22
-    N13 -.->|allocates| N14
-    N18 -.->|allocates| N14
-    N8 -->|subclass of| N4
-    N11 -->|subclass of| N10
-    N9 -->|subclass of| N4
     N12 -->|subclass of| N10
+    N9 -->|subclass of| N4
     N10 -->|subclass of| N4
+    N11 -->|subclass of| N10
+    N8 -->|subclass of| N4
 ```
 
 **Architecture**
@@ -3899,8 +3901,8 @@ graph TD
     N5 -->|composed of| N2
     N5 -.->|allocates| N9
     N5 -.->|allocates| N3
-    N9 -.->|allocates| N3
     N6 -.->|allocates| N7
+    N9 -.->|allocates| N3
 ```
 
 *Created: 2026-04-24 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -4057,10 +4059,10 @@ graph TD
     N5 -->|composed of| N2
     N5 -.->|allocates| N12
     N5 -.->|allocates| N13
-    N7 -.->|allocates| N10
-    N11 -.->|allocates| N10
     N6 -.->|allocates| N13
     N3 -.->|allocates| N11
+    N7 -.->|allocates| N10
+    N11 -.->|allocates| N10
 ```
 
 *Created: 2026-03-22 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -8495,16 +8497,16 @@ graph TD
     N16 -.->|allocates| N7
     N16 -.->|allocates| N15
     N16 -.->|allocates| N6
+    N14 -.->|allocates| N15
     N5 -.->|allocates| N3
     N2 -.->|allocates| N15
-    N14 -.->|allocates| N15
     N17 -.->|allocates| N14
     N17 -.->|allocates| N15
-    N12 -->|subclass of| N11
-    N9 -->|subclass of| N8
-    N10 -->|subclass of| N8
     N13 -->|subclass of| N11
+    N9 -->|subclass of| N8
     N11 -->|subclass of| N8
+    N12 -->|subclass of| N11
+    N10 -->|subclass of| N8
 ```
 
 **Architecture**
@@ -8976,8 +8978,8 @@ graph TD
     N3 -->|composed of| N5
     N3 -.->|allocates| N10
     N3 -.->|allocates| N11
-    N6 -.->|allocates| N9
     N4 -.->|allocates| N11
+    N6 -.->|allocates| N9
 ```
 
 *Created: 2026-03-22 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -10448,15 +10450,15 @@ graph TD
     N2 -.->|allocates| N9
     N2 -.->|allocates| N10
     N2 -.->|allocates| N11
-    N7 -.->|allocates| N2
-    N7 -.->|allocates| N3
     N3 -.->|allocates| N8
     N3 -.->|allocates| N10
     N3 -.->|allocates| N11
-    N5 -.->|allocates| N2
-    N5 -.->|allocates| N3
     N6 -.->|allocates| N2
     N6 -.->|allocates| N3
+    N7 -.->|allocates| N2
+    N7 -.->|allocates| N3
+    N5 -.->|allocates| N2
+    N5 -.->|allocates| N3
 ```
 
 *Created: 2026-03-17 · Modified: 2026-10-16 · Creator: @rcasteran*
@@ -16698,11 +16700,11 @@ graph TD
     N8 -.->|allocates| N14
     N8 -.->|allocates| N15
     N8 -.->|can be| N3
-    N4 -.->|allocates| N12
-    N7 -.->|allocates| N4
     N6 -.->|allocates| N4
+    N7 -.->|allocates| N4
     N9 -.->|allocates| N14
     N5 -.->|allocates| N4
+    N4 -.->|allocates| N12
 ```
 
 *Created: 2026-03-21 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -18394,16 +18396,16 @@ graph TD
     N18 -.->|exposes| N36
     N28 -->|subclass of| N31
     N3 -->|subclass of| N31
-    N30 -->|subclass of| N32
-    N29 -.->|allocates| N30
     N10 -.->|allocates| N5
     N2 -->|subclass of| N32
-    N34 -.->|allocates| N2
-    N17 -.->|allocates| N12
     N36 -.->|allocates| N24
-    N19 -.->|allocates| N25
+    N17 -.->|allocates| N12
     N27 -.->|allocates| N24
+    N30 -->|subclass of| N32
+    N34 -.->|allocates| N2
     N22 -.->|exposes| N35
+    N29 -.->|allocates| N30
+    N19 -.->|allocates| N25
 ```
 
 *Created: 2026-09-17 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -20248,15 +20250,15 @@ graph TD
     N11 -.->|can be| N10
     N10 -.->|exposes| N8
     N11 -.->|exposes| N6
-    N15 -.->|allocates| N13
     N3 -.->|allocates| N4
-    N2 -.->|allocates| N4
     N7 -.->|allocates| N2
     N7 -.->|allocates| N4
+    N14 -.->|allocates| N13
+    N15 -.->|allocates| N13
+    N2 -.->|allocates| N4
     N16 -.->|allocates| N13
     N17 -.->|exposes| N1
     N17 -.->|allocates| N5
-    N14 -.->|allocates| N13
 ```
 
 *Created: 2026-04-01 · Modified: 2026-09-11 · Creator: @rcasteran*
@@ -20989,26 +20991,26 @@ graph TD
     N2 -->|subclass of| N35
     N23 -->|subclass of| N36
     N3 -->|subclass of| N36
-    N11 -.->|allocates| N4
-    N11 -.->|allocates| N2
+    N31 -.->|allocates| N24
+    N31 -.->|allocates| N37
+    N27 -.->|allocates| N18
+    N38 -.->|allocates| N1
+    N43 -->|subclass of| N41
+    N6 -.->|allocates| N37
+    N6 -.->|allocates| N2
     N29 -.->|allocates| N21
-    N30 -.->|allocates| N20
-    N34 -.->|allocates| N2
-    N39 -->|subclass of| N38
+    N44 -.->|allocates| N2
     N10 -.->|exposes| N16
     N10 -.->|allocates| N28
     N10 -.->|allocates| N4
-    N27 -.->|allocates| N18
-    N44 -.->|allocates| N2
-    N38 -.->|allocates| N1
-    N6 -.->|allocates| N37
-    N6 -.->|allocates| N2
-    N31 -.->|allocates| N24
-    N31 -.->|allocates| N37
-    N42 -->|subclass of| N41
     N40 -->|subclass of| N38
-    N43 -->|subclass of| N41
+    N34 -.->|allocates| N2
+    N11 -.->|allocates| N4
+    N11 -.->|allocates| N2
     N41 -->|subclass of| N38
+    N42 -->|subclass of| N41
+    N30 -.->|allocates| N20
+    N39 -->|subclass of| N38
 ```
 
 *Created: 2026-04-26 · Modified: 2026-11-08 · Creator: @rcasteran*
@@ -21607,10 +21609,10 @@ graph TD
     N2 -.->|allocates| N16
     N2 -.->|can be| N1
     N14 -.->|allocates| N10
+    N11 -.->|allocates| N13
     N15 -.->|allocates| N9
     N16 -.->|allocates| N11
     N16 -.->|allocates| N13
-    N11 -.->|allocates| N13
     N4 -.->|allocates| N8
 ```
 
@@ -22186,21 +22188,21 @@ graph TD
     N20 -.->|allocates| N23
     N24 -.->|represented by| N20
     N25 -.->|represented by| N20
-    N24 -.->|allocates| N22
-    N24 -.->|allocates| N23
-    N19 -.->|allocates| N10
-    N19 -.->|allocates| N11
-    N15 -.->|allocates| N10
-    N22 -.->|allocates| N6
     N21 -.->|allocates| N4
     N21 -.->|allocates| N6
+    N22 -.->|allocates| N6
+    N24 -.->|allocates| N22
+    N24 -.->|allocates| N23
     N25 -.->|allocates| N22
     N25 -.->|allocates| N23
+    N19 -.->|allocates| N10
+    N19 -.->|allocates| N11
+    N17 -.->|allocates| N21
+    N17 -.->|allocates| N22
     N2 -.->|allocates| N8
     N2 -.->|allocates| N10
     N2 -.->|allocates| N12
-    N17 -.->|allocates| N21
-    N17 -.->|allocates| N22
+    N15 -.->|allocates| N10
 ```
 
 *Created: 2026-08-21 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -22595,6 +22597,16 @@ graph TD
 | Fired by | [enabling-state-3se-06a29c01c05f7e5a](https://www.3se.info/3se-onto/terms/enabling-state-3se-06a29c01c05f7e5a), [enabling-system-state-3se-069e1512f37a7612](https://www.3se.info/3se-onto/terms/enabling-system-state-3se-069e1512f37a7612), [hardware-block-state-3se-069dc15cd0fc7d86](https://www.3se.info/3se-onto/terms/hardware-block-state-3se-069dc15cd0fc7d86), [hardware-state-3se-069c98e055d57d9c](https://www.3se.info/3se-onto/terms/hardware-state-3se-069c98e055d57d9c), [interdependent-state-3se-06a29c4e404d78ed](https://www.3se.info/3se-onto/terms/interdependent-state-3se-06a29c4e404d78ed), [interdependent-system-state-3se-069fde073ffb7cc5](https://www.3se.info/3se-onto/terms/interdependent-system-state-3se-069fde073ffb7cc5), [software-component-state-3se-069dc11872f97625](https://www.3se.info/3se-onto/terms/software-component-state-3se-069dc11872f97625), [software-state-3se-069c98e056107597](https://www.3se.info/3se-onto/terms/software-state-3se-069c98e056107597), [state-3se-069b48ef5d787fea](https://www.3se.info/3se-onto/terms/state-3se-069b48ef5d787fea), [system-element-state-3se-069c995b153b7534](https://www.3se.info/3se-onto/terms/system-element-state-3se-069c995b153b7534), [system-state-3se-069c98e0564a72af](https://www.3se.info/3se-onto/terms/system-state-3se-069c98e0564a72af) |
 
 *Created: 2026-05-16 · Modified: 2026-09-11 · Creator: @rcasteran*
+
+---
+
+### Understanding - 3SE
+
+![draft](https://img.shields.io/badge/status-draft-lightgrey)
+
+> Chain of thoughts built by a person to define, explain and/or extend concepts and/or their relationships consistently.
+
+*Created: 2026-11-28 · Modified: 2026-11-28 · Creator: @rcasteran*
 
 ---
 
@@ -23075,33 +23087,33 @@ graph TD
     N43 -.->|allocates| N38
     N43 -.->|allocates| N45
     N43 -.->|allocates| N42
-    N25 -.->|allocates| N15
-    N25 -.->|allocates| N10
-    N8 -.->|allocates| N17
-    N9 -.->|allocates| N17
-    N9 -.->|allocates| N18
-    N41 -.->|allocates| N10
-    N24 -.->|allocates| N13
-    N24 -.->|allocates| N15
-    N14 -.->|allocates| N17
-    N14 -.->|allocates| N18
-    N14 -.->|allocates| N9
     N15 -.->|allocates| N8
     N15 -.->|allocates| N10
-    N44 -.->|allocates| N33
-    N44 -.->|allocates| N39
-    N44 -.->|allocates| N41
-    N13 -.->|allocates| N17
-    N13 -.->|allocates| N8
     N32 -.->|allocates| N20
     N32 -.->|allocates| N21
     N32 -.->|allocates| N17
+    N13 -.->|allocates| N17
+    N13 -.->|allocates| N8
     N20 -.->|allocates| N30
-    N45 -.->|allocates| N41
-    N45 -.->|allocates| N10
-    N21 -.->|allocates| N17
+    N24 -.->|allocates| N13
+    N24 -.->|allocates| N15
+    N9 -.->|allocates| N17
+    N9 -.->|allocates| N18
     N31 -.->|allocates| N21
     N31 -.->|allocates| N17
+    N45 -.->|allocates| N41
+    N45 -.->|allocates| N10
+    N14 -.->|allocates| N17
+    N14 -.->|allocates| N18
+    N14 -.->|allocates| N9
+    N21 -.->|allocates| N17
+    N41 -.->|allocates| N10
+    N25 -.->|allocates| N15
+    N25 -.->|allocates| N10
+    N8 -.->|allocates| N17
+    N44 -.->|allocates| N33
+    N44 -.->|allocates| N39
+    N44 -.->|allocates| N41
 ```
 
 *Created: 2026-08-21 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -26251,7 +26263,7 @@ graph TD
 
 ## 3SE Properties
 
-*25 propert(ies) defined by the 3SE framework.*
+*26 propert(ies) defined by the 3SE framework.*
 
 ### activates - 3SE
 
@@ -26360,6 +26372,21 @@ This relation expresses a potential, contingent relationship between two concept
 | Range | `skos:Concept` |
 
 *Created: 2026-10-20 · Modified: 2026-11-21 · Creator: @rcasteran*
+
+---
+
+### elaborates - 3SE
+
+![draft](https://img.shields.io/badge/status-draft-lightgrey)
+
+> Relates an understanding to the concept it defines, explains and/or extends.
+
+| Relation | Value |
+|---|---|
+| Domain | `https://www.3se.info/3se-onto/terms/understanding-3se-06b0b3c6d027736a` |
+| Range | `https://www.3se.info/3se-onto/terms/concept-3se-06ad7bc343be7f66` |
+
+*Created: 2026-11-28 · Modified: 2026-11-28 · Creator: @rcasteran*
 
 ---
 
