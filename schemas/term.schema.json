@@ -366,6 +366,11 @@
       },
       "uniqueItems": true
     },
+    "elaborates": {
+      "description": "3se:elaborates — IRI of the concept that an understanding defines, explains and/or extends (elaboration relation). A single IRI: the term Concept, so every concept matches it.",
+      "type": "string",
+      "format": "uri"
+    },
     "isAccountableFor": {
       "description": "3se:isAccountableFor — IRIs of concepts for which the element is accountable (association relation).",
       "type": "array",

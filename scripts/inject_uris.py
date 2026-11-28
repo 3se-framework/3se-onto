@@ -14,7 +14,7 @@
 #   isVariantOf, isBoundedBy, "activates", "characterizes",
 #   elicits, frames, involves, shapes, triggers,
 #   isInstantiatedBy                              (array)
-#   superseded_by, denotes                        (scalar)
+#   superseded_by, denotes, elaborates            (scalar)
 #
 # Fields resolved against the REFERENCES index (references/):
 #   isReferencedBy                                (array) — terms AND properties
@@ -100,7 +100,8 @@ REFERENCE_ARRAY_FIELDS: list[str] = [
 # Scalar fields that resolve against the TERMS index.
 TERM_SCALAR_FIELDS: list[str] = [
     "superseded_by",
-    "denotes"
+    "denotes",
+    "elaborates"
 ]
 
 # Fields whose plain-string values resolve against the PROPERTIES index.
