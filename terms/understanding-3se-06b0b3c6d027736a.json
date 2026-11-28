@@ -1,0 +1,17 @@
+{
+  "@context": "https://www.3se.info/3se-onto/contexts/term.context.jsonld",
+  "@type": "skos:Concept",
+  "title": "Understanding - 3SE",
+  "description": "Chain of thoughts built by a person to define, explain and/or extend concepts and/or their relationships consistently.",
+  "status": "draft",
+  "@id": "https://www.3se.info/3se-onto/terms/understanding-3se-06b0b3c6d027736a",
+  "related": [
+    "https://www.3se.info/3se-onto/terms/concept-3se-06ad7bc343be7f66"
+  ],
+  "entryCreated": "2026-11-28",
+  "entryModified": "2026-11-28",
+  "entryCreator": {
+    "@type": "foaf:Person",
+    "name": "@rcasteran"
+  }
+}
