@@ -496,6 +496,23 @@ def build_instantiates_index(terms: list[dict]) -> dict[str, list[dict]]:
     return index
 
 
+def build_elaborated_by_index(terms: list[dict]) -> dict[str, list[dict]]:
+    """
+    Return a mapping of URI -> list of term entries that declare that URI
+    as their elaborates target. Inverse: if A elaborates B, then B is elaborated by A.
+    Note: elaborates is a scalar string, not an array.
+    """
+    index: dict[str, list[dict]] = {}
+    for term in terms:
+        val = term.get("elaborates")
+        if not val:
+            continue
+        uris = [val] if isinstance(val, str) else val
+        for uri in uris:
+            index.setdefault(uri, []).append(term)
+    return index
+
+
 def build_responsible_role_index(terms: list[dict]) -> dict[str, list[dict]]:
     """
     Return a mapping of URI -> list of role term entries that declare that URI
@@ -1506,7 +1523,8 @@ def render_term(term: dict, ref_index: dict[str, dict],
                 instantiates_index: dict[str, list[dict]] | None = None,
                 responsible_role_index: dict[str, list[dict]] | None = None,
                 accountable_role_index: dict[str, list[dict]] | None = None,
-                supporting_role_index: dict[str, list[dict]] | None = None) -> list[str]:
+                supporting_role_index: dict[str, list[dict]] | None = None,
+                elaborated_by_index: dict[str, list[dict]] | None = None) -> list[str]:
     lines: list[str] = []
 
     title = term.get("title", "*(untitled)*")
@@ -1651,6 +1669,7 @@ def render_term(term: dict, ref_index: dict[str, dict],
         ("characterizes", "Characterizes"),
         ("denotes", "Denotes"),
         ("isInstantiatedBy", "Instantiated by"),
+        ("elaborates", "Elaborates"),
     ]:
         items = term.get(field, [])
         if not items:
@@ -1835,6 +1854,17 @@ def render_term(term: dict, ref_index: dict[str, dict],
                 for t in instantiated_terms
             ]
             relation_rows.append(("Instantiates", ", ".join(links)))
+
+    # Elaborated by (computed inverse of elaborates)
+    if elaborated_by_index:
+        term_id = term.get("@id", "")
+        elaborating_terms = elaborated_by_index.get(term_id, [])
+        if elaborating_terms:
+            links = [
+                f"[{uri_to_anchor(t.get('@id', ''))}]({t.get('@id', '')})"
+                for t in elaborating_terms
+            ]
+            relation_rows.append(("Elaborated by", ", ".join(links)))
 
     # Responsible role (computed inverse of isResponsibleFor)
     if responsible_role_index:
@@ -2248,6 +2278,7 @@ def main() -> int:
     characterized_by_index = build_characterized_by_index(terms)
     denoted_by_index = build_denoted_by_index(terms)
     instantiates_index = build_instantiates_index(terms)
+    elaborated_by_index = build_elaborated_by_index(terms)
     responsible_role_index = build_responsible_role_index(terms)
     accountable_role_index = build_accountable_role_index(terms)
     supporting_role_index = build_supporting_role_index(terms)
@@ -2352,7 +2383,8 @@ def main() -> int:
                                   instantiates_index,
                                   responsible_role_index,
                                   accountable_role_index,
-                                  supporting_role_index))
+                                  supporting_role_index,
+                                  elaborated_by_index))
             md.append("---")
             md.append("")
     else:
@@ -2385,7 +2417,8 @@ def main() -> int:
                                   instantiates_index,
                                   responsible_role_index,
                                   accountable_role_index,
-                                  supporting_role_index))
+                                  supporting_role_index,
+                                  elaborated_by_index))
             md.append("---")
             md.append("")
     else:

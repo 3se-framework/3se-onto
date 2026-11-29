@@ -156,11 +156,13 @@ CONTEXT_CAUSAL_RELATION_LABELS: dict[str, str] = {
     "characterizes": "Characterizes",
 }
 
-# Human-readable labels for denotation/instantiation relation fields rendered on term pages.
-# denotes is a scalar string (bijective); isInstantiatedBy is an array (many-to-many).
+# Human-readable labels for denotation/instantiation/elaboration relation fields rendered on term pages.
+# denotes is a scalar string (bijective); isInstantiatedBy is an array (many-to-many);
+# elaborates is a scalar string (the term Concept).
 DENOTATION_RELATION_LABELS: dict[str, str] = {
     "denotes": "Denotes",
     "isInstantiatedBy": "Instantiated by",
+    "elaborates": "Elaborates",
 }
 
 
@@ -543,6 +545,23 @@ def build_instantiates_index(terms: list[dict]) -> dict[str, list[dict]]:
     index: dict[str, list[dict]] = {}
     for term in terms:
         val = term.get("isInstantiatedBy")
+        if not val:
+            continue
+        uris = [val] if isinstance(val, str) else val
+        for uri in uris:
+            index.setdefault(uri, []).append(term)
+    return index
+
+
+def build_elaborated_by_index(terms: list[dict]) -> dict[str, list[dict]]:
+    """
+    Return a mapping of URI -> list of term entries that declare that URI
+    as their elaborates target. Inverse: if A elaborates B, then B is elaborated by A.
+    Note: elaborates is a scalar string, not an array.
+    """
+    index: dict[str, list[dict]] = {}
+    for term in terms:
+        val = term.get("elaborates")
         if not val:
             continue
         uris = [val] if isinstance(val, str) else val
@@ -2615,7 +2634,8 @@ def render_term_page(term: dict, ref_index: dict, superclass_index: dict | None 
                      instantiates_index: dict[str, list[dict]] | None = None,
                      responsible_role_index: dict[str, list[dict]] | None = None,
                      accountable_role_index: dict[str, list[dict]] | None = None,
-                     supporting_role_index: dict[str, list[dict]] | None = None) -> str:
+                     supporting_role_index: dict[str, list[dict]] | None = None,
+                     elaborated_by_index: dict[str, list[dict]] | None = None) -> str:
     title = term.get("title", "*(untitled)*")
     status = term.get("status", "")
     deprecated = term.get("deprecated", False)
@@ -3024,6 +3044,7 @@ def render_term_page(term: dict, ref_index: dict, superclass_index: dict | None 
     for _idx, _label in [
         (denoted_by_index, "Denoted by"),
         (instantiates_index, "Instantiates"),
+        (elaborated_by_index, "Elaborated by"),
     ]:
         if _idx:
             term_id = term.get("@id", "")
@@ -3613,6 +3634,7 @@ def main() -> int:
     characterized_by_index = build_characterized_by_index(terms)
     denoted_by_index = build_denoted_by_index(terms)
     instantiates_index = build_instantiates_index(terms)
+    elaborated_by_index = build_elaborated_by_index(terms)
     responsible_role_index = build_responsible_role_index(terms)
     accountable_role_index = build_accountable_role_index(terms)
     supporting_role_index = build_supporting_role_index(terms)
@@ -3700,7 +3722,8 @@ def main() -> int:
                              instantiates_index,
                              responsible_role_index,
                              accountable_role_index,
-                             supporting_role_index), encoding="utf-8"
+                             supporting_role_index,
+                             elaborated_by_index), encoding="utf-8"
         )
         (out_dir / "index.jsonld").write_text(
             json.dumps(clean_jsonld(term), indent=2, ensure_ascii=False) + "\n",
