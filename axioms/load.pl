@@ -22,4 +22,8 @@
 :- ensure_loaded('domain/analyses').
 :- ensure_loaded('domain/inheritance').
 :- ensure_loaded('domain/shapes').
+:- ensure_loaded('domain/understanding').
+:- ensure_loaded('domain/concept').
+:- ensure_loaded('domain/entity').
+:- ensure_loaded('domain/thing').
 :- ensure_loaded('domain/risk').
