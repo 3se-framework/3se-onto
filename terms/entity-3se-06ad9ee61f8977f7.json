@@ -12,7 +12,7 @@
   ],
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/entity-3se-06ad9ee61f8977f7#instantiated-by-thing",
+      "@id": "https://www.3se.info/3se-onto/terms/entity-3se-06ad9ee61f8977f7#instantiated-by-thing-06b0c19b5f3a7842",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/thing-3se-06ad9ee61fdb7a73"
@@ -72,7 +72,7 @@
     "https://www.3se.info/3se-onto/terms/product-3se-069b48ef5d4e7ef8"
   ],
   "entryCreated": "2026-10-22",
-  "entryModified": "2026-11-21",
+  "entryModified": "2026-11-29",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
