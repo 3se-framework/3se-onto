@@ -52,7 +52,8 @@ def is_noun_in_context(word: str, sentence: str) -> bool:
     that are also common verbs (e.g. 'exchange', 'flow', 'change', 'test').
 
     Rejects the match if:
-    - The token is tagged as a verb (VB*), OR
+    - The token is tagged as a verb (VB*), unless it is a gerund (VBG)
+      directly after a preposition (e.g. 'of understanding'), OR
     - It can be a verb (WordNet) and is preceded by a coordinating conjunction
       ('and', 'or', 'and/or'), which signals a coordinated verb phrase
       (e.g. 'meet and exchange flows'). A word that is only a noun (e.g.
@@ -63,8 +64,10 @@ def is_noun_in_context(word: str, sentence: str) -> bool:
     for i, (token, tag) in enumerate(tags):
         if token.lower() != word.lower():
             continue
-        # Reject if tagged as a verb
-        if tag.startswith("VB"):
+        # Reject if tagged as a verb, except a gerund (VBG) directly after a
+        # preposition ("principle of understanding a system"), which is a noun use
+        gerund_after_prep = tag == "VBG" and i > 0 and tags[i - 1][1] == "IN"
+        if tag.startswith("VB") and not gerund_after_prep:
             return False
         # Reject if immediately preceded by a coordinating conjunction and the word can
         # be a verb (covers "meet and exchange", "interact and/or exchange")
@@ -72,8 +75,8 @@ def is_noun_in_context(word: str, sentence: str) -> bool:
             prev_token = tags[i - 1][0].lower()
             if prev_token in ("and", "or", "and/or", "/"):
                 return False
-        # Accept only if tagged as a noun
-        if tag.startswith("NN"):
+        # Accept only if tagged as a noun (or a gerund accepted above)
+        if tag.startswith("NN") or gerund_after_prep:
             return True
     return False
 
