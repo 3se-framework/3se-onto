@@ -371,6 +371,11 @@
       "type": "string",
       "format": "uri"
     },
+    "expresses": {
+      "description": "3se:expresses — IRI of the understanding that a model expresses (expression relation). A single IRI: the term Understanding, so every understanding matches it.",
+      "type": "string",
+      "format": "uri"
+    },
     "isAccountableFor": {
       "description": "3se:isAccountableFor — IRIs of concepts for which the element is accountable (association relation).",
       "type": "array",

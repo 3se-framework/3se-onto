@@ -52,6 +52,7 @@
     "denotes":              { "@id": "https://www.3se.info/3se-onto/properties/denotes-3se-06ad7acb7e067d7d",               "@type": "@id" },
     "isInstantiatedBy":     { "@id": "https://www.3se.info/3se-onto/properties/is-instantiated-by-3se-06ad90113d057360",    "@type": "@id" },
     "elaborates":           { "@id": "https://www.3se.info/3se-onto/properties/elaborates-3se-06b0b3d83a807343",            "@type": "@id" },
+    "expresses":            { "@id": "https://www.3se.info/3se-onto/properties/expresses-3se-06b1860ca48c7b9b",            "@type": "@id" },
 
     "isResponsibleFor":     { "@id": "https://www.3se.info/3se-onto/properties/is-responsible-for-3se-069c50dd4d64710e",    "@type": "@id" },
     "isAccountableFor":     { "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a",    "@type": "@id" },
