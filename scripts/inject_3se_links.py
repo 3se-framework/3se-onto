@@ -374,6 +374,7 @@ def main() -> int:
                 # or an involvement relation (involves) or a shaping relation (shapes)
                 # or a trigger relation (triggers) or a denotation relation (denotes)
                 # or an instantiation relation (isInstantiatedBy) or an elaboration relation (elaborates)
+                # or an expression relation (expresses)
                 # linking them — those relations supersede skos:related
                 src_structural = set()
                 tgt_structural = set()
@@ -381,7 +382,8 @@ def main() -> int:
                               "exposes", "isResponsibleFor", "isAccountableFor", "isSupporting",
                               "produces", "consumes", "conveys", "evaluates", "fires", "hosts", "isVariantOf",
                               "isBoundedBy", "activates", "characterizes", "elicits", "frames", "involves",
-                              "shapes", "triggers", "denotes", "isInstantiatedBy", "elaborates"):
+                              "shapes", "triggers", "denotes", "isInstantiatedBy", "elaborates",
+                              "expresses"):
                     for data_, target_set in ((src_data, src_structural), (tgt_data, tgt_structural)):
                         val = data_.get(field)
                         if not val:
