@@ -1,6 +1,6 @@
 # 3SE Glossary
 
-*Generated on 2026-12-08 20:23 UTC*
+*Generated on 2026-12-08 21:32 UTC*
 
 This glossary contains **8 3SE domain(s)**, **470 3SE term(s)**, **122 other term(s)**, **27 3SE property(ies)**, **12 other property(ies)**, and **35 reference(s)**.
 
@@ -3574,18 +3574,18 @@ graph TD
     N2 -.->|allocates| N21
     N2 -.->|allocates| N14
     N2 -.->|allocates| N22
+    N21 -.->|allocates| N16
+    N18 -.->|allocates| N14
     N22 -.->|allocates| N18
     N22 -.->|allocates| N14
-    N21 -.->|allocates| N16
-    N13 -.->|allocates| N14
-    N18 -.->|allocates| N14
-    N3 -.->|allocates| N22
     N20 -.->|allocates| N17
-    N11 -->|subclass of| N10
-    N12 -->|subclass of| N10
-    N10 -->|subclass of| N4
-    N9 -->|subclass of| N4
+    N13 -.->|allocates| N14
+    N3 -.->|allocates| N22
     N8 -->|subclass of| N4
+    N12 -->|subclass of| N10
+    N9 -->|subclass of| N4
+    N10 -->|subclass of| N4
+    N11 -->|subclass of| N10
 ```
 
 **Architecture**
@@ -4062,9 +4062,9 @@ graph TD
     N5 -.->|allocates| N12
     N5 -.->|allocates| N13
     N11 -.->|allocates| N10
-    N7 -.->|allocates| N10
-    N3 -.->|allocates| N11
     N6 -.->|allocates| N13
+    N3 -.->|allocates| N11
+    N7 -.->|allocates| N10
 ```
 
 *Created: 2026-03-22 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -6130,7 +6130,7 @@ graph TD
 
 ### Hazardous situation - 3SE
 
-![approved](https://img.shields.io/badge/status-approved-green)
+![draft](https://img.shields.io/badge/status-draft-lightgrey)
 
 > Situation in which the system of interest generates a hazard.
 
@@ -6139,7 +6139,7 @@ graph TD
 | Related | [safety-risk-analysis-3se-069c1ab34ba5783e](https://www.3se.info/3se-onto/terms/safety-risk-analysis-3se-069c1ab34ba5783e), [security-risk-analysis-3se-069c1ab34bae7b50](https://www.3se.info/3se-onto/terms/security-risk-analysis-3se-069c1ab34bae7b50), [system-3se-069b85f238f3792d](https://www.3se.info/3se-onto/terms/system-3se-069b85f238f3792d), [failure-and-effect-analysis-3se-06a42cbd0bd47657](https://www.3se.info/3se-onto/terms/failure-and-effect-analysis-3se-06a42cbd0bd47657), [weakness-and-effect-analysis-3se-06a42cbd0c0d70a2](https://www.3se.info/3se-onto/terms/weakness-and-effect-analysis-3se-06a42cbd0c0d70a2) |
 | Subclass of | [situation-3se-069c1b6f06b27ce9](https://www.3se.info/3se-onto/terms/situation-3se-069c1b6f06b27ce9) |
 | Close match | [hazardous-event-26262-1-2018-069c1b6f069670f5](https://www.3se.info/3se-onto/terms/hazardous-event-26262-1-2018-069c1b6f069670f5) |
-| Involves | [risk-3se-069b5b3d9eda7fcf](https://www.3se.info/3se-onto/terms/risk-3se-069b5b3d9eda7fcf) |
+| Involves | [safety-risk-3se-069bdd80b5e478a0](https://www.3se.info/3se-onto/terms/safety-risk-3se-069bdd80b5e478a0) |
 | Triggered by | [hazard-3se-069bb0a752de7917](https://www.3se.info/3se-onto/terms/hazard-3se-069bb0a752de7917) |
 
 **Classification**
@@ -6152,7 +6152,7 @@ graph TD
     N1 -->|subclass of| N2
 ```
 
-*Created: 2026-03-23 · Modified: 2026-11-08 · Creator: @rcasteran*
+*Created: 2026-03-23 · Modified: 2026-12-08 · Creator: @rcasteran*
 
 ---
 
@@ -8500,16 +8500,16 @@ graph TD
     N16 -.->|allocates| N7
     N16 -.->|allocates| N15
     N16 -.->|allocates| N6
-    N5 -.->|allocates| N3
     N2 -.->|allocates| N15
+    N14 -.->|allocates| N15
     N17 -.->|allocates| N14
     N17 -.->|allocates| N15
-    N14 -.->|allocates| N15
-    N10 -->|subclass of| N8
+    N5 -.->|allocates| N3
     N9 -->|subclass of| N8
+    N13 -->|subclass of| N11
+    N10 -->|subclass of| N8
     N11 -->|subclass of| N8
     N12 -->|subclass of| N11
-    N13 -->|subclass of| N11
 ```
 
 **Architecture**
@@ -10455,13 +10455,13 @@ graph TD
     N2 -.->|allocates| N11
     N5 -.->|allocates| N2
     N5 -.->|allocates| N3
+    N6 -.->|allocates| N2
+    N6 -.->|allocates| N3
+    N7 -.->|allocates| N2
+    N7 -.->|allocates| N3
     N3 -.->|allocates| N8
     N3 -.->|allocates| N10
     N3 -.->|allocates| N11
-    N7 -.->|allocates| N2
-    N7 -.->|allocates| N3
-    N6 -.->|allocates| N2
-    N6 -.->|allocates| N3
 ```
 
 *Created: 2026-03-17 · Modified: 2026-10-16 · Creator: @rcasteran*
@@ -10761,7 +10761,7 @@ graph TD
 | Related | [risk-analysis-3se-069bda7c99d17d32](https://www.3se.info/3se-onto/terms/risk-analysis-3se-069bda7c99d17d32), [interdependence-analysis-3se-069c316c191c7780](https://www.3se.info/3se-onto/terms/interdependence-analysis-3se-069c316c191c7780), [event-3se-06aad5b3725471a1](https://www.3se.info/3se-onto/terms/event-3se-06aad5b3725471a1), [opportunity-analysis-3se-06ae7841100d7f9d](https://www.3se.info/3se-onto/terms/opportunity-analysis-3se-06ae7841100d7f9d) |
 | Superclass of | [engineering-risk-3se-069bda7c99867fd5](https://www.3se.info/3se-onto/terms/engineering-risk-3se-069bda7c99867fd5), [organization-risk-3se-069bda7c99af78ee](https://www.3se.info/3se-onto/terms/organization-risk-3se-069bda7c99af78ee), [project-risk-3se-069bda7c99c176e4](https://www.3se.info/3se-onto/terms/project-risk-3se-069bda7c99c176e4), [residual-risk-3se-069c1469f45f7770](https://www.3se.info/3se-onto/terms/residual-risk-3se-069c1469f45f7770), [safety-risk-3se-069bdd80b5e478a0](https://www.3se.info/3se-onto/terms/safety-risk-3se-069bdd80b5e478a0), [security-risk-3se-069bdd80b61570ed](https://www.3se.info/3se-onto/terms/security-risk-3se-069bdd80b61570ed) |
 | Close match | [risk-1012-2016-069b5b3d9ed57036](https://www.3se.info/3se-onto/terms/risk-1012-2016-069b5b3d9ed57036) |
-| Involved in | [hazardous-situation-3se-069c1b6f069e7ff8](https://www.3se.info/3se-onto/terms/hazardous-situation-3se-069c1b6f069e7ff8), [situation-3se-069c1b6f06b27ce9](https://www.3se.info/3se-onto/terms/situation-3se-069c1b6f06b27ce9) |
+| Involved in | [situation-3se-069c1b6f06b27ce9](https://www.3se.info/3se-onto/terms/situation-3se-069c1b6f06b27ce9) |
 | Responsible role | [system-engineer-3se-069c451bef3578a3](https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3), [system-risk-engineer-3se-069cd88d518b7cdc](https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc) |
 
 **Classification**
@@ -11335,6 +11335,7 @@ graph TD
 |---|---|
 | Related | [hazard-3se-069bb0a752de7917](https://www.3se.info/3se-onto/terms/hazard-3se-069bb0a752de7917), [safety-risk-analysis-3se-069c1ab34ba5783e](https://www.3se.info/3se-onto/terms/safety-risk-analysis-3se-069c1ab34ba5783e), [failure-and-effect-analysis-3se-06a42cbd0bd47657](https://www.3se.info/3se-onto/terms/failure-and-effect-analysis-3se-06a42cbd0bd47657) |
 | Subclass of | [risk-3se-069b5b3d9eda7fcf](https://www.3se.info/3se-onto/terms/risk-3se-069b5b3d9eda7fcf) |
+| Involved in | [hazardous-situation-3se-069c1b6f069e7ff8](https://www.3se.info/3se-onto/terms/hazardous-situation-3se-069c1b6f069e7ff8) |
 
 **Classification**
 
@@ -12377,12 +12378,12 @@ graph TD
 
 ### Security risk analysis - 3SE
 
-![approved](https://img.shields.io/badge/status-approved-green)
+![draft](https://img.shields.io/badge/status-draft-lightgrey)
 
 > Risk analysis which is relevant for security engineering.
 It includes the following steps:
 (1) Identify the assets.
-(2) For each asset, evaluate its severity level.
+(2) For each asset, evaluate the severity level of an attack.
 (3) Identify the threatening situations and the related attacks.
 (4) For each threatening situation, determine the modus operandi, the threat type, the threat group, the impacted asset and the related system activities.
 (5) For each threatening situation, evaluate the likelihood of its occurrence.
@@ -12411,7 +12412,7 @@ graph TD
     N2 -->|subclass of| N3
 ```
 
-*Created: 2026-03-23 · Modified: 2026-11-08 · Creator: @rcasteran*
+*Created: 2026-03-23 · Modified: 2026-12-08 · Creator: @rcasteran*
 
 ---
 
@@ -16557,8 +16558,8 @@ graph TD
     N4 -.->|can be| N3
     N3 -->|composed of| N4
     N3 -.->|allocates| N7
-    N5 -.->|allocates| N6
     N7 -.->|allocates| N6
+    N5 -.->|allocates| N6
 ```
 
 *Created: 2026-04-13 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -16703,11 +16704,11 @@ graph TD
     N8 -.->|allocates| N14
     N8 -.->|allocates| N15
     N8 -.->|can be| N3
-    N5 -.->|allocates| N4
     N4 -.->|allocates| N12
     N7 -.->|allocates| N4
     N9 -.->|allocates| N14
     N6 -.->|allocates| N4
+    N5 -.->|allocates| N4
 ```
 
 *Created: 2026-03-21 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -18399,16 +18400,16 @@ graph TD
     N18 -.->|exposes| N36
     N28 -->|subclass of| N31
     N3 -->|subclass of| N31
-    N17 -.->|allocates| N12
     N22 -.->|exposes| N35
     N10 -.->|allocates| N5
-    N36 -.->|allocates| N24
-    N30 -->|subclass of| N32
-    N27 -.->|allocates| N24
-    N2 -->|subclass of| N32
     N34 -.->|allocates| N2
+    N17 -.->|allocates| N12
+    N27 -.->|allocates| N24
     N19 -.->|allocates| N25
+    N2 -->|subclass of| N32
     N29 -.->|allocates| N30
+    N30 -->|subclass of| N32
+    N36 -.->|allocates| N24
 ```
 
 *Created: 2026-09-17 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -20255,13 +20256,13 @@ graph TD
     N11 -.->|exposes| N6
     N14 -.->|allocates| N13
     N16 -.->|allocates| N13
-    N2 -.->|allocates| N4
-    N3 -.->|allocates| N4
     N7 -.->|allocates| N2
     N7 -.->|allocates| N4
+    N3 -.->|allocates| N4
+    N2 -.->|allocates| N4
+    N15 -.->|allocates| N13
     N17 -.->|exposes| N1
     N17 -.->|allocates| N5
-    N15 -.->|allocates| N13
 ```
 
 *Created: 2026-04-01 · Modified: 2026-09-11 · Creator: @rcasteran*
@@ -20994,26 +20995,26 @@ graph TD
     N2 -->|subclass of| N35
     N23 -->|subclass of| N36
     N3 -->|subclass of| N36
+    N39 -->|subclass of| N38
+    N34 -.->|allocates| N2
+    N30 -.->|allocates| N20
     N11 -.->|allocates| N4
     N11 -.->|allocates| N2
-    N38 -.->|allocates| N1
-    N30 -.->|allocates| N20
-    N42 -->|subclass of| N41
-    N43 -->|subclass of| N41
     N31 -.->|allocates| N24
     N31 -.->|allocates| N37
-    N44 -.->|allocates| N2
-    N6 -.->|allocates| N37
-    N6 -.->|allocates| N2
-    N41 -->|subclass of| N38
-    N40 -->|subclass of| N38
-    N29 -.->|allocates| N21
-    N39 -->|subclass of| N38
-    N27 -.->|allocates| N18
-    N34 -.->|allocates| N2
+    N43 -->|subclass of| N41
+    N38 -.->|allocates| N1
     N10 -.->|exposes| N16
     N10 -.->|allocates| N28
     N10 -.->|allocates| N4
+    N27 -.->|allocates| N18
+    N29 -.->|allocates| N21
+    N6 -.->|allocates| N37
+    N6 -.->|allocates| N2
+    N40 -->|subclass of| N38
+    N41 -->|subclass of| N38
+    N42 -->|subclass of| N41
+    N44 -.->|allocates| N2
 ```
 
 *Created: 2026-04-26 · Modified: 2026-11-08 · Creator: @rcasteran*
@@ -21611,12 +21612,12 @@ graph TD
     N2 -.->|allocates| N13
     N2 -.->|allocates| N16
     N2 -.->|can be| N1
-    N11 -.->|allocates| N13
-    N14 -.->|allocates| N10
+    N4 -.->|allocates| N8
     N16 -.->|allocates| N11
     N16 -.->|allocates| N13
+    N11 -.->|allocates| N13
     N15 -.->|allocates| N9
-    N4 -.->|allocates| N8
+    N14 -.->|allocates| N10
 ```
 
 *Created: 2026-03-22 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -22193,19 +22194,19 @@ graph TD
     N25 -.->|represented by| N20
     N17 -.->|allocates| N21
     N17 -.->|allocates| N22
-    N24 -.->|allocates| N22
-    N24 -.->|allocates| N23
     N22 -.->|allocates| N6
-    N21 -.->|allocates| N4
-    N21 -.->|allocates| N6
-    N25 -.->|allocates| N22
-    N25 -.->|allocates| N23
-    N2 -.->|allocates| N8
-    N2 -.->|allocates| N10
-    N2 -.->|allocates| N12
     N15 -.->|allocates| N10
     N19 -.->|allocates| N10
     N19 -.->|allocates| N11
+    N21 -.->|allocates| N4
+    N21 -.->|allocates| N6
+    N24 -.->|allocates| N22
+    N24 -.->|allocates| N23
+    N2 -.->|allocates| N8
+    N2 -.->|allocates| N10
+    N2 -.->|allocates| N12
+    N25 -.->|allocates| N22
+    N25 -.->|allocates| N23
 ```
 
 *Created: 2026-08-21 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -23096,33 +23097,33 @@ graph TD
     N43 -.->|allocates| N38
     N43 -.->|allocates| N45
     N43 -.->|allocates| N42
-    N25 -.->|allocates| N15
-    N25 -.->|allocates| N10
-    N8 -.->|allocates| N17
-    N20 -.->|allocates| N30
     N32 -.->|allocates| N20
     N32 -.->|allocates| N21
     N32 -.->|allocates| N17
-    N21 -.->|allocates| N17
+    N41 -.->|allocates| N10
+    N25 -.->|allocates| N15
+    N25 -.->|allocates| N10
+    N9 -.->|allocates| N17
+    N9 -.->|allocates| N18
+    N45 -.->|allocates| N41
+    N45 -.->|allocates| N10
+    N13 -.->|allocates| N17
+    N13 -.->|allocates| N8
+    N20 -.->|allocates| N30
     N24 -.->|allocates| N13
     N24 -.->|allocates| N15
+    N8 -.->|allocates| N17
     N14 -.->|allocates| N17
     N14 -.->|allocates| N18
     N14 -.->|allocates| N9
-    N13 -.->|allocates| N17
-    N13 -.->|allocates| N8
-    N9 -.->|allocates| N17
-    N9 -.->|allocates| N18
-    N31 -.->|allocates| N21
-    N31 -.->|allocates| N17
-    N45 -.->|allocates| N41
-    N45 -.->|allocates| N10
-    N15 -.->|allocates| N8
-    N15 -.->|allocates| N10
     N44 -.->|allocates| N33
     N44 -.->|allocates| N39
     N44 -.->|allocates| N41
-    N41 -.->|allocates| N10
+    N21 -.->|allocates| N17
+    N15 -.->|allocates| N8
+    N15 -.->|allocates| N10
+    N31 -.->|allocates| N21
+    N31 -.->|allocates| N17
 ```
 
 *Created: 2026-08-21 · Modified: 2026-11-21 · Creator: @rcasteran*
