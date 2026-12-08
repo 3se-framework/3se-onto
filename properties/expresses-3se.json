@@ -1,0 +1,9 @@
+{
+  "@context": "https://www.3se.info/3se-onto/contexts/property.context.jsonld",
+  "@type": "rdf:Property",
+  "title": "expresses - 3SE",
+  "description": "Relates a model to the understanding it expresses.",
+  "domain": "https://www.3se.info/3se-onto/terms/model-3se-069d3d5560f07cc9",
+  "range": "https://www.3se.info/3se-onto/terms/understanding-3se-06b0b3c6d027736a",
+  "status": "draft"
+}
