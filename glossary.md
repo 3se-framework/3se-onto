@@ -1,6 +1,6 @@
 # 3SE Glossary
 
-*Generated on 2026-12-08 21:32 UTC*
+*Generated on 2026-12-08 21:45 UTC*
 
 This glossary contains **8 3SE domain(s)**, **470 3SE term(s)**, **122 other term(s)**, **27 3SE property(ies)**, **12 other property(ies)**, and **35 reference(s)**.
 
@@ -3574,18 +3574,18 @@ graph TD
     N2 -.->|allocates| N21
     N2 -.->|allocates| N14
     N2 -.->|allocates| N22
+    N13 -.->|allocates| N14
     N21 -.->|allocates| N16
     N18 -.->|allocates| N14
+    N3 -.->|allocates| N22
     N22 -.->|allocates| N18
     N22 -.->|allocates| N14
     N20 -.->|allocates| N17
-    N13 -.->|allocates| N14
-    N3 -.->|allocates| N22
-    N8 -->|subclass of| N4
-    N12 -->|subclass of| N10
-    N9 -->|subclass of| N4
     N10 -->|subclass of| N4
+    N12 -->|subclass of| N10
     N11 -->|subclass of| N10
+    N8 -->|subclass of| N4
+    N9 -->|subclass of| N4
 ```
 
 **Architecture**
@@ -4061,10 +4061,10 @@ graph TD
     N5 -->|composed of| N2
     N5 -.->|allocates| N12
     N5 -.->|allocates| N13
-    N11 -.->|allocates| N10
-    N6 -.->|allocates| N13
     N3 -.->|allocates| N11
     N7 -.->|allocates| N10
+    N11 -.->|allocates| N10
+    N6 -.->|allocates| N13
 ```
 
 *Created: 2026-03-22 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -8505,11 +8505,11 @@ graph TD
     N17 -.->|allocates| N14
     N17 -.->|allocates| N15
     N5 -.->|allocates| N3
+    N11 -->|subclass of| N8
+    N10 -->|subclass of| N8
+    N12 -->|subclass of| N11
     N9 -->|subclass of| N8
     N13 -->|subclass of| N11
-    N10 -->|subclass of| N8
-    N11 -->|subclass of| N8
-    N12 -->|subclass of| N11
 ```
 
 **Architecture**
@@ -8981,8 +8981,8 @@ graph TD
     N3 -->|composed of| N5
     N3 -.->|allocates| N10
     N3 -.->|allocates| N11
-    N4 -.->|allocates| N11
     N6 -.->|allocates| N9
+    N4 -.->|allocates| N11
 ```
 
 *Created: 2026-03-22 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -10453,15 +10453,15 @@ graph TD
     N2 -.->|allocates| N9
     N2 -.->|allocates| N10
     N2 -.->|allocates| N11
-    N5 -.->|allocates| N2
-    N5 -.->|allocates| N3
-    N6 -.->|allocates| N2
-    N6 -.->|allocates| N3
     N7 -.->|allocates| N2
     N7 -.->|allocates| N3
+    N5 -.->|allocates| N2
+    N5 -.->|allocates| N3
     N3 -.->|allocates| N8
     N3 -.->|allocates| N10
     N3 -.->|allocates| N11
+    N6 -.->|allocates| N2
+    N6 -.->|allocates| N3
 ```
 
 *Created: 2026-03-17 · Modified: 2026-10-16 · Creator: @rcasteran*
@@ -12387,7 +12387,7 @@ It includes the following steps:
 (3) Identify the threatening situations and the related attacks.
 (4) For each threatening situation, determine the modus operandi, the threat type, the threat group, the impacted asset and the related system activities.
 (5) For each threatening situation, evaluate the likelihood of its occurrence.
-(6) For each threatening situation, evaluate the targeted security risk level based on its asset severity and the likelihood of its occurrence.
+(6) For each threatening situation, evaluate the targeted security risk level based on its attack severity and the likelihood of its occurrence.
 (7) For each threatening situation, decide the security risk treatment: avoid, reduce, retain or share.
 (8) For each threatening situation, if the security risk must be reduced, then identify the security system functional requirements and/or the security system non-functional requirements and/or the security system constraints.
 (9) For each threatening situation, evaluate the security residual risk level after treatment.
@@ -16558,8 +16558,8 @@ graph TD
     N4 -.->|can be| N3
     N3 -->|composed of| N4
     N3 -.->|allocates| N7
-    N7 -.->|allocates| N6
     N5 -.->|allocates| N6
+    N7 -.->|allocates| N6
 ```
 
 *Created: 2026-04-13 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -16704,11 +16704,11 @@ graph TD
     N8 -.->|allocates| N14
     N8 -.->|allocates| N15
     N8 -.->|can be| N3
+    N9 -.->|allocates| N14
+    N5 -.->|allocates| N4
+    N6 -.->|allocates| N4
     N4 -.->|allocates| N12
     N7 -.->|allocates| N4
-    N9 -.->|allocates| N14
-    N6 -.->|allocates| N4
-    N5 -.->|allocates| N4
 ```
 
 *Created: 2026-03-21 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -18400,16 +18400,16 @@ graph TD
     N18 -.->|exposes| N36
     N28 -->|subclass of| N31
     N3 -->|subclass of| N31
-    N22 -.->|exposes| N35
-    N10 -.->|allocates| N5
-    N34 -.->|allocates| N2
     N17 -.->|allocates| N12
     N27 -.->|allocates| N24
-    N19 -.->|allocates| N25
-    N2 -->|subclass of| N32
-    N29 -.->|allocates| N30
     N30 -->|subclass of| N32
+    N19 -.->|allocates| N25
+    N10 -.->|allocates| N5
+    N34 -.->|allocates| N2
+    N2 -->|subclass of| N32
+    N22 -.->|exposes| N35
     N36 -.->|allocates| N24
+    N29 -.->|allocates| N30
 ```
 
 *Created: 2026-09-17 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -20255,14 +20255,14 @@ graph TD
     N10 -.->|exposes| N8
     N11 -.->|exposes| N6
     N14 -.->|allocates| N13
-    N16 -.->|allocates| N13
-    N7 -.->|allocates| N2
-    N7 -.->|allocates| N4
-    N3 -.->|allocates| N4
-    N2 -.->|allocates| N4
     N15 -.->|allocates| N13
     N17 -.->|exposes| N1
     N17 -.->|allocates| N5
+    N2 -.->|allocates| N4
+    N16 -.->|allocates| N13
+    N3 -.->|allocates| N4
+    N7 -.->|allocates| N2
+    N7 -.->|allocates| N4
 ```
 
 *Created: 2026-04-01 · Modified: 2026-09-11 · Creator: @rcasteran*
@@ -20995,26 +20995,26 @@ graph TD
     N2 -->|subclass of| N35
     N23 -->|subclass of| N36
     N3 -->|subclass of| N36
-    N39 -->|subclass of| N38
-    N34 -.->|allocates| N2
-    N30 -.->|allocates| N20
-    N11 -.->|allocates| N4
-    N11 -.->|allocates| N2
-    N31 -.->|allocates| N24
-    N31 -.->|allocates| N37
-    N43 -->|subclass of| N41
     N38 -.->|allocates| N1
+    N41 -->|subclass of| N38
     N10 -.->|exposes| N16
     N10 -.->|allocates| N28
     N10 -.->|allocates| N4
+    N43 -->|subclass of| N41
     N27 -.->|allocates| N18
-    N29 -.->|allocates| N21
+    N30 -.->|allocates| N20
+    N31 -.->|allocates| N24
+    N31 -.->|allocates| N37
+    N44 -.->|allocates| N2
+    N34 -.->|allocates| N2
     N6 -.->|allocates| N37
     N6 -.->|allocates| N2
-    N40 -->|subclass of| N38
-    N41 -->|subclass of| N38
     N42 -->|subclass of| N41
-    N44 -.->|allocates| N2
+    N11 -.->|allocates| N4
+    N11 -.->|allocates| N2
+    N39 -->|subclass of| N38
+    N40 -->|subclass of| N38
+    N29 -.->|allocates| N21
 ```
 
 *Created: 2026-04-26 · Modified: 2026-11-08 · Creator: @rcasteran*
@@ -21612,11 +21612,11 @@ graph TD
     N2 -.->|allocates| N13
     N2 -.->|allocates| N16
     N2 -.->|can be| N1
-    N4 -.->|allocates| N8
+    N15 -.->|allocates| N9
+    N11 -.->|allocates| N13
     N16 -.->|allocates| N11
     N16 -.->|allocates| N13
-    N11 -.->|allocates| N13
-    N15 -.->|allocates| N9
+    N4 -.->|allocates| N8
     N14 -.->|allocates| N10
 ```
 
@@ -22192,21 +22192,21 @@ graph TD
     N20 -.->|allocates| N23
     N24 -.->|represented by| N20
     N25 -.->|represented by| N20
-    N17 -.->|allocates| N21
-    N17 -.->|allocates| N22
-    N22 -.->|allocates| N6
-    N15 -.->|allocates| N10
-    N19 -.->|allocates| N10
-    N19 -.->|allocates| N11
-    N21 -.->|allocates| N4
-    N21 -.->|allocates| N6
+    N25 -.->|allocates| N22
+    N25 -.->|allocates| N23
     N24 -.->|allocates| N22
     N24 -.->|allocates| N23
     N2 -.->|allocates| N8
     N2 -.->|allocates| N10
     N2 -.->|allocates| N12
-    N25 -.->|allocates| N22
-    N25 -.->|allocates| N23
+    N17 -.->|allocates| N21
+    N17 -.->|allocates| N22
+    N15 -.->|allocates| N10
+    N19 -.->|allocates| N10
+    N19 -.->|allocates| N11
+    N21 -.->|allocates| N4
+    N21 -.->|allocates| N6
+    N22 -.->|allocates| N6
 ```
 
 *Created: 2026-08-21 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -23097,31 +23097,31 @@ graph TD
     N43 -.->|allocates| N38
     N43 -.->|allocates| N45
     N43 -.->|allocates| N42
-    N32 -.->|allocates| N20
-    N32 -.->|allocates| N21
-    N32 -.->|allocates| N17
-    N41 -.->|allocates| N10
-    N25 -.->|allocates| N15
-    N25 -.->|allocates| N10
+    N20 -.->|allocates| N30
+    N21 -.->|allocates| N17
     N9 -.->|allocates| N17
     N9 -.->|allocates| N18
-    N45 -.->|allocates| N41
-    N45 -.->|allocates| N10
-    N13 -.->|allocates| N17
-    N13 -.->|allocates| N8
-    N20 -.->|allocates| N30
     N24 -.->|allocates| N13
     N24 -.->|allocates| N15
-    N8 -.->|allocates| N17
+    N45 -.->|allocates| N41
+    N45 -.->|allocates| N10
+    N15 -.->|allocates| N8
+    N15 -.->|allocates| N10
+    N13 -.->|allocates| N17
+    N13 -.->|allocates| N8
     N14 -.->|allocates| N17
     N14 -.->|allocates| N18
     N14 -.->|allocates| N9
+    N41 -.->|allocates| N10
+    N8 -.->|allocates| N17
+    N25 -.->|allocates| N15
+    N25 -.->|allocates| N10
+    N32 -.->|allocates| N20
+    N32 -.->|allocates| N21
+    N32 -.->|allocates| N17
     N44 -.->|allocates| N33
     N44 -.->|allocates| N39
     N44 -.->|allocates| N41
-    N21 -.->|allocates| N17
-    N15 -.->|allocates| N8
-    N15 -.->|allocates| N10
     N31 -.->|allocates| N21
     N31 -.->|allocates| N17
 ```
