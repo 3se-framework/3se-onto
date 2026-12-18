@@ -1,6 +1,6 @@
 # 3SE Glossary
 
-*Generated on 2026-12-08 21:45 UTC*
+*Generated on 2026-12-18 13:53 UTC*
 
 This glossary contains **8 3SE domain(s)**, **470 3SE term(s)**, **122 other term(s)**, **27 3SE property(ies)**, **12 other property(ies)**, and **35 reference(s)**.
 
@@ -1143,7 +1143,7 @@ graph TD
 | [Epic analysis](https://www.3se.info/3se-onto/terms/epic-analysis-3se-069b9d2c8d6c7640) | - | - | A | - | S | S | S | S | - | S |
 | [Feature analysis](https://www.3se.info/3se-onto/terms/feature-analysis-3se-069b9d2c8d747c84) | S | A | - | A | - | S | - | - | - | - |
 | [Functional architecture](https://www.3se.info/3se-onto/terms/functional-architecture-3se-069b9d2c8d957426) | - | - | - | - | A | S | S | S | S | S |
-| [Goal analysis](https://www.3se.info/3se-onto/terms/goal-analysis-3se-069b9d2c8da575a4) | A | S | - | S | - | - | - | - | - | - |
+| [Goal analysis](https://www.3se.info/3se-onto/terms/goal-analysis-3se-069b9d2c8da575a4) | A | S | - | S | S | - | - | - | - | - |
 | [Hardware architecture](https://www.3se.info/3se-onto/terms/hardware-architecture-3se-069cfeb60f3b7516) | - | - | - | - | - | - | - | - | - | - |
 | [Interdependence analysis](https://www.3se.info/3se-onto/terms/interdependence-analysis-3se-069c316c191c7780) | - | S | - | S | S | - | A | - | S | S |
 | [Iteration analysis](https://www.3se.info/3se-onto/terms/iteration-analysis-3se-069b9d2c8db57db4) | - | - | A | - | S | S | S | - | - | - |
@@ -1368,7 +1368,7 @@ graph TD
     N7 -.->|allocates| N14
 ```
 
-*Created: 2026-03-15 · Modified: 2026-11-25 · Creator: @rcasteran*
+*Created: 2026-03-15 · Modified: 2026-12-18 · Creator: @rcasteran*
 
 ---
 
@@ -1508,7 +1508,7 @@ graph TD
 | [Feature breakdown structure](https://www.3se.info/3se-onto/terms/feature-breakdown-structure-3se-069c96f861447442) | S | A | - | A | - | S | - | - | - | - |
 | [Functional element attribute breakdown structure](https://www.3se.info/3se-onto/terms/functional-element-attribute-breakdown-structure-3se-069ebabe8f347361) | - | - | - | - | A | S | S | S | S | S |
 | [Functional element breakdown structure](https://www.3se.info/3se-onto/terms/functional-element-breakdown-structure-3se-069c03f8a40b7253) | - | - | - | - | A | S | S | S | S | S |
-| [Goal breakdown structure](https://www.3se.info/3se-onto/terms/goal-breakdown-structure-3se-069c96f8615f7b6a) | A | S | - | S | - | - | - | - | - | - |
+| [Goal breakdown structure](https://www.3se.info/3se-onto/terms/goal-breakdown-structure-3se-069c96f8615f7b6a) | A | S | - | S | S | - | - | - | - | - |
 | [Hardware block breakdown structure](https://www.3se.info/3se-onto/terms/hardware-block-breakdown-structure-3se-069dc0c117f07144) | - | - | - | - | - | - | - | - | - | - |
 | [Hardware breakdown structure](https://www.3se.info/3se-onto/terms/hardware-breakdown-structure-3se-069dc0c1181c7f71) | - | - | - | - | - | - | - | - | - | - |
 | [Hardware interface breakdown structure](https://www.3se.info/3se-onto/terms/hardware-interface-breakdown-structure-3se-069dc15cd1067235) | - | - | - | - | - | - | - | - | - | - |
@@ -1702,7 +1702,7 @@ graph TD
 |---|---|---|---|---|---|---|---|---|---|---|
 | [Feature model](https://www.3se.info/3se-onto/terms/feature-model-3se-069d3f26ae067509) | S | A | - | A | - | S | - | - | - | - |
 | [Functional architecture model](https://www.3se.info/3se-onto/terms/functional-architecture-model-3se-069d3f26ae167abc) | - | - | - | - | A | S | S | S | S | S |
-| [Goal model](https://www.3se.info/3se-onto/terms/goal-model-3se-069d3f26ae1e7e10) | A | S | - | S | - | - | - | - | - | - |
+| [Goal model](https://www.3se.info/3se-onto/terms/goal-model-3se-069d3f26ae1e7e10) | A | S | - | S | S | - | - | - | - | - |
 | [Operating model](https://www.3se.info/3se-onto/terms/operating-model-3se-069d3f26ae27722b) | - | S | - | S | S | S | A | S | S | S |
 | [Physical architecture model](https://www.3se.info/3se-onto/terms/physical-architecture-model-3se-069d3f26ae2f7408) | - | - | - | - | A | S | S | S | S | S |
 | [Product architecture model](https://www.3se.info/3se-onto/terms/product-architecture-model-3se-069d3f26ae3f7580) | - | S | - | - | A | S | S | S | S | S |
@@ -3574,18 +3574,18 @@ graph TD
     N2 -.->|allocates| N21
     N2 -.->|allocates| N14
     N2 -.->|allocates| N22
-    N13 -.->|allocates| N14
     N21 -.->|allocates| N16
-    N18 -.->|allocates| N14
     N3 -.->|allocates| N22
     N22 -.->|allocates| N18
     N22 -.->|allocates| N14
+    N13 -.->|allocates| N14
     N20 -.->|allocates| N17
+    N18 -.->|allocates| N14
+    N8 -->|subclass of| N4
+    N11 -->|subclass of| N10
+    N9 -->|subclass of| N4
     N10 -->|subclass of| N4
     N12 -->|subclass of| N10
-    N11 -->|subclass of| N10
-    N8 -->|subclass of| N4
-    N9 -->|subclass of| N4
 ```
 
 **Architecture**
@@ -3903,8 +3903,8 @@ graph TD
     N5 -->|composed of| N2
     N5 -.->|allocates| N9
     N5 -.->|allocates| N3
-    N6 -.->|allocates| N7
     N9 -.->|allocates| N3
+    N6 -.->|allocates| N7
 ```
 
 *Created: 2026-04-24 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -4061,10 +4061,10 @@ graph TD
     N5 -->|composed of| N2
     N5 -.->|allocates| N12
     N5 -.->|allocates| N13
-    N3 -.->|allocates| N11
-    N7 -.->|allocates| N10
     N11 -.->|allocates| N10
     N6 -.->|allocates| N13
+    N3 -.->|allocates| N11
+    N7 -.->|allocates| N10
 ```
 
 *Created: 2026-03-22 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -4765,7 +4765,7 @@ graph TD
 | Related | [feature-3se-069b48ef5d0f7505](https://www.3se.info/3se-onto/terms/feature-3se-069b48ef5d0f7505), [goal-3se-069b48ef5d2171ed](https://www.3se.info/3se-onto/terms/goal-3se-069b48ef5d2171ed), [systems-principles-3se-069b85f2390b7e20](https://www.3se.info/3se-onto/terms/systems-principles-3se-069b85f2390b7e20), [goal-breakdown-structure-3se-069c96f8615f7b6a](https://www.3se.info/3se-onto/terms/goal-breakdown-structure-3se-069c96f8615f7b6a), [goal-model-3se-069d3f26ae1e7e10](https://www.3se.info/3se-onto/terms/goal-model-3se-069d3f26ae1e7e10), [attribute-3se-069b72bee1327dcf](https://www.3se.info/3se-onto/terms/attribute-3se-069b72bee1327dcf) |
 | Subclass of | [analysis-3se-069b5a9129c37ebe](https://www.3se.info/3se-onto/terms/analysis-3se-069b5a9129c37ebe) |
 | Accountable role | [business-owner-3se-069c451beeec7a44](https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44) |
-| Supporting role | [product-owner-3se-069c451bef057221](https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221), [service-owner-3se-069c5aee6a3d714d](https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d) |
+| Supporting role | [product-owner-3se-069c451bef057221](https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221), [service-owner-3se-069c5aee6a3d714d](https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d), [system-architect-3se-069c451bef267e68](https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68) |
 
 **Classification**
 
@@ -4818,7 +4818,7 @@ Note: principle (3) excludes principle (2).
 | Related | [feature-3se-069b48ef5d0f7505](https://www.3se.info/3se-onto/terms/feature-3se-069b48ef5d0f7505), [goal-3se-069b48ef5d2171ed](https://www.3se.info/3se-onto/terms/goal-3se-069b48ef5d2171ed), [high-level-goal-3se-069c96f8617073e0](https://www.3se.info/3se-onto/terms/high-level-goal-3se-069c96f8617073e0), [goal-analysis-3se-069b9d2c8da575a4](https://www.3se.info/3se-onto/terms/goal-analysis-3se-069b9d2c8da575a4), [goal-model-3se-069d3f26ae1e7e10](https://www.3se.info/3se-onto/terms/goal-model-3se-069d3f26ae1e7e10) |
 | Subclass of | [breakdown-structure-3se-069d166fa9037b67](https://www.3se.info/3se-onto/terms/breakdown-structure-3se-069d166fa9037b67) |
 | Accountable role | [business-owner-3se-069c451beeec7a44](https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44) |
-| Supporting role | [product-owner-3se-069c451bef057221](https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221), [service-owner-3se-069c5aee6a3d714d](https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d) |
+| Supporting role | [product-owner-3se-069c451bef057221](https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221), [service-owner-3se-069c5aee6a3d714d](https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d), [system-architect-3se-069c451bef267e68](https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68) |
 
 **Classification**
 
@@ -4870,7 +4870,7 @@ graph TD
 | Related | [goal-breakdown-structure-3se-069c96f8615f7b6a](https://www.3se.info/3se-onto/terms/goal-breakdown-structure-3se-069c96f8615f7b6a), [goal-analysis-3se-069b9d2c8da575a4](https://www.3se.info/3se-onto/terms/goal-analysis-3se-069b9d2c8da575a4) |
 | Subclass of | [conceptual-model-3se-069d3d5560bf7635](https://www.3se.info/3se-onto/terms/conceptual-model-3se-069d3d5560bf7635) |
 | Accountable role | [business-owner-3se-069c451beeec7a44](https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44) |
-| Supporting role | [product-owner-3se-069c451bef057221](https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221), [service-owner-3se-069c5aee6a3d714d](https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d) |
+| Supporting role | [product-owner-3se-069c451bef057221](https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221), [service-owner-3se-069c5aee6a3d714d](https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d), [system-architect-3se-069c451bef267e68](https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68) |
 
 **Classification**
 
@@ -8500,16 +8500,16 @@ graph TD
     N16 -.->|allocates| N7
     N16 -.->|allocates| N15
     N16 -.->|allocates| N6
-    N2 -.->|allocates| N15
+    N5 -.->|allocates| N3
     N14 -.->|allocates| N15
+    N2 -.->|allocates| N15
     N17 -.->|allocates| N14
     N17 -.->|allocates| N15
-    N5 -.->|allocates| N3
-    N11 -->|subclass of| N8
     N10 -->|subclass of| N8
+    N13 -->|subclass of| N11
     N12 -->|subclass of| N11
     N9 -->|subclass of| N8
-    N13 -->|subclass of| N11
+    N11 -->|subclass of| N8
 ```
 
 **Architecture**
@@ -10453,10 +10453,10 @@ graph TD
     N2 -.->|allocates| N9
     N2 -.->|allocates| N10
     N2 -.->|allocates| N11
-    N7 -.->|allocates| N2
-    N7 -.->|allocates| N3
     N5 -.->|allocates| N2
     N5 -.->|allocates| N3
+    N7 -.->|allocates| N2
+    N7 -.->|allocates| N3
     N3 -.->|allocates| N8
     N3 -.->|allocates| N10
     N3 -.->|allocates| N11
@@ -10872,7 +10872,7 @@ graph TD
 | [Product owner](https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221) | - | - | A | - | S | - | S | - | S | S | - | A | S | - | A | S | - | - | - | - | - | - | - | - | - | - | - | - | - | S | S | A | - | - | S | - | - | - | - | - | - | S | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | S | S | A | - | S | S | - | S | - | - | - | - | - | - | - | S | S |
 | [Project owner](https://www.3se.info/3se-onto/terms/project-owner-3se-069c451bef0d7f06) | - | A | - | - | - | - | - | A | - | S | - | - | - | A | S | S | - | - | - | - | - | - | - | - | - | - | - | - | A | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [Service owner](https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d) | - | - | A | - | S | - | S | - | S | S | - | - | - | - | A | S | A | S | - | - | - | - | - | - | - | - | - | - | - | S | S | A | - | - | S | - | - | - | - | - | - | - | S | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | S | S | A | - | S | S | - | - | S | - | - | - | - | - | - | S | S |
-| [System architect](https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68) | - | S | - | A | - | - | S | S | S | S | A | S | A | - | - | S | S | A | - | S | - | A | A | A | S | A | S | - | - | - | - | - | A | A | - | - | - | - | - | A | A | A | A | - | - | - | - | S | A | A | A | S | S | A | A | A | A | A | - | - | - | A | - | S | A | A | A | S | A | A | A | S | A | - | - |
+| [System architect](https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68) | - | S | - | A | S | - | S | S | S | S | A | S | A | - | - | S | S | A | - | S | - | A | A | A | S | A | S | - | - | - | - | - | A | A | S | - | - | - | - | A | A | A | A | - | - | - | - | S | A | A | A | S | S | A | A | A | A | A | - | - | - | A | S | S | A | A | A | S | A | A | A | S | A | - | - |
 | [System configuration engineer](https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7) | - | S | S | S | - | - | - | S | S | S | S | S | S | S | S | S | S | S | - | S | - | S | S | S | S | S | S | - | S | - | A | S | S | S | - | - | - | - | - | S | S | S | S | - | - | - | - | S | S | S | S | S | S | S | S | S | S | S | A | - | S | S | - | S | S | S | S | S | S | S | S | S | S | A | - |
 | [System engineer](https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3) | - | S | - | S | - | - | A | S | A | S | S | - | S | - | - | S | - | S | - | A | - | S | S | S | A | S | S | - | - | - | - | - | S | S | - | - | - | - | - | S | S | S | S | - | - | - | - | A | S | S | S | A | A | S | S | S | S | S | - | - | - | S | - | A | S | S | S | A | S | S | S | A | S | - | - |
 | [System quality engineer](https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22) | - | S | - | S | - | - | - | - | S | S | S | - | S | S | S | S | - | S | - | S | - | S | S | S | S | S | - | A | - | - | - | - | S | S | - | - | - | - | - | S | S | S | S | - | - | - | - | S | S | S | S | S | S | S | S | S | S | S | - | - | - | S | - | S | S | S | S | S | S | S | S | S | S | - | - |
@@ -15937,10 +15937,10 @@ graph TD
 
 ### System architect - 3SE
 
-![approved](https://img.shields.io/badge/status-approved-green)
+![draft](https://img.shields.io/badge/status-draft-lightgrey)
 
 > Role that is accountable for the functional architecture, the physical architecture, the system architecture, the system requirement analysis, the system element requirement analysis, the system attribute analysis, the product architecture and the service architecture.
-It contributes to the stakeholder requirement analysis, the operational analysis, the interdependence analysis, the system functional analysis, the system validation analysis, the risk analysis, the opportunity analysis, the iteration analysis, the epic analysis, the product analysis, and the service analysis.
+It contributes to the goal analysis, the stakeholder requirement analysis, the operational analysis, the interdependence analysis, the system functional analysis, the system validation analysis, the risk analysis, the opportunity analysis, the iteration analysis, the epic analysis, the product analysis, and the service analysis.
 
 | Relation | Terms |
 |---|---|
@@ -15956,7 +15956,7 @@ graph TD
     N1 -->|subclass of| N2
 ```
 
-*Created: 2026-03-25 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-03-25 · Modified: 2026-12-18 · Creator: @rcasteran*
 
 ---
 
@@ -16558,8 +16558,8 @@ graph TD
     N4 -.->|can be| N3
     N3 -->|composed of| N4
     N3 -.->|allocates| N7
-    N5 -.->|allocates| N6
     N7 -.->|allocates| N6
+    N5 -.->|allocates| N6
 ```
 
 *Created: 2026-04-13 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -16704,10 +16704,10 @@ graph TD
     N8 -.->|allocates| N14
     N8 -.->|allocates| N15
     N8 -.->|can be| N3
+    N4 -.->|allocates| N12
     N9 -.->|allocates| N14
     N5 -.->|allocates| N4
     N6 -.->|allocates| N4
-    N4 -.->|allocates| N12
     N7 -.->|allocates| N4
 ```
 
@@ -18400,16 +18400,16 @@ graph TD
     N18 -.->|exposes| N36
     N28 -->|subclass of| N31
     N3 -->|subclass of| N31
+    N29 -.->|allocates| N30
     N17 -.->|allocates| N12
-    N27 -.->|allocates| N24
-    N30 -->|subclass of| N32
+    N22 -.->|exposes| N35
+    N2 -->|subclass of| N32
+    N36 -.->|allocates| N24
     N19 -.->|allocates| N25
+    N30 -->|subclass of| N32
+    N27 -.->|allocates| N24
     N10 -.->|allocates| N5
     N34 -.->|allocates| N2
-    N2 -->|subclass of| N32
-    N22 -.->|exposes| N35
-    N36 -.->|allocates| N24
-    N29 -.->|allocates| N30
 ```
 
 *Created: 2026-09-17 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -20254,15 +20254,15 @@ graph TD
     N11 -.->|can be| N10
     N10 -.->|exposes| N8
     N11 -.->|exposes| N6
-    N14 -.->|allocates| N13
-    N15 -.->|allocates| N13
-    N17 -.->|exposes| N1
-    N17 -.->|allocates| N5
-    N2 -.->|allocates| N4
-    N16 -.->|allocates| N13
-    N3 -.->|allocates| N4
     N7 -.->|allocates| N2
     N7 -.->|allocates| N4
+    N17 -.->|exposes| N1
+    N17 -.->|allocates| N5
+    N16 -.->|allocates| N13
+    N14 -.->|allocates| N13
+    N2 -.->|allocates| N4
+    N15 -.->|allocates| N13
+    N3 -.->|allocates| N4
 ```
 
 *Created: 2026-04-01 · Modified: 2026-09-11 · Creator: @rcasteran*
@@ -20995,26 +20995,26 @@ graph TD
     N2 -->|subclass of| N35
     N23 -->|subclass of| N36
     N3 -->|subclass of| N36
+    N30 -.->|allocates| N20
+    N39 -->|subclass of| N38
+    N31 -.->|allocates| N24
+    N31 -.->|allocates| N37
+    N11 -.->|allocates| N4
+    N11 -.->|allocates| N2
+    N34 -.->|allocates| N2
+    N42 -->|subclass of| N41
+    N44 -.->|allocates| N2
+    N40 -->|subclass of| N38
+    N29 -.->|allocates| N21
     N38 -.->|allocates| N1
-    N41 -->|subclass of| N38
     N10 -.->|exposes| N16
     N10 -.->|allocates| N28
     N10 -.->|allocates| N4
-    N43 -->|subclass of| N41
-    N27 -.->|allocates| N18
-    N30 -.->|allocates| N20
-    N31 -.->|allocates| N24
-    N31 -.->|allocates| N37
-    N44 -.->|allocates| N2
-    N34 -.->|allocates| N2
+    N41 -->|subclass of| N38
     N6 -.->|allocates| N37
     N6 -.->|allocates| N2
-    N42 -->|subclass of| N41
-    N11 -.->|allocates| N4
-    N11 -.->|allocates| N2
-    N39 -->|subclass of| N38
-    N40 -->|subclass of| N38
-    N29 -.->|allocates| N21
+    N43 -->|subclass of| N41
+    N27 -.->|allocates| N18
 ```
 
 *Created: 2026-04-26 · Modified: 2026-11-08 · Creator: @rcasteran*
@@ -21613,11 +21613,11 @@ graph TD
     N2 -.->|allocates| N16
     N2 -.->|can be| N1
     N15 -.->|allocates| N9
-    N11 -.->|allocates| N13
     N16 -.->|allocates| N11
     N16 -.->|allocates| N13
-    N4 -.->|allocates| N8
     N14 -.->|allocates| N10
+    N4 -.->|allocates| N8
+    N11 -.->|allocates| N13
 ```
 
 *Created: 2026-03-22 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -22192,21 +22192,21 @@ graph TD
     N20 -.->|allocates| N23
     N24 -.->|represented by| N20
     N25 -.->|represented by| N20
-    N25 -.->|allocates| N22
-    N25 -.->|allocates| N23
+    N21 -.->|allocates| N4
+    N21 -.->|allocates| N6
+    N17 -.->|allocates| N21
+    N17 -.->|allocates| N22
+    N22 -.->|allocates| N6
     N24 -.->|allocates| N22
     N24 -.->|allocates| N23
+    N19 -.->|allocates| N10
+    N19 -.->|allocates| N11
     N2 -.->|allocates| N8
     N2 -.->|allocates| N10
     N2 -.->|allocates| N12
-    N17 -.->|allocates| N21
-    N17 -.->|allocates| N22
     N15 -.->|allocates| N10
-    N19 -.->|allocates| N10
-    N19 -.->|allocates| N11
-    N21 -.->|allocates| N4
-    N21 -.->|allocates| N6
-    N22 -.->|allocates| N6
+    N25 -.->|allocates| N22
+    N25 -.->|allocates| N23
 ```
 
 *Created: 2026-08-21 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -23097,33 +23097,33 @@ graph TD
     N43 -.->|allocates| N38
     N43 -.->|allocates| N45
     N43 -.->|allocates| N42
-    N20 -.->|allocates| N30
-    N21 -.->|allocates| N17
-    N9 -.->|allocates| N17
-    N9 -.->|allocates| N18
-    N24 -.->|allocates| N13
-    N24 -.->|allocates| N15
-    N45 -.->|allocates| N41
-    N45 -.->|allocates| N10
     N15 -.->|allocates| N8
     N15 -.->|allocates| N10
-    N13 -.->|allocates| N17
-    N13 -.->|allocates| N8
-    N14 -.->|allocates| N17
-    N14 -.->|allocates| N18
-    N14 -.->|allocates| N9
-    N41 -.->|allocates| N10
-    N8 -.->|allocates| N17
-    N25 -.->|allocates| N15
-    N25 -.->|allocates| N10
-    N32 -.->|allocates| N20
-    N32 -.->|allocates| N21
-    N32 -.->|allocates| N17
     N44 -.->|allocates| N33
     N44 -.->|allocates| N39
     N44 -.->|allocates| N41
+    N13 -.->|allocates| N17
+    N13 -.->|allocates| N8
     N31 -.->|allocates| N21
     N31 -.->|allocates| N17
+    N32 -.->|allocates| N20
+    N32 -.->|allocates| N21
+    N32 -.->|allocates| N17
+    N14 -.->|allocates| N17
+    N14 -.->|allocates| N18
+    N14 -.->|allocates| N9
+    N25 -.->|allocates| N15
+    N25 -.->|allocates| N10
+    N41 -.->|allocates| N10
+    N8 -.->|allocates| N17
+    N21 -.->|allocates| N17
+    N20 -.->|allocates| N30
+    N24 -.->|allocates| N13
+    N24 -.->|allocates| N15
+    N9 -.->|allocates| N17
+    N9 -.->|allocates| N18
+    N45 -.->|allocates| N41
+    N45 -.->|allocates| N10
 ```
 
 *Created: 2026-08-21 · Modified: 2026-11-21 · Creator: @rcasteran*
