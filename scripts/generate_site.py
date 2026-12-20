@@ -1147,11 +1147,11 @@ def html_shell(title: str, body: str, jsonld: dict | None = None,
     </div>
     <nav>
       <a href="{SITE_ROOT}/">Index</a>
+      <a href="{SITE_ROOT}/shapes/">Shapes</a>
       <a href="{SITE_ROOT}/domains/">Domains</a>
       <a href="{SITE_ROOT}/terms/">Terms</a>
       <a href="{SITE_ROOT}/references/">References</a>
       <a href="{SITE_ROOT}/properties/">Properties</a>
-      <a href="{SITE_ROOT}/shapes/">Shapes</a>
     </nav>
   </div>
 </header>
@@ -3565,7 +3565,7 @@ def render_domain_page(domain: dict, terms_index: dict[str, dict]) -> str:
 # ---------------------------------------------------------------------------
 
 SHAPES_CSS = """
-.shapes-layout { display:grid; grid-template-columns:220px minmax(0,1fr) 280px; gap:1rem; align-items:start; }
+.shapes-layout { display:grid; grid-template-columns:200px minmax(0,1fr) 280px; gap:1rem; align-items:start; }
 @media (max-width:1100px) { .shapes-layout { grid-template-columns:1fr; } }
 .shapes-box { background:#fff; border:1px solid var(--border); border-radius:var(--radius); padding:.8rem; font-size:.85rem; }
 .shapes-box h2 { font-size:.8rem; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); margin:0 0 .5rem; }
@@ -3574,6 +3574,13 @@ SHAPES_CSS = """
 .rel-row { display:flex; align-items:center; gap:.4rem; padding:.1rem 0; cursor:pointer; }
 .rel-row .swatch { width:14px; height:3px; display:inline-block; }
 .rel-row small { color:var(--muted); margin-left:auto; }
+#shapes-wrap { position:relative; }
+.shapes-zoom { position:absolute; top:.6rem; right:.6rem; display:flex; flex-direction:column; gap:.3rem; }
+.shapes-zoom button { width:2rem; height:2rem; background:var(--white); border:1px solid var(--border2); border-radius:var(--radius);
+  font-family:var(--sans); font-size:1rem; line-height:1; color:var(--text); cursor:pointer; transition:border-color .15s; }
+.shapes-zoom button:hover { border-color:var(--text); }
+.filter-bar label.check input { flex:none; min-width:0; padding:0; }
+.filter-bar label.check { display:flex; align-items:center; gap:.4rem; font-size:.88rem; color:var(--text2); cursor:pointer; white-space:nowrap; }
 #shapes-canvas { background:#fff; border:1px solid var(--border); border-radius:var(--radius); height:78vh; min-height:420px; }
 #shapes-canvas svg { width:100%; height:100%; display:block; cursor:grab; }
 #shapes-panel .shape-item { border-top:1px solid var(--border); padding:.5rem 0; }
@@ -3651,6 +3658,7 @@ function draw() {
   const box = document.getElementById('shapes-canvas').getBoundingClientRect();
   sim = d3.forceSimulation(nodes).force('link', d3.forceLink(edges).id(n => n.id).distance(70).strength(.4))
     .force('charge', d3.forceManyBody().strength(-160)).force('center', d3.forceCenter(box.width / 2, box.height / 2))
+    .force('x', d3.forceX(box.width / 2).strength(.05)).force('y', d3.forceY(box.height / 2).strength(.05))
     .force('collide', d3.forceCollide(12)).on('tick', () => {
       link.attr('x1', e => e.source.x).attr('y1', e => e.source.y).attr('x2', e => e.target.x).attr('y2', e => e.target.y);
       node.attr('cx', n => n.x).attr('cy', n => n.y); labels.attr('x', n => n.x).attr('y', n => n.y);
@@ -3692,6 +3700,10 @@ function select(id) {
   panel.innerHTML = '<h2>' + (n.href ? '<a href="' + n.href + '">' + n.label + '</a>' : n.label) + '</h2>' +
     '<p class="meta">' + mine.length + ' shape(s) involve this class</p>' + mine.map(card).join('');
 }
+const zoomBy = k => svg.transition().duration(250).call(zoom.scaleBy, k);
+document.getElementById('shapes-zin').addEventListener('click', () => zoomBy(1.5));
+document.getElementById('shapes-zout').addEventListener('click', () => zoomBy(1 / 1.5));
+document.getElementById('shapes-fit').addEventListener('click', () => fit(new Set(node.data().map(n => n.id))));
 svg.on('click', () => { state.selected = null; document.getElementById('shapes-panel').innerHTML = '<p class="meta">Click a class to list its shapes.</p>'; highlight(); });
 draw();
 """
@@ -3702,39 +3714,52 @@ def render_shapes(graph: dict, n_shapes: int) -> str:
     script = SHAPES_JS.replace("__DATA__", payload)
     body = f"""
 <style>{SHAPES_CSS}</style>
-<nav class="breadcrumb">
-  <a href="{SITE_ROOT}/">Index</a>
-  <span>/</span>
-  <span>Shapes</span>
-</nav>
-<h1>Shapes</h1>
-<p>{n_shapes} SHACL shapes declared in the <code>hasShape</code> field of the terms, drawn as the classes they
-constrain and the relations between them. A solid edge needs at least one value
-(<em>min&nbsp;1</em>), a dashed edge documents a relation without requiring it. Hover an edge for its message,
-click a class to list its shapes.</p>
-<p>Download for validation:
-  <a href="{SITE_ROOT}/shapes/3se-shapes.ttl">3se-shapes.ttl</a> (the shapes) and
-  <a href="{SITE_ROOT}/shapes/3se-classes.ttl">3se-classes.ttl</a> (the class hierarchy), e.g.
-  <code>pyshacl -s 3se-shapes.ttl -e 3se-classes.ttl model.ttl</code>.</p>
+<div style="margin-top:3rem; margin-bottom:3rem">
+  <p class="section-label">
+    The Ontology
+  </p>
+  <h1>Shapes</h1>
+  <p style="margin-top:.75rem;color:var(--muted);font-size:.95rem;max-width:560px">
+    The constraints that models built with the ontology must satisfy, drawn as the
+    classes they constrain and the relations between them. A solid edge needs at
+    least one value, a dashed edge documents a relation without requiring it.<br><br>
+    {n_shapes} shapes &nbsp;·&nbsp;
+    {len(graph["nodes"])} classes &nbsp;·&nbsp;
+    {len(graph["edges"])} constraints.
+  </p>
+  <p style="margin-top:.75rem;color:var(--muted);font-size:.95rem;max-width:560px">
+    For validation, download
+    <a href="{SITE_ROOT}/shapes/3se-shapes.ttl">3se-shapes.ttl</a> (the shapes) and
+    <a href="{SITE_ROOT}/shapes/3se-classes.ttl">3se-classes.ttl</a> (the class hierarchy):
+    <code>pyshacl -s 3se-shapes.ttl -e 3se-classes.ttl model.ttl</code>.
+  </p>
+</div>
+
+<div class="filter-bar">
+  <input id="shapes-search" type="search" list="shapes-terms" placeholder="Search a class…" autocomplete="off">
+  <datalist id="shapes-terms"></datalist>
+  <label class="check"><input type="checkbox" id="shapes-min"> min 1 only</label>
+  <span id="shapes-count" style="font-family:var(--mono);font-size:.75rem;
+        color:var(--muted);white-space:nowrap"></span>
+</div>
+
 <div class="shapes-layout">
-  <div>
-    <div class="shapes-box">
-      <h2>Find a class</h2>
-      <input id="shapes-search" list="shapes-terms" placeholder="Class name…" autocomplete="off">
-      <datalist id="shapes-terms"></datalist>
-    </div>
-    <div class="shapes-box">
-      <h2>Relations</h2>
-      <label class="rel-row"><input type="checkbox" id="shapes-min"> min&nbsp;1 only</label>
-      <p style="margin:.4rem 0"><a href="#" onclick="return false" id="shapes-all">all</a> · <a href="#" onclick="return false" id="shapes-none">none</a></p>
-      <div id="shapes-rels"></div>
-    </div>
-    <p class="meta" id="shapes-count" style="color:var(--muted);font-size:.8rem"></p>
+  <div class="shapes-box">
+    <h2>Relations</h2>
+    <p style="margin:0 0 .4rem"><a href="#" onclick="return false" id="shapes-all">all</a> · <a href="#" onclick="return false" id="shapes-none">none</a></p>
+    <div id="shapes-rels"></div>
   </div>
-  <div id="shapes-canvas"><svg></svg></div>
+  <div id="shapes-wrap">
+    <div id="shapes-canvas"><svg></svg></div>
+    <div class="shapes-zoom">
+      <button type="button" id="shapes-zin" title="Zoom in" aria-label="Zoom in">+</button>
+      <button type="button" id="shapes-zout" title="Zoom out" aria-label="Zoom out">&minus;</button>
+      <button type="button" id="shapes-fit" title="Fit the whole graph" aria-label="Fit the whole graph">&#x2922;</button>
+    </div>
+  </div>
   <div class="shapes-box" id="shapes-panel"><p class="meta">Click a class to list its shapes.</p></div>
 </div>
-<script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+<script src="https://cdn.jsdelivr.net/npm/d3@7" onerror="document.getElementById('shapes-canvas').innerHTML='<p style=&quot;padding:1rem;color:var(--muted)&quot;>The graph library (d3) could not be loaded: reload the page.</p>'"></script>
 <script>{script}</script>
 """
     return html_shell("Shapes", body,
