@@ -56,7 +56,6 @@
     "https://www.3se.info/3se-onto/terms/non-functional-validation-3se-06a27237d38c7197",
     "https://www.3se.info/3se-onto/terms/requirement-3se-069b48ef5d727ceb",
     "https://www.3se.info/3se-onto/terms/requirement-validation-3se-069b5a912a1a7945",
-    "https://www.3se.info/3se-onto/terms/risk-analysis-3se-069bda7c99d17d32",
     "https://www.3se.info/3se-onto/terms/service-mean-3se-069c5aee6a337c05",
     "https://www.3se.info/3se-onto/terms/stakeholder-3se-069bc40b97d97d03",
     "https://www.3se.info/3se-onto/terms/state-3se-069b48ef5d787fea",
@@ -72,7 +71,7 @@
     "https://www.3se.info/3se-onto/terms/product-3se-069b48ef5d4e7ef8"
   ],
   "entryCreated": "2026-10-22",
-  "entryModified": "2026-11-29",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"

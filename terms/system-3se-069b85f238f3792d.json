@@ -70,7 +70,8 @@
     "https://www.3se.info/3se-onto/terms/promising-situation-3se-06ae78411036741e",
     "https://www.3se.info/3se-onto/terms/emergent-system-attribute-3se-06af62da8e7c7115",
     "https://www.3se.info/3se-onto/terms/emergent-system-feature-3se-06af62da8e88712d",
-    "https://www.3se.info/3se-onto/terms/system-state-3se-069c98e0564a72af"
+    "https://www.3se.info/3se-onto/terms/system-state-3se-069c98e0564a72af",
+    "https://www.3se.info/3se-onto/terms/risk-analysis-3se-069bda7c99d17d32"
   ],
   "isComposedOf": [
     "https://www.3se.info/3se-onto/terms/system-element-3se-069b85f238fb79eb"
