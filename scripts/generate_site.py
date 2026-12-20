@@ -3725,7 +3725,7 @@ def render_shapes(graph: dict, n_shapes: int) -> str:
     least one value, a dashed edge documents a relation without requiring it.<br><br>
     {n_shapes} shapes &nbsp;·&nbsp;
     {len(graph["nodes"])} classes &nbsp;·&nbsp;
-    {len(graph["edges"])} constraints.
+    {len(graph["edges"])} edges.
   </p>
   <p style="margin-top:.75rem;color:var(--muted);font-size:.95rem;max-width:560px">
     For validation, download
