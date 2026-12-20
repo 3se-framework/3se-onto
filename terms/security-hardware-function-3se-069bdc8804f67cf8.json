@@ -38,14 +38,14 @@
     "https://www.3se.info/3se-onto/terms/function-3se-069b48ef5d187435"
   ],
   "entryCreated": "2026-03-20",
-  "entryModified": "2026-10-16",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/security-hardware-function-3se-069bdc8804f67cf8#flow-production",
+      "@id": "https://www.3se.info/3se-onto/terms/security-hardware-function-3se-069bdc8804f67cf8#flow-production-06b27e9f57ad7420",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933"
@@ -67,7 +67,7 @@
       "sh:message": "A flow is produced by a security hardware function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/security-hardware-function-3se-069bdc8804f67cf8#security-flow-production",
+      "@id": "https://www.3se.info/3se-onto/terms/security-hardware-function-3se-069bdc8804f67cf8#security-flow-production-06b27e9f57ad74ab",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/security-flow-3se-06a8f2fcfcbf72b4"
@@ -89,7 +89,7 @@
       "sh:message": "A security flow is produced by a security hardware function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/security-hardware-function-3se-069bdc8804f67cf8#parameter-flow-production",
+      "@id": "https://www.3se.info/3se-onto/terms/security-hardware-function-3se-069bdc8804f67cf8#parameter-flow-production-06b27e9f57ad74f2",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/parameter-flow-3se-06a8df23e0387c43"
@@ -111,7 +111,7 @@
       "sh:message": "A parameter flow is produced by a security hardware function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/security-hardware-function-3se-069bdc8804f67cf8#security-parameter-flow-production",
+      "@id": "https://www.3se.info/3se-onto/terms/security-hardware-function-3se-069bdc8804f67cf8#security-parameter-flow-production-06b27e9f57ad7532",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/security-parameter-flow-3se-06a8f2fcffd37dd0"
@@ -133,7 +133,7 @@
       "sh:message": "A security parameter flow is produced by a security hardware function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/security-hardware-function-3se-069bdc8804f67cf8#hardware-failure-production",
+      "@id": "https://www.3se.info/3se-onto/terms/security-hardware-function-3se-069bdc8804f67cf8#hardware-failure-production-06b27e9f57ad756d",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/hardware-failure-3se-069f11b2ff6b7e63"
@@ -155,7 +155,7 @@
       "sh:message": "A hardware failure is produced by a security hardware function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/security-hardware-function-3se-069bdc8804f67cf8#flow-consumption",
+      "@id": "https://www.3se.info/3se-onto/terms/security-hardware-function-3se-069bdc8804f67cf8#flow-consumption-06b27e9f57ad75aa",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933"
@@ -177,7 +177,7 @@
       "sh:message": "A flow is consumed by a security hardware function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/security-hardware-function-3se-069bdc8804f67cf8#security-flow-consumption",
+      "@id": "https://www.3se.info/3se-onto/terms/security-hardware-function-3se-069bdc8804f67cf8#security-flow-consumption-06b27e9f57ad75e1",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/security-flow-3se-06a8f2fcfcbf72b4"
@@ -199,7 +199,7 @@
       "sh:message": "A security flow is consumed by a security hardware function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/security-hardware-function-3se-069bdc8804f67cf8#safety-flow-consumption",
+      "@id": "https://www.3se.info/3se-onto/terms/security-hardware-function-3se-069bdc8804f67cf8#safety-flow-consumption-06b27e9f57ad761b",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/safety-flow-3se-06a8df23e0427a54"
@@ -221,7 +221,7 @@
       "sh:message": "A safety flow is consumed by a security hardware function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/security-hardware-function-3se-069bdc8804f67cf8#parameter-flow-consumption",
+      "@id": "https://www.3se.info/3se-onto/terms/security-hardware-function-3se-069bdc8804f67cf8#parameter-flow-consumption-06b27e9f57ad7654",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/parameter-flow-3se-06a8df23e0387c43"
@@ -243,7 +243,7 @@
       "sh:message": "A parameter flow is consumed by a security hardware function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/security-hardware-function-3se-069bdc8804f67cf8#security-parameter-flow-consumption",
+      "@id": "https://www.3se.info/3se-onto/terms/security-hardware-function-3se-069bdc8804f67cf8#security-parameter-flow-consumption-06b27e9f57ad768f",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/security-parameter-flow-3se-06a8f2fcffd37dd0"
@@ -265,7 +265,7 @@
       "sh:message": "A security parameter flow is consumed by a security hardware function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/security-hardware-function-3se-069bdc8804f67cf8#safety-parameter-flow-consumption",
+      "@id": "https://www.3se.info/3se-onto/terms/security-hardware-function-3se-069bdc8804f67cf8#safety-parameter-flow-consumption-06b27e9f57ad76cc",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/safety-parameter-flow-3se-06a8df23e0597d30"
@@ -287,7 +287,7 @@
       "sh:message": "A safety parameter flow is consumed by a security hardware function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/security-hardware-function-3se-069bdc8804f67cf8#software-failure-consumption",
+      "@id": "https://www.3se.info/3se-onto/terms/security-hardware-function-3se-069bdc8804f67cf8#software-failure-consumption-06b27e9f57ad7705",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/software-failure-3se-069f11b2ffa17964"
@@ -309,7 +309,7 @@
       "sh:message": "A software failure is consumed by a security hardware function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/security-hardware-function-3se-069bdc8804f67cf8#hardware-failure-consumption",
+      "@id": "https://www.3se.info/3se-onto/terms/security-hardware-function-3se-069bdc8804f67cf8#hardware-failure-consumption-06b27e9f57ad773c",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/hardware-failure-3se-069f11b2ff6b7e63"
@@ -331,7 +331,7 @@
       "sh:message": "A hardware failure is consumed by a security hardware function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/security-hardware-function-3se-069bdc8804f67cf8#software-weakness-consumption",
+      "@id": "https://www.3se.info/3se-onto/terms/security-hardware-function-3se-069bdc8804f67cf8#software-weakness-consumption-06b27e9f57ad7774",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/software-weakness-3se-069f11b2ffb2798c"
@@ -353,7 +353,7 @@
       "sh:message": "A software weakness is consumed by a security hardware function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/security-hardware-function-3se-069bdc8804f67cf8#hardware-weakness-consumption",
+      "@id": "https://www.3se.info/3se-onto/terms/security-hardware-function-3se-069bdc8804f67cf8#hardware-weakness-consumption-06b27e9f57ad77aa",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/hardware-weakness-3se-069f11b2ff977ed6"

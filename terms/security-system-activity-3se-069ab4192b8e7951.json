@@ -45,7 +45,7 @@
       "sh:message": "A security system activity allocates at least one security system feature."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/security-system-activity-3se-069ab4192b8e7951#exchange-production",
+      "@id": "https://www.3se.info/3se-onto/terms/security-system-activity-3se-069ab4192b8e7951#exchange-production-06b27e9f57b07bce",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/exchange-3se-069bc4ea5316749f"
@@ -67,7 +67,7 @@
       "sh:message": "An exchange is produced by a security system activity."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/security-system-activity-3se-069ab4192b8e7951#exchange-consumption",
+      "@id": "https://www.3se.info/3se-onto/terms/security-system-activity-3se-069ab4192b8e7951#exchange-consumption-06b27e9f57b07c5d",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/exchange-3se-069bc4ea5316749f"

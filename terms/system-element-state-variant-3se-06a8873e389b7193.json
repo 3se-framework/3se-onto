@@ -195,7 +195,7 @@
       "sh:message": "A system state variant may be an instance of a system element state variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-element-state-variant-3se-06a8873e389b7193#system-element-state-variant-of",
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-state-variant-3se-06a8873e389b7193#system-element-state-variant-of-06b27e9f57de777a",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-state-variant-3se-06a8873e389b7193"

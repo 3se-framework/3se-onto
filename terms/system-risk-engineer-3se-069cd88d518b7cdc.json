@@ -74,7 +74,7 @@
   ],
   "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc",
   "entryCreated": "2026-04-01",
-  "entryModified": "2026-11-21",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
@@ -82,7 +82,7 @@
   "related": [],
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#residual-risk-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#residual-risk-responsibility-06b27e9f57f273ff",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/residual-risk-3se-069c1469f45f7770"
@@ -104,7 +104,7 @@
       "sh:message": "A residual risk is the responsibility of a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#risk-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#risk-responsibility-06b27e9f57f274a4",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/risk-3se-069b5b3d9eda7fcf"
@@ -126,7 +126,7 @@
       "sh:message": "A risk is the responsibility of a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#entity-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#entity-responsibility-06b27e9f57f274ed",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/entity-3se-06ad9ee61f8977f7"
@@ -148,7 +148,7 @@
       "sh:message": "An entity is the responsibility of a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#context-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#context-responsibility-06b27e9f57f2752c",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/context-3se-069c1b6f066d7c1e"
@@ -170,7 +170,7 @@
       "sh:message": "A context is the responsibility of a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#favorable-event-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#favorable-event-responsibility-06b27e9f57f27569",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/favorable-event-3se-06ae78410ff870c3"
@@ -192,7 +192,7 @@
       "sh:message": "A favorable event is the responsibility of a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#opportunity-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#opportunity-responsibility-06b27e9f57f275a9",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/opportunity-3se-06ae784110037f2e"
@@ -214,7 +214,7 @@
       "sh:message": "An opportunity is the responsibility of a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#promising-situation-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#promising-situation-responsibility-06b27e9f57f275e5",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/promising-situation-3se-06ae78411036741e"
@@ -236,7 +236,7 @@
       "sh:message": "A promising situation is the responsibility of a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#residual-opportunity-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#residual-opportunity-responsibility-06b27e9f57f27620",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/residual-opportunity-3se-06ae7841104077b7"
@@ -258,7 +258,7 @@
       "sh:message": "A residual opportunity is the responsibility of a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-responsibility-06b27e9f57f27658",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-3se-069b85f238f3792d"
@@ -280,7 +280,7 @@
       "sh:message": "A system is the responsibility of a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-activity-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-activity-responsibility-06b27e9f57f27692",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-activity-3se-069b48ef5cd47253"
@@ -302,7 +302,7 @@
       "sh:message": "A system activity is the responsibility of a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-attribute-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-attribute-responsibility-06b27e9f57f276cb",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-attribute-3se-069dcf9369b672e3"
@@ -324,7 +324,7 @@
       "sh:message": "A system attribute is the responsibility of a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-constraint-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-constraint-responsibility-06b27e9f57f27706",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-constraint-3se-069be64e188b7d26"
@@ -346,7 +346,7 @@
       "sh:message": "A system constraint is the responsibility of a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-feature-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-feature-responsibility-06b27e9f57f2773e",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-feature-3se-069da52308aa7bcf"
@@ -368,7 +368,7 @@
       "sh:message": "A system feature is the responsibility of a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-functional-req-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-functional-req-responsibility-06b27e9f57f27778",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-functional-req-3se-069be64e189d7ee9"
@@ -390,7 +390,7 @@
       "sh:message": "A system functional requirement is the responsibility of a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-non-functional-req-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-non-functional-req-responsibility-06b27e9f57f277b4",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-non-functional-req-3se-069be64e18a67d6e"
@@ -412,7 +412,7 @@
       "sh:message": "A system non-functional requirement is the responsibility of a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#value-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#value-responsibility-06b27e9f57f277ec",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/value-3se-069d52ba2c5171d4"
@@ -434,7 +434,7 @@
       "sh:message": "A value is the responsibility of a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#risk-analysis-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#risk-analysis-accountability-06b27e9f57f27826",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/risk-analysis-3se-069bda7c99d17d32"
@@ -456,7 +456,7 @@
       "sh:message": "A risk analysis is under the accountability of a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#opportunity-analysis-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#opportunity-analysis-accountability-06b27e9f57f2785e",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/opportunity-analysis-3se-06ae7841100d7f9d"
@@ -478,7 +478,7 @@
       "sh:message": "An opportunity analysis is under the accountability of a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#interdependence-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#interdependence-analysis-support-06b27e9f57f27899",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/interdependence-analysis-3se-069c316c191c7780"
@@ -500,7 +500,7 @@
       "sh:message": "An interdependence analysis is supported by a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#operational-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#operational-analysis-support-06b27e9f57f278db",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/operational-analysis-3se-069b9d2c8dbe721c"
@@ -522,7 +522,7 @@
       "sh:message": "An operational analysis is supported by a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-functional-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-functional-analysis-support-06b27e9f57f27915",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-functional-analysis-3se-069b9d2c8d85724b"
@@ -544,7 +544,7 @@
       "sh:message": "A system functional analysis is supported by a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#functional-architecture-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#functional-architecture-support-06b27e9f57f27951",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-architecture-3se-069b9d2c8d957426"
@@ -566,7 +566,7 @@
       "sh:message": "A functional architecture is supported by a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#physical-architecture-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#physical-architecture-support-06b27e9f57f2798a",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-architecture-3se-069b9d2c8dc67374"
@@ -588,7 +588,7 @@
       "sh:message": "A physical architecture is supported by a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-architecture-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-architecture-support-06b27e9f57f279c1",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-architecture-3se-069cfe7e566773ac"
@@ -610,7 +610,7 @@
       "sh:message": "A system architecture is supported by a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#product-architecture-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#product-architecture-support-06b27e9f57f279fa",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/product-architecture-3se-069d3f26ae3773b9"
@@ -632,7 +632,7 @@
       "sh:message": "A product architecture is supported by a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#service-architecture-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#service-architecture-support-06b27e9f57f27a31",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/service-architecture-3se-069d3f26ae477c53"
@@ -654,7 +654,7 @@
       "sh:message": "A service architecture is supported by a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-attribute-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-attribute-analysis-support-06b27e9f57f27a6a",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-attribute-analysis-3se-069dcf9368b37c5a"
@@ -676,7 +676,7 @@
       "sh:message": "A system attribute analysis is supported by a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-req-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-req-analysis-support-06b27e9f57f27aa2",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-req-analysis-3se-069ee3cda5ec743c"
@@ -698,7 +698,7 @@
       "sh:message": "A system requirement analysis is supported by a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-element-req-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-element-req-analysis-support-06b27e9f57f27adc",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-req-analysis-3se-06aac05ed9e9792f"
@@ -720,7 +720,7 @@
       "sh:message": "A system element requirement analysis is supported by a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#stakeholder-req-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#stakeholder-req-analysis-support-06b27e9f57f27b14",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/stakeholder-req-analysis-3se-069b9d2c8df07af5"
@@ -742,7 +742,7 @@
       "sh:message": "A stakeholder requirement analysis is supported by a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-validation-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-validation-analysis-support-06b27e9f57f27b50",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-validation-analysis-3se-069c957ec9f072de"
@@ -764,7 +764,7 @@
       "sh:message": "A system validation analysis is supported by a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-state-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-state-breakdown-structure-support-06b27e9f57f27b88",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-state-breakdown-structure-3se-069c062b365f7e5d"
@@ -786,7 +786,7 @@
       "sh:message": "A system state breakdown structure is supported by a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#physical-element-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#physical-element-breakdown-structure-support-06b27e9f57f27bc2",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-element-breakdown-structure-3se-069c03464b5670d2"
@@ -808,7 +808,7 @@
       "sh:message": "A physical element breakdown structure is supported by a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-interface-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-interface-breakdown-structure-support-06b27e9f57f27bfc",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-interface-breakdown-structure-3se-069cd5b860b47815"
@@ -830,7 +830,7 @@
       "sh:message": "A system interface breakdown structure is supported by a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-breakdown-structure-support-06b27e9f57f27c33",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-breakdown-structure-3se-069bee1cdb507cf6"
@@ -852,7 +852,7 @@
       "sh:message": "A system breakdown structure is supported by a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#functional-element-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#functional-element-breakdown-structure-support-06b27e9f57f27c6b",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-element-breakdown-structure-3se-069c03f8a40b7253"
@@ -874,7 +874,7 @@
       "sh:message": "A functional element breakdown structure is supported by a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-function-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-function-breakdown-structure-support-06b27e9f57f27ca7",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-function-breakdown-structure-3se-069c03f8a3ee7e9d"
@@ -896,7 +896,7 @@
       "sh:message": "A system function breakdown structure is supported by a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#operating-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#operating-model-support-06b27e9f57f27ce4",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/operating-model-3se-069d3f26ae27722b"
@@ -918,7 +918,7 @@
       "sh:message": "An operating model is supported by a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-function-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-function-model-support-06b27e9f57f27d1c",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-function-model-3se-069d3f26ae0e7b05"
@@ -940,7 +940,7 @@
       "sh:message": "A system function model is supported by a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#functional-architecture-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#functional-architecture-model-support-06b27e9f57f27d55",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-architecture-model-3se-069d3f26ae167abc"
@@ -962,7 +962,7 @@
       "sh:message": "A functional architecture model is supported by a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#physical-architecture-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#physical-architecture-model-support-06b27e9f57f27d8c",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-architecture-model-3se-069d3f26ae2f7408"
@@ -984,7 +984,7 @@
       "sh:message": "A physical architecture model is supported by a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-architecture-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-architecture-model-support-06b27e9f57f27dc4",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-architecture-model-3se-069d3f26ae587442"
@@ -1006,7 +1006,7 @@
       "sh:message": "A system architecture model is supported by a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#stakeholder-req-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#stakeholder-req-breakdown-structure-support-06b27e9f57f27dfc",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/stakeholder-req-breakdown-structure-3se-069da425d0607787"
@@ -1028,7 +1028,7 @@
       "sh:message": "A stakeholder requirement breakdown structure is supported by a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#stakeholder-req-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#stakeholder-req-model-support-06b27e9f57f27e37",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/stakeholder-req-model-3se-069dce2d73c47476"
@@ -1050,7 +1050,7 @@
       "sh:message": "A stakeholder requirement model is supported by a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#product-architecture-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#product-architecture-model-support-06b27e9f57f27e71",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/product-architecture-model-3se-069d3f26ae3f7580"
@@ -1072,7 +1072,7 @@
       "sh:message": "A product architecture model is supported by a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#service-architecture-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#service-architecture-model-support-06b27e9f57f27ea8",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/service-architecture-model-3se-069d3f26ae4f7f1c"
@@ -1094,7 +1094,7 @@
       "sh:message": "A service architecture model is supported by a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-attribute-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-attribute-breakdown-structure-support-06b27e9f57f27ede",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-attribute-breakdown-structure-3se-069dcf9368c6750e"
@@ -1116,7 +1116,7 @@
       "sh:message": "A system attribute breakdown structure is supported by a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-attribute-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-attribute-model-support-06b27e9f57f27f15",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-attribute-model-3se-069dcf9369887f72"
@@ -1138,7 +1138,7 @@
       "sh:message": "A system attribute model is supported by a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#functional-element-attribute-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#functional-element-attribute-breakdown-structure-support-06b27e9f57f27f4e",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-element-attribute-breakdown-structure-3se-069ebabe8f347361"
@@ -1160,7 +1160,7 @@
       "sh:message": "A functional element attribute breakdown structure is supported by a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-state-attribute-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-state-attribute-breakdown-structure-support-06b27e9f57f27f89",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-state-attribute-breakdown-structure-3se-069ebabe8f8b77c3"
@@ -1182,7 +1182,7 @@
       "sh:message": "A system state attribute breakdown structure is supported by a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#physical-element-attribute-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#physical-element-attribute-breakdown-structure-support-06b27e9f57f27fc3",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-element-attribute-breakdown-structure-3se-069ebabe8f697368"
@@ -1204,7 +1204,7 @@
       "sh:message": "A physical element attribute breakdown structure is supported by a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-function-attribute-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-function-attribute-breakdown-structure-support-06b27e9f57f27ffc",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-function-attribute-breakdown-structure-3se-069ebabe8f837237"
@@ -1226,7 +1226,7 @@
       "sh:message": "A system function attribute breakdown structure is supported by a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-interface-attribute-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-interface-attribute-breakdown-structure-support-06b27e9f57f37037",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-interface-attribute-breakdown-structure-3se-069cd5b860b47815"
@@ -1248,7 +1248,7 @@
       "sh:message": "A system interface attribute breakdown structure is supported by a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-req-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-req-breakdown-structure-support-06b27e9f57f37077",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-req-breakdown-structure-3se-069ee3cda6097bec"
@@ -1270,7 +1270,7 @@
       "sh:message": "A system requirement breakdown structure is supported by a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-req-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-req-model-support-06b27e9f57f370b0",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-req-model-3se-069dce2d73c47476"
@@ -1292,7 +1292,7 @@
       "sh:message": "A system requirement model is supported by a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#product-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#product-breakdown-structure-support-06b27e9f57f370ea",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/product-breakdown-structure-3se-069c01ba91ef747d"
@@ -1314,7 +1314,7 @@
       "sh:message": "A product breakdown structure is supported by a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#service-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#service-breakdown-structure-support-06b27e9f57f37123",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/service-breakdown-structure-3se-069c5aee6a067e93"
@@ -1336,7 +1336,7 @@
       "sh:message": "A service breakdown structure is supported by a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-element-req-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-element-req-breakdown-structure-support-06b27e9f57f3715c",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-req-breakdown-structure-3se-06aac05ed9f178ce"
@@ -1358,7 +1358,7 @@
       "sh:message": "A system element requirement breakdown structure is supported by a system risk engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-element-req-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc#system-element-req-model-support-06b27e9f57f37194",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-req-model-3se-06aac13a4035725f"

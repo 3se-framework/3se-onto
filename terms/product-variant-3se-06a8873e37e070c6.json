@@ -246,7 +246,7 @@
       "sh:message": "A product variant is composed of at least one product element variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/product-variant-3se-06a8873e37e070c6#product-variant-of",
+      "@id": "https://www.3se.info/3se-onto/terms/product-variant-3se-06a8873e37e070c6#product-variant-of-06b27e9f57997751",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/product-variant-3se-06a8873e37e070c6"

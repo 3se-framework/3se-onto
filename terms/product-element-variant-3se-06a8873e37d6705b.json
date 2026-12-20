@@ -44,7 +44,7 @@
       "sh:message": "A product variant may be an instance of a product element variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/product-element-variant-3se-06a8873e37d6705b#product-element-variant-of",
+      "@id": "https://www.3se.info/3se-onto/terms/product-element-variant-3se-06a8873e37d6705b#product-element-variant-of-06b27e9f5796702e",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/product-element-variant-3se-06a8873e37d6705b"

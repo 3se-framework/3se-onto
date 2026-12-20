@@ -28,14 +28,14 @@
     "https://www.3se.info/3se-onto/terms/release-analysis-3se-069b9d2c8de871b3"
   ],
   "entryCreated": "2026-03-25",
-  "entryModified": "2026-11-21",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/project-owner-3se-069c451bef0d7f06#project-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/project-owner-3se-069c451bef0d7f06#project-responsibility-06b27e9f579a7b2e",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/project-3se-069b48ef5d5877bf"
@@ -57,7 +57,7 @@
       "sh:message": "A project is the responsibility of a project owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/project-owner-3se-069c451bef0d7f06#epic-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/project-owner-3se-069c451bef0d7f06#epic-responsibility-06b27e9f579a7bce",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/epic-3se-069b48ef5cfd71ab"
@@ -79,7 +79,7 @@
       "sh:message": "An epic is the responsibility of a project owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/project-owner-3se-069c451bef0d7f06#task-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/project-owner-3se-069c451bef0d7f06#task-responsibility-06b27e9f579a7c16",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/task-3se-069b48ef5d8579f8"
@@ -101,7 +101,7 @@
       "sh:message": "A task is the responsibility of a project owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/project-owner-3se-069c451bef0d7f06#release-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/project-owner-3se-069c451bef0d7f06#release-responsibility-06b27e9f579a7c57",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/release-3se-069b48ef5d6a7595"
@@ -123,7 +123,7 @@
       "sh:message": "A release is the responsibility of a project owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/project-owner-3se-069c451bef0d7f06#iteration-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/project-owner-3se-069c451bef0d7f06#iteration-responsibility-06b27e9f579a7c93",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/iteration-3se-069b48ef5d347061"
@@ -145,7 +145,7 @@
       "sh:message": "An iteration is the responsibility of a project owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/project-owner-3se-069c451bef0d7f06#project-analysis-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/project-owner-3se-069c451bef0d7f06#project-analysis-accountability-06b27e9f579a7ced",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/project-analysis-3se-069b9d2c8ddf7fa8"
@@ -167,7 +167,7 @@
       "sh:message": "A project analysis is under the accountability of a project owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/project-owner-3se-069c451bef0d7f06#iteration-analysis-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/project-owner-3se-069c451bef0d7f06#iteration-analysis-accountability-06b27e9f579a7d2d",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/iteration-analysis-3se-069b9d2c8db57db4"
@@ -189,7 +189,7 @@
       "sh:message": "An iteration analysis is under the accountability of a project owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/project-owner-3se-069c451bef0d7f06#epic-analysis-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/project-owner-3se-069c451bef0d7f06#epic-analysis-accountability-06b27e9f579a7d66",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/epic-analysis-3se-069b9d2c8d6c7640"
@@ -211,7 +211,7 @@
       "sh:message": "An epic analysis is under the accountability of a project owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/project-owner-3se-069c451bef0d7f06#task-analysis-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/project-owner-3se-069c451bef0d7f06#task-analysis-accountability-06b27e9f579a7d9e",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/task-analysis-3se-069b9d2c8df9750e"
@@ -233,7 +233,7 @@
       "sh:message": "A task analysis is under the accountability of a project owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/project-owner-3se-069c451bef0d7f06#risk-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/project-owner-3se-069c451bef0d7f06#risk-analysis-support-06b27e9f579a7ddb",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/risk-analysis-3se-069bda7c99d17d32"
@@ -255,7 +255,7 @@
       "sh:message": "A risk analysis is supported by a project owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/project-owner-3se-069c451bef0d7f06#opportunity-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/project-owner-3se-069c451bef0d7f06#opportunity-analysis-support-06b27e9f579a7e17",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/opportunity-analysis-3se-06ae7841100d7f9d"
@@ -277,7 +277,7 @@
       "sh:message": "An opportunity analysis is supported by a project owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/project-owner-3se-069c451bef0d7f06#release-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/project-owner-3se-069c451bef0d7f06#release-analysis-support-06b27e9f579a7e52",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/release-analysis-3se-069b9d2c8de871b3"

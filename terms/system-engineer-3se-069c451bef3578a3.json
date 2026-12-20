@@ -89,14 +89,14 @@
     "https://www.3se.info/3se-onto/terms/system-element-req-model-3se-06aac13a4035725f"
   ],
   "entryCreated": "2026-03-25",
-  "entryModified": "2026-11-12",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-function-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-function-responsibility-06b27e9f57e1704e",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-function-3se-069be64e18947ea8"
@@ -118,7 +118,7 @@
       "sh:message": "A system function is the responsibility of a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#feature-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#feature-responsibility-06b27e9f57e170ff",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/feature-3se-069b48ef5d0f7505"
@@ -140,7 +140,7 @@
       "sh:message": "A feature is the responsibility of a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-activity-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-activity-responsibility-06b27e9f57e17158",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-activity-3se-069b48ef5cd47253"
@@ -162,7 +162,7 @@
       "sh:message": "A system activity is the responsibility of a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#systems-principles-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#systems-principles-responsibility-06b27e9f57e171a1",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/systems-principles-3se-069b85f2390b7e20"
@@ -184,7 +184,7 @@
       "sh:message": "A systems principles is the responsibility of a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#attribute-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#attribute-responsibility-06b27e9f57e171e0",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/attribute-3se-069b72bee1327dcf"
@@ -206,7 +206,7 @@
       "sh:message": "An attribute is the responsibility of a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#stakeholder-req-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#stakeholder-req-responsibility-06b27e9f57e1721d",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/stakeholder-req-3se-069da425d07f73e2"
@@ -228,7 +228,7 @@
       "sh:message": "A stakeholder requirement is the responsibility of a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-element-function-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-element-function-responsibility-06b27e9f57e17258",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-function-3se-069c995b151972b2"
@@ -250,7 +250,7 @@
       "sh:message": "A system element function is the responsibility of a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#stakeholder-constraint-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#stakeholder-constraint-responsibility-06b27e9f57e17293",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/stakeholder-constraint-3se-069bdc8805087d03"
@@ -272,7 +272,7 @@
       "sh:message": "A stakeholder constraint is the responsibility of a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#stakeholder-functional-req-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#stakeholder-functional-req-responsibility-06b27e9f57e172ce",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/stakeholder-functional-req-3se-069bdc88051177e5"
@@ -294,7 +294,7 @@
       "sh:message": "A stakeholder functional requirement is the responsibility of a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#stakeholder-non-functional-req-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#stakeholder-non-functional-req-responsibility-06b27e9f57e17308",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/stakeholder-non-functional-req-3se-069bdc88051a751e"
@@ -316,7 +316,7 @@
       "sh:message": "A stakeholder non-functional requirement is the responsibility of a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-constraint-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-constraint-responsibility-06b27e9f57e17346",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-constraint-3se-069be64e188b7d26"
@@ -338,7 +338,7 @@
       "sh:message": "A system constraint is the responsibility of a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-functional-req-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-functional-req-responsibility-06b27e9f57e17380",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-functional-req-3se-069be64e189d7ee9"
@@ -360,7 +360,7 @@
       "sh:message": "A system functional requirement is the responsibility of a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-non-functional-req-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-non-functional-req-responsibility-06b27e9f57e174de",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-non-functional-req-3se-069be64e18a67d6e"
@@ -382,7 +382,7 @@
       "sh:message": "A system non-functional requirement is the responsibility of a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-element-function-attribute-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-element-function-attribute-responsibility-06b27e9f57e17529",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-function-attribute-3se-069ebabe8f72788b"
@@ -404,7 +404,7 @@
       "sh:message": "A system element function attribute is the responsibility of a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-function-attribute-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-function-attribute-responsibility-06b27e9f57e17567",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-function-attribute-3se-069dcf9369c8775d"
@@ -426,7 +426,7 @@
       "sh:message": "A system function attribute is the responsibility of a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-feature-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-feature-responsibility-06b27e9f57e175a3",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-feature-3se-069da52308aa7bcf"
@@ -448,7 +448,7 @@
       "sh:message": "A system feature is the responsibility of a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#context-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#context-responsibility-06b27e9f57e175db",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/context-3se-069c1b6f066d7c1e"
@@ -470,7 +470,7 @@
       "sh:message": "A context is the responsibility of a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#exchange-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#exchange-responsibility-06b27e9f57e17617",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/exchange-3se-069bc4ea5316749f"
@@ -492,7 +492,7 @@
       "sh:message": "An exchange is the responsibility of a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-responsibility-06b27e9f57e1764f",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-3se-069b85f238f3792d"
@@ -514,7 +514,7 @@
       "sh:message": "A system is the responsibility of a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#enabling-system-activity-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#enabling-system-activity-responsibility-06b27e9f57e1768d",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/enabling-system-activity-3se-069fdd89b3bd7ac6"
@@ -536,7 +536,7 @@
       "sh:message": "An enabling system activity is the responsibility of a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#enabling-activity-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#enabling-activity-responsibility-06b27e9f57e176c6",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/enabling-activity-3se-06a049901cae7607"
@@ -558,7 +558,7 @@
       "sh:message": "An enabling activity is the responsibility of a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#milieu-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#milieu-responsibility-06b27e9f57e176fd",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/milieu-3se-069c1b6f06a77b34"
@@ -580,7 +580,7 @@
       "sh:message": "A milieu is the responsibility of a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#interdependent-system-activity-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#interdependent-system-activity-responsibility-06b27e9f57e17734",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/interdependent-system-activity-3se-069fdd89b3c87477"
@@ -602,7 +602,7 @@
       "sh:message": "An interdependent system activity is the responsibility of a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#interdependent-activity-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#interdependent-activity-responsibility-06b27e9f57e1776c",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/interdependent-activity-3se-06a049901cd07043"
@@ -624,7 +624,7 @@
       "sh:message": "An interdependent activity is the responsibility of a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#risk-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#risk-responsibility-06b27e9f57e177a6",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/risk-3se-069b5b3d9eda7fcf"
@@ -646,7 +646,7 @@
       "sh:message": "A risk is the responsibility of a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#opportunity-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#opportunity-responsibility-06b27e9f57e177df",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/opportunity-3se-06ae784110037f2e"
@@ -668,7 +668,7 @@
       "sh:message": "An opportunity is the responsibility of a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#emergent-system-attribute-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#emergent-system-attribute-responsibility-06b27e9f57e17818",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/emergent-system-attribute-3se-06af62da8e7c7115"
@@ -690,7 +690,7 @@
       "sh:message": "An emergent system attribute is the responsibility of a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#emergent-system-feature-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#emergent-system-feature-responsibility-06b27e9f57e17851",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/emergent-system-feature-3se-06af62da8e88712d"
@@ -712,7 +712,7 @@
       "sh:message": "An emergent system feature is the responsibility of a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#emergent-system-activity-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#emergent-system-activity-responsibility-06b27e9f57e1788a",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/emergent-system-activity-3se-06af62da8e5a75a7"
@@ -734,7 +734,7 @@
       "sh:message": "An emergent system activity is the responsibility of a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#operational-analysis-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#operational-analysis-accountability-06b27e9f57e178c2",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/operational-analysis-3se-069b9d2c8dbe721c"
@@ -756,7 +756,7 @@
       "sh:message": "An operational analysis is under the accountability of a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#interdependence-analysis-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#interdependence-analysis-accountability-06b27e9f57e178fd",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/interdependence-analysis-3se-069c316c191c7780"
@@ -778,7 +778,7 @@
       "sh:message": "An interdependence analysis is under the accountability of a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-functional-analysis-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-functional-analysis-accountability-06b27e9f57e17935",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-functional-analysis-3se-069b9d2c8d85724b"
@@ -800,7 +800,7 @@
       "sh:message": "A system functional analysis is under the accountability of a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#stakeholder-req-analysis-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#stakeholder-req-analysis-accountability-06b27e9f57e1796d",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/stakeholder-req-analysis-3se-069b9d2c8df07af5"
@@ -822,7 +822,7 @@
       "sh:message": "A stakeholder requirement analysis is under the accountability of a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-function-breakdown-structure-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-function-breakdown-structure-accountability-06b27e9f57e179b4",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-function-breakdown-structure-3se-069c03f8a3ee7e9d"
@@ -844,7 +844,7 @@
       "sh:message": "A system function breakdown structure is under the accountability of a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#operating-model-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#operating-model-accountability-06b27e9f57e17a08",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/operating-model-3se-069d3f26ae27722b"
@@ -866,7 +866,7 @@
       "sh:message": "An operating model is under the accountability of a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-function-model-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-function-model-accountability-06b27e9f57e17a51",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-function-model-3se-069d3f26ae0e7b05"
@@ -888,7 +888,7 @@
       "sh:message": "A system function model is under the accountability of a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#stakeholder-req-breakdown-structure-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#stakeholder-req-breakdown-structure-accountability-06b27e9f57e17aa9",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/stakeholder-req-breakdown-structure-3se-069da425d0607787"
@@ -910,7 +910,7 @@
       "sh:message": "A stakeholder requirement breakdown structure is under the accountability of a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#stakeholder-req-model-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#stakeholder-req-model-accountability-06b27e9f57e17af5",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/stakeholder-req-model-3se-069dce2d73c47476"
@@ -932,7 +932,7 @@
       "sh:message": "A stakeholder requirement model is under the accountability of a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-function-attribute-breakdown-structure-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-function-attribute-breakdown-structure-accountability-06b27e9f57e17b48",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-function-attribute-breakdown-structure-3se-069ebabe8f837237"
@@ -954,7 +954,7 @@
       "sh:message": "A system function attribute breakdown structure is under the accountability of a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#functional-architecture-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#functional-architecture-support-06b27e9f57e17b99",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-architecture-3se-069b9d2c8d957426"
@@ -976,7 +976,7 @@
       "sh:message": "A functional architecture is supported by a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#physical-architecture-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#physical-architecture-support-06b27e9f57e17bd3",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-architecture-3se-069b9d2c8dc67374"
@@ -998,7 +998,7 @@
       "sh:message": "A physical architecture is supported by a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-architecture-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-architecture-support-06b27e9f57e17c0e",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-architecture-3se-069cfe7e566773ac"
@@ -1020,7 +1020,7 @@
       "sh:message": "A system architecture is supported by a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#product-architecture-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#product-architecture-support-06b27e9f57e17c45",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/product-architecture-3se-069d3f26ae3773b9"
@@ -1042,7 +1042,7 @@
       "sh:message": "A product architecture is supported by a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#service-architecture-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#service-architecture-support-06b27e9f57e17c7d",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/service-architecture-3se-069d3f26ae477c53"
@@ -1064,7 +1064,7 @@
       "sh:message": "A service architecture is supported by a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-attribute-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-attribute-analysis-support-06b27e9f57e17cba",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-attribute-analysis-3se-069dcf9368b37c5a"
@@ -1086,7 +1086,7 @@
       "sh:message": "A system attribute analysis is supported by a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-req-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-req-analysis-support-06b27e9f57e17cf6",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-req-analysis-3se-069ee3cda5ec743c"
@@ -1108,7 +1108,7 @@
       "sh:message": "A system requirement analysis is supported by a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-element-req-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-element-req-analysis-support-06b27e9f57e17d31",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-req-analysis-3se-06aac05ed9e9792f"
@@ -1130,7 +1130,7 @@
       "sh:message": "A system element requirement analysis is supported by a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-validation-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-validation-analysis-support-06b27e9f57e17d6c",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-validation-analysis-3se-069c957ec9f072de"
@@ -1152,7 +1152,7 @@
       "sh:message": "A system validation analysis is supported by a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#risk-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#risk-analysis-support-06b27e9f57e17da5",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/risk-analysis-3se-069bda7c99d17d32"
@@ -1174,7 +1174,7 @@
       "sh:message": "A risk analysis is supported by a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#opportunity-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#opportunity-analysis-support-06b27e9f57e17de1",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/opportunity-analysis-3se-06ae7841100d7f9d"
@@ -1196,7 +1196,7 @@
       "sh:message": "An opportunity analysis is supported by a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#iteration-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#iteration-analysis-support-06b27e9f57e17e17",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/iteration-analysis-3se-069b9d2c8db57db4"
@@ -1218,7 +1218,7 @@
       "sh:message": "An iteration analysis is supported by a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#epic-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#epic-analysis-support-06b27e9f57e17e50",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/epic-analysis-3se-069b9d2c8d6c7640"
@@ -1240,7 +1240,7 @@
       "sh:message": "An epic analysis is supported by a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-state-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-state-breakdown-structure-support-06b27e9f57e17e89",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-state-breakdown-structure-3se-069c062b365f7e5d"
@@ -1262,7 +1262,7 @@
       "sh:message": "A system state breakdown structure is supported by a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#physical-element-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#physical-element-breakdown-structure-support-06b27e9f57e17ec2",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-element-breakdown-structure-3se-069c03464b5670d2"
@@ -1284,7 +1284,7 @@
       "sh:message": "A physical element breakdown structure is supported by a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-interface-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-interface-breakdown-structure-support-06b27e9f57e17eff",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-interface-breakdown-structure-3se-069cd5b860b47815"
@@ -1306,7 +1306,7 @@
       "sh:message": "A system interface breakdown structure is supported by a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-breakdown-structure-support-06b27e9f57e17f36",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-breakdown-structure-3se-069bee1cdb507cf6"
@@ -1328,7 +1328,7 @@
       "sh:message": "A system breakdown structure is supported by a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#functional-element-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#functional-element-breakdown-structure-support-06b27e9f57e17f71",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-element-breakdown-structure-3se-069c03f8a40b7253"
@@ -1350,7 +1350,7 @@
       "sh:message": "A functional element breakdown structure is supported by a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#functional-architecture-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#functional-architecture-model-support-06b27e9f57e17fac",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-architecture-model-3se-069d3f26ae167abc"
@@ -1372,7 +1372,7 @@
       "sh:message": "A functional architecture model is supported by a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#physical-architecture-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#physical-architecture-model-support-06b27e9f57e17fe3",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-architecture-model-3se-069d3f26ae2f7408"
@@ -1394,7 +1394,7 @@
       "sh:message": "A physical architecture model is supported by a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-architecture-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-architecture-model-support-06b27e9f57e27019",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-architecture-model-3se-069d3f26ae587442"
@@ -1416,7 +1416,7 @@
       "sh:message": "A system architecture model is supported by a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#product-architecture-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#product-architecture-model-support-06b27e9f57e27055",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/product-architecture-model-3se-069d3f26ae3f7580"
@@ -1438,7 +1438,7 @@
       "sh:message": "A product architecture model is supported by a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#service-architecture-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#service-architecture-model-support-06b27e9f57e2708d",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/service-architecture-model-3se-069d3f26ae4f7f1c"
@@ -1460,7 +1460,7 @@
       "sh:message": "A service architecture model is supported by a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-attribute-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-attribute-breakdown-structure-support-06b27e9f57e270c9",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-attribute-breakdown-structure-3se-069dcf9368c6750e"
@@ -1482,7 +1482,7 @@
       "sh:message": "A system attribute breakdown structure is supported by a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-attribute-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-attribute-model-support-06b27e9f57e27104",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-attribute-model-3se-069dcf9369887f72"
@@ -1504,7 +1504,7 @@
       "sh:message": "A system attribute model is supported by a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#functional-element-attribute-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#functional-element-attribute-breakdown-structure-support-06b27e9f57e27141",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-element-attribute-breakdown-structure-3se-069ebabe8f347361"
@@ -1526,7 +1526,7 @@
       "sh:message": "A functional element attribute breakdown structure is supported by a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-state-attribute-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-state-attribute-breakdown-structure-support-06b27e9f57e27183",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-state-attribute-breakdown-structure-3se-069ebabe8f8b77c3"
@@ -1548,7 +1548,7 @@
       "sh:message": "A system state attribute breakdown structure is supported by a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#physical-element-attribute-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#physical-element-attribute-breakdown-structure-support-06b27e9f57e271bd",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-element-attribute-breakdown-structure-3se-069ebabe8f697368"
@@ -1570,7 +1570,7 @@
       "sh:message": "A physical element attribute breakdown structure is supported by a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-interface-attribute-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-interface-attribute-breakdown-structure-support-06b27e9f57e271f7",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-interface-attribute-breakdown-structure-3se-069cd5b860b47815"
@@ -1592,7 +1592,7 @@
       "sh:message": "A system interface attribute breakdown structure is supported by a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-req-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-req-breakdown-structure-support-06b27e9f57e27234",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-req-breakdown-structure-3se-069ee3cda6097bec"
@@ -1614,7 +1614,7 @@
       "sh:message": "A system requirement breakdown structure is supported by a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-req-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-req-model-support-06b27e9f57e272b7",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-req-model-3se-069dce2d73c47476"
@@ -1636,7 +1636,7 @@
       "sh:message": "A system requirement model is supported by a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#product-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#product-breakdown-structure-support-06b27e9f57e272f9",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/product-breakdown-structure-3se-069c01ba91ef747d"
@@ -1658,7 +1658,7 @@
       "sh:message": "A product breakdown structure is supported by a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#service-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#service-breakdown-structure-support-06b27e9f57e27334",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/service-breakdown-structure-3se-069c5aee6a067e93"
@@ -1680,7 +1680,7 @@
       "sh:message": "A service breakdown structure is supported by a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-element-req-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-element-req-breakdown-structure-support-06b27e9f57e2736d",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-req-breakdown-structure-3se-06aac05ed9f178ce"
@@ -1702,7 +1702,7 @@
       "sh:message": "A system element requirement breakdown structure is supported by a system engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-element-req-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3#system-element-req-model-support-06b27e9f57e273a8",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-req-model-3se-06aac13a4035725f"

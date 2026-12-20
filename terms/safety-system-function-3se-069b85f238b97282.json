@@ -65,7 +65,7 @@
       "sh:message": "A safety system function allocates at least one safety system activity."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/safety-system-function-3se-069b85f238b97282#flow-production",
+      "@id": "https://www.3se.info/3se-onto/terms/safety-system-function-3se-069b85f238b97282#flow-production-06b27e9f57a97ec2",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933"
@@ -87,7 +87,7 @@
       "sh:message": "A flow is produced by a safety system function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/safety-system-function-3se-069b85f238b97282#parameter-flow-production",
+      "@id": "https://www.3se.info/3se-onto/terms/safety-system-function-3se-069b85f238b97282#parameter-flow-production-06b27e9f57a97f46",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/parameter-flow-3se-06a8df23e0387c43"
@@ -109,7 +109,7 @@
       "sh:message": "A parameter flow is produced by a safety system function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/safety-system-function-3se-069b85f238b97282#safety-flow-production",
+      "@id": "https://www.3se.info/3se-onto/terms/safety-system-function-3se-069b85f238b97282#safety-flow-production-06b27e9f57a97f95",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/safety-flow-3se-06a8df23e0427a54"
@@ -131,7 +131,7 @@
       "sh:message": "A safety flow is produced by a safety system function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/safety-system-function-3se-069b85f238b97282#safety-parameter-flow-production",
+      "@id": "https://www.3se.info/3se-onto/terms/safety-system-function-3se-069b85f238b97282#safety-parameter-flow-production-06b27e9f57a97fd4",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/safety-parameter-flow-3se-06a8df23e0597d30"
@@ -153,7 +153,7 @@
       "sh:message": "A safety parameter flow is produced by a safety system function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/safety-system-function-3se-069b85f238b97282#system-weakness-production",
+      "@id": "https://www.3se.info/3se-onto/terms/safety-system-function-3se-069b85f238b97282#system-weakness-production-06b27e9f57aa7012",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-weakness-3se-069efaf7031577c5"
@@ -175,7 +175,7 @@
       "sh:message": "A system weakness is produced by a safety system function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/safety-system-function-3se-069b85f238b97282#flow-consumption",
+      "@id": "https://www.3se.info/3se-onto/terms/safety-system-function-3se-069b85f238b97282#flow-consumption-06b27e9f57aa704f",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933"
@@ -197,7 +197,7 @@
       "sh:message": "A flow is consumed by a safety system function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/safety-system-function-3se-069b85f238b97282#safety-flow-consumption",
+      "@id": "https://www.3se.info/3se-onto/terms/safety-system-function-3se-069b85f238b97282#safety-flow-consumption-06b27e9f57aa708c",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/safety-flow-3se-06a8df23e0427a54"
@@ -219,7 +219,7 @@
       "sh:message": "A safety flow is consumed by a safety system function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/safety-system-function-3se-069b85f238b97282#security-flow-consumption",
+      "@id": "https://www.3se.info/3se-onto/terms/safety-system-function-3se-069b85f238b97282#security-flow-consumption-06b27e9f57aa70c6",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/security-flow-3se-06a8f2fcfcbf72b4"
@@ -241,7 +241,7 @@
       "sh:message": "A security flow is consumed by a safety system function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/safety-system-function-3se-069b85f238b97282#parameter-flow-consumption",
+      "@id": "https://www.3se.info/3se-onto/terms/safety-system-function-3se-069b85f238b97282#parameter-flow-consumption-06b27e9f57aa7104",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/parameter-flow-3se-06a8df23e0387c43"
@@ -263,7 +263,7 @@
       "sh:message": "A parameter flow is consumed by a safety system function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/safety-system-function-3se-069b85f238b97282#safety-parameter-flow-consumption",
+      "@id": "https://www.3se.info/3se-onto/terms/safety-system-function-3se-069b85f238b97282#safety-parameter-flow-consumption-06b27e9f57aa7148",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/safety-parameter-flow-3se-06a8df23e0597d30"
@@ -285,7 +285,7 @@
       "sh:message": "A safety parameter flow is consumed by a safety system function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/safety-system-function-3se-069b85f238b97282#security-parameter-flow-consumption",
+      "@id": "https://www.3se.info/3se-onto/terms/safety-system-function-3se-069b85f238b97282#security-parameter-flow-consumption-06b27e9f57aa7182",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/security-parameter-flow-3se-06a8f2fcffd37dd0"
@@ -307,7 +307,7 @@
       "sh:message": "A security parameter flow is consumed by a safety system function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/safety-system-function-3se-069b85f238b97282#system-failure-consumption",
+      "@id": "https://www.3se.info/3se-onto/terms/safety-system-function-3se-069b85f238b97282#system-failure-consumption-06b27e9f57aa71bb",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-failure-3se-069efaf702f27778"
@@ -329,7 +329,7 @@
       "sh:message": "A system failure is consumed by a safety system function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/safety-system-function-3se-069b85f238b97282#system-weakness-consumption",
+      "@id": "https://www.3se.info/3se-onto/terms/safety-system-function-3se-069b85f238b97282#system-weakness-consumption-06b27e9f57aa71f5",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-weakness-3se-069efaf7031577c5"

@@ -264,7 +264,7 @@
       "sh:message": "A system service variant is represented by at least one system variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39#system-service-variant-of",
+      "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39#system-service-variant-of-06b27e9f57f67eb4",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39"

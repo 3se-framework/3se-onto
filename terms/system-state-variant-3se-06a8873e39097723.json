@@ -152,7 +152,7 @@
       "sh:message": "A system state variant is composed of at least one system element state variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-state-variant-3se-06a8873e39097723#system-state-variant-of",
+      "@id": "https://www.3se.info/3se-onto/terms/system-state-variant-3se-06a8873e39097723#system-state-variant-of-06b27e9f57f8760d",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-state-variant-3se-06a8873e39097723"

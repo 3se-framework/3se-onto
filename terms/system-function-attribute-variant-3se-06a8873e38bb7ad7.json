@@ -110,7 +110,7 @@
       "sh:message": "A system function attribute variant is composed of at least one system element function attribute variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-function-attribute-variant-3se-06a8873e38bb7ad7#system-function-attribute-variant-of",
+      "@id": "https://www.3se.info/3se-onto/terms/system-function-attribute-variant-3se-06a8873e38bb7ad7#system-function-attribute-variant-of-06b27e9f57e87ba0",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-function-attribute-variant-3se-06a8873e38bb7ad7"

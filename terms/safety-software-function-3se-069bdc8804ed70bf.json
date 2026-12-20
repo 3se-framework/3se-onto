@@ -37,14 +37,14 @@
     "https://www.3se.info/3se-onto/terms/function-3se-069b48ef5d187435"
   ],
   "entryCreated": "2026-03-20",
-  "entryModified": "2026-10-16",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/safety-software-function-3se-069bdc8804ed70bf#flow-production",
+      "@id": "https://www.3se.info/3se-onto/terms/safety-software-function-3se-069bdc8804ed70bf#flow-production-06b27e9f57a77336",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933"
@@ -66,7 +66,7 @@
       "sh:message": "A flow is produced by a safety software function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/safety-software-function-3se-069bdc8804ed70bf#parameter-flow-production",
+      "@id": "https://www.3se.info/3se-onto/terms/safety-software-function-3se-069bdc8804ed70bf#parameter-flow-production-06b27e9f57a773c1",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/parameter-flow-3se-06a8df23e0387c43"
@@ -88,7 +88,7 @@
       "sh:message": "A parameter flow is produced by a safety software function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/safety-software-function-3se-069bdc8804ed70bf#safety-flow-production",
+      "@id": "https://www.3se.info/3se-onto/terms/safety-software-function-3se-069bdc8804ed70bf#safety-flow-production-06b27e9f57a7740d",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/safety-flow-3se-06a8df23e0427a54"
@@ -110,7 +110,7 @@
       "sh:message": "A safety flow is produced by a safety software function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/safety-software-function-3se-069bdc8804ed70bf#safety-parameter-flow-production",
+      "@id": "https://www.3se.info/3se-onto/terms/safety-software-function-3se-069bdc8804ed70bf#safety-parameter-flow-production-06b27e9f57a774a4",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/safety-parameter-flow-3se-06a8df23e0597d30"
@@ -132,7 +132,7 @@
       "sh:message": "A safety parameter flow is produced by a safety software function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/safety-software-function-3se-069bdc8804ed70bf#software-weakness-production",
+      "@id": "https://www.3se.info/3se-onto/terms/safety-software-function-3se-069bdc8804ed70bf#software-weakness-production-06b27e9f57a774fa",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/software-weakness-3se-069f11b2ffb2798c"
@@ -154,7 +154,7 @@
       "sh:message": "A software weakness is produced by a safety software function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/safety-software-function-3se-069bdc8804ed70bf#flow-consumption",
+      "@id": "https://www.3se.info/3se-onto/terms/safety-software-function-3se-069bdc8804ed70bf#flow-consumption-06b27e9f57a77548",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933"
@@ -176,7 +176,7 @@
       "sh:message": "A flow is consumed by a safety software function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/safety-software-function-3se-069bdc8804ed70bf#safety-flow-consumption",
+      "@id": "https://www.3se.info/3se-onto/terms/safety-software-function-3se-069bdc8804ed70bf#safety-flow-consumption-06b27e9f57a77595",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/safety-flow-3se-06a8df23e0427a54"
@@ -198,7 +198,7 @@
       "sh:message": "A safety flow is consumed by a safety software function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/safety-software-function-3se-069bdc8804ed70bf#security-flow-consumption",
+      "@id": "https://www.3se.info/3se-onto/terms/safety-software-function-3se-069bdc8804ed70bf#security-flow-consumption-06b27e9f57a775e0",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/security-flow-3se-06a8f2fcfcbf72b4"
@@ -220,7 +220,7 @@
       "sh:message": "A security flow is consumed by a safety software function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/safety-software-function-3se-069bdc8804ed70bf#parameter-flow-consumption",
+      "@id": "https://www.3se.info/3se-onto/terms/safety-software-function-3se-069bdc8804ed70bf#parameter-flow-consumption-06b27e9f57a7762e",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/parameter-flow-3se-06a8df23e0387c43"
@@ -242,7 +242,7 @@
       "sh:message": "A parameter flow is consumed by a safety software function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/safety-software-function-3se-069bdc8804ed70bf#safety-parameter-flow-consumption",
+      "@id": "https://www.3se.info/3se-onto/terms/safety-software-function-3se-069bdc8804ed70bf#safety-parameter-flow-consumption-06b27e9f57a7767b",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/safety-parameter-flow-3se-06a8df23e0597d30"
@@ -264,7 +264,7 @@
       "sh:message": "A safety parameter flow is consumed by a safety software function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/safety-software-function-3se-069bdc8804ed70bf#security-parameter-flow-consumption",
+      "@id": "https://www.3se.info/3se-onto/terms/safety-software-function-3se-069bdc8804ed70bf#security-parameter-flow-consumption-06b27e9f57a776c8",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/security-parameter-flow-3se-06a8f2fcffd37dd0"
@@ -286,7 +286,7 @@
       "sh:message": "A security parameter flow is consumed by a safety software function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/safety-software-function-3se-069bdc8804ed70bf#hardware-failure-consumption",
+      "@id": "https://www.3se.info/3se-onto/terms/safety-software-function-3se-069bdc8804ed70bf#hardware-failure-consumption-06b27e9f57a7771a",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/hardware-failure-3se-069f11b2ff6b7e63"
@@ -308,7 +308,7 @@
       "sh:message": "A hardware failure is consumed by a safety software function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/safety-software-function-3se-069bdc8804ed70bf#software-failure-consumption",
+      "@id": "https://www.3se.info/3se-onto/terms/safety-software-function-3se-069bdc8804ed70bf#software-failure-consumption-06b27e9f57a7776b",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/software-failure-3se-069f11b2ffa17964"
@@ -330,7 +330,7 @@
       "sh:message": "A software failure is consumed by a safety software function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/safety-software-function-3se-069bdc8804ed70bf#hardware-weakness-consumption",
+      "@id": "https://www.3se.info/3se-onto/terms/safety-software-function-3se-069bdc8804ed70bf#hardware-weakness-consumption-06b27e9f57a777be",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/hardware-weakness-3se-069f11b2ff977ed6"
@@ -352,7 +352,7 @@
       "sh:message": "A hardware weakness is consumed by a safety software function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/safety-software-function-3se-069bdc8804ed70bf#software-weakness-consumption",
+      "@id": "https://www.3se.info/3se-onto/terms/safety-software-function-3se-069bdc8804ed70bf#software-weakness-consumption-06b27e9f57a77816",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/software-weakness-3se-069f11b2ffb2798c"

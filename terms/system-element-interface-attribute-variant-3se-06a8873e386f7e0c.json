@@ -134,7 +134,7 @@
       "sh:message": "A system interface attribute variant may be an instance of a system element interface attribute variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-element-interface-attribute-variant-3se-06a8873e386f7e0c#system-element-interface-attribute-variant-of",
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-interface-attribute-variant-3se-06a8873e386f7e0c#system-element-interface-attribute-variant-of-06b27e9f57db74c2",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-interface-attribute-variant-3se-06a8873e386f7e0c"

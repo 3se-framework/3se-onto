@@ -80,7 +80,7 @@
       "sh:message": "A software function is composed of at least one software component function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/software-function-3se-069be64e18717acd#data-production",
+      "@id": "https://www.3se.info/3se-onto/terms/software-function-3se-069be64e18717acd#data-production-06b27e9f57ba7f27",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/data-3se-069bc4ea52e671c7"
@@ -102,7 +102,7 @@
       "sh:message": "A data is produced by a software function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/software-function-3se-069be64e18717acd#software-failure-production",
+      "@id": "https://www.3se.info/3se-onto/terms/software-function-3se-069be64e18717acd#software-failure-production-06b27e9f57ba7fad",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/software-failure-3se-069f11b2ffa17964"
@@ -124,7 +124,7 @@
       "sh:message": "A software failure is produced by a software function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/software-function-3se-069be64e18717acd#software-weakness-production",
+      "@id": "https://www.3se.info/3se-onto/terms/software-function-3se-069be64e18717acd#software-weakness-production-06b27e9f57ba7ffb",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/software-weakness-3se-069f11b2ffb2798c"
@@ -146,7 +146,7 @@
       "sh:message": "A software weakness is produced by a software function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/software-function-3se-069be64e18717acd#data-consumption",
+      "@id": "https://www.3se.info/3se-onto/terms/software-function-3se-069be64e18717acd#data-consumption-06b27e9f57bb7039",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/data-3se-069bc4ea52e671c7"
@@ -168,7 +168,7 @@
       "sh:message": "A data is consumed by a software function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/software-function-3se-069be64e18717acd#software-failure-consumption",
+      "@id": "https://www.3se.info/3se-onto/terms/software-function-3se-069be64e18717acd#software-failure-consumption-06b27e9f57bb707b",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/software-failure-3se-069f11b2ffa17964"
@@ -190,7 +190,7 @@
       "sh:message": "A software failure is consumed by a software function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/software-function-3se-069be64e18717acd#hardware-failure-consumption",
+      "@id": "https://www.3se.info/3se-onto/terms/software-function-3se-069be64e18717acd#hardware-failure-consumption-06b27e9f57bb70b6",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/hardware-failure-3se-069f11b2ff6b7e63"
@@ -212,7 +212,7 @@
       "sh:message": "A hardware failure is consumed by a software function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/software-function-3se-069be64e18717acd#software-weakness-consumption",
+      "@id": "https://www.3se.info/3se-onto/terms/software-function-3se-069be64e18717acd#software-weakness-consumption-06b27e9f57bb70f3",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/software-weakness-3se-069f11b2ffb2798c"
@@ -234,7 +234,7 @@
       "sh:message": "A software weakness is consumed by a software function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/software-function-3se-069be64e18717acd#hardware-weakness-consumption",
+      "@id": "https://www.3se.info/3se-onto/terms/software-function-3se-069be64e18717acd#hardware-weakness-consumption-06b27e9f57bb7130",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/hardware-weakness-3se-069f11b2ff977ed6"

@@ -110,7 +110,7 @@
       "sh:message": "A physical interface attribute variant allocates at least one system architecture constraint variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/physical-interface-attribute-variant-3se-06a8873e37c17ca8#physical-interface-attribute-variant-of",
+      "@id": "https://www.3se.info/3se-onto/terms/physical-interface-attribute-variant-3se-06a8873e37c17ca8#physical-interface-attribute-variant-of-06b27e9f57937cf2",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-interface-attribute-variant-3se-06a8873e37c17ca8"

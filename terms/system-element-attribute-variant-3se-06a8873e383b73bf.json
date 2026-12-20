@@ -90,7 +90,7 @@
       "sh:message": "A system attribute variant may be an instance of a system element attribute variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-element-attribute-variant-3se-06a8873e383b73bf#system-element-attribute-variant-of",
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-attribute-variant-3se-06a8873e383b73bf#system-element-attribute-variant-of-06b27e9f57d673d5",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-attribute-variant-3se-06a8873e383b73bf"

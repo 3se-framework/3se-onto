@@ -45,7 +45,7 @@
       "sh:message": "A safety system activity allocates at least one safety system feature."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/safety-system-activity-3se-069ab4192b7d7c00#exchange-production",
+      "@id": "https://www.3se.info/3se-onto/terms/safety-system-activity-3se-069ab4192b7d7c00#exchange-production-06b27e9f57a97098",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/exchange-3se-069bc4ea5316749f"
@@ -67,7 +67,7 @@
       "sh:message": "An exchange is produced by a safety system activity."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/safety-system-activity-3se-069ab4192b7d7c00#exchange-consumption",
+      "@id": "https://www.3se.info/3se-onto/terms/safety-system-activity-3se-069ab4192b7d7c00#exchange-consumption-06b27e9f57a97136",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/exchange-3se-069bc4ea5316749f"

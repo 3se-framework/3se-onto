@@ -154,7 +154,7 @@
       "sh:message": "A functional interface variant conveys at least one flow."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/functional-interface-variant-3se-06a8873e37797c71#functional-interface-variant-of",
+      "@id": "https://www.3se.info/3se-onto/terms/functional-interface-variant-3se-06a8873e37797c71#functional-interface-variant-of-06b27e9f57827b3f",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-interface-variant-3se-06a8873e37797c71"

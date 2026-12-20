@@ -63,7 +63,7 @@
       "sh:message": "A system constraint variant is composed of at least one system element constraint variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-constraint-variant-3se-06a8873e38317887#system-constraint-variant-of",
+      "@id": "https://www.3se.info/3se-onto/terms/system-constraint-variant-3se-06a8873e38317887#system-constraint-variant-of-06b27e9f57d5747d",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-constraint-variant-3se-06a8873e38317887"

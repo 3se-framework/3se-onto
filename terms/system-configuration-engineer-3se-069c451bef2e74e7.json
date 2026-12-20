@@ -68,7 +68,7 @@
     "https://www.3se.info/3se-onto/terms/system-element-req-model-3se-06aac13a4035725f"
   ],
   "entryCreated": "2026-03-25",
-  "entryModified": "2026-11-21",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
@@ -99,7 +99,7 @@
   ],
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-responsibility-06b27e9f57ce7ecf",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-3se-069b85f238f3792d"
@@ -121,7 +121,7 @@
       "sh:message": "A system is the responsibility of a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-variant-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-variant-responsibility-06b27e9f57ce7f6e",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-variant-3se-06a8873e391474dc"
@@ -143,7 +143,7 @@
       "sh:message": "A system variant is the responsibility of a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#high-level-physical-element-variant-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#high-level-physical-element-variant-responsibility-06b27e9f57ce7fba",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/high-level-physical-element-variant-3se-06a8873e37a378a2"
@@ -165,7 +165,7 @@
       "sh:message": "A high level physical element variant is the responsibility of a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#physical-element-variant-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#physical-element-variant-responsibility-06b27e9f57ce7ffa",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e"
@@ -187,7 +187,7 @@
       "sh:message": "A physical element variant is the responsibility of a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-element-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-element-responsibility-06b27e9f57cf703e",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-3se-069b85f238fb79eb"
@@ -209,7 +209,7 @@
       "sh:message": "A system element is the responsibility of a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-element-variant-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-element-variant-responsibility-06b27e9f57cf7081",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-variant-3se-06a8873e38a57dcd"
@@ -231,7 +231,7 @@
       "sh:message": "A system element variant is the responsibility of a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#attribute-variant-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#attribute-variant-responsibility-06b27e9f57cf70bc",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/attribute-variant-3se-06a8873e373c71af"
@@ -253,7 +253,7 @@
       "sh:message": "An attribute variant is the responsibility of a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#functional-element-attribute-variant-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#functional-element-attribute-variant-responsibility-06b27e9f57cf70f5",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-element-attribute-variant-3se-06a8873e375b75b0"
@@ -275,7 +275,7 @@
       "sh:message": "A functional element attribute variant is the responsibility of a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#functional-element-variant-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#functional-element-variant-responsibility-06b27e9f57cf712e",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-element-variant-3se-06a8873e37657804"
@@ -297,7 +297,7 @@
       "sh:message": "A functional element variant is the responsibility of a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#functional-interface-attribute-variant-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#functional-interface-attribute-variant-responsibility-06b27e9f57cf7168",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-interface-attribute-variant-3se-06a8873e376f7950"
@@ -319,7 +319,7 @@
       "sh:message": "A functional interface attribute variant is the responsibility of a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#functional-interface-variant-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#functional-interface-variant-responsibility-06b27e9f57cf71a1",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-interface-variant-3se-06a8873e37797c71"
@@ -341,7 +341,7 @@
       "sh:message": "A functional interface variant is the responsibility of a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#physical-element-attribute-variant-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#physical-element-attribute-variant-responsibility-06b27e9f57cf71d9",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-element-attribute-variant-3se-06a8873e37ae7244"
@@ -363,7 +363,7 @@
       "sh:message": "A physical element attribute variant is the responsibility of a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#physical-interface-attribute-variant-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#physical-interface-attribute-variant-responsibility-06b27e9f57cf7214",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-interface-attribute-variant-3se-06a8873e37c17ca8"
@@ -385,7 +385,7 @@
       "sh:message": "A physical interface attribute variant is the responsibility of a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#physical-interface-variant-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#physical-interface-variant-responsibility-06b27e9f57cf724b",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-interface-variant-3se-06a8873e37cb7f1e"
@@ -407,7 +407,7 @@
       "sh:message": "A physical interface variant is the responsibility of a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-activity-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-activity-responsibility-06b27e9f57cf7284",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-activity-3se-069b48ef5cd47253"
@@ -429,7 +429,7 @@
       "sh:message": "A system activity is the responsibility of a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-activity-variant-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-activity-variant-responsibility-06b27e9f57cf72bd",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-activity-variant-3se-06a8873e38137fb6"
@@ -451,7 +451,7 @@
       "sh:message": "A system activity variant is the responsibility of a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-attribute-variant-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-attribute-variant-responsibility-06b27e9f57cf72f4",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-attribute-variant-3se-06a8873e38277bc3"
@@ -473,7 +473,7 @@
       "sh:message": "A system attribute variant is the responsibility of a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-function-attribute-variant-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-function-attribute-variant-responsibility-06b27e9f57cf732e",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-function-attribute-variant-3se-06a8873e38bb7ad7"
@@ -495,7 +495,7 @@
       "sh:message": "A system function attribute variant is the responsibility of a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-function-variant-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-function-variant-responsibility-06b27e9f57cf7367",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-function-variant-3se-06a8873e38c67db1"
@@ -517,7 +517,7 @@
       "sh:message": "A system function variant is the responsibility of a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-state-attribute-variant-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-state-attribute-variant-responsibility-06b27e9f57cf73a5",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-state-attribute-variant-3se-06a8873e38fe7bff"
@@ -539,7 +539,7 @@
       "sh:message": "A system state attribute variant is the responsibility of a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-state-variant-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-state-variant-responsibility-06b27e9f57cf73df",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-state-variant-3se-06a8873e39097723"
@@ -561,7 +561,7 @@
       "sh:message": "A system state variant is the responsibility of a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-feature-variant-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-feature-variant-responsibility-06b27e9f57cf7416",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-feature-variant-3se-06a8873e38b07bb8"
@@ -583,7 +583,7 @@
       "sh:message": "A system feature variant is the responsibility of a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#variability-analysis-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#variability-analysis-accountability-06b27e9f57cf744f",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/variability-analysis-3se-06a888a0c0817f9b"
@@ -605,7 +605,7 @@
       "sh:message": "A variability analysis is under the accountability of a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-variant-breakdown-structure-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-variant-breakdown-structure-accountability-06b27e9f57cf7488",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-variant-breakdown-structure-3se-06a888a0c0777eae"
@@ -627,7 +627,7 @@
       "sh:message": "A system variant breakdown structure is under the accountability of a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-variability-model-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-variability-model-accountability-06b27e9f57cf74bf",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-variability-model-3se-06a888a0c0497ff5"
@@ -649,7 +649,7 @@
       "sh:message": "A system variability model is under the accountability of a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#iteration-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#iteration-analysis-support-06b27e9f57cf74f7",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/iteration-analysis-3se-069b9d2c8db57db4"
@@ -671,7 +671,7 @@
       "sh:message": "An iteration analysis is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#epic-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#epic-analysis-support-06b27e9f57cf753a",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/epic-analysis-3se-069b9d2c8d6c7640"
@@ -693,7 +693,7 @@
       "sh:message": "An epic analysis is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#feature-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#feature-analysis-support-06b27e9f57cf7573",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/feature-analysis-3se-069b9d2c8d747c84"
@@ -715,7 +715,7 @@
       "sh:message": "A feature analysis is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-functional-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-functional-analysis-support-06b27e9f57cf75aa",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-functional-analysis-3se-069b9d2c8d85724b"
@@ -737,7 +737,7 @@
       "sh:message": "A system functional analysis is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#operational-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#operational-analysis-support-06b27e9f57cf75e3",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/operational-analysis-3se-069b9d2c8dbe721c"
@@ -759,7 +759,7 @@
       "sh:message": "An operational analysis is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#functional-architecture-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#functional-architecture-support-06b27e9f57cf7638",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-architecture-3se-069b9d2c8d957426"
@@ -781,7 +781,7 @@
       "sh:message": "A functional architecture is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#physical-architecture-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#physical-architecture-support-06b27e9f57cf7672",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-architecture-3se-069b9d2c8dc67374"
@@ -803,7 +803,7 @@
       "sh:message": "A physical architecture is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-architecture-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-architecture-support-06b27e9f57cf7715",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-architecture-3se-069cfe7e566773ac"
@@ -825,7 +825,7 @@
       "sh:message": "A system architecture is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#product-architecture-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#product-architecture-support-06b27e9f57cf7769",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/product-architecture-3se-069d3f26ae3773b9"
@@ -847,7 +847,7 @@
       "sh:message": "A product architecture is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#service-architecture-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#service-architecture-support-06b27e9f57cf77b2",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/service-architecture-3se-069d3f26ae477c53"
@@ -869,7 +869,7 @@
       "sh:message": "A service architecture is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-attribute-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-attribute-analysis-support-06b27e9f57cf77fe",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-attribute-analysis-3se-069dcf9368b37c5a"
@@ -891,7 +891,7 @@
       "sh:message": "A system attribute analysis is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-req-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-req-analysis-support-06b27e9f57cf7852",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-req-analysis-3se-069ee3cda5ec743c"
@@ -913,7 +913,7 @@
       "sh:message": "A system requirement analysis is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-element-req-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-element-req-analysis-support-06b27e9f57cf78a6",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-req-analysis-3se-06aac05ed9e9792f"
@@ -935,7 +935,7 @@
       "sh:message": "A system element requirement analysis is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#risk-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#risk-analysis-support-06b27e9f57cf7900",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/risk-analysis-3se-069bda7c99d17d32"
@@ -957,7 +957,7 @@
       "sh:message": "A risk analysis is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#opportunity-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#opportunity-analysis-support-06b27e9f57cf7953",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/opportunity-analysis-3se-06ae7841100d7f9d"
@@ -979,7 +979,7 @@
       "sh:message": "An opportunity analysis is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#product-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#product-analysis-support-06b27e9f57cf79ab",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/product-analysis-3se-069b9d2c8dd77a8d"
@@ -1001,7 +1001,7 @@
       "sh:message": "A product analysis is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#project-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#project-analysis-support-06b27e9f57cf79fc",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/project-analysis-3se-069b9d2c8ddf7fa8"
@@ -1023,7 +1023,7 @@
       "sh:message": "A project analysis is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#release-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#release-analysis-support-06b27e9f57cf7a52",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/release-analysis-3se-069b9d2c8de871b3"
@@ -1045,7 +1045,7 @@
       "sh:message": "A release analysis is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#stakeholder-req-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#stakeholder-req-analysis-support-06b27e9f57cf7aa6",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/stakeholder-req-analysis-3se-069b9d2c8df07af5"
@@ -1067,7 +1067,7 @@
       "sh:message": "A stakeholder requirement analysis is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#service-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#service-analysis-support-06b27e9f57cf7afa",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/service-analysis-3se-069c5aee69fd7eeb"
@@ -1089,7 +1089,7 @@
       "sh:message": "A service analysis is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#task-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#task-analysis-support-06b27e9f57cf7b43",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/task-analysis-3se-069b9d2c8df9750e"
@@ -1111,7 +1111,7 @@
       "sh:message": "A task analysis is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-validation-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-validation-analysis-support-06b27e9f57cf7b7f",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-validation-analysis-3se-069c957ec9f072de"
@@ -1133,7 +1133,7 @@
       "sh:message": "A system validation analysis is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#feature-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#feature-breakdown-structure-support-06b27e9f57cf7bba",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/feature-breakdown-structure-3se-069c96f861447442"
@@ -1155,7 +1155,7 @@
       "sh:message": "A feature breakdown structure is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-state-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-state-breakdown-structure-support-06b27e9f57cf7bf4",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-state-breakdown-structure-3se-069c062b365f7e5d"
@@ -1177,7 +1177,7 @@
       "sh:message": "A system state breakdown structure is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#physical-element-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#physical-element-breakdown-structure-support-06b27e9f57cf7c2f",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-element-breakdown-structure-3se-069c03464b5670d2"
@@ -1199,7 +1199,7 @@
       "sh:message": "A physical element breakdown structure is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-interface-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-interface-breakdown-structure-support-06b27e9f57cf7c65",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-interface-breakdown-structure-3se-069cd5b860b47815"
@@ -1221,7 +1221,7 @@
       "sh:message": "A system interface breakdown structure is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-breakdown-structure-support-06b27e9f57cf7c9e",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-breakdown-structure-3se-069bee1cdb507cf6"
@@ -1243,7 +1243,7 @@
       "sh:message": "A system breakdown structure is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#product-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#product-breakdown-structure-support-06b27e9f57cf7cd9",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/product-breakdown-structure-3se-069c01ba91ef747d"
@@ -1265,7 +1265,7 @@
       "sh:message": "A product breakdown structure is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#service-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#service-breakdown-structure-support-06b27e9f57cf7d12",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/service-breakdown-structure-3se-069c5aee6a067e93"
@@ -1287,7 +1287,7 @@
       "sh:message": "A service breakdown structure is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#functional-element-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#functional-element-breakdown-structure-support-06b27e9f57cf7d49",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-element-breakdown-structure-3se-069c03f8a40b7253"
@@ -1309,7 +1309,7 @@
       "sh:message": "A functional element breakdown structure is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-function-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-function-breakdown-structure-support-06b27e9f57cf7d80",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-function-breakdown-structure-3se-069c03f8a3ee7e9d"
@@ -1331,7 +1331,7 @@
       "sh:message": "A system function breakdown structure is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#feature-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#feature-model-support-06b27e9f57cf7db6",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/feature-model-3se-069d3f26ae067509"
@@ -1353,7 +1353,7 @@
       "sh:message": "A feature model is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-function-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-function-model-support-06b27e9f57cf7dec",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-function-model-3se-069d3f26ae0e7b05"
@@ -1375,7 +1375,7 @@
       "sh:message": "A system function model is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#operating-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#operating-model-support-06b27e9f57cf7e23",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/operating-model-3se-069d3f26ae27722b"
@@ -1397,7 +1397,7 @@
       "sh:message": "An operating model is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#functional-architecture-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#functional-architecture-model-support-06b27e9f57cf7e5b",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-architecture-model-3se-069d3f26ae167abc"
@@ -1419,7 +1419,7 @@
       "sh:message": "A functional architecture model is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#physical-architecture-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#physical-architecture-model-support-06b27e9f57cf7e94",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-architecture-model-3se-069d3f26ae2f7408"
@@ -1441,7 +1441,7 @@
       "sh:message": "A physical architecture model is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-architecture-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-architecture-model-support-06b27e9f57cf7eca",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-architecture-model-3se-069d3f26ae587442"
@@ -1463,7 +1463,7 @@
       "sh:message": "A system architecture model is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#stakeholder-req-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#stakeholder-req-breakdown-structure-support-06b27e9f57cf7f01",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/stakeholder-req-breakdown-structure-3se-069da425d0607787"
@@ -1485,7 +1485,7 @@
       "sh:message": "A stakeholder requirement breakdown structure is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#stakeholder-req-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#stakeholder-req-model-support-06b27e9f57cf7f3a",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/stakeholder-req-model-3se-069dce2d73c47476"
@@ -1507,7 +1507,7 @@
       "sh:message": "A stakeholder requirement model is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#product-architecture-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#product-architecture-model-support-06b27e9f57cf7f76",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/product-architecture-model-3se-069d3f26ae3f7580"
@@ -1529,7 +1529,7 @@
       "sh:message": "A product architecture model is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#service-architecture-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#service-architecture-model-support-06b27e9f57cf7fb0",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/service-architecture-model-3se-069d3f26ae4f7f1c"
@@ -1551,7 +1551,7 @@
       "sh:message": "A service architecture model is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-attribute-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-attribute-breakdown-structure-support-06b27e9f57cf7fea",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-attribute-breakdown-structure-3se-069dcf9368c6750e"
@@ -1573,7 +1573,7 @@
       "sh:message": "A system attribute breakdown structure is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-attribute-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-attribute-model-support-06b27e9f57d07024",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-attribute-model-3se-069dcf9369887f72"
@@ -1595,7 +1595,7 @@
       "sh:message": "A system attribute model is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#functional-element-attribute-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#functional-element-attribute-breakdown-structure-support-06b27e9f57d0705f",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-element-attribute-breakdown-structure-3se-069ebabe8f347361"
@@ -1617,7 +1617,7 @@
       "sh:message": "A functional element attribute breakdown structure is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-state-attribute-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-state-attribute-breakdown-structure-support-06b27e9f57d07098",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-state-attribute-breakdown-structure-3se-069ebabe8f8b77c3"
@@ -1639,7 +1639,7 @@
       "sh:message": "A system state attribute breakdown structure is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#physical-element-attribute-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#physical-element-attribute-breakdown-structure-support-06b27e9f57d070d3",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-element-attribute-breakdown-structure-3se-069ebabe8f697368"
@@ -1661,7 +1661,7 @@
       "sh:message": "A physical element attribute breakdown structure is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-function-attribute-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-function-attribute-breakdown-structure-support-06b27e9f57d0710e",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-function-attribute-breakdown-structure-3se-069ebabe8f837237"
@@ -1683,7 +1683,7 @@
       "sh:message": "A system function attribute breakdown structure is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-interface-attribute-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-interface-attribute-breakdown-structure-support-06b27e9f57d07146",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-interface-attribute-breakdown-structure-3se-069cd5b860b47815"
@@ -1705,7 +1705,7 @@
       "sh:message": "A system interface attribute breakdown structure is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-req-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-req-breakdown-structure-support-06b27e9f57d0717f",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-req-breakdown-structure-3se-069ee3cda6097bec"
@@ -1727,7 +1727,7 @@
       "sh:message": "A system requirement breakdown structure is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-req-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-req-model-support-06b27e9f57d071b7",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-req-model-3se-069dce2d73c47476"
@@ -1749,7 +1749,7 @@
       "sh:message": "A system requirement model is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-element-req-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-element-req-breakdown-structure-support-06b27e9f57d071ef",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-req-breakdown-structure-3se-06aac05ed9f178ce"
@@ -1771,7 +1771,7 @@
       "sh:message": "A system element requirement breakdown structure is supported by a system configuration engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-element-req-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7#system-element-req-model-support-06b27e9f57d07229",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-req-model-3se-06aac13a4035725f"

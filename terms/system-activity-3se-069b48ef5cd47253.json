@@ -60,7 +60,7 @@
       "sh:message": "A system activity allocates at least one system feature."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-activity-3se-069b48ef5cd47253#exchange-production",
+      "@id": "https://www.3se.info/3se-onto/terms/system-activity-3se-069b48ef5cd47253#exchange-production-06b27e9f57be79d8",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/exchange-3se-069bc4ea5316749f"
@@ -82,7 +82,7 @@
       "sh:message": "An exchange is produced by a system activity."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-activity-3se-069b48ef5cd47253#exchange-consumption",
+      "@id": "https://www.3se.info/3se-onto/terms/system-activity-3se-069b48ef5cd47253#exchange-consumption-06b27e9f57be7a5f",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/exchange-3se-069bc4ea5316749f"

@@ -177,7 +177,7 @@
       "sh:message": "A functional element variant exposes at least one functional interface variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/functional-element-variant-3se-06a8873e37657804#functional-element-variant-of",
+      "@id": "https://www.3se.info/3se-onto/terms/functional-element-variant-3se-06a8873e37657804#functional-element-variant-of-06b27e9f57807f9c",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-element-variant-3se-06a8873e37657804"

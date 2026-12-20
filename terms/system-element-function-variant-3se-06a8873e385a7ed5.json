@@ -176,7 +176,7 @@
       "sh:message": "A system function variant may be an instance of a system element function variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-element-function-variant-3se-06a8873e385a7ed5#system-element-function-variant-of",
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-function-variant-3se-06a8873e385a7ed5#system-element-function-variant-of-06b27e9f57d97b7a",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-function-variant-3se-06a8873e385a7ed5"

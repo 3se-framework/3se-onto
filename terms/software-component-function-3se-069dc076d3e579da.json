@@ -50,7 +50,7 @@
       "sh:message": "A software component function is composed of at least one software unit function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/software-component-function-3se-069dc076d3e579da#data-production",
+      "@id": "https://www.3se.info/3se-onto/terms/software-component-function-3se-069dc076d3e579da#data-production-06b27e9f57b97f10",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/data-3se-069bc4ea52e671c7"
@@ -72,7 +72,7 @@
       "sh:message": "A data is produced by a software component function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/software-component-function-3se-069dc076d3e579da#data-consumption",
+      "@id": "https://www.3se.info/3se-onto/terms/software-component-function-3se-069dc076d3e579da#data-consumption-06b27e9f57b97fa8",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/data-3se-069bc4ea52e671c7"

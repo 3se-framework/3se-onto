@@ -15,14 +15,14 @@
     "https://www.3se.info/3se-onto/terms/service-variant-3se-06a8873e380978f4"
   ],
   "entryCreated": "2026-08-21",
-  "entryModified": "2026-11-21",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-feature-variant-3se-06a8873e38b07bb8#system-feature-variant-of",
+      "@id": "https://www.3se.info/3se-onto/terms/system-feature-variant-3se-06a8873e38b07bb8#system-feature-variant-of-06b27e9f57e67bd7",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-feature-variant-3se-06a8873e38b07bb8"

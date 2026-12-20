@@ -20,14 +20,14 @@
     "https://www.3se.info/3se-onto/terms/enabling-system-3se-069b9d2c8d64720e"
   ],
   "entryCreated": "2026-05-08",
-  "entryModified": "2026-09-11",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/enabling-system-activity-3se-069fdd89b3bd7ac6#exchange-production",
+      "@id": "https://www.3se.info/3se-onto/terms/enabling-system-activity-3se-069fdd89b3bd7ac6#exchange-production-06b27e9f577a7ec8",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/exchange-3se-069bc4ea5316749f"
@@ -49,7 +49,7 @@
       "sh:message": "An exchange is produced by an enabling system activity."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/enabling-system-activity-3se-069fdd89b3bd7ac6#exchange-consumption",
+      "@id": "https://www.3se.info/3se-onto/terms/enabling-system-activity-3se-069fdd89b3bd7ac6#exchange-consumption-06b27e9f577a7f64",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/exchange-3se-069bc4ea5316749f"

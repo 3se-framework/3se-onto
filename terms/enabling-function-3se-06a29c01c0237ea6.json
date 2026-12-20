@@ -49,7 +49,7 @@
       "sh:message": "An enabling function allocates at least one enabling activity."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/enabling-function-3se-06a29c01c0237ea6#flow-production",
+      "@id": "https://www.3se.info/3se-onto/terms/enabling-function-3se-06a29c01c0237ea6#flow-production-06b27e9f577a718d",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933"
@@ -71,7 +71,7 @@
       "sh:message": "A flow is produced by an enabling function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/enabling-function-3se-06a29c01c0237ea6#flow-consumption",
+      "@id": "https://www.3se.info/3se-onto/terms/enabling-function-3se-06a29c01c0237ea6#flow-consumption-06b27e9f577a7217",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933"

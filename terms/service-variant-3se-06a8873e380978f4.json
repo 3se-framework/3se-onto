@@ -243,7 +243,7 @@
       "sh:message": "A service variant is composed of at least one service level agreement variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/service-variant-3se-06a8873e380978f4#service-variant-of",
+      "@id": "https://www.3se.info/3se-onto/terms/service-variant-3se-06a8873e380978f4#service-variant-of-06b27e9f57b87265",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/service-variant-3se-06a8873e380978f4"

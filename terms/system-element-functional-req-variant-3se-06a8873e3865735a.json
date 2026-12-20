@@ -44,7 +44,7 @@
       "sh:message": "A system functional requirement variant may be an instance of a system element functional requirement variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-element-functional-req-variant-3se-06a8873e3865735a#system-element-functional-req-variant-of",
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-functional-req-variant-3se-06a8873e3865735a#system-element-functional-req-variant-of-06b27e9f57da797f",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-functional-req-variant-3se-06a8873e3865735a"

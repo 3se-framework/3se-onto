@@ -63,7 +63,7 @@
       "sh:message": "A system non-functional requirement variant is composed of at least one system element non-functional requirement variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-non-functional-req-variant-3se-06a8873e38f37e58#system-non-functional-req-variant-of",
+      "@id": "https://www.3se.info/3se-onto/terms/system-non-functional-req-variant-3se-06a8873e38f37e58#system-non-functional-req-variant-of-06b27e9f57ec73cd",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-non-functional-req-variant-3se-06a8873e38f37e58"

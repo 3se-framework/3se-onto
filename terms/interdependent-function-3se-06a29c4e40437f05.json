@@ -49,7 +49,7 @@
       "sh:message": "An interdependent function allocates at least one interdependent activity."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/interdependent-function-3se-06a29c4e40437f05#flow-production",
+      "@id": "https://www.3se.info/3se-onto/terms/interdependent-function-3se-06a29c4e40437f05#flow-production-06b27e9f578c7746",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933"
@@ -71,7 +71,7 @@
       "sh:message": "A flow is produced by an interdependent function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/interdependent-function-3se-06a29c4e40437f05#flow-consumption",
+      "@id": "https://www.3se.info/3se-onto/terms/interdependent-function-3se-06a29c4e40437f05#flow-consumption-06b27e9f578c77be",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933"

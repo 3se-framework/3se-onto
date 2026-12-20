@@ -51,7 +51,7 @@
       "sh:message": "An emergent system activity allocates at least one emergent system feature."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/emergent-system-activity-3se-06af62da8e5a75a7#exchange-production",
+      "@id": "https://www.3se.info/3se-onto/terms/emergent-system-activity-3se-06af62da8e5a75a7#exchange-production-06b27e9f57787e59",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/exchange-3se-069bc4ea5316749f"
@@ -73,7 +73,7 @@
       "sh:message": "An exchange is produced by an emergent system activity."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/emergent-system-activity-3se-06af62da8e5a75a7#exchange-consumption",
+      "@id": "https://www.3se.info/3se-onto/terms/emergent-system-activity-3se-06af62da8e5a75a7#exchange-consumption-06b27e9f57787f15",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/exchange-3se-069bc4ea5316749f"

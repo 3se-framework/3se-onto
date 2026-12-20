@@ -63,14 +63,14 @@
     "https://www.3se.info/3se-onto/terms/system-3se-069b85f238f3792d"
   ],
   "entryCreated": "2026-04-01",
-  "entryModified": "2026-11-21",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#assessment-gate-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#assessment-gate-responsibility-06b27e9f57ed7f68",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/assessment-gate-3se-069b48ef5cf37878"
@@ -92,7 +92,7 @@
       "sh:message": "An assessment gate is the responsibility of a system quality engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#maturity-gate-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#maturity-gate-responsibility-06b27e9f57ed7ffd",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/maturity-gate-3se-069b48ef5d3d71e1"
@@ -114,7 +114,7 @@
       "sh:message": "A maturity gate is the responsibility of a system quality engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#system-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#system-responsibility-06b27e9f57ee7044",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-3se-069b85f238f3792d"
@@ -136,7 +136,7 @@
       "sh:message": "A system is the responsibility of a system quality engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#system-verification-analysis-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#system-verification-analysis-accountability-06b27e9f57ee708d",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-verification-analysis-3se-06a49189cc247891"
@@ -158,7 +158,7 @@
       "sh:message": "A system verification analysis is under the accountability of a system quality engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#operational-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#operational-analysis-support-06b27e9f57ee70cc",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/operational-analysis-3se-069b9d2c8dbe721c"
@@ -180,7 +180,7 @@
       "sh:message": "An operational analysis is supported by a system quality engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#system-functional-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#system-functional-analysis-support-06b27e9f57ee710e",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-functional-analysis-3se-069b9d2c8d85724b"
@@ -202,7 +202,7 @@
       "sh:message": "A system functional analysis is supported by a system quality engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#functional-architecture-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#functional-architecture-support-06b27e9f57ee714a",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-architecture-3se-069b9d2c8d957426"
@@ -224,7 +224,7 @@
       "sh:message": "A functional architecture is supported by a system quality engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#physical-architecture-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#physical-architecture-support-06b27e9f57ee7185",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-architecture-3se-069b9d2c8dc67374"
@@ -246,7 +246,7 @@
       "sh:message": "A physical architecture is supported by a system quality engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#system-architecture-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#system-architecture-support-06b27e9f57ee71be",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-architecture-3se-069cfe7e566773ac"
@@ -268,7 +268,7 @@
       "sh:message": "A system architecture is supported by a system quality engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#product-architecture-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#product-architecture-support-06b27e9f57ee71f9",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/product-architecture-3se-069d3f26ae3773b9"
@@ -290,7 +290,7 @@
       "sh:message": "A product architecture is supported by a system quality engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#service-architecture-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#service-architecture-support-06b27e9f57ee7231",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/service-architecture-3se-069d3f26ae477c53"
@@ -312,7 +312,7 @@
       "sh:message": "A service architecture is supported by a system quality engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#system-attribute-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#system-attribute-analysis-support-06b27e9f57ee726a",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-attribute-analysis-3se-069dcf9368b37c5a"
@@ -334,7 +334,7 @@
       "sh:message": "A system attribute analysis is supported by a system quality engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#risk-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#risk-analysis-support-06b27e9f57ee72a2",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/risk-analysis-3se-069bda7c99d17d32"
@@ -356,7 +356,7 @@
       "sh:message": "A risk analysis is supported by a system quality engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#opportunity-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#opportunity-analysis-support-06b27e9f57ee72dc",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/opportunity-analysis-3se-06ae7841100d7f9d"
@@ -378,7 +378,7 @@
       "sh:message": "An opportunity analysis is supported by a system quality engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#system-req-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#system-req-analysis-support-06b27e9f57ee7317",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-req-analysis-3se-069ee3cda5ec743c"
@@ -400,7 +400,7 @@
       "sh:message": "A system requirement analysis is supported by a system quality engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#system-element-req-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#system-element-req-analysis-support-06b27e9f57ee734f",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-req-analysis-3se-06aac05ed9e9792f"
@@ -422,7 +422,7 @@
       "sh:message": "A system element requirement analysis is supported by a system quality engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#epic-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#epic-analysis-support-06b27e9f57ee7386",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/epic-analysis-3se-069b9d2c8d6c7640"
@@ -444,7 +444,7 @@
       "sh:message": "An epic analysis is supported by a system quality engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#stakeholder-req-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#stakeholder-req-analysis-support-06b27e9f57ee73bd",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/stakeholder-req-analysis-3se-069b9d2c8df07af5"
@@ -466,7 +466,7 @@
       "sh:message": "A stakeholder requirement analysis is supported by a system quality engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#project-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#project-analysis-support-06b27e9f57ee73f6",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/project-analysis-3se-069b9d2c8ddf7fa8"
@@ -488,7 +488,7 @@
       "sh:message": "A project analysis is supported by a system quality engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#release-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#release-analysis-support-06b27e9f57ee7433",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/release-analysis-3se-069b9d2c8de871b3"
@@ -510,7 +510,7 @@
       "sh:message": "A release analysis is supported by a system quality engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#system-state-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#system-state-breakdown-structure-support-06b27e9f57ee746b",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-state-breakdown-structure-3se-069c062b365f7e5d"
@@ -532,7 +532,7 @@
       "sh:message": "A system state breakdown structure is supported by a system quality engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#physical-element-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#physical-element-breakdown-structure-support-06b27e9f57ee74a8",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-element-breakdown-structure-3se-069c03464b5670d2"
@@ -554,7 +554,7 @@
       "sh:message": "A physical element breakdown structure is supported by a system quality engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#system-interface-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#system-interface-breakdown-structure-support-06b27e9f57ee74e0",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-interface-breakdown-structure-3se-069cd5b860b47815"
@@ -576,7 +576,7 @@
       "sh:message": "A system interface breakdown structure is supported by a system quality engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#system-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#system-breakdown-structure-support-06b27e9f57ee7517",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-breakdown-structure-3se-069bee1cdb507cf6"
@@ -598,7 +598,7 @@
       "sh:message": "A system breakdown structure is supported by a system quality engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#functional-element-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#functional-element-breakdown-structure-support-06b27e9f57ee7550",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-element-breakdown-structure-3se-069c03f8a40b7253"
@@ -620,7 +620,7 @@
       "sh:message": "A functional element breakdown structure is supported by a system quality engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#system-function-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#system-function-breakdown-structure-support-06b27e9f57ee7588",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-function-breakdown-structure-3se-069c03f8a3ee7e9d"
@@ -642,7 +642,7 @@
       "sh:message": "A system function breakdown structure is supported by a system quality engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#operating-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#operating-model-support-06b27e9f57ee75c0",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/operating-model-3se-069d3f26ae27722b"
@@ -664,7 +664,7 @@
       "sh:message": "An operating model is supported by a system quality engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#system-function-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#system-function-model-support-06b27e9f57ee75f9",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-function-model-3se-069d3f26ae0e7b05"
@@ -686,7 +686,7 @@
       "sh:message": "A system function model is supported by a system quality engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#functional-architecture-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#functional-architecture-model-support-06b27e9f57ee7631",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-architecture-model-3se-069d3f26ae167abc"
@@ -708,7 +708,7 @@
       "sh:message": "A functional architecture model is supported by a system quality engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#physical-architecture-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#physical-architecture-model-support-06b27e9f57ee766a",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-architecture-model-3se-069d3f26ae2f7408"
@@ -730,7 +730,7 @@
       "sh:message": "A physical architecture model is supported by a system quality engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#system-architecture-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#system-architecture-model-support-06b27e9f57ee76a1",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-architecture-model-3se-069d3f26ae587442"
@@ -752,7 +752,7 @@
       "sh:message": "A system architecture model is supported by a system quality engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#stakeholder-req-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#stakeholder-req-breakdown-structure-support-06b27e9f57ee76d9",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/stakeholder-req-breakdown-structure-3se-069da425d0607787"
@@ -774,7 +774,7 @@
       "sh:message": "A stakeholder requirement breakdown structure is supported by a system quality engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#stakeholder-req-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#stakeholder-req-model-support-06b27e9f57ee7710",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/stakeholder-req-model-3se-069dce2d73c47476"
@@ -796,7 +796,7 @@
       "sh:message": "A stakeholder requirement model is supported by a system quality engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#product-architecture-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#product-architecture-model-support-06b27e9f57ee7746",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/product-architecture-model-3se-069d3f26ae3f7580"
@@ -818,7 +818,7 @@
       "sh:message": "A product architecture model is supported by a system quality engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#service-architecture-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#service-architecture-model-support-06b27e9f57ee777d",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/service-architecture-model-3se-069d3f26ae4f7f1c"
@@ -840,7 +840,7 @@
       "sh:message": "A service architecture model is supported by a system quality engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#system-attribute-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#system-attribute-breakdown-structure-support-06b27e9f57ee77b5",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-attribute-breakdown-structure-3se-069dcf9368c6750e"
@@ -862,7 +862,7 @@
       "sh:message": "A system attribute breakdown structure is supported by a system quality engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#system-attribute-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#system-attribute-model-support-06b27e9f57ee77ef",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-attribute-model-3se-069dcf9369887f72"
@@ -884,7 +884,7 @@
       "sh:message": "A system attribute model is supported by a system quality engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#functional-element-attribute-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#functional-element-attribute-breakdown-structure-support-06b27e9f57ee782a",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-element-attribute-breakdown-structure-3se-069ebabe8f347361"
@@ -906,7 +906,7 @@
       "sh:message": "A functional element attribute breakdown structure is supported by a system quality engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#system-state-attribute-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#system-state-attribute-breakdown-structure-support-06b27e9f57ee7866",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-state-attribute-breakdown-structure-3se-069ebabe8f8b77c3"
@@ -928,7 +928,7 @@
       "sh:message": "A system state attribute breakdown structure is supported by a system quality engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#physical-element-attribute-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#physical-element-attribute-breakdown-structure-support-06b27e9f57ee789f",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-element-attribute-breakdown-structure-3se-069ebabe8f697368"
@@ -950,7 +950,7 @@
       "sh:message": "A physical element attribute breakdown structure is supported by a system quality engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#system-function-attribute-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#system-function-attribute-breakdown-structure-support-06b27e9f57ee78d8",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-function-attribute-breakdown-structure-3se-069ebabe8f837237"
@@ -972,7 +972,7 @@
       "sh:message": "A system function attribute breakdown structure is supported by a system quality engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#system-interface-attribute-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#system-interface-attribute-breakdown-structure-support-06b27e9f57ee7914",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-interface-attribute-breakdown-structure-3se-069cd5b860b47815"
@@ -994,7 +994,7 @@
       "sh:message": "A system interface attribute breakdown structure is supported by a system quality engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#system-req-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#system-req-breakdown-structure-support-06b27e9f57ee794b",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-req-breakdown-structure-3se-069ee3cda6097bec"
@@ -1016,7 +1016,7 @@
       "sh:message": "A system requirement breakdown structure is supported by a system quality engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#system-req-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#system-req-model-support-06b27e9f57ee7984",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-req-model-3se-069dce2d73c47476"
@@ -1038,7 +1038,7 @@
       "sh:message": "A system requirement model is supported by a system quality engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#product-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#product-breakdown-structure-support-06b27e9f57ee79bc",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/product-breakdown-structure-3se-069c01ba91ef747d"
@@ -1060,7 +1060,7 @@
       "sh:message": "A product breakdown structure is supported by a system quality engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#service-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#service-breakdown-structure-support-06b27e9f57ee79f2",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/service-breakdown-structure-3se-069c5aee6a067e93"
@@ -1082,7 +1082,7 @@
       "sh:message": "A service breakdown structure is supported by a system quality engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#system-element-req-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#system-element-req-breakdown-structure-support-06b27e9f57ee7a7f",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-req-breakdown-structure-3se-06aac05ed9f178ce"
@@ -1104,7 +1104,7 @@
       "sh:message": "A system element requirement breakdown structure is supported by a system quality engineer."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#system-element-req-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22#system-element-req-model-support-06b27e9f57ee7abd",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-req-model-3se-06aac13a4035725f"

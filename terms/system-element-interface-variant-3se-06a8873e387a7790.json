@@ -176,7 +176,7 @@
       "sh:message": "A system interface variant may be an instance of a system element interface variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-element-interface-variant-3se-06a8873e387a7790#system-element-interface-variant-of",
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-interface-variant-3se-06a8873e387a7790#system-element-interface-variant-of-06b27e9f57db7fc3",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-interface-variant-3se-06a8873e387a7790"

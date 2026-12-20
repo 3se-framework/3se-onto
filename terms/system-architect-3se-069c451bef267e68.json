@@ -131,14 +131,14 @@
     "https://www.3se.info/3se-onto/terms/goal-model-3se-069d3f26ae1e7e10"
   ],
   "entryCreated": "2026-03-25",
-  "entryModified": "2026-12-18",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#functional-element-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#functional-element-responsibility-06b27e9f57c27a07",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-element-3se-069b9d2c8d9d7504"
@@ -160,7 +160,7 @@
       "sh:message": "A functional element is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-state-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-state-responsibility-06b27e9f57c27b6e",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-state-3se-069c98e0564a72af"
@@ -182,7 +182,7 @@
       "sh:message": "A system state is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-function-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-function-responsibility-06b27e9f57c27bc9",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-function-3se-069be64e18947ea8"
@@ -204,7 +204,7 @@
       "sh:message": "A system function is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#flow-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#flow-responsibility-06b27e9f57c27c18",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933"
@@ -226,7 +226,7 @@
       "sh:message": "A flow is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#functional-interface-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#functional-interface-responsibility-06b27e9f57c27c5d",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b"
@@ -248,7 +248,7 @@
       "sh:message": "A functional interface is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#physical-element-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#physical-element-responsibility-06b27e9f57c27ca0",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-element-3se-069b9d2c8dce7f9b"
@@ -270,7 +270,7 @@
       "sh:message": "A physical element is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#systems-principles-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#systems-principles-responsibility-06b27e9f57c27cdb",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/systems-principles-3se-069b85f2390b7e20"
@@ -292,7 +292,7 @@
       "sh:message": "A systems principles is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#physical-interface-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#physical-interface-responsibility-06b27e9f57c27d15",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-interface-3se-069bd66fb639714a"
@@ -314,7 +314,7 @@
       "sh:message": "A physical interface is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-architecture-constraint-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-architecture-constraint-responsibility-06b27e9f57c27d51",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-architecture-constraint-3se-069c957ec9bf7e49"
@@ -336,7 +336,7 @@
       "sh:message": "A system architecture constraint is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-element-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-element-responsibility-06b27e9f57c27d8b",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-3se-069b85f238fb79eb"
@@ -358,7 +358,7 @@
       "sh:message": "A system element is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-responsibility-06b27e9f57c27dce",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-3se-069b85f238f3792d"
@@ -380,7 +380,7 @@
       "sh:message": "A system is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#product-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#product-responsibility-06b27e9f57c27e0f",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/product-3se-069b48ef5d4e7ef8"
@@ -402,7 +402,7 @@
       "sh:message": "A product is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#service-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#service-responsibility-06b27e9f57c27e4b",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/service-3se-069c5aee69f47c9d"
@@ -424,7 +424,7 @@
       "sh:message": "A service is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#service-mean-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#service-mean-responsibility-06b27e9f57c27e85",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/service-mean-3se-069c5aee6a337c05"
@@ -446,7 +446,7 @@
       "sh:message": "A service mean is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-attribute-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-attribute-responsibility-06b27e9f57c27ec3",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-attribute-3se-069dcf9369b672e3"
@@ -468,7 +468,7 @@
       "sh:message": "A system attribute is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#goal-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#goal-responsibility-06b27e9f57c27f8c",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/goal-3se-069b48ef5d2171ed"
@@ -490,7 +490,7 @@
       "sh:message": "A goal is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-element-function-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-element-function-responsibility-06b27e9f57c27fec",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-function-3se-069c995b151972b2"
@@ -512,7 +512,7 @@
       "sh:message": "A system element function is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-element-state-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-element-state-responsibility-06b27e9f57c37045",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-state-3se-069c995b153b7534"
@@ -534,7 +534,7 @@
       "sh:message": "A system element state is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#high-level-physical-element-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#high-level-physical-element-responsibility-06b27e9f57c3709d",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/high-level-physical-element-3se-069c03464ae07399"
@@ -556,7 +556,7 @@
       "sh:message": "A high level physical element is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#high-level-functional-element-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#high-level-functional-element-responsibility-06b27e9f57c370f6",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/high-level-functional-element-3se-069c03f8a41e7206"
@@ -578,7 +578,7 @@
       "sh:message": "A high level functional element is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-element-interface-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-element-interface-responsibility-06b27e9f57c3714c",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-interface-3se-069cd5b860d1741a"
@@ -600,7 +600,7 @@
       "sh:message": "A system element interface is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-interface-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-interface-responsibility-06b27e9f57c3719e",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-interface-3se-069bd66fb6547971"
@@ -622,7 +622,7 @@
       "sh:message": "A system interface is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-element-attribute-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-element-attribute-responsibility-06b27e9f57c371f2",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-attribute-3se-069dd064716473a4"
@@ -644,7 +644,7 @@
       "sh:message": "A system element attribute is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#functional-element-attribute-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#functional-element-attribute-responsibility-06b27e9f57c37246",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-element-attribute-3se-069dcf93699c7864"
@@ -666,7 +666,7 @@
       "sh:message": "A functional element attribute is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-function-attribute-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-function-attribute-responsibility-06b27e9f57c3729d",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-function-attribute-3se-069dcf9369c8775d"
@@ -688,7 +688,7 @@
       "sh:message": "A system function attribute is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-state-attribute-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-state-attribute-responsibility-06b27e9f57c372fa",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-state-attribute-3se-069dcf9369d1703c"
@@ -710,7 +710,7 @@
       "sh:message": "A system state attribute is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#physical-element-attribute-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#physical-element-attribute-responsibility-06b27e9f57c37355",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-element-attribute-3se-069e3c5af9167fb3"
@@ -732,7 +732,7 @@
       "sh:message": "A physical element attribute is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#high-level-physical-element-attribute-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#high-level-physical-element-attribute-responsibility-06b27e9f57c373b4",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/high-level-physical-element-attribute-3se-069ebabe8f6076e4"
@@ -754,7 +754,7 @@
       "sh:message": "A high level physical element attribute is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#high-level-functional-element-attribute-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#high-level-functional-element-attribute-responsibility-06b27e9f57c37417",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/high-level-functional-element-attribute-3se-069ebabe8f57748e"
@@ -776,7 +776,7 @@
       "sh:message": "A high level functional element attribute is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-element-state-attribute-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-element-state-attribute-responsibility-06b27e9f57c37472",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-state-attribute-3se-069ebabe8f7a7daf"
@@ -798,7 +798,7 @@
       "sh:message": "A system element state attribute is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-element-function-attribute-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-element-function-attribute-responsibility-06b27e9f57c374c4",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-function-attribute-3se-069ebabe8f72788b"
@@ -820,7 +820,7 @@
       "sh:message": "A system element function attribute is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#physical-interface-attribute-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#physical-interface-attribute-responsibility-06b27e9f57c37504",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-interface-attribute-3se-069ebbb4e6e37c25"
@@ -842,7 +842,7 @@
       "sh:message": "A physical interface attribute is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-interface-attribute-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-interface-attribute-responsibility-06b27e9f57c37544",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-interface-attribute-3se-069ebbb4e70f70e6"
@@ -864,7 +864,7 @@
       "sh:message": "A system interface attribute is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-element-interface-attribute-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-element-interface-attribute-responsibility-06b27e9f57c3757e",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-interface-attribute-3se-069ebbb4e70678ed"
@@ -886,7 +886,7 @@
       "sh:message": "A system element interface attribute is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#stakeholder-req-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#stakeholder-req-responsibility-06b27e9f57c375bb",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/stakeholder-req-3se-069da425d07f73e2"
@@ -908,7 +908,7 @@
       "sh:message": "A stakeholder requirement is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-req-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-req-responsibility-06b27e9f57c375f5",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-req-3se-069c3bf7714e7351"
@@ -930,7 +930,7 @@
       "sh:message": "A system requirement is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#flow-attribute-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#flow-attribute-responsibility-06b27e9f57c37633",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/flow-attribute-3se-069dcf9369937bc7"
@@ -952,7 +952,7 @@
       "sh:message": "A flow attribute is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#functional-interface-attribute-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#functional-interface-attribute-responsibility-06b27e9f57c3766d",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-interface-attribute-3se-069dcf9369a571e6"
@@ -974,7 +974,7 @@
       "sh:message": "A functional interface attribute is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-constraint-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-constraint-responsibility-06b27e9f57c376a7",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-constraint-3se-069be64e188b7d26"
@@ -996,7 +996,7 @@
       "sh:message": "A system constraint is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-functional-req-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-functional-req-responsibility-06b27e9f57c376e1",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-functional-req-3se-069be64e189d7ee9"
@@ -1018,7 +1018,7 @@
       "sh:message": "A system functional requirement is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-non-functional-req-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-non-functional-req-responsibility-06b27e9f57c3771d",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-non-functional-req-3se-069be64e18a67d6e"
@@ -1040,7 +1040,7 @@
       "sh:message": "A system non-functional requirement is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-element-constraint-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-element-constraint-responsibility-06b27e9f57c37755",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-constraint-3se-069ee425eb8a748f"
@@ -1062,7 +1062,7 @@
       "sh:message": "A system element constraint is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-element-functional-req-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-element-functional-req-responsibility-06b27e9f57c37797",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-functional-req-3se-069ee425ebb17241"
@@ -1084,7 +1084,7 @@
       "sh:message": "A system element functional requirement is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-element-non-functional-req-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-element-non-functional-req-responsibility-06b27e9f57c377d3",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-non-functional-req-3se-069ee425ebbb7edc"
@@ -1106,7 +1106,7 @@
       "sh:message": "A system element non-functional requirement is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#product-element-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#product-element-responsibility-06b27e9f57c37810",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/product-element-3se-069c01ba91f77631"
@@ -1128,7 +1128,7 @@
       "sh:message": "A product element is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#asset-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#asset-responsibility-06b27e9f57c37849",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/asset-3se-069c16c95ac27b16"
@@ -1150,7 +1150,7 @@
       "sh:message": "An asset is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#service-level-agreement-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#service-level-agreement-responsibility-06b27e9f57c37885",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/service-level-agreement-3se-069c5aee6a2a7ae1"
@@ -1172,7 +1172,7 @@
       "sh:message": "A service level agreement is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#stakeholder-constraint-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#stakeholder-constraint-responsibility-06b27e9f57c378c0",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/stakeholder-constraint-3se-069bdc8805087d03"
@@ -1194,7 +1194,7 @@
       "sh:message": "A stakeholder constraint is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#service-contract-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#service-contract-responsibility-06b27e9f57c378fd",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/service-contract-3se-069c5aee6a10702a"
@@ -1216,7 +1216,7 @@
       "sh:message": "A service contract is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-element-architecture-constraint-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-element-architecture-constraint-responsibility-06b27e9f57c37939",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-architecture-constraint-3se-06aac05ed9c4742e"
@@ -1238,7 +1238,7 @@
       "sh:message": "A system element architecture constraint is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-element-req-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-element-req-responsibility-06b27e9f57c37978",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-req-3se-069c3bf771277d2d"
@@ -1260,7 +1260,7 @@
       "sh:message": "A system element requirement is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#hardware-architecture-constraint-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#hardware-architecture-constraint-responsibility-06b27e9f57c379b2",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/hardware-architecture-constraint-3se-06aabef1fcbb721b"
@@ -1282,7 +1282,7 @@
       "sh:message": "A hardware architecture constraint is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#hardware-constraint-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#hardware-constraint-responsibility-06b27e9f57c379ee",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/hardware-constraint-3se-069be64e18377cf1"
@@ -1304,7 +1304,7 @@
       "sh:message": "A hardware constraint is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#hardware-function-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#hardware-function-responsibility-06b27e9f57c37a28",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/hardware-function-3se-069be64e184f7488"
@@ -1326,7 +1326,7 @@
       "sh:message": "A hardware function is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#hardware-functional-req-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#hardware-functional-req-responsibility-06b27e9f57c37a65",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/hardware-functional-req-3se-069be64e18587020"
@@ -1348,7 +1348,7 @@
       "sh:message": "A hardware functional requirement is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#hardware-interface-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#hardware-interface-responsibility-06b27e9f57c37ab2",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/hardware-interface-3se-069bd66fb6017920"
@@ -1370,7 +1370,7 @@
       "sh:message": "A hardware interface is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#hardware-non-functional-req-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#hardware-non-functional-req-responsibility-06b27e9f57c37aea",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/hardware-non-functional-req-3se-069be64e186075ed"
@@ -1392,7 +1392,7 @@
       "sh:message": "A hardware non-functional requirement is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#hardware-state-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#hardware-state-responsibility-06b27e9f57c37b26",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/hardware-state-3se-069c98e055d57d9c"
@@ -1414,7 +1414,7 @@
       "sh:message": "A hardware state is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#software-architecture-constraint-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#software-architecture-constraint-responsibility-06b27e9f57c37b61",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/software-architecture-constraint-3se-06aabef1fcf57c81"
@@ -1436,7 +1436,7 @@
       "sh:message": "A software architecture constraint is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#software-constraint-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#software-constraint-responsibility-06b27e9f57c37b9b",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/software-constraint-3se-069be64e18697419"
@@ -1458,7 +1458,7 @@
       "sh:message": "A software constraint is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#software-function-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#software-function-responsibility-06b27e9f57c37bd4",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/software-function-3se-069be64e18717acd"
@@ -1480,7 +1480,7 @@
       "sh:message": "A software function is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#software-functional-req-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#software-functional-req-responsibility-06b27e9f57c37c0b",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/software-functional-req-3se-069be64e18797e1b"
@@ -1502,7 +1502,7 @@
       "sh:message": "A software functional requirement is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#software-interface-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#software-interface-responsibility-06b27e9f57c37c42",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/software-interface-3se-069bd66fb64b7c7c"
@@ -1524,7 +1524,7 @@
       "sh:message": "A software interface is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#software-non-functional-req-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#software-non-functional-req-responsibility-06b27e9f57c37c7c",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/software-non-functional-req-3se-069be64e18827c2c"
@@ -1546,7 +1546,7 @@
       "sh:message": "A software non-functional requirement is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#software-state-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#software-state-responsibility-06b27e9f57c37cb4",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/software-state-3se-069c98e056107597"
@@ -1568,7 +1568,7 @@
       "sh:message": "A software state is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#feature-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#feature-responsibility-06b27e9f57c37cec",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/feature-3se-069b48ef5d0f7505"
@@ -1590,7 +1590,7 @@
       "sh:message": "A feature is the responsibility of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#functional-architecture-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#functional-architecture-accountability-06b27e9f57c37d25",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-architecture-3se-069b9d2c8d957426"
@@ -1612,7 +1612,7 @@
       "sh:message": "A functional architecture is under the accountability of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#physical-architecture-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#physical-architecture-accountability-06b27e9f57c37d5e",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-architecture-3se-069b9d2c8dc67374"
@@ -1634,7 +1634,7 @@
       "sh:message": "A physical architecture is under the accountability of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-architecture-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-architecture-accountability-06b27e9f57c37d97",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-architecture-3se-069cfe7e566773ac"
@@ -1656,7 +1656,7 @@
       "sh:message": "A system architecture is under the accountability of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#product-architecture-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#product-architecture-accountability-06b27e9f57c37dce",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/product-architecture-3se-069d3f26ae3773b9"
@@ -1678,7 +1678,7 @@
       "sh:message": "A product architecture is under the accountability of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#service-architecture-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#service-architecture-accountability-06b27e9f57c37e08",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/service-architecture-3se-069d3f26ae477c53"
@@ -1700,7 +1700,7 @@
       "sh:message": "A service architecture is under the accountability of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-req-analysis-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-req-analysis-accountability-06b27e9f57c37e41",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-req-analysis-3se-069ee3cda5ec743c"
@@ -1722,7 +1722,7 @@
       "sh:message": "A system requirement analysis is under the accountability of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-element-req-analysis-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-element-req-analysis-accountability-06b27e9f57c37e7a",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-req-analysis-3se-06aac05ed9e9792f"
@@ -1744,7 +1744,7 @@
       "sh:message": "A system element requirement analysis is under the accountability of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-attribute-analysis-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-attribute-analysis-accountability-06b27e9f57c37eb6",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-attribute-analysis-3se-069dcf9368b37c5a"
@@ -1766,7 +1766,7 @@
       "sh:message": "A system attribute analysis is under the accountability of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-state-breakdown-structure-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-state-breakdown-structure-accountability-06b27e9f57c37ef8",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-state-breakdown-structure-3se-069c062b365f7e5d"
@@ -1788,7 +1788,7 @@
       "sh:message": "A system state breakdown structure is under the accountability of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#physical-element-breakdown-structure-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#physical-element-breakdown-structure-accountability-06b27e9f57c37f33",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-element-breakdown-structure-3se-069c03464b5670d2"
@@ -1810,7 +1810,7 @@
       "sh:message": "A physical element breakdown structure is under the accountability of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-interface-breakdown-structure-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-interface-breakdown-structure-accountability-06b27e9f57c37f6d",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-interface-breakdown-structure-3se-069cd5b860b47815"
@@ -1832,7 +1832,7 @@
       "sh:message": "A system interface breakdown structure is under the accountability of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-breakdown-structure-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-breakdown-structure-accountability-06b27e9f57c37fb4",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-breakdown-structure-3se-069bee1cdb507cf6"
@@ -1854,7 +1854,7 @@
       "sh:message": "A system breakdown structure is under the accountability of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#product-breakdown-structure-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#product-breakdown-structure-accountability-06b27e9f57c37fee",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/product-breakdown-structure-3se-069c01ba91ef747d"
@@ -1876,7 +1876,7 @@
       "sh:message": "A product breakdown structure is under the accountability of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#service-breakdown-structure-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#service-breakdown-structure-accountability-06b27e9f57c47027",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/service-breakdown-structure-3se-069c5aee6a067e93"
@@ -1898,7 +1898,7 @@
       "sh:message": "A service breakdown structure is under the accountability of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#functional-element-breakdown-structure-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#functional-element-breakdown-structure-accountability-06b27e9f57c4706c",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-element-breakdown-structure-3se-069c03f8a40b7253"
@@ -1920,7 +1920,7 @@
       "sh:message": "A functional element breakdown structure is under the accountability of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#functional-architecture-model-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#functional-architecture-model-accountability-06b27e9f57c470a8",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-architecture-model-3se-069d3f26ae167abc"
@@ -1942,7 +1942,7 @@
       "sh:message": "A functional architecture model is under the accountability of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#physical-architecture-model-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#physical-architecture-model-accountability-06b27e9f57c470e1",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-architecture-model-3se-069d3f26ae2f7408"
@@ -1964,7 +1964,7 @@
       "sh:message": "A physical architecture model is under the accountability of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-architecture-model-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-architecture-model-accountability-06b27e9f57c4711a",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-architecture-model-3se-069d3f26ae587442"
@@ -1986,7 +1986,7 @@
       "sh:message": "A system architecture model is under the accountability of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#product-architecture-model-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#product-architecture-model-accountability-06b27e9f57c4719a",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/product-architecture-model-3se-069d3f26ae3f7580"
@@ -2008,7 +2008,7 @@
       "sh:message": "A product architecture model is under the accountability of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#service-architecture-model-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#service-architecture-model-accountability-06b27e9f57c471f9",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/service-architecture-model-3se-069d3f26ae4f7f1c"
@@ -2030,7 +2030,7 @@
       "sh:message": "A service architecture model is under the accountability of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-attribute-breakdown-structure-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-attribute-breakdown-structure-accountability-06b27e9f57c47255",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-attribute-breakdown-structure-3se-069dcf9368c6750e"
@@ -2052,7 +2052,7 @@
       "sh:message": "A system attribute breakdown structure is under the accountability of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-attribute-model-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-attribute-model-accountability-06b27e9f57c472ac",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-attribute-model-3se-069dcf9369887f72"
@@ -2074,7 +2074,7 @@
       "sh:message": "A system attribute model is under the accountability of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#functional-element-attribute-breakdown-structure-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#functional-element-attribute-breakdown-structure-accountability-06b27e9f57c47302",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-element-attribute-breakdown-structure-3se-069ebabe8f347361"
@@ -2096,7 +2096,7 @@
       "sh:message": "A functional element attribute breakdown structure is under the accountability of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-state-attribute-breakdown-structure-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-state-attribute-breakdown-structure-accountability-06b27e9f57c47363",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-state-attribute-breakdown-structure-3se-069ebabe8f8b77c3"
@@ -2118,7 +2118,7 @@
       "sh:message": "A system state attribute breakdown structure is under the accountability of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#physical-element-attribute-breakdown-structure-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#physical-element-attribute-breakdown-structure-accountability-06b27e9f57c473bc",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-element-attribute-breakdown-structure-3se-069ebabe8f697368"
@@ -2140,7 +2140,7 @@
       "sh:message": "A physical element attribute breakdown structure is under the accountability of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-interface-attribute-breakdown-structure-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-interface-attribute-breakdown-structure-accountability-06b27e9f57c47412",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-interface-attribute-breakdown-structure-3se-069cd5b860b47815"
@@ -2162,7 +2162,7 @@
       "sh:message": "A system interface attribute breakdown structure is under the accountability of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-req-breakdown-structure-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-req-breakdown-structure-accountability-06b27e9f57c47452",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-req-breakdown-structure-3se-069ee3cda6097bec"
@@ -2184,7 +2184,7 @@
       "sh:message": "A system requirement breakdown structure is under the accountability of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-req-model-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-req-model-accountability-06b27e9f57c47491",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-req-model-3se-069dce2d73c47476"
@@ -2206,7 +2206,7 @@
       "sh:message": "A system requirement model is under the accountability of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-element-req-breakdown-structure-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-element-req-breakdown-structure-accountability-06b27e9f57c474cd",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-req-breakdown-structure-3se-06aac05ed9f178ce"
@@ -2228,7 +2228,7 @@
       "sh:message": "A system element requirement breakdown structure is under the accountability of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-element-req-model-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-element-req-model-accountability-06b27e9f57c47506",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-req-model-3se-06aac13a4035725f"
@@ -2250,7 +2250,7 @@
       "sh:message": "A system element requirement model is under the accountability of a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#goal-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#goal-analysis-support-06b27e9f57c47542",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/goal-analysis-3se-069b9d2c8da575a4"
@@ -2272,7 +2272,7 @@
       "sh:message": "A goal analysis is supported by a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#operational-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#operational-analysis-support-06b27e9f57c4757e",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/operational-analysis-3se-069b9d2c8dbe721c"
@@ -2294,7 +2294,7 @@
       "sh:message": "An operational analysis is supported by a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#interdependence-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#interdependence-analysis-support-06b27e9f57c475b5",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/interdependence-analysis-3se-069c316c191c7780"
@@ -2316,7 +2316,7 @@
       "sh:message": "An interdependence analysis is supported by a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-functional-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-functional-analysis-support-06b27e9f57c475f5",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-functional-analysis-3se-069b9d2c8d85724b"
@@ -2338,7 +2338,7 @@
       "sh:message": "A system functional analysis is supported by a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-validation-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-validation-analysis-support-06b27e9f57c47635",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-validation-analysis-3se-069c957ec9f072de"
@@ -2360,7 +2360,7 @@
       "sh:message": "A system validation analysis is supported by a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#risk-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#risk-analysis-support-06b27e9f57c4766e",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/risk-analysis-3se-069bda7c99d17d32"
@@ -2382,7 +2382,7 @@
       "sh:message": "A risk analysis is supported by a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#opportunity-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#opportunity-analysis-support-06b27e9f57c476aa",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/opportunity-analysis-3se-06ae7841100d7f9d"
@@ -2404,7 +2404,7 @@
       "sh:message": "An opportunity analysis is supported by a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#iteration-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#iteration-analysis-support-06b27e9f57c476e4",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/iteration-analysis-3se-069b9d2c8db57db4"
@@ -2426,7 +2426,7 @@
       "sh:message": "An iteration analysis is supported by a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#epic-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#epic-analysis-support-06b27e9f57c4771f",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/epic-analysis-3se-069b9d2c8d6c7640"
@@ -2448,7 +2448,7 @@
       "sh:message": "An epic analysis is supported by a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#product-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#product-analysis-support-06b27e9f57c4775a",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/product-analysis-3se-069b9d2c8dd77a8d"
@@ -2470,7 +2470,7 @@
       "sh:message": "A product analysis is supported by a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#service-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#service-analysis-support-06b27e9f57c47797",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/service-analysis-3se-069c5aee69fd7eeb"
@@ -2492,7 +2492,7 @@
       "sh:message": "A service analysis is supported by a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#stakeholder-req-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#stakeholder-req-analysis-support-06b27e9f57c477d1",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/stakeholder-req-analysis-3se-069b9d2c8df07af5"
@@ -2514,7 +2514,7 @@
       "sh:message": "A stakeholder requirement analysis is supported by a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-function-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-function-breakdown-structure-support-06b27e9f57c47809",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-function-breakdown-structure-3se-069c03f8a3ee7e9d"
@@ -2536,7 +2536,7 @@
       "sh:message": "A system function breakdown structure is supported by a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#operating-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#operating-model-support-06b27e9f57c47842",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/operating-model-3se-069d3f26ae27722b"
@@ -2558,7 +2558,7 @@
       "sh:message": "An operating model is supported by a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-function-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-function-model-support-06b27e9f57c4787e",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-function-model-3se-069d3f26ae0e7b05"
@@ -2580,7 +2580,7 @@
       "sh:message": "A system function model is supported by a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#stakeholder-req-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#stakeholder-req-breakdown-structure-support-06b27e9f57c478b8",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/stakeholder-req-breakdown-structure-3se-069da425d0607787"
@@ -2602,7 +2602,7 @@
       "sh:message": "A stakeholder requirement breakdown structure is supported by a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#stakeholder-req-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#stakeholder-req-model-support-06b27e9f57c47b52",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/stakeholder-req-model-3se-069dce2d73c47476"
@@ -2624,7 +2624,7 @@
       "sh:message": "A stakeholder requirement model is supported by a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-function-attribute-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#system-function-attribute-breakdown-structure-support-06b27e9f57c47c12",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-function-attribute-breakdown-structure-3se-069ebabe8f837237"
@@ -2646,7 +2646,7 @@
       "sh:message": "A system function attribute breakdown structure is supported by a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#goal-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#goal-breakdown-structure-support-06b27e9f57c47c60",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/goal-breakdown-structure-3se-069c96f8615f7b6a"
@@ -2668,7 +2668,7 @@
       "sh:message": "A goal breakdown structure is supported by a system architect."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#goal-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68#goal-model-support-06b27e9f57c47ca4",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/goal-model-3se-069d3f26ae1e7e10"

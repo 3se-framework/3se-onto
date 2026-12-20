@@ -44,7 +44,7 @@
       "sh:message": "A service variant may be an instance of a service mean variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/service-mean-variant-3se-06a8873e37ff788c#service-mean-variant-of",
+      "@id": "https://www.3se.info/3se-onto/terms/service-mean-variant-3se-06a8873e37ff788c#service-mean-variant-of-06b27e9f57b47a96",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/service-mean-variant-3se-06a8873e37ff788c"

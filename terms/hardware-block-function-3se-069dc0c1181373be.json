@@ -50,7 +50,7 @@
       "sh:message": "A hardware block function is composed of at least one hardware component function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/hardware-block-function-3se-069dc0c1181373be#flow-production",
+      "@id": "https://www.3se.info/3se-onto/terms/hardware-block-function-3se-069dc0c1181373be#flow-production-06b27e9f578479f8",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933"
@@ -72,7 +72,7 @@
       "sh:message": "A flow is produced by a hardware block function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/hardware-block-function-3se-069dc0c1181373be#flow-consumption",
+      "@id": "https://www.3se.info/3se-onto/terms/hardware-block-function-3se-069dc0c1181373be#flow-consumption-06b27e9f57847a8f",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933"

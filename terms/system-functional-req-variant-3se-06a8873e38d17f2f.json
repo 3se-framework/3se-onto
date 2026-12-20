@@ -63,7 +63,7 @@
       "sh:message": "A system functional requirement variant is composed of at least one system element functional requirement variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-functional-req-variant-3se-06a8873e38d17f2f#system-functional-req-variant-of",
+      "@id": "https://www.3se.info/3se-onto/terms/system-functional-req-variant-3se-06a8873e38d17f2f#system-functional-req-variant-of-06b27e9f57ea770d",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-functional-req-variant-3se-06a8873e38d17f2f"

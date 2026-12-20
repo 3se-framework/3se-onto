@@ -153,7 +153,7 @@
       "sh:message": "A high level functional element attribute variant is composed of at least one functional element attribute variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/high-level-functional-element-attribute-variant-3se-06a8873e37847bdc#high-level-functional-element-attribute-variant-of",
+      "@id": "https://www.3se.info/3se-onto/terms/high-level-functional-element-attribute-variant-3se-06a8873e37847bdc#high-level-functional-element-attribute-variant-of-06b27e9f57887328",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/high-level-functional-element-attribute-variant-3se-06a8873e37847bdc"

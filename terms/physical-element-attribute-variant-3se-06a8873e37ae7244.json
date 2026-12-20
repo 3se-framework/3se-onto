@@ -135,7 +135,7 @@
       "sh:message": "A high level physical element attribute variant may be an instance of a physical element attribute variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/physical-element-attribute-variant-3se-06a8873e37ae7244#physical-element-attribute-variant-of",
+      "@id": "https://www.3se.info/3se-onto/terms/physical-element-attribute-variant-3se-06a8873e37ae7244#physical-element-attribute-variant-of-06b27e9f5791798d",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-element-attribute-variant-3se-06a8873e37ae7244"

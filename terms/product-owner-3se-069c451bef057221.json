@@ -49,14 +49,14 @@
     "https://www.3se.info/3se-onto/terms/product-architecture-model-3se-069d3f26ae3f7580"
   ],
   "entryCreated": "2026-03-25",
-  "entryModified": "2026-11-21",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#feature-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#feature-responsibility-06b27e9f57967c2d",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/feature-3se-069b48ef5d0f7505"
@@ -78,7 +78,7 @@
       "sh:message": "A feature is the responsibility of a product owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#product-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#product-responsibility-06b27e9f57967cbf",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/product-3se-069b48ef5d4e7ef8"
@@ -100,7 +100,7 @@
       "sh:message": "A product is the responsibility of a product owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#release-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#release-responsibility-06b27e9f57967d06",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/release-3se-069b48ef5d6a7595"
@@ -122,7 +122,7 @@
       "sh:message": "A release is the responsibility of a product owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#goal-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#goal-responsibility-06b27e9f57967d45",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/goal-3se-069b48ef5d2171ed"
@@ -144,7 +144,7 @@
       "sh:message": "A goal is the responsibility of a product owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#high-level-feature-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#high-level-feature-responsibility-06b27e9f57967d85",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/high-level-feature-3se-069c96f861687327"
@@ -166,7 +166,7 @@
       "sh:message": "A high level feature is the responsibility of a product owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#actor-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#actor-responsibility-06b27e9f57967dc4",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/actor-3se-069c1a2fb8cb746f"
@@ -188,7 +188,7 @@
       "sh:message": "An actor is the responsibility of a product owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#interdependent-actor-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#interdependent-actor-responsibility-06b27e9f57967dff",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/interdependent-actor-3se-069c2e3021be796f"
@@ -210,7 +210,7 @@
       "sh:message": "An interdependent actor is the responsibility of a product owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#stakeholder-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#stakeholder-responsibility-06b27e9f57967e39",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/stakeholder-3se-069bc40b97d97d03"
@@ -232,7 +232,7 @@
       "sh:message": "A stakeholder is the responsibility of a product owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#entity-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#entity-responsibility-06b27e9f57967e70",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/entity-3se-06ad9ee61f8977f7"
@@ -254,7 +254,7 @@
       "sh:message": "An entity is the responsibility of a product owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#feature-analysis-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#feature-analysis-accountability-06b27e9f57967eaf",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/feature-analysis-3se-069b9d2c8d747c84"
@@ -276,7 +276,7 @@
       "sh:message": "A feature analysis is under the accountability of a product owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#product-analysis-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#product-analysis-accountability-06b27e9f57967ee8",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/product-analysis-3se-069b9d2c8dd77a8d"
@@ -298,7 +298,7 @@
       "sh:message": "A product analysis is under the accountability of a product owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#release-analysis-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#release-analysis-accountability-06b27e9f57967f20",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/release-analysis-3se-069b9d2c8de871b3"
@@ -320,7 +320,7 @@
       "sh:message": "A release analysis is under the accountability of a product owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#feature-breakdown-structure-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#feature-breakdown-structure-accountability-06b27e9f57967f5b",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/feature-breakdown-structure-3se-069c96f861447442"
@@ -342,7 +342,7 @@
       "sh:message": "A feature breakdown structure is under the accountability of a product owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#feature-model-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#feature-model-accountability-06b27e9f57967f91",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/feature-model-3se-069d3f26ae067509"
@@ -364,7 +364,7 @@
       "sh:message": "A feature model is under the accountability of a product owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#goal-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#goal-analysis-support-06b27e9f57967fc9",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/goal-analysis-3se-069b9d2c8da575a4"
@@ -386,7 +386,7 @@
       "sh:message": "A goal analysis is supported by a product owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#operational-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#operational-analysis-support-06b27e9f57977054",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/operational-analysis-3se-069b9d2c8dbe721c"
@@ -408,7 +408,7 @@
       "sh:message": "An operational analysis is supported by a product owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#interdependence-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#interdependence-analysis-support-06b27e9f57977092",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/interdependence-analysis-3se-069c316c191c7780"
@@ -430,7 +430,7 @@
       "sh:message": "An interdependence analysis is supported by a product owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#value-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#value-analysis-support-06b27e9f579770ce",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/value-analysis-3se-069d52ba2c597844"
@@ -452,7 +452,7 @@
       "sh:message": "A value analysis is supported by a product owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#variability-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#variability-analysis-support-06b27e9f57977107",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/variability-analysis-3se-06a888a0c0817f9b"
@@ -474,7 +474,7 @@
       "sh:message": "A variability analysis is supported by a product owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#product-architecture-support",
+      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#product-architecture-support-06b27e9f57977149",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/product-architecture-3se-069d3f26ae3773b9"
@@ -496,7 +496,7 @@
       "sh:message": "A product architecture is supported by a product owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#risk-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#risk-analysis-support-06b27e9f57977185",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/risk-analysis-3se-069bda7c99d17d32"
@@ -518,7 +518,7 @@
       "sh:message": "A risk analysis is supported by a product owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#opportunity-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#opportunity-analysis-support-06b27e9f579771be",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/opportunity-analysis-3se-06ae7841100d7f9d"
@@ -540,7 +540,7 @@
       "sh:message": "An opportunity analysis is supported by a product owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#goal-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#goal-breakdown-structure-support-06b27e9f579771fa",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/goal-breakdown-structure-3se-069c96f8615f7b6a"
@@ -562,7 +562,7 @@
       "sh:message": "A goal breakdown structure is supported by a product owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#goal-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#goal-model-support-06b27e9f57977235",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/goal-model-3se-069d3f26ae1e7e10"
@@ -584,7 +584,7 @@
       "sh:message": "A goal model is supported by a product owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#operating-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#operating-model-support-06b27e9f5797726e",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/operating-model-3se-069d3f26ae27722b"
@@ -606,7 +606,7 @@
       "sh:message": "An operating model is supported by a product owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#value-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#value-breakdown-structure-support-06b27e9f579772ad",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/value-breakdown-structure-3se-069d6aadc05c7722"
@@ -628,7 +628,7 @@
       "sh:message": "A value breakdown structure is supported by a product owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#value-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#value-model-support-06b27e9f579772e5",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/value-model-3se-069d6aadc065744f"
@@ -650,7 +650,7 @@
       "sh:message": "A value model is supported by a product owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#system-variant-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#system-variant-breakdown-structure-support-06b27e9f57977321",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-variant-breakdown-structure-3se-06a888a0c0777eae"
@@ -672,7 +672,7 @@
       "sh:message": "A system variant breakdown structure is supported by a product owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#system-variability-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#system-variability-model-support-06b27e9f5797735b",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-variability-model-3se-06a888a0c0497ff5"
@@ -694,7 +694,7 @@
       "sh:message": "A system variability model is supported by a product owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#product-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#product-breakdown-structure-support-06b27e9f57977396",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/product-breakdown-structure-3se-069c01ba91ef747d"
@@ -716,7 +716,7 @@
       "sh:message": "A product breakdown structure is supported by a product owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#product-architecture-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221#product-architecture-model-support-06b27e9f579773d0",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/product-architecture-model-3se-069d3f26ae3f7580"

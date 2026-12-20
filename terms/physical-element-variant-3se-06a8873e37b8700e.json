@@ -222,7 +222,7 @@
       "sh:message": "A physical element variant exposes at least one physical interface variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e#physical-element-variant-of",
+      "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e#physical-element-variant-of-06b27e9f5792790c",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e"

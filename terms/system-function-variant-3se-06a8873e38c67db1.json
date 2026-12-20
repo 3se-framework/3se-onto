@@ -175,7 +175,7 @@
       "sh:message": "A system function variant is composed of at least one system element function variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-function-variant-3se-06a8873e38c67db1#system-function-variant-of",
+      "@id": "https://www.3se.info/3se-onto/terms/system-function-variant-3se-06a8873e38c67db1#system-function-variant-of-06b27e9f57e9792a",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-function-variant-3se-06a8873e38c67db1"

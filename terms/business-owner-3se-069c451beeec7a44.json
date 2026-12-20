@@ -37,14 +37,14 @@
     "https://www.3se.info/3se-onto/terms/stakeholder-req-model-3se-069dce2d73c47476"
   ],
   "entryCreated": "2026-03-25",
-  "entryModified": "2026-11-21",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#goal-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#goal-responsibility-06b27e9f577578af",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/goal-3se-069b48ef5d2171ed"
@@ -66,7 +66,7 @@
       "sh:message": "A goal is the responsibility of a business owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#value-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#value-responsibility-06b27e9f57757953",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/value-3se-069d52ba2c5171d4"
@@ -88,7 +88,7 @@
       "sh:message": "A value is the responsibility of a business owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#feature-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#feature-responsibility-06b27e9f577579a0",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/feature-3se-069b48ef5d0f7505"
@@ -110,7 +110,7 @@
       "sh:message": "A feature is the responsibility of a business owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#systems-principles-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#systems-principles-responsibility-06b27e9f577579ec",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/systems-principles-3se-069b85f2390b7e20"
@@ -132,7 +132,7 @@
       "sh:message": "A systems principles is the responsibility of a business owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#high-level-goal-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#high-level-goal-responsibility-06b27e9f57757a3a",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/high-level-goal-3se-069c96f8617073e0"
@@ -154,7 +154,7 @@
       "sh:message": "A high level goal is the responsibility of a business owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#stakeholder-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#stakeholder-responsibility-06b27e9f57757a7c",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/stakeholder-3se-069bc40b97d97d03"
@@ -176,7 +176,7 @@
       "sh:message": "A stakeholder is the responsibility of a business owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#high-level-value-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#high-level-value-responsibility-06b27e9f57757ab9",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/high-level-value-3se-069d6aadc03d7608"
@@ -198,7 +198,7 @@
       "sh:message": "A high level value is the responsibility of a business owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#attribute-responsibility",
+      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#attribute-responsibility-06b27e9f57757b04",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/attribute-3se-069b72bee1327dcf"
@@ -220,7 +220,7 @@
       "sh:message": "An attribute is the responsibility of a business owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#goal-analysis-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#goal-analysis-accountability-06b27e9f57757b4b",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/goal-analysis-3se-069b9d2c8da575a4"
@@ -242,7 +242,7 @@
       "sh:message": "A goal analysis is under the accountability of a business owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#goal-breakdown-structure-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#goal-breakdown-structure-accountability-06b27e9f57757b88",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/goal-breakdown-structure-3se-069c96f8615f7b6a"
@@ -264,7 +264,7 @@
       "sh:message": "A goal breakdown structure is under the accountability of a business owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#goal-model-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#goal-model-accountability-06b27e9f57757bc4",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/goal-model-3se-069d3f26ae1e7e10"
@@ -286,7 +286,7 @@
       "sh:message": "A goal model is under the accountability of a business owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#value-analysis-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#value-analysis-accountability-06b27e9f57757c01",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/value-analysis-3se-069d52ba2c597844"
@@ -308,7 +308,7 @@
       "sh:message": "A value analysis is under the accountability of a business owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#value-breakdown-structure-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#value-breakdown-structure-accountability-06b27e9f57757c3e",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/value-breakdown-structure-3se-069d6aadc05c7722"
@@ -330,7 +330,7 @@
       "sh:message": "A value breakdown structure is under the accountability of a business owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#value-model-accountability",
+      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#value-model-accountability-06b27e9f57757c7c",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/value-model-3se-069d6aadc065744f"
@@ -352,7 +352,7 @@
       "sh:message": "A value model is under the accountability of a business owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#feature-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#feature-analysis-support-06b27e9f57757cbc",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/feature-analysis-3se-069b9d2c8d747c84"
@@ -374,7 +374,7 @@
       "sh:message": "A feature analysis is supported by a business owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#stakeholder-req-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#stakeholder-req-analysis-support-06b27e9f57757cf9",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/stakeholder-req-analysis-3se-069b9d2c8df07af5"
@@ -396,7 +396,7 @@
       "sh:message": "A stakeholder requirement analysis is supported by a business owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#risk-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#risk-analysis-support-06b27e9f57757d36",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/risk-analysis-3se-069bda7c99d17d32"
@@ -418,7 +418,7 @@
       "sh:message": "A risk analysis is supported by a business owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#opportunity-analysis-support",
+      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#opportunity-analysis-support-06b27e9f57757d73",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/opportunity-analysis-3se-06ae7841100d7f9d"
@@ -440,7 +440,7 @@
       "sh:message": "An opportunity analysis is supported by a business owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#feature-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#feature-breakdown-structure-support-06b27e9f57757db7",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/feature-breakdown-structure-3se-069c96f861447442"
@@ -462,7 +462,7 @@
       "sh:message": "A feature breakdown structure is supported by a business owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#feature-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#feature-model-support-06b27e9f57757df9",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/feature-model-3se-069d3f26ae067509"
@@ -484,7 +484,7 @@
       "sh:message": "A feature model is supported by a business owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#stakeholder-req-breakdown-structure-support",
+      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#stakeholder-req-breakdown-structure-support-06b27e9f57757e3a",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/stakeholder-req-breakdown-structure-3se-069da425d0607787"
@@ -506,7 +506,7 @@
       "sh:message": "A stakeholder requirement breakdown structure is supported by a business owner."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#stakeholder-req-model-support",
+      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#stakeholder-req-model-support-06b27e9f57757e79",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/stakeholder-req-model-3se-069dce2d73c47476"
