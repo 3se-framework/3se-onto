@@ -1,6 +1,6 @@
 # 3SE Glossary
 
-*Generated on 2026-12-18 13:53 UTC*
+*Generated on 2026-12-20 14:34 UTC*
 
 This glossary contains **8 3SE domain(s)**, **470 3SE term(s)**, **122 other term(s)**, **27 3SE property(ies)**, **12 other property(ies)**, and **35 reference(s)**.
 
@@ -1042,7 +1042,7 @@ graph TD
     N5 -.->|allocates| N6
 ```
 
-*Created: 2026-03-23 · Modified: 2026-11-16 · Creator: @rcasteran*
+*Created: 2026-03-23 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -1260,7 +1260,7 @@ graph TD
     N2 -->|subclass of| N3
 ```
 
-*Created: 2026-03-18 · Modified: 2026-11-08 · Creator: @rcasteran*
+*Created: 2026-03-18 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -1368,7 +1368,7 @@ graph TD
     N7 -.->|allocates| N14
 ```
 
-*Created: 2026-03-15 · Modified: 2026-12-18 · Creator: @rcasteran*
+*Created: 2026-03-15 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -1718,7 +1718,7 @@ graph TD
 
 *R: responsible · A: accountable · S: supporting · -: none*
 
-*Created: 2026-04-06 · Modified: 2026-10-22 · Creator: @rcasteran*
+*Created: 2026-04-06 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -1811,7 +1811,7 @@ graph TD
     N21 -->|subclass of| N1
 ```
 
-*Created: 2026-03-16 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-03-16 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -1901,7 +1901,7 @@ graph TD
 | Activated by | [milieu-3se-069c1b6f06a77b34](https://www.3se.info/3se-onto/terms/milieu-3se-069c1b6f06a77b34) |
 | Responsible role | [system-engineer-3se-069c451bef3578a3](https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3), [system-risk-engineer-3se-069cd88d518b7cdc](https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc) |
 
-*Created: 2026-03-23 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-03-23 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -2029,7 +2029,7 @@ graph TD
     N1 -.->|allocates| N2
 ```
 
-*Created: 2026-11-12 · Modified: 2026-11-12 · Creator: @rcasteran*
+*Created: 2026-11-12 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -2200,7 +2200,7 @@ graph TD
     N6 -.->|allocates| N5
 ```
 
-*Created: 2026-03-22 · Modified: 2026-10-16 · Creator: @rcasteran*
+*Created: 2026-03-22 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -2248,7 +2248,7 @@ graph TD
     N6 -.->|allocates| N5
 ```
 
-*Created: 2026-04-16 · Modified: 2026-09-11 · Creator: @rcasteran*
+*Created: 2026-04-16 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -2296,7 +2296,7 @@ graph TD
     N5 -.->|allocates| N6
 ```
 
-*Created: 2026-03-17 · Modified: 2026-09-11 · Creator: @rcasteran*
+*Created: 2026-03-17 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -2396,7 +2396,7 @@ graph TD
     N6 -.->|allocates| N5
 ```
 
-*Created: 2026-03-22 · Modified: 2026-10-16 · Creator: @rcasteran*
+*Created: 2026-03-22 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -2431,7 +2431,7 @@ graph TD
     N6 -.->|allocates| N5
 ```
 
-*Created: 2026-03-17 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-03-17 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -2465,7 +2465,7 @@ graph TD
     N6 -.->|allocates| N1
 ```
 
-*Created: 2026-03-17 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-03-17 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -2513,7 +2513,7 @@ graph TD
     N6 -.->|allocates| N5
 ```
 
-*Created: 2026-04-16 · Modified: 2026-09-11 · Creator: @rcasteran*
+*Created: 2026-04-16 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -2606,7 +2606,7 @@ graph TD
 | Related | [system-3se-069b85f238f3792d](https://www.3se.info/3se-onto/terms/system-3se-069b85f238f3792d), [test-3se-069b5a912a117976](https://www.3se.info/3se-onto/terms/test-3se-069b5a912a117976) |
 | Shapes | [milieu-3se-069c1b6f06a77b34](https://www.3se.info/3se-onto/terms/milieu-3se-069c1b6f06a77b34) |
 
-*Created: 2026-03-23 · Modified: 2026-11-08 · Creator: @rcasteran*
+*Created: 2026-03-23 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -2678,7 +2678,7 @@ graph TD
     N18 -.->|allocates| N1
 ```
 
-*Created: 2026-03-13 · Modified: 2026-09-11 · Creator: @rcasteran*
+*Created: 2026-03-13 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -2755,7 +2755,7 @@ graph TD
     N5 -->|subclass of| N1
 ```
 
-*Created: 2026-09-18 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-09-18 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -2940,7 +2940,7 @@ graph TD
     N2 -->|subclass of| N3
 ```
 
-*Created: 2026-11-01 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-11-01 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -3310,7 +3310,7 @@ graph TD
     N10 -.->|allocates| N11
 ```
 
-*Created: 2026-03-19 · Modified: 2026-11-16 · Creator: @rcasteran*
+*Created: 2026-03-19 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -3495,7 +3495,7 @@ graph TD
     N6 -.->|allocates| N5
 ```
 
-*Created: 2026-06-10 · Modified: 2026-10-24 · Creator: @rcasteran*
+*Created: 2026-06-10 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -3574,18 +3574,18 @@ graph TD
     N2 -.->|allocates| N21
     N2 -.->|allocates| N14
     N2 -.->|allocates| N22
-    N21 -.->|allocates| N16
+    N20 -.->|allocates| N17
     N3 -.->|allocates| N22
+    N13 -.->|allocates| N14
+    N18 -.->|allocates| N14
+    N21 -.->|allocates| N16
     N22 -.->|allocates| N18
     N22 -.->|allocates| N14
-    N13 -.->|allocates| N14
-    N20 -.->|allocates| N17
-    N18 -.->|allocates| N14
-    N8 -->|subclass of| N4
-    N11 -->|subclass of| N10
     N9 -->|subclass of| N4
-    N10 -->|subclass of| N4
     N12 -->|subclass of| N10
+    N11 -->|subclass of| N10
+    N10 -->|subclass of| N4
+    N8 -->|subclass of| N4
 ```
 
 **Architecture**
@@ -3763,7 +3763,7 @@ graph TD
     N19 -.->|allocates| N20
 ```
 
-*Created: 2026-03-17 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-03-17 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -3844,7 +3844,7 @@ graph TD
     N15 -.->|allocates| N16
 ```
 
-*Created: 2026-04-13 · Modified: 2026-11-22 · Creator: @rcasteran*
+*Created: 2026-04-13 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -3996,7 +3996,7 @@ graph TD
     N1 -.->|allocates| N10
 ```
 
-*Created: 2026-08-21 · Modified: 2026-11-08 · Creator: @rcasteran*
+*Created: 2026-08-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -4061,9 +4061,9 @@ graph TD
     N5 -->|composed of| N2
     N5 -.->|allocates| N12
     N5 -.->|allocates| N13
-    N11 -.->|allocates| N10
-    N6 -.->|allocates| N13
     N3 -.->|allocates| N11
+    N6 -.->|allocates| N13
+    N11 -.->|allocates| N10
     N7 -.->|allocates| N10
 ```
 
@@ -4251,7 +4251,7 @@ graph TD
     N23 -.->|allocates| N24
 ```
 
-*Created: 2026-08-21 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-08-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -4286,7 +4286,7 @@ graph TD
     N6 -.->|allocates| N5
 ```
 
-*Created: 2026-06-10 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-06-10 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -4348,7 +4348,7 @@ graph TD
     N16 -.->|allocates| N17
 ```
 
-*Created: 2026-03-19 · Modified: 2026-11-25 · Creator: @rcasteran*
+*Created: 2026-03-19 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -4475,7 +4475,7 @@ graph TD
     N1 -.->|allocates| N4
 ```
 
-*Created: 2026-08-21 · Modified: 2026-11-08 · Creator: @rcasteran*
+*Created: 2026-08-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -4560,7 +4560,7 @@ graph TD
     N1 -.->|allocates| N11
 ```
 
-*Created: 2026-08-21 · Modified: 2026-11-08 · Creator: @rcasteran*
+*Created: 2026-08-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -4610,7 +4610,7 @@ graph TD
     N13 -->|subclass of| N11
 ```
 
-*Created: 2026-03-16 · Modified: 2026-11-08 · Creator: @rcasteran*
+*Created: 2026-03-16 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -5045,7 +5045,7 @@ graph TD
     N3 -.->|allocates| N1
 ```
 
-*Created: 2026-09-17 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-09-17 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -5270,7 +5270,7 @@ graph TD
     N3 -.->|allocates| N2
 ```
 
-*Created: 2026-04-12 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-04-12 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -5299,7 +5299,7 @@ graph TD
     N2 -->|subclass of| N3
 ```
 
-*Created: 2026-04-12 · Modified: 2026-09-17 · Creator: @rcasteran*
+*Created: 2026-04-12 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -5342,7 +5342,7 @@ graph TD
     N3 -.->|allocates| N1
 ```
 
-*Created: 2026-04-12 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-04-12 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -5696,7 +5696,7 @@ graph TD
     N12 -.->|allocates| N14
 ```
 
-*Created: 2026-03-21 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-03-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -5762,7 +5762,7 @@ graph TD
     N2 -->|subclass of| N3
 ```
 
-*Created: 2026-03-20 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-03-20 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -5891,7 +5891,7 @@ graph TD
     N1 -.->|allocates| N3
 ```
 
-*Created: 2026-03-22 · Modified: 2026-09-11 · Creator: @rcasteran*
+*Created: 2026-03-22 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -5994,7 +5994,7 @@ graph TD
     N11 -.->|allocates| N12
 ```
 
-*Created: 2026-03-29 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-03-29 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -6124,7 +6124,7 @@ graph TD
     N2 -->|subclass of| N3
 ```
 
-*Created: 2026-03-18 · Modified: 2026-11-08 · Creator: @rcasteran*
+*Created: 2026-03-18 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -6152,7 +6152,7 @@ graph TD
     N1 -->|subclass of| N2
 ```
 
-*Created: 2026-03-23 · Modified: 2026-12-08 · Creator: @rcasteran*
+*Created: 2026-03-23 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -6228,7 +6228,7 @@ graph TD
     N14 -.->|allocates| N15
 ```
 
-*Created: 2026-03-22 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-03-22 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -6311,7 +6311,7 @@ graph TD
     N10 -.->|allocates| N18
 ```
 
-*Created: 2026-04-24 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-04-24 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -6396,7 +6396,7 @@ graph TD
     N1 -.->|allocates| N8
 ```
 
-*Created: 2026-08-21 · Modified: 2026-11-08 · Creator: @rcasteran*
+*Created: 2026-08-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -6552,7 +6552,7 @@ graph TD
     N20 -.->|allocates| N17
 ```
 
-*Created: 2026-08-21 · Modified: 2026-11-08 · Creator: @rcasteran*
+*Created: 2026-08-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -6639,7 +6639,7 @@ graph TD
     N15 -.->|allocates| N1
 ```
 
-*Created: 2026-03-22 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-03-22 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -6712,7 +6712,7 @@ graph TD
     N9 -.->|allocates| N11
 ```
 
-*Created: 2026-04-24 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-04-24 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -6805,7 +6805,7 @@ graph TD
     N7 -.->|allocates| N10
 ```
 
-*Created: 2026-08-21 · Modified: 2026-11-08 · Creator: @rcasteran*
+*Created: 2026-08-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -6988,7 +6988,7 @@ graph TD
     N24 -.->|allocates| N22
 ```
 
-*Created: 2026-08-21 · Modified: 2026-11-08 · Creator: @rcasteran*
+*Created: 2026-08-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -7061,7 +7061,7 @@ graph TD
     N4 -->|subclass of| N1
 ```
 
-*Created: 2026-03-19 · Modified: 2026-11-17 · Creator: @rcasteran*
+*Created: 2026-03-19 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -7240,7 +7240,7 @@ graph TD
     N5 -.->|allocates| N6
 ```
 
-*Created: 2026-03-24 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-03-24 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -7291,7 +7291,7 @@ graph TD
     N6 -.->|allocates| N5
 ```
 
-*Created: 2026-05-08 · Modified: 2026-10-16 · Creator: @rcasteran*
+*Created: 2026-05-08 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -7339,7 +7339,7 @@ graph TD
     N6 -.->|allocates| N5
 ```
 
-*Created: 2026-05-08 · Modified: 2026-09-11 · Creator: @rcasteran*
+*Created: 2026-05-08 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -7386,7 +7386,7 @@ graph TD
     N5 -.->|allocates| N6
 ```
 
-*Created: 2026-03-24 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-03-24 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -7486,7 +7486,7 @@ graph TD
     N6 -.->|allocates| N5
 ```
 
-*Created: 2026-05-08 · Modified: 2026-10-16 · Creator: @rcasteran*
+*Created: 2026-05-08 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -7521,7 +7521,7 @@ graph TD
     N6 -.->|allocates| N5
 ```
 
-*Created: 2026-05-08 · Modified: 2026-09-11 · Creator: @rcasteran*
+*Created: 2026-05-08 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -7555,7 +7555,7 @@ graph TD
     N6 -.->|allocates| N1
 ```
 
-*Created: 2026-05-08 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-05-08 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -7603,7 +7603,7 @@ graph TD
     N6 -.->|allocates| N5
 ```
 
-*Created: 2026-05-08 · Modified: 2026-09-11 · Creator: @rcasteran*
+*Created: 2026-05-08 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -7676,7 +7676,7 @@ graph TD
     N18 -.->|allocates| N1
 ```
 
-*Created: 2026-03-13 · Modified: 2026-10-16 · Creator: @rcasteran*
+*Created: 2026-03-13 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -7735,7 +7735,7 @@ graph TD
 | Broad match | [knowledge-30401-2018-06a495136c807dfd](https://www.3se.info/3se-onto/terms/knowledge-30401-2018-06a495136c807dfd) |
 | Composed of | [information-3se-069bc4ea53337e0e](https://www.3se.info/3se-onto/terms/information-3se-069bc4ea53337e0e) |
 
-*Created: 2026-07-04 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-07-04 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -7915,7 +7915,7 @@ graph TD
 | Shaped by | [environment-3se-069c1b6f0688798a](https://www.3se.info/3se-onto/terms/environment-3se-069c1b6f0688798a) |
 | Responsible role | [system-engineer-3se-069c451bef3578a3](https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3) |
 
-*Created: 2026-03-23 · Modified: 2026-11-08 · Creator: @rcasteran*
+*Created: 2026-03-23 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -8035,7 +8035,7 @@ graph TD
     N13 -->|subclass of| N11
 ```
 
-*Created: 2026-03-16 · Modified: 2026-10-16 · Creator: @rcasteran*
+*Created: 2026-03-16 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -8432,7 +8432,7 @@ graph TD
     N6 -.->|allocates| N1
 ```
 
-*Created: 2026-10-24 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-10-24 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -8500,16 +8500,16 @@ graph TD
     N16 -.->|allocates| N7
     N16 -.->|allocates| N15
     N16 -.->|allocates| N6
-    N5 -.->|allocates| N3
-    N14 -.->|allocates| N15
-    N2 -.->|allocates| N15
     N17 -.->|allocates| N14
     N17 -.->|allocates| N15
-    N10 -->|subclass of| N8
-    N13 -->|subclass of| N11
+    N14 -.->|allocates| N15
+    N2 -.->|allocates| N15
+    N5 -.->|allocates| N3
+    N11 -->|subclass of| N8
     N12 -->|subclass of| N11
     N9 -->|subclass of| N8
-    N11 -->|subclass of| N8
+    N10 -->|subclass of| N8
+    N13 -->|subclass of| N11
 ```
 
 **Architecture**
@@ -8690,7 +8690,7 @@ graph TD
     N21 -.->|allocates| N1
 ```
 
-*Created: 2026-03-17 · Modified: 2026-11-22 · Creator: @rcasteran*
+*Created: 2026-03-17 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -8761,7 +8761,7 @@ graph TD
     N10 -.->|allocates| N13
 ```
 
-*Created: 2026-04-13 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-04-13 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -8920,7 +8920,7 @@ graph TD
     N1 -.->|allocates| N12
 ```
 
-*Created: 2026-08-21 · Modified: 2026-11-08 · Creator: @rcasteran*
+*Created: 2026-08-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -8981,8 +8981,8 @@ graph TD
     N3 -->|composed of| N5
     N3 -.->|allocates| N10
     N3 -.->|allocates| N11
-    N6 -.->|allocates| N9
     N4 -.->|allocates| N11
+    N6 -.->|allocates| N9
 ```
 
 *Created: 2026-03-22 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -9210,7 +9210,7 @@ graph TD
     N1 -.->|allocates| N30
 ```
 
-*Created: 2026-08-21 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-08-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -9245,7 +9245,7 @@ graph TD
     N6 -.->|allocates| N1
 ```
 
-*Created: 2026-10-24 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-10-24 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -9332,7 +9332,7 @@ graph TD
     N18 -.->|allocates| N1
 ```
 
-*Created: 2026-03-20 · Modified: 2026-11-22 · Creator: @rcasteran*
+*Created: 2026-03-20 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -9392,7 +9392,7 @@ graph TD
     N6 -.->|allocates| N9
 ```
 
-*Created: 2026-04-24 · Modified: 2026-11-25 · Creator: @rcasteran*
+*Created: 2026-04-24 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -9459,7 +9459,7 @@ graph TD
     N1 -.->|allocates| N6
 ```
 
-*Created: 2026-08-21 · Modified: 2026-11-25 · Creator: @rcasteran*
+*Created: 2026-08-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -9604,7 +9604,7 @@ graph TD
     N1 -.->|allocates| N9
 ```
 
-*Created: 2026-08-21 · Modified: 2026-11-08 · Creator: @rcasteran*
+*Created: 2026-08-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -9725,7 +9725,7 @@ graph TD
     N10 -.->|allocates| N13
 ```
 
-*Created: 2026-03-13 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-03-13 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -9970,7 +9970,7 @@ graph TD
     N1 -.->|variant of| N2
 ```
 
-*Created: 2026-08-21 · Modified: 2026-11-08 · Creator: @rcasteran*
+*Created: 2026-08-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -10090,7 +10090,7 @@ graph TD
     N1 -.->|allocates| N11
 ```
 
-*Created: 2026-08-21 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-08-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -10162,7 +10162,7 @@ graph TD
     N18 -.->|allocates| N16
 ```
 
-*Created: 2026-03-13 · Modified: 2026-11-01 · Creator: @rcasteran*
+*Created: 2026-03-13 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -10312,7 +10312,7 @@ graph TD
     N1 -->|subclass of| N2
 ```
 
-*Created: 2026-11-01 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-11-01 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -10400,7 +10400,7 @@ graph TD
     N15 -.->|allocates| N18
 ```
 
-*Created: 2026-03-13 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-03-13 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -10455,13 +10455,13 @@ graph TD
     N2 -.->|allocates| N11
     N5 -.->|allocates| N2
     N5 -.->|allocates| N3
+    N6 -.->|allocates| N2
+    N6 -.->|allocates| N3
     N7 -.->|allocates| N2
     N7 -.->|allocates| N3
     N3 -.->|allocates| N8
     N3 -.->|allocates| N10
     N3 -.->|allocates| N11
-    N6 -.->|allocates| N2
-    N6 -.->|allocates| N3
 ```
 
 *Created: 2026-03-17 · Modified: 2026-10-16 · Creator: @rcasteran*
@@ -10605,7 +10605,7 @@ graph TD
     N44 -->|subclass of| N53
 ```
 
-*Created: 2026-03-13 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-03-13 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -11024,7 +11024,7 @@ graph TD
     N2 -->|subclass of| N3
 ```
 
-*Created: 2026-04-10 · Modified: 2026-09-11 · Creator: @rcasteran*
+*Created: 2026-04-10 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -11095,7 +11095,7 @@ graph TD
     N3 -->|subclass of| N4
 ```
 
-*Created: 2026-04-10 · Modified: 2026-09-11 · Creator: @rcasteran*
+*Created: 2026-04-10 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -11442,7 +11442,7 @@ graph TD
     N3 -->|subclass of| N4
 ```
 
-*Created: 2026-04-10 · Modified: 2026-09-11 · Creator: @rcasteran*
+*Created: 2026-04-10 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -11665,7 +11665,7 @@ graph TD
     N4 -.->|allocates| N1
 ```
 
-*Created: 2026-03-06 · Modified: 2026-09-11 · Creator: @rcasteran*
+*Created: 2026-03-06 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -11695,7 +11695,7 @@ graph TD
     N3 -->|subclass of| N4
 ```
 
-*Created: 2026-09-18 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-09-18 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -11754,7 +11754,7 @@ graph TD
     N3 -->|subclass of| N4
 ```
 
-*Created: 2026-09-18 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-09-18 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -11799,7 +11799,7 @@ graph TD
     N4 -.->|allocates| N3
 ```
 
-*Created: 2026-03-06 · Modified: 2026-09-11 · Creator: @rcasteran*
+*Created: 2026-03-06 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -11842,7 +11842,7 @@ graph TD
     N3 -.->|allocates| N4
 ```
 
-*Created: 2026-03-16 · Modified: 2026-10-16 · Creator: @rcasteran*
+*Created: 2026-03-16 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -12050,7 +12050,7 @@ graph TD
     N2 -->|subclass of| N3
 ```
 
-*Created: 2026-04-10 · Modified: 2026-09-11 · Creator: @rcasteran*
+*Created: 2026-04-10 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -12121,7 +12121,7 @@ graph TD
     N3 -->|subclass of| N4
 ```
 
-*Created: 2026-04-10 · Modified: 2026-09-11 · Creator: @rcasteran*
+*Created: 2026-04-10 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -12467,7 +12467,7 @@ graph TD
     N3 -->|subclass of| N4
 ```
 
-*Created: 2026-04-10 · Modified: 2026-09-11 · Creator: @rcasteran*
+*Created: 2026-04-10 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -12688,7 +12688,7 @@ graph TD
     N4 -.->|allocates| N1
 ```
 
-*Created: 2026-03-06 · Modified: 2026-09-11 · Creator: @rcasteran*
+*Created: 2026-03-06 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -12718,7 +12718,7 @@ graph TD
     N3 -->|subclass of| N4
 ```
 
-*Created: 2026-09-18 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-09-18 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -12777,7 +12777,7 @@ graph TD
     N3 -->|subclass of| N4
 ```
 
-*Created: 2026-09-18 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-09-18 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -12822,7 +12822,7 @@ graph TD
     N4 -.->|allocates| N3
 ```
 
-*Created: 2026-03-06 · Modified: 2026-09-11 · Creator: @rcasteran*
+*Created: 2026-03-06 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -12865,7 +12865,7 @@ graph TD
     N3 -.->|allocates| N4
 ```
 
-*Created: 2026-03-16 · Modified: 2026-10-16 · Creator: @rcasteran*
+*Created: 2026-03-16 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -13002,7 +13002,7 @@ graph TD
     N10 -.->|allocates| N13
 ```
 
-*Created: 2026-03-26 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-03-26 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -13339,7 +13339,7 @@ graph TD
     N1 -.->|variant of| N2
 ```
 
-*Created: 2026-08-21 · Modified: 2026-11-08 · Creator: @rcasteran*
+*Created: 2026-08-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -13459,7 +13459,7 @@ graph TD
     N1 -.->|allocates| N11
 ```
 
-*Created: 2026-08-21 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-08-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -13485,7 +13485,7 @@ graph TD
     N1 -->|subclass of| N2
 ```
 
-*Created: 2026-08-31 · Modified: 2026-11-08 · Creator: @rcasteran*
+*Created: 2026-08-31 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -13519,7 +13519,7 @@ graph TD
     N4 -->|subclass of| N1
 ```
 
-*Created: 2026-03-23 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-03-23 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -13678,7 +13678,7 @@ graph TD
     N3 -.->|allocates| N1
 ```
 
-*Created: 2026-09-17 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-09-17 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -13953,7 +13953,7 @@ graph TD
     N3 -.->|allocates| N2
 ```
 
-*Created: 2026-03-21 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-03-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -13982,7 +13982,7 @@ graph TD
     N2 -->|subclass of| N3
 ```
 
-*Created: 2026-04-12 · Modified: 2026-11-08 · Creator: @rcasteran*
+*Created: 2026-04-12 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -14050,7 +14050,7 @@ graph TD
     N3 -.->|allocates| N1
 ```
 
-*Created: 2026-04-12 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-04-12 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -14311,7 +14311,7 @@ graph TD
     N12 -.->|allocates| N14
 ```
 
-*Created: 2026-03-21 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-03-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -14377,7 +14377,7 @@ graph TD
     N2 -->|subclass of| N3
 ```
 
-*Created: 2026-03-20 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-03-20 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -14507,7 +14507,7 @@ graph TD
     N1 -.->|allocates| N3
 ```
 
-*Created: 2026-03-22 · Modified: 2026-09-11 · Creator: @rcasteran*
+*Created: 2026-03-22 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -14610,7 +14610,7 @@ graph TD
     N11 -.->|allocates| N12
 ```
 
-*Created: 2026-03-29 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-03-29 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -14912,7 +14912,7 @@ graph TD
     N13 -.->|allocates| N12
 ```
 
-*Created: 2026-03-19 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-03-19 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -14982,7 +14982,7 @@ graph TD
     N11 -.->|allocates| N12
 ```
 
-*Created: 2026-03-20 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-03-20 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -15108,7 +15108,7 @@ graph TD
     N4 -.->|allocates| N11
 ```
 
-*Created: 2026-03-20 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-03-20 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -15252,7 +15252,7 @@ graph TD
     N11 -.->|allocates| N12
 ```
 
-*Created: 2026-03-20 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-03-20 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -15356,7 +15356,7 @@ graph TD
     N4 -->|subclass of| N1
 ```
 
-*Created: 2026-04-11 · Modified: 2026-11-08 · Creator: @rcasteran*
+*Created: 2026-04-11 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -15726,7 +15726,7 @@ graph TD
     N1 -.->|allocates| N4
 ```
 
-*Created: 2026-03-13 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-03-13 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -15803,7 +15803,7 @@ graph TD
     N14 -.->|allocates| N13
 ```
 
-*Created: 2026-03-16 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-03-16 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -15876,7 +15876,7 @@ graph TD
     N11 -.->|allocates| N12
 ```
 
-*Created: 2026-05-08 · Modified: 2026-11-12 · Creator: @rcasteran*
+*Created: 2026-05-08 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -15931,7 +15931,7 @@ graph TD
     N1 -.->|allocates| N4
 ```
 
-*Created: 2026-08-21 · Modified: 2026-11-08 · Creator: @rcasteran*
+*Created: 2026-08-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -16202,7 +16202,7 @@ graph TD
     N22 -.->|allocates| N1
 ```
 
-*Created: 2026-03-29 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-03-29 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -16461,7 +16461,7 @@ graph TD
     N12 -.->|allocates| N1
 ```
 
-*Created: 2026-04-13 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-04-13 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -16558,8 +16558,8 @@ graph TD
     N4 -.->|can be| N3
     N3 -->|composed of| N4
     N3 -.->|allocates| N7
-    N7 -.->|allocates| N6
     N5 -.->|allocates| N6
+    N7 -.->|allocates| N6
 ```
 
 *Created: 2026-04-13 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -16705,9 +16705,9 @@ graph TD
     N8 -.->|allocates| N15
     N8 -.->|can be| N3
     N4 -.->|allocates| N12
+    N6 -.->|allocates| N4
     N9 -.->|allocates| N14
     N5 -.->|allocates| N4
-    N6 -.->|allocates| N4
     N7 -.->|allocates| N4
 ```
 
@@ -16797,7 +16797,7 @@ graph TD
     N8 -.->|allocates| N6
 ```
 
-*Created: 2026-03-21 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-03-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -16898,7 +16898,7 @@ graph TD
     N1 -.->|variant of| N2
 ```
 
-*Created: 2026-08-21 · Modified: 2026-11-08 · Creator: @rcasteran*
+*Created: 2026-08-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -16990,7 +16990,7 @@ graph TD
     N1 -.->|allocates| N22
 ```
 
-*Created: 2026-03-16 · Modified: 2026-11-22 · Creator: @rcasteran*
+*Created: 2026-03-16 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -17117,7 +17117,7 @@ graph TD
     N10 -.->|allocates| N1
 ```
 
-*Created: 2026-04-13 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-04-13 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -17224,7 +17224,7 @@ graph TD
     N10 -.->|allocates| N14
 ```
 
-*Created: 2026-08-21 · Modified: 2026-10-16 · Creator: @rcasteran*
+*Created: 2026-08-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -17295,7 +17295,7 @@ graph TD
     N1 -.->|variant of| N2
 ```
 
-*Created: 2026-08-21 · Modified: 2026-11-08 · Creator: @rcasteran*
+*Created: 2026-08-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -17374,7 +17374,7 @@ graph TD
     N15 -.->|allocates| N16
 ```
 
-*Created: 2026-03-29 · Modified: 2026-11-22 · Creator: @rcasteran*
+*Created: 2026-03-29 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -17523,7 +17523,7 @@ graph TD
     N1 -.->|allocates| N4
 ```
 
-*Created: 2026-08-21 · Modified: 2026-11-08 · Creator: @rcasteran*
+*Created: 2026-08-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -17608,7 +17608,7 @@ graph TD
     N1 -.->|allocates| N10
 ```
 
-*Created: 2026-08-21 · Modified: 2026-11-08 · Creator: @rcasteran*
+*Created: 2026-08-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -17699,7 +17699,7 @@ graph TD
     N1 -.->|variant of| N2
 ```
 
-*Created: 2026-08-21 · Modified: 2026-11-08 · Creator: @rcasteran*
+*Created: 2026-08-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -17779,7 +17779,7 @@ graph TD
     N18 -.->|allocates| N5
 ```
 
-*Created: 2026-04-01 · Modified: 2026-11-22 · Creator: @rcasteran*
+*Created: 2026-04-01 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -17832,7 +17832,7 @@ graph TD
     N6 -.->|allocates| N1
 ```
 
-*Created: 2026-04-24 · Modified: 2026-11-22 · Creator: @rcasteran*
+*Created: 2026-04-24 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -17912,7 +17912,7 @@ graph TD
     N1 -.->|allocates| N8
 ```
 
-*Created: 2026-08-21 · Modified: 2026-11-08 · Creator: @rcasteran*
+*Created: 2026-08-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -18098,7 +18098,7 @@ graph TD
     N25 -.->|allocates| N22
 ```
 
-*Created: 2026-08-21 · Modified: 2026-11-08 · Creator: @rcasteran*
+*Created: 2026-08-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -18227,7 +18227,7 @@ graph TD
     N1 -.->|variant of| N2
 ```
 
-*Created: 2026-08-21 · Modified: 2026-11-08 · Creator: @rcasteran*
+*Created: 2026-08-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -18261,7 +18261,7 @@ graph TD
     N4 -->|subclass of| N1
 ```
 
-*Created: 2026-03-25 · Modified: 2026-09-17 · Creator: @rcasteran*
+*Created: 2026-03-25 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -18400,16 +18400,16 @@ graph TD
     N18 -.->|exposes| N36
     N28 -->|subclass of| N31
     N3 -->|subclass of| N31
-    N29 -.->|allocates| N30
-    N17 -.->|allocates| N12
-    N22 -.->|exposes| N35
-    N2 -->|subclass of| N32
-    N36 -.->|allocates| N24
-    N19 -.->|allocates| N25
     N30 -->|subclass of| N32
+    N22 -.->|exposes| N35
+    N19 -.->|allocates| N25
+    N36 -.->|allocates| N24
     N27 -.->|allocates| N24
-    N10 -.->|allocates| N5
+    N17 -.->|allocates| N12
+    N29 -.->|allocates| N30
     N34 -.->|allocates| N2
+    N2 -->|subclass of| N32
+    N10 -.->|allocates| N5
 ```
 
 *Created: 2026-09-17 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -18529,7 +18529,7 @@ graph TD
     N18 -.->|allocates| N19
 ```
 
-*Created: 2026-03-29 · Modified: 2026-11-22 · Creator: @rcasteran*
+*Created: 2026-03-29 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -18616,7 +18616,7 @@ graph TD
     N11 -.->|allocates| N17
 ```
 
-*Created: 2026-04-24 · Modified: 2026-11-22 · Creator: @rcasteran*
+*Created: 2026-04-24 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -18679,7 +18679,7 @@ graph TD
     N1 -.->|allocates| N4
 ```
 
-*Created: 2026-08-21 · Modified: 2026-11-08 · Creator: @rcasteran*
+*Created: 2026-08-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -18809,7 +18809,7 @@ graph TD
     N16 -.->|allocates| N13
 ```
 
-*Created: 2026-08-21 · Modified: 2026-11-08 · Creator: @rcasteran*
+*Created: 2026-08-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -19112,7 +19112,7 @@ graph TD
     N34 -.->|allocates| N31
 ```
 
-*Created: 2026-03-16 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-03-16 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -19375,7 +19375,7 @@ graph TD
     N14 -.->|allocates| N15
 ```
 
-*Created: 2026-03-21 · Modified: 2026-11-22 · Creator: @rcasteran*
+*Created: 2026-03-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -19478,7 +19478,7 @@ graph TD
     N12 -.->|allocates| N24
 ```
 
-*Created: 2026-04-13 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-04-13 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -19587,7 +19587,7 @@ graph TD
     N1 -.->|allocates| N4
 ```
 
-*Created: 2026-08-21 · Modified: 2026-11-08 · Creator: @rcasteran*
+*Created: 2026-08-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -19768,7 +19768,7 @@ graph TD
     N11 -.->|allocates| N12
 ```
 
-*Created: 2026-08-21 · Modified: 2026-11-08 · Creator: @rcasteran*
+*Created: 2026-08-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -19887,7 +19887,7 @@ graph TD
     N11 -.->|allocates| N12
 ```
 
-*Created: 2026-03-21 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-03-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -19932,7 +19932,7 @@ graph TD
     N1 -.->|variant of| N2
 ```
 
-*Created: 2026-08-21 · Modified: 2026-11-08 · Creator: @rcasteran*
+*Created: 2026-08-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -20044,7 +20044,7 @@ graph TD
     N1 -.->|allocates| N2
 ```
 
-*Created: 2026-03-20 · Modified: 2026-11-22 · Creator: @rcasteran*
+*Created: 2026-03-20 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -20085,7 +20085,7 @@ graph TD
     N1 -.->|allocates| N2
 ```
 
-*Created: 2026-04-24 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-04-24 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -20177,7 +20177,7 @@ graph TD
     N1 -.->|allocates| N3
 ```
 
-*Created: 2026-08-21 · Modified: 2026-11-08 · Creator: @rcasteran*
+*Created: 2026-08-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -20254,15 +20254,15 @@ graph TD
     N11 -.->|can be| N10
     N10 -.->|exposes| N8
     N11 -.->|exposes| N6
-    N7 -.->|allocates| N2
-    N7 -.->|allocates| N4
+    N3 -.->|allocates| N4
+    N15 -.->|allocates| N13
     N17 -.->|exposes| N1
     N17 -.->|allocates| N5
-    N16 -.->|allocates| N13
+    N7 -.->|allocates| N2
+    N7 -.->|allocates| N4
     N14 -.->|allocates| N13
     N2 -.->|allocates| N4
-    N15 -.->|allocates| N13
-    N3 -.->|allocates| N4
+    N16 -.->|allocates| N13
 ```
 
 *Created: 2026-04-01 · Modified: 2026-09-11 · Creator: @rcasteran*
@@ -20291,7 +20291,7 @@ graph TD
     N1 -.->|variant of| N2
 ```
 
-*Created: 2026-08-21 · Modified: 2026-11-08 · Creator: @rcasteran*
+*Created: 2026-08-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -20468,7 +20468,7 @@ graph TD
     N44 -.->|allocates| N1
 ```
 
-*Created: 2026-03-21 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-03-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -20543,7 +20543,7 @@ graph TD
     N1 -.->|variant of| N2
 ```
 
-*Created: 2026-08-21 · Modified: 2026-11-08 · Creator: @rcasteran*
+*Created: 2026-08-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -20666,7 +20666,7 @@ graph TD
     N5 -.->|allocates| N8
 ```
 
-*Created: 2026-11-21 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-11-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -20743,7 +20743,7 @@ graph TD
     N1 -.->|allocates| N11
 ```
 
-*Created: 2026-11-21 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-11-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -20810,7 +20810,7 @@ graph TD
     N8 -->|subclass of| N6
 ```
 
-*Created: 2026-03-25 · Modified: 2026-10-09 · Creator: @rcasteran*
+*Created: 2026-03-25 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -20995,26 +20995,26 @@ graph TD
     N2 -->|subclass of| N35
     N23 -->|subclass of| N36
     N3 -->|subclass of| N36
-    N30 -.->|allocates| N20
+    N27 -.->|allocates| N18
+    N10 -.->|exposes| N16
+    N10 -.->|allocates| N28
+    N10 -.->|allocates| N4
+    N29 -.->|allocates| N21
+    N40 -->|subclass of| N38
+    N43 -->|subclass of| N41
+    N42 -->|subclass of| N41
+    N6 -.->|allocates| N37
+    N6 -.->|allocates| N2
+    N41 -->|subclass of| N38
     N39 -->|subclass of| N38
     N31 -.->|allocates| N24
     N31 -.->|allocates| N37
     N11 -.->|allocates| N4
     N11 -.->|allocates| N2
-    N34 -.->|allocates| N2
-    N42 -->|subclass of| N41
     N44 -.->|allocates| N2
-    N40 -->|subclass of| N38
-    N29 -.->|allocates| N21
     N38 -.->|allocates| N1
-    N10 -.->|exposes| N16
-    N10 -.->|allocates| N28
-    N10 -.->|allocates| N4
-    N41 -->|subclass of| N38
-    N6 -.->|allocates| N37
-    N6 -.->|allocates| N2
-    N43 -->|subclass of| N41
-    N27 -.->|allocates| N18
+    N30 -.->|allocates| N20
+    N34 -.->|allocates| N2
 ```
 
 *Created: 2026-04-26 · Modified: 2026-11-08 · Creator: @rcasteran*
@@ -21188,7 +21188,7 @@ graph TD
     N5 -.->|allocates| N8
 ```
 
-*Created: 2026-11-21 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-11-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -21267,7 +21267,7 @@ graph TD
     N1 -.->|allocates| N11
 ```
 
-*Created: 2026-08-21 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-08-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -21340,7 +21340,7 @@ graph TD
     N14 -.->|allocates| N15
 ```
 
-*Created: 2026-03-29 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-03-29 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -21432,7 +21432,7 @@ graph TD
     N11 -.->|allocates| N21
 ```
 
-*Created: 2026-04-13 · Modified: 2026-11-22 · Creator: @rcasteran*
+*Created: 2026-04-13 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -21540,7 +21540,7 @@ graph TD
     N7 -.->|allocates| N11
 ```
 
-*Created: 2026-08-21 · Modified: 2026-11-08 · Creator: @rcasteran*
+*Created: 2026-08-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -21612,12 +21612,12 @@ graph TD
     N2 -.->|allocates| N13
     N2 -.->|allocates| N16
     N2 -.->|can be| N1
+    N11 -.->|allocates| N13
+    N4 -.->|allocates| N8
+    N14 -.->|allocates| N10
     N15 -.->|allocates| N9
     N16 -.->|allocates| N11
     N16 -.->|allocates| N13
-    N14 -.->|allocates| N10
-    N4 -.->|allocates| N8
-    N11 -.->|allocates| N13
 ```
 
 *Created: 2026-03-22 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -21745,7 +21745,7 @@ graph TD
     N16 -.->|allocates| N14
 ```
 
-*Created: 2026-08-21 · Modified: 2026-11-08 · Creator: @rcasteran*
+*Created: 2026-08-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -22100,7 +22100,7 @@ graph TD
     N1 -.->|allocates| N28
 ```
 
-*Created: 2026-08-21 · Modified: 2026-11-22 · Creator: @rcasteran*
+*Created: 2026-08-21 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -22192,18 +22192,18 @@ graph TD
     N20 -.->|allocates| N23
     N24 -.->|represented by| N20
     N25 -.->|represented by| N20
-    N21 -.->|allocates| N4
-    N21 -.->|allocates| N6
-    N17 -.->|allocates| N21
-    N17 -.->|allocates| N22
-    N22 -.->|allocates| N6
-    N24 -.->|allocates| N22
-    N24 -.->|allocates| N23
     N19 -.->|allocates| N10
     N19 -.->|allocates| N11
+    N17 -.->|allocates| N21
+    N17 -.->|allocates| N22
     N2 -.->|allocates| N8
     N2 -.->|allocates| N10
     N2 -.->|allocates| N12
+    N21 -.->|allocates| N4
+    N21 -.->|allocates| N6
+    N22 -.->|allocates| N6
+    N24 -.->|allocates| N22
+    N24 -.->|allocates| N23
     N15 -.->|allocates| N10
     N25 -.->|allocates| N22
     N25 -.->|allocates| N23
@@ -22407,7 +22407,7 @@ graph TD
     N1 -.->|allocates| N3
 ```
 
-*Created: 2026-03-13 · Modified: 2026-09-11 · Creator: @rcasteran*
+*Created: 2026-03-13 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -22556,7 +22556,7 @@ graph TD
     N1 -->|subclass of| N2
 ```
 
-*Created: 2026-03-23 · Modified: 2026-11-08 · Creator: @rcasteran*
+*Created: 2026-03-23 · Modified: 2026-12-20 · Creator: @rcasteran*
 
 ---
 
@@ -23097,33 +23097,33 @@ graph TD
     N43 -.->|allocates| N38
     N43 -.->|allocates| N45
     N43 -.->|allocates| N42
-    N15 -.->|allocates| N8
-    N15 -.->|allocates| N10
-    N44 -.->|allocates| N33
-    N44 -.->|allocates| N39
-    N44 -.->|allocates| N41
+    N24 -.->|allocates| N13
+    N24 -.->|allocates| N15
     N13 -.->|allocates| N17
     N13 -.->|allocates| N8
-    N31 -.->|allocates| N21
-    N31 -.->|allocates| N17
+    N8 -.->|allocates| N17
     N32 -.->|allocates| N20
     N32 -.->|allocates| N21
     N32 -.->|allocates| N17
+    N15 -.->|allocates| N8
+    N15 -.->|allocates| N10
+    N41 -.->|allocates| N10
     N14 -.->|allocates| N17
     N14 -.->|allocates| N18
     N14 -.->|allocates| N9
+    N21 -.->|allocates| N17
     N25 -.->|allocates| N15
     N25 -.->|allocates| N10
-    N41 -.->|allocates| N10
-    N8 -.->|allocates| N17
-    N21 -.->|allocates| N17
+    N31 -.->|allocates| N21
+    N31 -.->|allocates| N17
+    N44 -.->|allocates| N33
+    N44 -.->|allocates| N39
+    N44 -.->|allocates| N41
     N20 -.->|allocates| N30
-    N24 -.->|allocates| N13
-    N24 -.->|allocates| N15
-    N9 -.->|allocates| N17
-    N9 -.->|allocates| N18
     N45 -.->|allocates| N41
     N45 -.->|allocates| N10
+    N9 -.->|allocates| N17
+    N9 -.->|allocates| N18
 ```
 
 *Created: 2026-08-21 · Modified: 2026-11-21 · Creator: @rcasteran*
