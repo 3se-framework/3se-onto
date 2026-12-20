@@ -8,8 +8,9 @@
 #     terms/<stem>/index.jsonld           — raw JSON-LD for linked data clients
 #     references/<stem>/index.html        — HTML page for each reference
 #     references/<stem>/index.jsonld      — raw JSON-LD for linked data clients
-#     shacl/3se-shapes.ttl                — SHACL shapes (hasShape of the terms)
-#     shacl/3se-classes.ttl               — class hierarchy the shapes need
+#     shapes/index.html                   — interactive graph of the shapes of the terms
+#     shapes/3se-shapes.ttl               — SHACL shapes (hasShape of the terms)
+#     shapes/3se-classes.ttl              — class hierarchy the shapes need
 #
 # Content negotiation:
 #   Each HTML page embeds a <script type="application/ld+json"> block and a
@@ -1150,6 +1151,7 @@ def html_shell(title: str, body: str, jsonld: dict | None = None,
       <a href="{SITE_ROOT}/terms/">Terms</a>
       <a href="{SITE_ROOT}/references/">References</a>
       <a href="{SITE_ROOT}/properties/">Properties</a>
+      <a href="{SITE_ROOT}/shapes/">Shapes</a>
     </nav>
   </div>
 </header>
@@ -3558,6 +3560,187 @@ def render_domain_page(domain: dict, terms_index: dict[str, dict]) -> str:
 # Directory listing pages
 # ---------------------------------------------------------------------------
 
+# ---------------------------------------------------------------------------
+# Shapes page — interactive graph of the shapes declared in the terms
+# ---------------------------------------------------------------------------
+
+SHAPES_CSS = """
+.shapes-layout { display:grid; grid-template-columns:220px minmax(0,1fr) 280px; gap:1rem; align-items:start; }
+@media (max-width:1100px) { .shapes-layout { grid-template-columns:1fr; } }
+.shapes-box { background:#fff; border:1px solid var(--border); border-radius:var(--radius); padding:.8rem; font-size:.85rem; }
+.shapes-box h2 { font-size:.8rem; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); margin:0 0 .5rem; }
+.shapes-box + .shapes-box { margin-top:1rem; }
+#shapes-search { width:100%; box-sizing:border-box; padding:.4rem .5rem; border:1px solid var(--border2); border-radius:var(--radius); }
+.rel-row { display:flex; align-items:center; gap:.4rem; padding:.1rem 0; cursor:pointer; }
+.rel-row .swatch { width:14px; height:3px; display:inline-block; }
+.rel-row small { color:var(--muted); margin-left:auto; }
+#shapes-canvas { background:#fff; border:1px solid var(--border); border-radius:var(--radius); height:78vh; min-height:420px; }
+#shapes-canvas svg { width:100%; height:100%; display:block; cursor:grab; }
+#shapes-panel .shape-item { border-top:1px solid var(--border); padding:.5rem 0; }
+#shapes-panel .shape-item:first-of-type { border-top:0; }
+#shapes-panel .meta { color:var(--muted); font-size:.75rem; }
+.node-label { font-size:10px; fill:var(--text); pointer-events:none; paint-order:stroke; stroke:#fff; stroke-width:3px; }
+"""
+
+SHAPES_JS = """
+const data = __DATA__;
+const palette = ['#1a5faa','#c2410c','#15803d','#7e22ce','#b91c1c','#0e7490','#a16207','#be185d','#4d7c0f','#334155','#0369a1','#9a3412','#6d28d9','#047857'];
+const rels = [...new Set(data.edges.map(e => e.rel))].sort();
+const color = Object.fromEntries(rels.map((r, i) => [r, palette[i % palette.length]]));
+const nodeById = Object.fromEntries(data.nodes.map(n => [n.id, n]));
+const state = {hidden: new Set(), minOnly: false, selected: null};
+const svg = d3.select('#shapes-canvas svg');
+const root = svg.append('g');
+let scale = 1;
+const zoom = d3.zoom().scaleExtent([0.1, 6]).on('zoom', ev => { scale = ev.transform.k; root.attr('transform', ev.transform); if (!state.selected) labels.attr('display', scale > 1.4 ? null : 'none'); });
+svg.call(zoom);
+const defs = svg.append('defs');
+rels.forEach(r => defs.append('marker').attr('id', 'arrow-' + r).attr('viewBox', '0 -4 8 8').attr('refX', 16).attr('refY', 0)
+  .attr('markerWidth', 6).attr('markerHeight', 6).attr('orient', 'auto').append('path').attr('d', 'M0,-4L8,0L0,4').attr('fill', color[r]));
+let link = root.append('g').selectAll('line'), node = root.append('g').selectAll('circle'), labels = root.append('g').selectAll('text');
+let sim = null;
+const counts = {};
+data.edges.forEach(e => counts[e.rel] = (counts[e.rel] || 0) + 1);
+
+const relBox = document.getElementById('shapes-rels');
+rels.forEach(r => {
+  const row = document.createElement('label'); row.className = 'rel-row';
+  row.innerHTML = '<input type="checkbox" checked> <span class="swatch" style="background:' + color[r] + '"></span> ' + r + ' <small>' + counts[r] + '</small>';
+  row.querySelector('input').addEventListener('change', ev => { ev.target.checked ? state.hidden.delete(r) : state.hidden.add(r); draw(); });
+  relBox.appendChild(row);
+});
+document.getElementById('shapes-min').addEventListener('change', ev => { state.minOnly = ev.target.checked; draw(); });
+document.getElementById('shapes-all').addEventListener('click', () => { state.hidden.clear(); relBox.querySelectorAll('input').forEach(i => i.checked = true); draw(); });
+document.getElementById('shapes-none').addEventListener('click', () => { rels.forEach(r => state.hidden.add(r)); relBox.querySelectorAll('input').forEach(i => i.checked = false); draw(); });
+const list = document.getElementById('shapes-terms');
+data.nodes.forEach(n => { const o = document.createElement('option'); o.value = n.label; list.appendChild(o); });
+document.getElementById('shapes-search').addEventListener('change', ev => {
+  const n = data.nodes.find(x => x.label.toLowerCase() === ev.target.value.trim().toLowerCase());
+  if (n) select(n.id);
+});
+
+function visibleEdges() { return data.edges.filter(e => !state.hidden.has(e.rel) && (!state.minOnly || e.min >= 1)); }
+function neighbours(id) {
+  const s = new Set([id]);
+  visibleEdges().forEach(e => { if (e.source === id || e.source.id === id) s.add(e.target.id || e.target); if (e.target === id || e.target.id === id) s.add(e.source.id || e.source); });
+  return s;
+}
+function ends(e) { return [e.source.id || e.source, e.target.id || e.target]; }
+
+function draw() {
+  const edges = visibleEdges().map(e => ({...e}));
+  const ids = new Set(edges.flatMap(e => [e.source, e.target]));
+  const nodes = data.nodes.filter(n => ids.has(n.id) || n.id === state.selected).map(n => ({...n}));
+  const degree = {}; edges.forEach(e => { degree[e.source] = (degree[e.source] || 0) + 1; degree[e.target] = (degree[e.target] || 0) + 1; });
+  document.getElementById('shapes-count').textContent = nodes.length + ' classes, ' + edges.length + ' constraints shown';
+  link = link.data(edges, e => e.source + e.target + e.rel + e.focus + e.min + e.max).join('line')
+    .attr('stroke', e => color[e.rel]).attr('stroke-width', e => e.min >= 1 ? 1.8 : 1)
+    .attr('stroke-dasharray', e => e.min >= 1 ? null : '4 3').attr('marker-end', e => 'url(#arrow-' + e.rel + ')');
+  link.selectAll('title').remove();
+  link.append('title').text(e => e.message);
+  node = node.data(nodes, n => n.id).join('circle')
+    .attr('r', n => 4 + Math.min(10, Math.sqrt(degree[n.id] || 1) * 1.6))
+    .attr('fill', n => n.external ? '#9ca3af' : '#1a5faa').attr('stroke', '#fff').attr('stroke-width', 1.5).style('cursor', 'pointer')
+    .on('click', (ev, n) => { ev.stopPropagation(); select(n.id); })
+    .call(d3.drag().on('start', (ev, n) => { if (!ev.active) sim.alphaTarget(.3).restart(); n.fx = n.x; n.fy = n.y; })
+      .on('drag', (ev, n) => { n.fx = ev.x; n.fy = ev.y; }).on('end', (ev, n) => { if (!ev.active) sim.alphaTarget(0); n.fx = null; n.fy = null; }));
+  node.selectAll('title').remove();
+  node.append('title').text(n => n.label);
+  labels = labels.data(nodes, n => n.id).join('text').attr('class', 'node-label').attr('dx', 9).attr('dy', 3).text(n => n.label);
+  if (sim) sim.stop();
+  const box = document.getElementById('shapes-canvas').getBoundingClientRect();
+  sim = d3.forceSimulation(nodes).force('link', d3.forceLink(edges).id(n => n.id).distance(70).strength(.4))
+    .force('charge', d3.forceManyBody().strength(-160)).force('center', d3.forceCenter(box.width / 2, box.height / 2))
+    .force('collide', d3.forceCollide(12)).on('tick', () => {
+      link.attr('x1', e => e.source.x).attr('y1', e => e.source.y).attr('x2', e => e.target.x).attr('y2', e => e.target.y);
+      node.attr('cx', n => n.x).attr('cy', n => n.y); labels.attr('x', n => n.x).attr('y', n => n.y);
+    });
+  highlight();
+}
+
+function highlight() {
+  if (!state.selected) { node.attr('opacity', 1).attr('stroke', '#fff'); link.attr('opacity', .7); labels.attr('opacity', 1).attr('display', scale > 1.4 ? null : 'none'); return; }
+  const near = neighbours(state.selected);
+  node.attr('opacity', n => near.has(n.id) ? 1 : .08).attr('stroke', n => n.id === state.selected ? '#0d1b2a' : '#fff');
+  labels.attr('opacity', n => near.has(n.id) ? 1 : 0).attr('display', null);
+  link.attr('opacity', e => { const [a, b] = ends(e); return a === state.selected || b === state.selected ? 1 : .05; });
+}
+
+function fit(ids) {
+  const pts = node.data().filter(n => ids.has(n.id));
+  if (!pts.length) return;
+  const box = document.getElementById('shapes-canvas').getBoundingClientRect();
+  const x0 = d3.min(pts, n => n.x), x1 = d3.max(pts, n => n.x), y0 = d3.min(pts, n => n.y), y1 = d3.max(pts, n => n.y);
+  const k = Math.min(3, 0.85 / Math.max((x1 - x0) / box.width, (y1 - y0) / box.height, 0.05));
+  svg.transition().duration(500).call(zoom.transform, d3.zoomIdentity.translate(box.width / 2, box.height / 2).scale(k).translate(-(x0 + x1) / 2, -(y0 + y1) / 2));
+}
+
+function select(id) {
+  state.selected = id;
+  if (!svg.selectAll('circle').filter(n => n.id === id).size()) draw(); else highlight();
+  setTimeout(() => fit(neighbours(id)), 900);
+  const n = nodeById[id], panel = document.getElementById('shapes-panel');
+  const mine = data.edges.filter(e => e.source === id || e.target === id);
+  const card = e => {
+    const out = e.source === id;
+    const other = nodeById[out ? e.target : e.source].label;
+    const card = e.max == null ? (e.min >= 1 ? 'at least ' + e.min : 'any number') : (e.min === e.max ? 'exactly ' + e.min : e.min + ' to ' + e.max);
+    return '<div class="shape-item"><b style="color:' + color[e.rel] + '">' + e.rel + '</b> ' + (out ? '&rarr; ' : '&larr; ') + other +
+      '<div>' + e.message + '</div><div class="meta">' + card + ' on ' + nodeById[e.focus].label +
+      (e.exempt.length ? ' · except ' + e.exempt.join(', ') : '') + (e.except.length ? ' · not ' + e.except.join(', ') : '') + ' · declared in ' + e.owner + '</div></div>';
+  };
+  panel.innerHTML = '<h2>' + (n.href ? '<a href="' + n.href + '">' + n.label + '</a>' : n.label) + '</h2>' +
+    '<p class="meta">' + mine.length + ' shape(s) involve this class</p>' + mine.map(card).join('');
+}
+svg.on('click', () => { state.selected = null; document.getElementById('shapes-panel').innerHTML = '<p class="meta">Click a class to list its shapes.</p>'; highlight(); });
+draw();
+"""
+
+
+def render_shapes(graph: dict, n_shapes: int) -> str:
+    payload = json.dumps(graph, ensure_ascii=False).replace("</", "<\\/")
+    script = SHAPES_JS.replace("__DATA__", payload)
+    body = f"""
+<style>{SHAPES_CSS}</style>
+<nav class="breadcrumb">
+  <a href="{SITE_ROOT}/">Index</a>
+  <span>/</span>
+  <span>Shapes</span>
+</nav>
+<h1>Shapes</h1>
+<p>{n_shapes} SHACL shapes declared in the <code>hasShape</code> field of the terms, drawn as the classes they
+constrain and the relations between them. A solid edge needs at least one value
+(<em>min&nbsp;1</em>), a dashed edge documents a relation without requiring it. Hover an edge for its message,
+click a class to list its shapes.</p>
+<p>Download for validation:
+  <a href="{SITE_ROOT}/shapes/3se-shapes.ttl">3se-shapes.ttl</a> (the shapes) and
+  <a href="{SITE_ROOT}/shapes/3se-classes.ttl">3se-classes.ttl</a> (the class hierarchy), e.g.
+  <code>pyshacl -s 3se-shapes.ttl -e 3se-classes.ttl model.ttl</code>.</p>
+<div class="shapes-layout">
+  <div>
+    <div class="shapes-box">
+      <h2>Find a class</h2>
+      <input id="shapes-search" list="shapes-terms" placeholder="Class name…" autocomplete="off">
+      <datalist id="shapes-terms"></datalist>
+    </div>
+    <div class="shapes-box">
+      <h2>Relations</h2>
+      <label class="rel-row"><input type="checkbox" id="shapes-min"> min&nbsp;1 only</label>
+      <p style="margin:.4rem 0"><a href="#" onclick="return false" id="shapes-all">all</a> · <a href="#" onclick="return false" id="shapes-none">none</a></p>
+      <div id="shapes-rels"></div>
+    </div>
+    <p class="meta" id="shapes-count" style="color:var(--muted);font-size:.8rem"></p>
+  </div>
+  <div id="shapes-canvas"><svg></svg></div>
+  <div class="shapes-box" id="shapes-panel"><p class="meta">Click a class to list its shapes.</p></div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+<script>{script}</script>
+"""
+    return html_shell("Shapes", body,
+                      description="Graph of the SHACL shapes declared in the 3SE ontology terms.")
+
+
 def render_listing(heading: str, subtitle: str, entries: list[dict],
                    dir_name: str, breadcrumb_label: str) -> str:
     items = ""
@@ -3681,8 +3864,12 @@ def main() -> int:
     (SITE_DIR / "domains").mkdir()
 
     # SHACL files that models are validated against (scripts/generate_shacl.py)
-    n_shapes, n_links = generate_shacl.build(SITE_DIR / "shacl", TERMS_DIR)
-    print(f"  {n_shapes} shape(s), {n_links} subclass link(s) -> {SITE_DIR / 'shacl'}")
+    n_shapes, n_links = generate_shacl.build(SITE_DIR / "shapes", TERMS_DIR)
+    print(f"  {n_shapes} shape(s), {n_links} subclass link(s) -> {SITE_DIR / 'shapes'}")
+    (SITE_DIR / "shapes" / "index.html").write_text(
+        render_shapes(generate_shacl.shape_graph_data(terms, SITE_ROOT), n_shapes),
+        encoding="utf-8",
+    )
 
     # Index
     (SITE_DIR / "index.html").write_text(
