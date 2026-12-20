@@ -1,5 +1,4 @@
-% Inheritance along subClassOf (scripts/check_inheritance.py; rules in
-% core/inheritance.pl).
+% Inheritance along subClassOf (rules in core/inheritance.pl).
 
 :- multifile violation/1, warning/1.
 

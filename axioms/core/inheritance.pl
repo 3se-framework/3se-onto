@@ -1,4 +1,4 @@
-% Relation inheritance along subClassOf (mirrors scripts/check_inheritance.py).
+% Relation inheritance along subClassOf.
 
 :- dynamic
     sub_class_of/2,
@@ -13,11 +13,13 @@ inherited_relation(fires).
 
 %! missing_inheritance(?Relation, ?Child, ?Parent, ?Target) is nondet.
 %  Parent declares Relation to Target, Child is a direct subclass of Parent
-%  and does not.
+%  and declares neither Target nor a subclass of it (a specialisation of the
+%  target satisfies the inheritance).
 missing_inheritance(Rel, Child, Parent, Target) :-
     inherited_relation(Rel),
     sub_class_of(Child, Parent),
     Declared =.. [Rel, Parent, Target],
     call(Declared),
-    Missing =.. [Rel, Child, Target],
-    \+ call(Missing).
+    \+ ( Covered =.. [Rel, Child, V],
+         call(Covered),
+         is_a(V, Target) ).

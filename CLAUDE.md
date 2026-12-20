@@ -46,7 +46,7 @@ README.md           — concepts, domains, releases, status lifecycle
 - `inject_3se_links.py` adds/prunes `related` between 3SE terms based on whether a term's title appears in another's description. Mentioning a concept by its exact name in a description creates a link; removing the mention removes it.
 - `inject_analysis_roles.py` copies a role's `isResponsibleFor` / `isAccountableFor` / `isSupporting` from an analysis to that analysis's breakdown structures and conceptual models (taken from the analysis's `related`).
 - `inject_responsible_roles.py` derives a role's `isResponsibleFor` from the non-BS/CM/analysis terms in `related` of the analyses it is accountable for. Roles cannot appear in an analysis's `related` (script fails).
-- `check_inheritance.py` is a read-only audit of `produces`/`consumes`/`conveys`/`exposes`/`fires` inheritance via `subClassOf`.
+- Inheritance of `produces`/`consumes`/`conveys`/`exposes`/`fires` via `subClassOf` is audited by `axioms/core/inheritance.pl` (warning `missing_inheritance`); a subclass of the parent's target counts.
 
 So to change role responsibilities, edit the role's `isAccountableFor`/`isSupporting` and the analysis's `related`, then run the two role scripts; also keep the role's `description` text ("accountable for ... It contributes to ...") in sync with its fields.
 
@@ -58,7 +58,6 @@ Run from the repo root (scripts use relative `terms/` paths). `pip install -r re
 
 ```bash
 python scripts/validate_glossary.py          # must pass; CI blocks on it
-python scripts/check_inheritance.py
 python scripts/inject_analysis_roles.py && python scripts/inject_responsible_roles.py
 python scripts/generate_glossary.py          # glossary.md (CI: workflow_dispatch "Generate glossary")
 python scripts/generate_site.py              # _site/ (published via GitHub Pages)
@@ -69,7 +68,7 @@ swipl -q -g check -t halt axioms/load.pl   # lists violations and warnings; exit
 
 On Windows set `PYTHONIOENCODING=utf-8` for `validate_glossary.py`, or it crashes on its ✓/─ characters.
 
-CI order is validate → check_inheritance → inject_uuids → inject_ids → inject_shape_ids → inject_uris → inject_3se_links → inject_analysis_roles → inject_responsible_roles → inject_dates → inject_contributors → commit → generate_prolog → swipl check (fails on a violation). There are no tests beyond validation.
+CI order is validate → inject_uuids → inject_ids → inject_shape_ids → inject_uris → inject_3se_links → inject_analysis_roles → inject_responsible_roles → inject_dates → inject_contributors → commit → generate_prolog → swipl check (fails on a violation). There are no tests beyond validation.
 
 ## Releases
 
