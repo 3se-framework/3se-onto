@@ -28,6 +28,19 @@ warning(analysis_without_accountable_role(A)) :-
     analysis(A),
     \+ accountable_role(A, _).
 
+% Only one role should be accountable for a given concept (isAccountableFor),
+% except where accountability is split by subject: the product owner is
+% accountable for a feature about a product, the service owner for a feature
+% about a service.
+
+shared_accountability('product-owner-3se', 'service-owner-3se').
+
+warning(multiple_accountable_roles(T, R1, R2)) :-
+    is_accountable_for(R1, T),
+    is_accountable_for(R2, T),
+    R1 @< R2,
+    \+ shared_accountability(R1, R2).
+
 % Responsibilities follow accountabilities (core/roles.pl: responsibility_gap/3).
 
 warning(responsibility_gap(Kind, Role, Content)) :-
