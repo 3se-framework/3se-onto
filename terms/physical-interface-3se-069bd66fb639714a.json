@@ -76,6 +76,68 @@
         "sh:qualifiedMinCount": 0
       },
       "sh:message": "A system constraint is allocated to a physical interface."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/physical-interface-3se-069bd66fb639714a#physical-interface-attribute-allocation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/physical-interface-attribute-3se-069ebbb4e6e37c25"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/physical-interface-3se-069bd66fb639714a"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A physical interface attribute is allocated to a physical interface."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/physical-interface-3se-069bd66fb639714a#functional-interface-allocation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/physical-interface-3se-069bd66fb639714a"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A physical interface allocates at least one functional interface."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/physical-interface-3se-069bd66fb639714a#exchange-conveyance",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/physical-interface-3se-069bd66fb639714a"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/conveys-3se-069f245679787ae9"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/exchange-3se-069bc4ea5316749f"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A physical interface conveys at least one exchange."
     }
   ]
 }

@@ -19,5 +19,29 @@
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
-  }
+  },
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/milieu-3se-069c1b6f06a77b34#context-activation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/context-3se-069c1b6f066d7c1e"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/activates-3se-06aad5b3725e781c"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/milieu-3se-069c1b6f06a77b34"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A context is activated by a milieu."
+    }
+  ]
 }

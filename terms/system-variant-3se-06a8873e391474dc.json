@@ -79,6 +79,108 @@
         "sh:qualifiedMinCount": 1
       },
       "sh:message": "A system variant is composed of at least one system element or system element variant."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-variant-3se-06a8873e391474dc#high-level-physical-element-allocation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-variant-3se-06a8873e391474dc"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/high-level-physical-element-3se-069c03464ae07399"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A system variant allocates at least one high level physical element."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-variant-3se-06a8873e391474dc#system-attribute-allocation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-attribute-3se-069dcf9369b672e3"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-variant-3se-06a8873e391474dc"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system attribute is allocated to a system variant."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-variant-3se-06a8873e391474dc#system-attribute-variant-allocation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-variant-3se-06a8873e391474dc"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-attribute-variant-3se-06a8873e38277bc3"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A system variant allocates at least one system attribute variant."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-variant-3se-06a8873e391474dc#system-interface-exposure",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-variant-3se-06a8873e391474dc"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/exposes-3se-069cd94b8959766f"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-interface-3se-069bd66fb6547971"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A system variant exposes at least one system interface."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-variant-3se-06a8873e391474dc#system-interface-variant-exposure",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-variant-3se-06a8873e391474dc"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/exposes-3se-069cd94b8959766f"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-interface-variant-3se-06a8873e38e87c2b"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A system variant exposes at least one system interface variant."
     }
   ],
   "entryCreated": "2026-08-21",

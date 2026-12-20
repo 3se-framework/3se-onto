@@ -55,6 +55,168 @@
         "sh:qualifiedMinCount": 0
       },
       "sh:message": "A system architecture constraint is allocated to a functional interface."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b#flow-allocation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A functional interface allocates at least one flow."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b#safety-flow-allocation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/safety-flow-3se-06a8df23e0427a54"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A functional interface allocates at least one safety flow."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b#security-flow-allocation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/security-flow-3se-06a8f2fcfcbf72b4"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A functional interface allocates at least one security flow."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b#parameter-flow-allocation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/parameter-flow-3se-06a8df23e0387c43"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A functional interface allocates at least one parameter flow."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b#safety-parameter-flow-allocation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/safety-parameter-flow-3se-06a8df23e0597d30"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A functional interface allocates at least one safety parameter flow."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b#security-parameter-flow-allocation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/security-parameter-flow-3se-06a8f2fcffd37dd0"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A functional interface allocates at least one security parameter flow."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b#functional-interface-attribute-allocation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/functional-interface-attribute-3se-069dcf9369a571e6"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A functional interface attribute is allocated to a functional interface."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b#flow-conveyance",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/conveys-3se-069f245679787ae9"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A functional interface conveys at least one flow."
     }
   ]
 }

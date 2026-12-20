@@ -38,6 +38,28 @@
         "sh:qualifiedMinCount": 1
       },
       "sh:message": "A system function attribute is composed of at least one system element function attribute."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-function-attribute-3se-069dcf9369c8775d#system-non-functional-req-allocation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-non-functional-req-3se-069be64e18a67d6e"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-function-attribute-3se-069dcf9369c8775d"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system non-functional requirement is allocated to a system function attribute."
     }
   ],
   "entryCreated": "2026-04-13",

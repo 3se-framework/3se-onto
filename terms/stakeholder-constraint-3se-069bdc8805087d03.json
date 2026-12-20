@@ -40,6 +40,50 @@
         "sh:qualifiedMinCount": 1
       },
       "sh:message": "A stakeholder constraint is composed of at least one system constraint."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/stakeholder-constraint-3se-069bdc8805087d03#stakeholder-constraint-validation-case-evaluation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/stakeholder-constraint-3se-069bdc8805087d03"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/evaluates-3se-069f38ad07327be8"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/stakeholder-constraint-validation-case-3se-06ab8e375692780c"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A stakeholder constraint is evaluated by a stakeholder constraint validation case."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/stakeholder-constraint-3se-069bdc8805087d03#stakeholder-validation-case-evaluation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/stakeholder-constraint-3se-069bdc8805087d03"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/evaluates-3se-069f38ad07327be8"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/stakeholder-validation-case-3se-06ab8e37569b7c91"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A stakeholder constraint is evaluated by a stakeholder validation case."
     }
   ],
   "entryCreated": "2026-03-20",

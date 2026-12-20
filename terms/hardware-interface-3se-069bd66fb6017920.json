@@ -41,6 +41,26 @@
         "sh:qualifiedMinCount": 1
       },
       "sh:message": "A hardware interface is composed of at least one hardware block interface."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/hardware-interface-3se-069bd66fb6017920#exchange-conveyance",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/hardware-interface-3se-069bd66fb6017920"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/conveys-3se-069f245679787ae9"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/exchange-3se-069bc4ea5316749f"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A hardware interface conveys at least one exchange."
     }
   ],
   "entryCreated": "2026-03-20",

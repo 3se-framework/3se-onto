@@ -42,6 +42,26 @@
         "sh:qualifiedMinCount": 1
       },
       "sh:message": "A software interface is composed of at least one software component interface."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/software-interface-3se-069bd66fb64b7c7c#exchange-conveyance",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/software-interface-3se-069bd66fb64b7c7c"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/conveys-3se-069f245679787ae9"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/exchange-3se-069bc4ea5316749f"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A software interface conveys at least one exchange."
     }
   ],
   "entryCreated": "2026-03-20",

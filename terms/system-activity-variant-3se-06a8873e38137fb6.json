@@ -23,5 +23,47 @@
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
-  }
+  },
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-activity-variant-3se-06a8873e38137fb6#system-feature-allocation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-activity-variant-3se-06a8873e38137fb6"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-feature-3se-069da52308aa7bcf"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A system activity variant allocates at least one system feature."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-activity-variant-3se-06a8873e38137fb6#system-feature-variant-allocation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-activity-variant-3se-06a8873e38137fb6"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-feature-variant-3se-06a8873e38b07bb8"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A system activity variant allocates at least one system feature variant."
+    }
+  ]
 }

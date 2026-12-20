@@ -27,5 +27,129 @@
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
-  }
+  },
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-state-variant-3se-06a8873e39097723#system-function-allocation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-state-variant-3se-06a8873e39097723"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-function-3se-069be64e18947ea8"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A system state variant allocates at least one system function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-state-variant-3se-06a8873e39097723#system-function-variant-allocation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-state-variant-3se-06a8873e39097723"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-function-variant-3se-06a8873e38c67db1"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A system state variant allocates at least one system function variant."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-state-variant-3se-06a8873e39097723#system-state-attribute-allocation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-state-attribute-3se-069dcf9369d1703c"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-state-variant-3se-06a8873e39097723"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system state attribute is allocated to a system state variant."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-state-variant-3se-06a8873e39097723#system-state-attribute-variant-allocation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-state-variant-3se-06a8873e39097723"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-state-attribute-variant-3se-06a8873e38fe7bff"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A system state variant allocates at least one system state attribute variant."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-state-variant-3se-06a8873e39097723#system-element-state-composition",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-state-variant-3se-06a8873e39097723"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/is-composed-of-3se-069c8410612d7439"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-element-state-3se-069c995b153b7534"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A system state variant is composed of at least one system element state."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-state-variant-3se-06a8873e39097723#system-element-state-variant-composition",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-state-variant-3se-06a8873e39097723"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/is-composed-of-3se-069c8410612d7439"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-element-state-variant-3se-06a8873e389b7193"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A system state variant is composed of at least one system element state variant."
+    }
+  ]
 }

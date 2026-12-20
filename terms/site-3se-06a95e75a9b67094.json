@@ -20,5 +20,71 @@
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
-  }
+  },
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/site-3se-06a95e75a9b67094#physical-element-hosting",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/physical-element-3se-069b9d2c8dce7f9b"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/hosts-3se-06a95e48e58874cb"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/site-3se-06a95e75a9b67094"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A physical element is hosted by a site."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/site-3se-06a95e75a9b67094#material-entity-hosting",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/material-entity-3se-06a95e75a9827211"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/hosts-3se-06a95e48e58874cb"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/site-3se-06a95e75a9b67094"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A material entity is hosted by a site."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/site-3se-06a95e75a9b67094#physical-interface-boundary",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/site-3se-06a95e75a9b67094"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/is-bounded-by-3se-06a96d7034977cfb"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/physical-interface-3se-069bd66fb639714a"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A site is bounded by at least one physical interface."
+    }
+  ]
 }

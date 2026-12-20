@@ -20,5 +20,29 @@
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
-  }
+  },
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/promising-situation-3se-06ae78411036741e#opportunity-involvement",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/opportunity-3se-06ae784110037f2e"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/involves-3se-06aad5b372857f08"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/promising-situation-3se-06ae78411036741e"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "An opportunity is involved in a promising situation."
+    }
+  ]
 }

@@ -19,5 +19,27 @@
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
-  }
+  },
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/safety-system-architecture-constraint-3se-06aad7c082f67b61#safety-system-element-architecture-constraint-composition",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/safety-system-architecture-constraint-3se-06aad7c082f67b61"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/is-composed-of-3se-069c8410612d7439"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/safety-system-element-architecture-constraint-3se-06aac05ed9c4742e"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A safety system architecture constraint is composed of at least one safety system element architecture constraint."
+    }
+  ]
 }

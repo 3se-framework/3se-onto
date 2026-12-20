@@ -43,5 +43,27 @@
   ],
   "allocates": [
     "https://www.3se.info/3se-onto/terms/security-system-activity-3se-069ab4192b8e7951"
+  ],
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/security-system-function-3se-069b85f238da748f#security-system-activity-allocation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/security-system-function-3se-069b85f238da748f"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/security-system-activity-3se-069ab4192b8e7951"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A security system function allocates at least one security system activity."
+    }
   ]
 }

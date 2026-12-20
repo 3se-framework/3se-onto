@@ -30,5 +30,151 @@
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
-  }
+  },
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/functional-element-variant-3se-06a8873e37657804#system-element-state-allocation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/functional-element-variant-3se-06a8873e37657804"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-element-state-3se-069c995b153b7534"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A functional element variant allocates at least one system element state."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/functional-element-variant-3se-06a8873e37657804#system-element-state-variant-allocation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/functional-element-variant-3se-06a8873e37657804"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-element-state-variant-3se-06a8873e389b7193"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A functional element variant allocates at least one system element state variant."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/functional-element-variant-3se-06a8873e37657804#functional-element-attribute-allocation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/functional-element-attribute-3se-069dcf93699c7864"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/functional-element-variant-3se-06a8873e37657804"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A functional element attribute is allocated to a functional element variant."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/functional-element-variant-3se-06a8873e37657804#functional-element-attribute-variant-allocation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/functional-element-variant-3se-06a8873e37657804"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/functional-element-attribute-variant-3se-06a8873e375b75b0"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A functional element variant allocates at least one functional element attribute variant."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/functional-element-variant-3se-06a8873e37657804#high-level-functional-element-variant-can-be",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/high-level-functional-element-variant-3se-06a8873e378f742b"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/can-be-3se-069c8410611d7975"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/functional-element-variant-3se-06a8873e37657804"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A high level functional element variant may be an instance of a functional element variant."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/functional-element-variant-3se-06a8873e37657804#functional-interface-exposure",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/functional-element-variant-3se-06a8873e37657804"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/exposes-3se-069cd94b8959766f"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A functional element variant exposes at least one functional interface."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/functional-element-variant-3se-06a8873e37657804#functional-interface-variant-exposure",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/functional-element-variant-3se-06a8873e37657804"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/exposes-3se-069cd94b8959766f"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/functional-interface-variant-3se-06a8873e37797c71"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A functional element variant exposes at least one functional interface variant."
+    }
+  ]
 }

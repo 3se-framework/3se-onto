@@ -23,5 +23,71 @@
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
-  }
+  },
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-attribute-variant-3se-06a8873e383b73bf#physical-element-attribute-allocation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/physical-element-attribute-3se-069e3c5af9167fb3"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-element-attribute-variant-3se-06a8873e383b73bf"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A physical element attribute is allocated to a system element attribute variant."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-attribute-variant-3se-06a8873e383b73bf#physical-element-attribute-variant-allocation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-element-attribute-variant-3se-06a8873e383b73bf"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/physical-element-attribute-variant-3se-06a8873e37ae7244"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A system element attribute variant allocates at least one physical element attribute variant."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-attribute-variant-3se-06a8873e383b73bf#system-attribute-variant-can-be",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-attribute-variant-3se-06a8873e38277bc3"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/can-be-3se-069c8410611d7975"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-element-attribute-variant-3se-06a8873e383b73bf"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system attribute variant may be an instance of a system element attribute variant."
+    }
+  ]
 }

@@ -16,5 +16,29 @@
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
-  }
+  },
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/security-system-element-architecture-constraint-3se-06aad7c0832a7d15#security-system-architecture-constraint-can-be",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/security-system-architecture-constraint-3se-06aad7c08322727b"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/can-be-3se-069c8410611d7975"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/security-system-element-architecture-constraint-3se-06aad7c0832a7d15"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A security system architecture constraint may be an instance of a security system element architecture constraint."
+    }
+  ]
 }

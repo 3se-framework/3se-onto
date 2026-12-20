@@ -104,6 +104,28 @@
         "sh:qualifiedMinCount": 0
       },
       "sh:message": "A system functional requirement is allocated to a system function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-function-3se-069be64e18947ea8#system-function-attribute-allocation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-function-attribute-3se-069dcf9369c8775d"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-function-3se-069be64e18947ea8"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system function attribute is allocated to a system function."
     }
   ],
   "entryCreated": "2026-03-21",

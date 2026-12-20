@@ -85,6 +85,48 @@
         "sh:qualifiedMinCount": 0
       },
       "sh:message": "A high level functional element may be an instance of a functional element."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/functional-element-3se-069b9d2c8d9d7504#functional-element-attribute-allocation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/functional-element-attribute-3se-069dcf93699c7864"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/functional-element-3se-069b9d2c8d9d7504"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A functional element attribute is allocated to a functional element."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/functional-element-3se-069b9d2c8d9d7504#functional-interface-exposure",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/functional-element-3se-069b9d2c8d9d7504"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/exposes-3se-069cd94b8959766f"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A functional element exposes at least one functional interface."
     }
   ],
   "entryCreated": "2026-03-17",

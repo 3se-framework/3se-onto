@@ -29,5 +29,29 @@
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
-  }
+  },
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/context-3se-069c1b6f066d7c1e#situation-framing",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/situation-3se-069c1b6f06b27ce9"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/frames-3se-06aad5b3727f78ce"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/context-3se-069c1b6f066d7c1e"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A situation is framed by a context."
+    }
+  ]
 }

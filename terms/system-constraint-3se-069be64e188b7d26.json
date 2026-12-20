@@ -42,6 +42,50 @@
         "sh:qualifiedMinCount": 1
       },
       "sh:message": "A system constraint is composed of at least one system element constraint."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-constraint-3se-069be64e188b7d26#system-constraint-validation-case-evaluation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-constraint-3se-069be64e188b7d26"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/evaluates-3se-069f38ad07327be8"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-constraint-validation-case-3se-06a270c85e847647"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system constraint is evaluated by a system constraint validation case."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-constraint-3se-069be64e188b7d26#system-validation-case-evaluation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-constraint-3se-069be64e188b7d26"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/evaluates-3se-069f38ad07327be8"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-case-3se-069b5b3d9ee67de5"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system constraint is evaluated by a system validation case."
     }
   ],
   "entryCreated": "2026-03-21",

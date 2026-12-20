@@ -26,5 +26,29 @@
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
-  }
+  },
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/conceptual-model-3se-069d3d5560bf7635#concrete-model-instantiation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/concrete-model-3se-069d3d5560c77d97"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-instantiated-by-3se-06ad90113d057360"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/conceptual-model-3se-069d3d5560bf7635"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A concrete model may instantiate a conceptual model."
+    }
+  ]
 }

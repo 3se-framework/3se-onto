@@ -21,5 +21,27 @@
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
-  }
+  },
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/hardware-block-interface-3se-069dc15cd0dc7340#exchange-conveyance",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/hardware-block-interface-3se-069dc15cd0dc7340"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/conveys-3se-069f245679787ae9"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/exchange-3se-069bc4ea5316749f"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A hardware block interface conveys at least one exchange."
+    }
+  ]
 }

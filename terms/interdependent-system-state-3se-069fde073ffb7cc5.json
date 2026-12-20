@@ -22,5 +22,49 @@
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
-  }
+  },
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/interdependent-system-state-3se-069fde073ffb7cc5#interdependent-system-function-allocation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/interdependent-system-state-3se-069fde073ffb7cc5"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/interdependent-system-function-3se-069fdd89b3d17bf5"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "An interdependent system state allocates at least one interdependent system function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/interdependent-system-state-3se-069fde073ffb7cc5#transition-firing",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/transition-3se-06a087faa8137596"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/fires-3se-06a087faa821765f"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/interdependent-system-state-3se-069fde073ffb7cc5"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A transition is fired by an interdependent system state."
+    }
+  ]
 }

@@ -142,6 +142,28 @@
         "sh:qualifiedMinCount": 1
       },
       "sh:message": "A system exposes at least one system interface."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-3se-069b85f238f3792d#system-attribute-allocation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-attribute-3se-069dcf9369b672e3"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-3se-069b85f238f3792d"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system attribute is allocated to a system."
     }
   ],
   "entryCreated": "2026-03-16",

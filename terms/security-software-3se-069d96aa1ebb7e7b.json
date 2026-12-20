@@ -20,5 +20,27 @@
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
-  }
+  },
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/security-software-3se-069d96aa1ebb7e7b#software-interface-exposure",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/security-software-3se-069d96aa1ebb7e7b"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/exposes-3se-069cd94b8959766f"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/software-interface-3se-069bd66fb64b7c7c"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A security software exposes at least one software interface."
+    }
+  ]
 }

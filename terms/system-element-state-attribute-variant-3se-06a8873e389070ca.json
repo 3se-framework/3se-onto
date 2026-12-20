@@ -23,5 +23,71 @@
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
-  }
+  },
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-state-attribute-variant-3se-06a8873e389070ca#system-architecture-constraint-allocation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-architecture-constraint-3se-069c957ec9bf7e49"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-element-state-attribute-variant-3se-06a8873e389070ca"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system architecture constraint is allocated to a system element state attribute variant."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-state-attribute-variant-3se-06a8873e389070ca#system-architecture-constraint-variant-allocation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-element-state-attribute-variant-3se-06a8873e389070ca"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-architecture-constraint-variant-3se-06a8873e381d7cb6"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A system element state attribute variant allocates at least one system architecture constraint variant."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-state-attribute-variant-3se-06a8873e389070ca#system-state-attribute-variant-can-be",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-state-attribute-variant-3se-06a8873e38fe7bff"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/can-be-3se-069c8410611d7975"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-element-state-attribute-variant-3se-06a8873e389070ca"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system state attribute variant may be an instance of a system element state attribute variant."
+    }
+  ]
 }

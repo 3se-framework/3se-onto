@@ -25,5 +25,71 @@
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
-  }
+  },
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-req-3se-069c3bf7714e7351#system-element-req-composition",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-req-3se-069c3bf7714e7351"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/is-composed-of-3se-069c8410612d7439"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-element-req-3se-069c3bf771277d2d"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A system requirement is composed of at least one system element requirement."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-req-3se-069c3bf7714e7351#system-req-validation-case-evaluation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-req-3se-069c3bf7714e7351"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/evaluates-3se-069f38ad07327be8"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-req-validation-case-3se-06ac90d4d3e17951"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system requirement is evaluated by a system requirement validation case."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-req-3se-069c3bf7714e7351#system-validation-case-evaluation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-req-3se-069c3bf7714e7351"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/evaluates-3se-069f38ad07327be8"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-case-3se-069b5b3d9ee67de5"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system requirement is evaluated by a system validation case."
+    }
+  ]
 }

@@ -19,5 +19,27 @@
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
-  }
+  },
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/security-system-architecture-constraint-3se-06aad7c08322727b#security-system-element-architecture-constraint-composition",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/security-system-architecture-constraint-3se-06aad7c08322727b"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/is-composed-of-3se-069c8410612d7439"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/security-system-element-architecture-constraint-3se-06aad7c0832a7d15"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A security system architecture constraint is composed of at least one security system element architecture constraint."
+    }
+  ]
 }

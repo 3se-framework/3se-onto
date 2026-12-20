@@ -39,6 +39,28 @@
         "sh:qualifiedMinCount": 1
       },
       "sh:message": "A hardware block state allocates at least one hardware block function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/hardware-block-state-3se-069dc15cd0fc7d86#transition-firing",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/transition-3se-06a087faa8137596"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/fires-3se-06a087faa821765f"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/hardware-block-state-3se-069dc15cd0fc7d86"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A transition is fired by a hardware block state."
     }
   ],
   "entryCreated": "2026-04-12",

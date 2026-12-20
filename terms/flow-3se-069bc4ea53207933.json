@@ -27,5 +27,71 @@
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
-  }
+  },
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933#exchange-allocation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/exchange-3se-069bc4ea5316749f"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A flow allocates at least one exchange."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933#flow-attribute-allocation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/flow-attribute-3se-069dcf9369937bc7"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A flow attribute is allocated to a flow."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933#transition-evaluation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/evaluates-3se-069f38ad07327be8"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/transition-3se-06a087faa8137596"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A flow is evaluated by a transition."
+    }
+  ]
 }

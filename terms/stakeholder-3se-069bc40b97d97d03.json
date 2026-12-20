@@ -37,5 +37,27 @@
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
-  }
+  },
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/stakeholder-3se-069bc40b97d97d03#high-level-physical-element-allocation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/stakeholder-3se-069bc40b97d97d03"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/high-level-physical-element-3se-069c03464ae07399"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A stakeholder allocates at least one high level physical element."
+    }
+  ]
 }

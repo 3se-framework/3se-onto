@@ -67,6 +67,26 @@
         "sh:qualifiedMinCount": 0
       },
       "sh:message": "A system element constraint is allocated to a system interface."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-interface-3se-069bd66fb6547971#flow-conveyance",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-interface-3se-069bd66fb6547971"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/conveys-3se-069f245679787ae9"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A system interface conveys at least one flow."
     }
   ],
   "entryCreated": "2026-03-20",

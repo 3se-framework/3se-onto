@@ -26,5 +26,27 @@
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
-  }
+  },
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/enabling-function-3se-06a29c01c0237ea6#enabling-activity-allocation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/enabling-function-3se-06a29c01c0237ea6"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/enabling-activity-3se-06a049901cae7607"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "An enabling function allocates at least one enabling activity."
+    }
+  ]
 }

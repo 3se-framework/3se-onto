@@ -20,5 +20,47 @@
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
-  }
+  },
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-functional-req-variant-3se-06a8873e38d17f2f#system-element-functional-req-composition",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-functional-req-variant-3se-06a8873e38d17f2f"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/is-composed-of-3se-069c8410612d7439"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-element-functional-req-3se-069ee425ebb17241"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A system functional requirement variant is composed of at least one system element functional requirement."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-functional-req-variant-3se-06a8873e38d17f2f#system-element-functional-req-variant-composition",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-functional-req-variant-3se-06a8873e38d17f2f"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/is-composed-of-3se-069c8410612d7439"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-element-functional-req-variant-3se-06a8873e3865735a"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A system functional requirement variant is composed of at least one system element functional requirement variant."
+    }
+  ]
 }

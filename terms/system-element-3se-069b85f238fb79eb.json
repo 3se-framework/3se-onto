@@ -139,6 +139,28 @@
         "sh:qualifiedMinCount": 0
       },
       "sh:message": "A system element constraint is allocated to a system element."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-3se-069b85f238fb79eb#system-element-attribute-allocation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-element-attribute-3se-069dd064716473a4"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-element-3se-069b85f238fb79eb"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system element attribute is allocated to a system element."
     }
   ],
   "entryCreated": "2026-03-16",

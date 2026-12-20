@@ -26,5 +26,51 @@
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
-  }
+  },
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/event-3se-06aad5b3725471a1#situation-trigger",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/situation-3se-069c1b6f06b27ce9"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/triggers-3se-06aad5b372927d6b"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/event-3se-06aad5b3725471a1"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A situation is triggered by an event."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/event-3se-06aad5b3725471a1#exchange-elicitation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/exchange-3se-069bc4ea5316749f"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/elicits-3se-06aad5b372727a4b"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/event-3se-06aad5b3725471a1"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "An exchange is elicited by an event."
+    }
+  ]
 }

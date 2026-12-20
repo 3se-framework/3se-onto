@@ -22,5 +22,29 @@
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
-  }
+  },
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/software-architecture-constraint-3se-06aabef1fcf57c81#software-architecture-validation-case-evaluation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/software-architecture-constraint-3se-06aabef1fcf57c81"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/evaluates-3se-069f38ad07327be8"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/software-architecture-validation-case-3se-06ab19c1f0a277bf"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A software architecture constraint is evaluated by a software architecture validation case."
+    }
+  ]
 }

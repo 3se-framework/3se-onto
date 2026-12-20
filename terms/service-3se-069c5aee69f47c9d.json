@@ -131,6 +131,28 @@
         "sh:qualifiedMinCount": 1
       },
       "sh:message": "A service allocates at least one feature."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/service-3se-069c5aee69f47c9d#attribute-allocation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/attribute-3se-069b72bee1327dcf"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/service-3se-069c5aee69f47c9d"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "An attribute is allocated to a service."
     }
   ],
   "entryCreated": "2026-03-26",

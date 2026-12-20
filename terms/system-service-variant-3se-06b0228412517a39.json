@@ -35,5 +35,233 @@
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
-  }
+  },
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39#system-feature-allocation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-feature-3se-069da52308aa7bcf"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A system service variant allocates at least one system feature."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39#system-feature-variant-allocation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-feature-variant-3se-06a8873e38b07bb8"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A system service variant allocates at least one system feature variant."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39#system-attribute-allocation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-attribute-3se-069dcf9369b672e3"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system attribute is allocated to a system service variant."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39#system-attribute-variant-allocation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-attribute-variant-3se-06a8873e38277bc3"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A system service variant allocates at least one system attribute variant."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39#asset-can-be",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/asset-3se-069c16c95ac27b16"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/can-be-3se-069c8410611d7975"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "An asset may be an instance of a system service variant."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39#asset-variant-can-be",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/asset-variant-3se-06a8873e3730732e"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/can-be-3se-069c8410611d7975"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "An asset variant may be an instance of a system service variant."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39#service-mean-composition",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/is-composed-of-3se-069c8410612d7439"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/service-mean-3se-069c5aee6a337c05"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A system service variant is composed of at least one service mean."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39#service-mean-variant-composition",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/is-composed-of-3se-069c8410612d7439"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/service-mean-variant-3se-06a8873e37ff788c"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A system service variant is composed of at least one service mean variant."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39#service-contract-variant-composition",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/is-composed-of-3se-069c8410612d7439"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/service-contract-variant-3se-06a8873e37ea78aa"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A system service variant is composed of at least one service contract variant."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39#service-level-agreement-variant-composition",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/is-composed-of-3se-069c8410612d7439"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/service-level-agreement-variant-3se-06a8873e37f47df4"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A system service variant is composed of at least one service level agreement variant."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39#system-variant-representation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/is-represented-by-3se-069c84106135779a"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-variant-3se-06a8873e391474dc"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A system service variant is represented by at least one system variant."
+    }
+  ]
 }

@@ -23,5 +23,29 @@
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
-  }
+  },
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/situation-3se-069c1b6f06b27ce9#risk-involvement",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/risk-3se-069b5b3d9eda7fcf"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/involves-3se-06aad5b372857f08"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/situation-3se-069c1b6f06b27ce9"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A risk is involved in a situation."
+    }
+  ]
 }

@@ -37,5 +37,47 @@
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
-  }
+  },
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/software-function-3se-069be64e18717acd#software-feature-allocation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/software-function-3se-069be64e18717acd"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/software-feature-3se-069c058ef5187d78"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A software function allocates at least one software feature."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/software-function-3se-069be64e18717acd#software-component-function-composition",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/software-function-3se-069be64e18717acd"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/is-composed-of-3se-069c8410612d7439"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/software-component-function-3se-069dc076d3e579da"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A software function is composed of at least one software component function."
+    }
+  ]
 }
