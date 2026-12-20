@@ -29,7 +29,7 @@
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-product-variant-3se-06b01f9fb98170e3#allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/system-product-variant-3se-06b01f9fb98170e3#allocation-06b28056dbc1712a",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-product-variant-3se-06b01f9fb98170e3"
@@ -104,7 +104,7 @@
       "sh:message": "A system attribute variant is allocated to a system product variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-product-variant-3se-06b01f9fb98170e3#representation",
+      "@id": "https://www.3se.info/3se-onto/terms/system-product-variant-3se-06b01f9fb98170e3#representation-06b28056dbc171ff",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-product-variant-3se-06b01f9fb98170e3"

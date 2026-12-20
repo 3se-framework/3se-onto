@@ -37,7 +37,7 @@
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/service-variant-3se-06a8873e380978f4#allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/service-variant-3se-06a8873e380978f4#allocation-06b28056db9d76af",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/service-variant-3se-06a8873e380978f4"
@@ -156,7 +156,7 @@
       "sh:message": "An asset variant may be an instance of a service variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/service-variant-3se-06a8873e380978f4#composition",
+      "@id": "https://www.3se.info/3se-onto/terms/service-variant-3se-06a8873e380978f4#composition-06b28056db9d77b8",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/service-variant-3se-06a8873e380978f4"

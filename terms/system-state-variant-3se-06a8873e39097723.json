@@ -30,7 +30,7 @@
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-state-variant-3se-06a8873e39097723#allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/system-state-variant-3se-06a8873e39097723#allocation-06b28056dbc677e4",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-state-variant-3se-06a8873e39097723"
@@ -105,7 +105,7 @@
       "sh:message": "A system state attribute variant is allocated to a system state variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-state-variant-3se-06a8873e39097723#composition",
+      "@id": "https://www.3se.info/3se-onto/terms/system-state-variant-3se-06a8873e39097723#composition-06b28056dbc678c6",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-state-variant-3se-06a8873e39097723"

@@ -52,7 +52,7 @@
       "sh:message": "An interdependent system allocates at least one interdependent system physical element."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/interdependent-system-3se-069c2e3021d47617#exposure",
+      "@id": "https://www.3se.info/3se-onto/terms/interdependent-system-3se-069c2e3021d47617#exposure-06b28056db847471",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/interdependent-system-3se-069c2e3021d47617"

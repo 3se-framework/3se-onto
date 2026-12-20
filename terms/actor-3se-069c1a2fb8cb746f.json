@@ -56,7 +56,7 @@
       "sh:message": "An actor allocates at least one physical actor."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/actor-3se-069c1a2fb8cb746f#exposure",
+      "@id": "https://www.3se.info/3se-onto/terms/actor-3se-069c1a2fb8cb746f#exposure-06b28056db6a75a2",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/actor-3se-069c1a2fb8cb746f"

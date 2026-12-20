@@ -29,7 +29,7 @@
   ],
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/high-level-physical-element-variant-3se-06a8873e37a378a2#allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/high-level-physical-element-variant-3se-06a8873e37a378a2#allocation-06b28056db8173af",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/high-level-physical-element-variant-3se-06a8873e37a378a2"
@@ -104,7 +104,7 @@
       "sh:message": "A high level physical element attribute variant is allocated to a high level physical element variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/high-level-physical-element-variant-3se-06a8873e37a378a2#composition",
+      "@id": "https://www.3se.info/3se-onto/terms/high-level-physical-element-variant-3se-06a8873e37a378a2#composition-06b28056db817490",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/high-level-physical-element-variant-3se-06a8873e37a378a2"

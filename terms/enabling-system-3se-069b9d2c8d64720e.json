@@ -55,7 +55,7 @@
       "sh:message": "An enabling system allocates at least one enabling system physical element."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/enabling-system-3se-069b9d2c8d64720e#exposure",
+      "@id": "https://www.3se.info/3se-onto/terms/enabling-system-3se-069b9d2c8d64720e#exposure-06b28056db7079b3",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/enabling-system-3se-069b9d2c8d64720e"

@@ -72,7 +72,7 @@
       "sh:message": "A system non-functional requirement variant is allocated to a system function attribute variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-function-attribute-variant-3se-06a8873e38bb7ad7#composition",
+      "@id": "https://www.3se.info/3se-onto/terms/system-function-attribute-variant-3se-06a8873e38bb7ad7#composition-06b28056dbba7d1c",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-function-attribute-variant-3se-06a8873e38bb7ad7"

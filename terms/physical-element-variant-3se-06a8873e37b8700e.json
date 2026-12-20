@@ -36,7 +36,7 @@
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e#allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e#allocation-06b28056db8a7312",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e"
@@ -177,7 +177,7 @@
       "sh:message": "A high level physical element variant may be an instance of a physical element variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e#exposure",
+      "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e#exposure-06b28056db8a7421",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e"

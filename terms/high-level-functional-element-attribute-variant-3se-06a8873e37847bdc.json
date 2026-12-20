@@ -117,7 +117,7 @@
       "sh:message": "A system non-functional requirement variant is allocated to a high level functional element attribute variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/high-level-functional-element-attribute-variant-3se-06a8873e37847bdc#composition",
+      "@id": "https://www.3se.info/3se-onto/terms/high-level-functional-element-attribute-variant-3se-06a8873e37847bdc#composition-06b28056db7d7bf9",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/high-level-functional-element-attribute-variant-3se-06a8873e37847bdc"

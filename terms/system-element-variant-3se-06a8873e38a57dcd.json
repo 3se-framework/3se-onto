@@ -147,7 +147,7 @@
       "sh:message": "A system element attribute variant is allocated to a system element variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-element-variant-3se-06a8873e38a57dcd#exposure",
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-variant-3se-06a8873e38a57dcd#exposure-06b28056dbb775e2",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-variant-3se-06a8873e38a57dcd"

@@ -31,7 +31,7 @@
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-element-state-variant-3se-06a8873e389b7193#allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-state-variant-3se-06a8873e389b7193#allocation-06b28056dbb5788e",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-state-variant-3se-06a8873e389b7193"
