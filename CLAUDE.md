@@ -61,7 +61,7 @@ python scripts/validate_glossary.py          # must pass; CI blocks on it
 python scripts/inject_analysis_roles.py && python scripts/inject_responsible_roles.py
 python scripts/generate_glossary.py          # glossary.md (CI: workflow_dispatch "Generate glossary")
 python scripts/generate_site.py              # _site/ (published via GitHub Pages), incl. _site/shapes/
-python scripts/generate_shacl.py             # _site/shapes/3se-shapes.ttl + 3se-classes.ttl (also run by generate_site.py)
+python scripts/generate_shacl.py             # _site/shapes/3se-shapes.ttl + 3se-vocabulary.ttl (also run by generate_site.py)
 python scripts/inject_shape_ids.py           # UUIDv7 suffix on bare shape @ids
 python scripts/generate_prolog.py            # axioms/facts.pl (CI regenerates it; not committed)
 swipl -q -g check -t halt axioms/load.pl   # lists violations and warnings; exit 1 on a violation (CI step)

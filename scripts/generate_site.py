@@ -10,7 +10,7 @@
 #     references/<stem>/index.jsonld      — raw JSON-LD for linked data clients
 #     shapes/index.html                   — interactive graph of the shapes of the terms
 #     shapes/3se-shapes.ttl               — SHACL shapes (hasShape of the terms)
-#     shapes/3se-classes.ttl              — class hierarchy the shapes need
+#     shapes/3se-vocabulary.ttl              — terms and properties (labelled) and the class hierarchy
 #
 # Content negotiation:
 #   Each HTML page embeds a <script type="application/ld+json"> block and a
@@ -3730,7 +3730,7 @@ def render_shapes(graph: dict, n_shapes: int) -> str:
   <p style="margin-top:.75rem;color:var(--muted);font-size:.95rem;max-width:560px">
     For validation, download
     <a href="{SITE_ROOT}/shapes/3se-shapes.ttl">3se-shapes.ttl</a> (the shapes) and
-    <a href="{SITE_ROOT}/shapes/3se-classes.ttl">3se-classes.ttl</a> (the class hierarchy).
+    <a href="{SITE_ROOT}/shapes/3se-vocabulary.ttl">3se-vocabulary.ttl</a> (the terms, the properties and the class hierarchy).
   </p>
 </div>
 

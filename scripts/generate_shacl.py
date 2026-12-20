@@ -3,15 +3,18 @@
 # against (e.g. by 3se-mcp), from the `hasShape` field of the terms.
 #
 # Output (default directory: _site/shapes):
-#   3se-shapes.ttl   every SHACL node shape declared in a term's `hasShape`
-#   3se-classes.ttl  the class hierarchy of the terms (`subClassOf`)
+#   3se-shapes.ttl      every SHACL node shape declared in a term's `hasShape`
+#   3se-vocabulary.ttl  the terms as classes (title as rdfs:label) with their
+#                       hierarchy (`subClassOf`), and the typed properties
+#                       (title as rdfs:label): the vocabulary to build a model
+#                       graph ("Physical element - 3SE" -> the term IRI)
 #
 # A shape targets a class with sh:targetClass and counts the values of a
 # relation on the instances of that class. SHACL targets include the
 # instances of the subclasses, but only if the validator knows the hierarchy:
-# give it 3se-classes.ttl together with the model, e.g. with pySHACL
+# give it 3se-vocabulary.ttl together with the model, e.g. with pySHACL
 #
-#   pyshacl -s 3se-shapes.ttl -e 3se-classes.ttl model.ttl
+#   pyshacl -s 3se-shapes.ttl -e 3se-vocabulary.ttl model.ttl
 #
 # In a model, an element is an instance of the IRI of its 3SE term (@id of the
 # term) and a relation is the IRI of its property (properties/).
@@ -27,10 +30,11 @@ import json
 import sys
 from pathlib import Path
 
-from rdflib import Graph, Namespace, URIRef
+from rdflib import Graph, Literal, Namespace, URIRef
 from rdflib.namespace import OWL, RDF, RDFS
 
 TERMS_DIR = Path("terms")
+PROPERTIES_DIR = Path("properties")
 SH = "http://www.w3.org/ns/shacl#"
 CONTEXT = {"sh": SH}
 
@@ -57,20 +61,30 @@ def shapes_graph(terms: list[dict]) -> tuple[Graph, int]:
     return graph, len(shapes)
 
 
-def classes_graph(terms: list[dict]) -> tuple[Graph, int]:
-    """Return the class hierarchy of the terms (rdfs:subClassOf) and its size."""
+def classes_graph(terms: list[dict], properties: list[dict]) -> tuple[Graph, int]:
+    """Return the vocabulary of the ontology and the number of subclass links.
+
+    Every term is an owl:Class labelled with its title, with its rdfs:subClassOf
+    links; every typed property is an owl:ObjectProperty labelled with its title.
+    """
     graph = Graph()
     graph.bind("rdfs", RDFS)
     graph.bind("owl", OWL)
     count = 0
+    for prop in properties:
+        if prop.get("@id") and prop.get("title"):
+            graph.add((URIRef(prop["@id"]), RDF.type, OWL.ObjectProperty))
+            graph.add((URIRef(prop["@id"]), RDFS.label, Literal(prop["title"])))
     for term in terms:
         iri = term.get("@id")
+        if not iri:
+            continue
+        graph.add((URIRef(iri), RDF.type, OWL.Class))
+        if term.get("title"):
+            graph.add((URIRef(iri), RDFS.label, Literal(term["title"])))
         parents = term.get("subClassOf") or []
         if isinstance(parents, str):
             parents = [parents]
-        if not iri or not parents:
-            continue
-        graph.add((URIRef(iri), RDF.type, OWL.Class))
         for parent in parents:
             graph.add((URIRef(parent), RDF.type, OWL.Class))
             graph.add((URIRef(iri), RDFS.subClassOf, URIRef(parent)))
@@ -157,14 +171,15 @@ def write_turtle(graph: Graph, path: Path) -> None:
     path.write_text(graph.serialize(format="turtle"), encoding="utf-8")
 
 
-def build(output_dir: Path, terms_dir: Path = TERMS_DIR) -> tuple[int, int]:
+def build(output_dir: Path, terms_dir: Path = TERMS_DIR,
+          properties_dir: Path = PROPERTIES_DIR) -> tuple[int, int]:
     """Write the SHACL files into output_dir; return (shapes, subclass links)."""
     terms = load_terms(terms_dir)
     output_dir.mkdir(parents=True, exist_ok=True)
     shapes, n_shapes = shapes_graph(terms)
-    classes, n_links = classes_graph(terms)
+    classes, n_links = classes_graph(terms, load_terms(properties_dir))
     write_turtle(shapes, output_dir / "3se-shapes.ttl")
-    write_turtle(classes, output_dir / "3se-classes.ttl")
+    write_turtle(classes, output_dir / "3se-vocabulary.ttl")
     return n_shapes, n_links
 
 
