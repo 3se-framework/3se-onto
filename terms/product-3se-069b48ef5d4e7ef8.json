@@ -93,7 +93,7 @@
       "sh:message": "A product allocates at least one feature."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/product-3se-069b48ef5d4e7ef8#attribute-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/product-3se-069b48ef5d4e7ef8#attribute-allocation-06b27e6bf86274fa",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/attribute-3se-069b72bee1327dcf"
@@ -115,7 +115,7 @@
       "sh:message": "An attribute is allocated to a product."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/product-3se-069b48ef5d4e7ef8#service-mean-can-be",
+      "@id": "https://www.3se.info/3se-onto/terms/product-3se-069b48ef5d4e7ef8#service-mean-can-be-06b27e6bf86275a0",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/service-mean-3se-069c5aee6a337c05"
@@ -138,7 +138,7 @@
     }
   ],
   "entryCreated": "2026-03-13",
-  "entryModified": "2026-11-21",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"

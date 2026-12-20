@@ -17,14 +17,14 @@
     "https://www.3se.info/3se-onto/terms/interdependent-actor-3se-069c2e3021be796f"
   ],
   "entryCreated": "2026-06-10",
-  "entryModified": "2026-11-21",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/functional-interdependent-actor-3se-06a29c4e40187a09#interdependent-state-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/functional-interdependent-actor-3se-06a29c4e40187a09#interdependent-state-allocation-06b27e6bf8437071",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-interdependent-actor-3se-06a29c4e40187a09"
@@ -44,7 +44,7 @@
       "sh:message": "A functional interdependent actor allocates at least one interdependent state."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/functional-interdependent-actor-3se-06a29c4e40187a09#functional-interface-exposure",
+      "@id": "https://www.3se.info/3se-onto/terms/functional-interdependent-actor-3se-06a29c4e40187a09#functional-interface-exposure-06b27e6bf8437172",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-interdependent-actor-3se-06a29c4e40187a09"

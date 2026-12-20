@@ -15,14 +15,14 @@
     "https://www.3se.info/3se-onto/terms/failure-and-effect-analysis-3se-06a42cbd0bd47657"
   ],
   "entryCreated": "2026-09-18",
-  "entryModified": "2026-11-21",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/safety-system-architecture-constraint-3se-06aad7c082f67b61#safety-system-element-architecture-constraint-composition",
+      "@id": "https://www.3se.info/3se-onto/terms/safety-system-architecture-constraint-3se-06aad7c082f67b61#safety-system-element-architecture-constraint-composition-06b27e6bf86a77ab",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/safety-system-architecture-constraint-3se-06aad7c082f67b61"

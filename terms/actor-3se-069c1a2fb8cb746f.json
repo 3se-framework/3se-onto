@@ -29,14 +29,14 @@
     "https://www.3se.info/3se-onto/terms/system-element-interface-3se-069cd5b860d1741a"
   ],
   "entryCreated": "2026-03-23",
-  "entryModified": "2026-11-16",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/actor-3se-069c1a2fb8cb746f#physical-actor-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/actor-3se-069c1a2fb8cb746f#physical-actor-allocation-06b27e6bf830783c",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/actor-3se-069c1a2fb8cb746f"
@@ -56,7 +56,7 @@
       "sh:message": "An actor allocates at least one physical actor."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/actor-3se-069c1a2fb8cb746f#system-interface-exposure",
+      "@id": "https://www.3se.info/3se-onto/terms/actor-3se-069c1a2fb8cb746f#system-interface-exposure-06b27e6bf83079ec",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/actor-3se-069c1a2fb8cb746f"
@@ -76,7 +76,7 @@
       "sh:message": "An actor exposes at least one system interface."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/actor-3se-069c1a2fb8cb746f#system-element-interface-exposure",
+      "@id": "https://www.3se.info/3se-onto/terms/actor-3se-069c1a2fb8cb746f#system-element-interface-exposure-06b27e6bf8307a98",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/actor-3se-069c1a2fb8cb746f"
@@ -96,7 +96,7 @@
       "sh:message": "An actor exposes at least one system element interface."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/actor-3se-069c1a2fb8cb746f#stakeholder-representation",
+      "@id": "https://www.3se.info/3se-onto/terms/actor-3se-069c1a2fb8cb746f#stakeholder-representation-06b27e6bf8307af5",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/actor-3se-069c1a2fb8cb746f"

@@ -18,14 +18,14 @@
     "https://www.3se.info/3se-onto/terms/interdependent-actor-3se-069c2e3021be796f"
   ],
   "entryCreated": "2026-05-08",
-  "entryModified": "2026-09-11",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/interdependent-state-3se-06a29c4e404d78ed#interdependent-function-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/interdependent-state-3se-06a29c4e404d78ed#interdependent-function-allocation-06b27e6bf8547e9a",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/interdependent-state-3se-06a29c4e404d78ed"
@@ -45,7 +45,7 @@
       "sh:message": "An interdependent state allocates at least one interdependent function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/interdependent-state-3se-06a29c4e404d78ed#transition-firing",
+      "@id": "https://www.3se.info/3se-onto/terms/interdependent-state-3se-06a29c4e404d78ed#transition-firing-06b27e6bf8547f1c",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/transition-3se-06a087faa8137596"

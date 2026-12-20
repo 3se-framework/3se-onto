@@ -61,7 +61,7 @@
       "sh:message": "A high level functional element attribute allocates at least one system state attribute."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/high-level-functional-element-attribute-3se-069ebabe8f57748e#system-state-attribute-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/high-level-functional-element-attribute-3se-069ebabe8f57748e#system-state-attribute-allocation-06b27e6bf84e753c",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-state-attribute-3se-069dcf9369d1703c"
@@ -83,7 +83,7 @@
       "sh:message": "A system state attribute is allocated to a high level functional element attribute."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/high-level-functional-element-attribute-3se-069ebabe8f57748e#system-non-functional-req-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/high-level-functional-element-attribute-3se-069ebabe8f57748e#system-non-functional-req-allocation-06b27e6bf84e7659",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-non-functional-req-3se-069be64e18a67d6e"
@@ -106,7 +106,7 @@
     }
   ],
   "entryCreated": "2026-04-24",
-  "entryModified": "2026-11-21",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"

@@ -41,7 +41,7 @@
       "sh:message": "A software component state allocates at least one software component function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/software-component-state-3se-069dc11872f97625#transition-firing",
+      "@id": "https://www.3se.info/3se-onto/terms/software-component-state-3se-069dc11872f97625#transition-firing-06b27e6bf8787223",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/transition-3se-06a087faa8137596"
@@ -64,7 +64,7 @@
     }
   ],
   "entryCreated": "2026-04-12",
-  "entryModified": "2026-11-21",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"

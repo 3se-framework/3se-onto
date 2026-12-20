@@ -6,7 +6,7 @@
   "status": "reviewed",
   "@id": "https://www.3se.info/3se-onto/terms/enabling-system-physical-element-3se-069b9d2c8d5375f6",
   "entryCreated": "2026-03-17",
-  "entryModified": "2026-11-21",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
@@ -20,7 +20,7 @@
   ],
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/enabling-system-physical-element-3se-069b9d2c8d5375f6#enabling-system-functional-element-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/enabling-system-physical-element-3se-069b9d2c8d5375f6#enabling-system-functional-element-allocation-06b27e6bf83a70eb",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/enabling-system-physical-element-3se-069b9d2c8d5375f6"
@@ -40,7 +40,7 @@
       "sh:message": "An enabling system physical element allocates at least one enabling system functional element."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/enabling-system-physical-element-3se-069b9d2c8d5375f6#physical-interface-exposure",
+      "@id": "https://www.3se.info/3se-onto/terms/enabling-system-physical-element-3se-069b9d2c8d5375f6#physical-interface-exposure-06b27e6bf83a71dc",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/enabling-system-physical-element-3se-069b9d2c8d5375f6"

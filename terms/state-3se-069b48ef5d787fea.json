@@ -16,7 +16,7 @@
     "https://www.3se.info/3se-onto/terms/disposition-bfo-2-0-069f666ab4e77a92"
   ],
   "entryCreated": "2026-03-13",
-  "entryModified": "2026-11-21",
+  "entryModified": "2026-12-20",
   "characterizes": [
     "https://www.3se.info/3se-onto/terms/situation-3se-069c1b6f06b27ce9"
   ],
@@ -33,7 +33,7 @@
   ],
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/state-3se-069b48ef5d787fea#function-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/state-3se-069b48ef5d787fea#function-allocation-06b27e6bf87e7b3d",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/state-3se-069b48ef5d787fea"
@@ -53,7 +53,7 @@
       "sh:message": "A state allocates at least one function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/state-3se-069b48ef5d787fea#safety-function-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/state-3se-069b48ef5d787fea#safety-function-allocation-06b27e6bf87e7bc0",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/state-3se-069b48ef5d787fea"
@@ -73,7 +73,7 @@
       "sh:message": "A state allocates at least one safety function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/state-3se-069b48ef5d787fea#security-function-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/state-3se-069b48ef5d787fea#security-function-allocation-06b27e6bf87e7d3a",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/state-3se-069b48ef5d787fea"
@@ -93,7 +93,7 @@
       "sh:message": "A state allocates at least one security function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/state-3se-069b48ef5d787fea#transition-firing",
+      "@id": "https://www.3se.info/3se-onto/terms/state-3se-069b48ef5d787fea#transition-firing-06b27e6bf87e7d84",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/transition-3se-06a087faa8137596"
@@ -115,7 +115,7 @@
       "sh:message": "A transition is fired by a state."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/state-3se-069b48ef5d787fea#situation-characterization",
+      "@id": "https://www.3se.info/3se-onto/terms/state-3se-069b48ef5d787fea#situation-characterization-06b27e6bf87e7dc1",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/situation-3se-069c1b6f06b27ce9"

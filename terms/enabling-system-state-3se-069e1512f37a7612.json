@@ -18,14 +18,14 @@
     "https://www.3se.info/3se-onto/terms/enabling-system-3se-069b9d2c8d64720e"
   ],
   "entryCreated": "2026-04-16",
-  "entryModified": "2026-09-11",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/enabling-system-state-3se-069e1512f37a7612#enabling-system-function-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/enabling-system-state-3se-069e1512f37a7612#enabling-system-function-allocation-06b27e6bf83a7886",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/enabling-system-state-3se-069e1512f37a7612"
@@ -45,7 +45,7 @@
       "sh:message": "An enabling system state allocates at least one enabling system function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/enabling-system-state-3se-069e1512f37a7612#transition-firing",
+      "@id": "https://www.3se.info/3se-onto/terms/enabling-system-state-3se-069e1512f37a7612#transition-firing-06b27e6bf83a7917",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/transition-3se-06a087faa8137596"

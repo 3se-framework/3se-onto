@@ -133,7 +133,7 @@
       "sh:message": "A service allocates at least one feature."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/service-3se-069c5aee69f47c9d#attribute-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/service-3se-069c5aee69f47c9d#attribute-allocation-06b27e6bf8707ab4",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/attribute-3se-069b72bee1327dcf"
@@ -156,7 +156,7 @@
     }
   ],
   "entryCreated": "2026-03-26",
-  "entryModified": "2026-11-21",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"

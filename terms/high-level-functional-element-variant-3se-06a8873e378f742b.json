@@ -22,14 +22,14 @@
     "https://www.3se.info/3se-onto/terms/variant-3se-06a8873e39297fe5"
   ],
   "entryCreated": "2026-08-21",
-  "entryModified": "2026-11-08",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/high-level-functional-element-variant-3se-06a8873e378f742b#system-state-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/high-level-functional-element-variant-3se-06a8873e378f742b#system-state-allocation-06b27e6bf84f7bbb",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/high-level-functional-element-variant-3se-06a8873e378f742b"
@@ -49,7 +49,7 @@
       "sh:message": "A high level functional element variant allocates at least one system state."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/high-level-functional-element-variant-3se-06a8873e378f742b#system-state-variant-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/high-level-functional-element-variant-3se-06a8873e378f742b#system-state-variant-allocation-06b27e6bf84f7c48",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/high-level-functional-element-variant-3se-06a8873e378f742b"
@@ -69,7 +69,7 @@
       "sh:message": "A high level functional element variant allocates at least one system state variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/high-level-functional-element-variant-3se-06a8873e378f742b#high-level-functional-element-attribute-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/high-level-functional-element-variant-3se-06a8873e378f742b#high-level-functional-element-attribute-allocation-06b27e6bf84f7c9a",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/high-level-functional-element-attribute-3se-069ebabe8f57748e"
@@ -91,7 +91,7 @@
       "sh:message": "A high level functional element attribute is allocated to a high level functional element variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/high-level-functional-element-variant-3se-06a8873e378f742b#high-level-functional-element-attribute-variant-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/high-level-functional-element-variant-3se-06a8873e378f742b#high-level-functional-element-attribute-variant-allocation-06b27e6bf84f7cdb",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/high-level-functional-element-variant-3se-06a8873e378f742b"
@@ -111,7 +111,7 @@
       "sh:message": "A high level functional element variant allocates at least one high level functional element attribute variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/high-level-functional-element-variant-3se-06a8873e378f742b#functional-element-composition",
+      "@id": "https://www.3se.info/3se-onto/terms/high-level-functional-element-variant-3se-06a8873e378f742b#functional-element-composition-06b27e6bf84f7d15",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/high-level-functional-element-variant-3se-06a8873e378f742b"
@@ -131,7 +131,7 @@
       "sh:message": "A high level functional element variant is composed of at least one functional element."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/high-level-functional-element-variant-3se-06a8873e378f742b#functional-element-variant-composition",
+      "@id": "https://www.3se.info/3se-onto/terms/high-level-functional-element-variant-3se-06a8873e378f742b#functional-element-variant-composition-06b27e6bf84f7d51",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/high-level-functional-element-variant-3se-06a8873e378f742b"

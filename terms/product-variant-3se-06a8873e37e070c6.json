@@ -29,14 +29,14 @@
     "https://www.3se.info/3se-onto/terms/variant-3se-06a8873e39297fe5"
   ],
   "entryCreated": "2026-08-21",
-  "entryModified": "2026-11-21",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/product-variant-3se-06a8873e37e070c6#feature-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/product-variant-3se-06a8873e37e070c6#feature-allocation-06b27e6bf8637c94",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/product-variant-3se-06a8873e37e070c6"
@@ -56,7 +56,7 @@
       "sh:message": "A product variant allocates at least one feature."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/product-variant-3se-06a8873e37e070c6#feature-variant-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/product-variant-3se-06a8873e37e070c6#feature-variant-allocation-06b27e6bf8637d18",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/product-variant-3se-06a8873e37e070c6"
@@ -76,7 +76,7 @@
       "sh:message": "A product variant allocates at least one feature variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/product-variant-3se-06a8873e37e070c6#attribute-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/product-variant-3se-06a8873e37e070c6#attribute-allocation-06b27e6bf8637d62",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/attribute-3se-069b72bee1327dcf"
@@ -98,7 +98,7 @@
       "sh:message": "An attribute is allocated to a product variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/product-variant-3se-06a8873e37e070c6#attribute-variant-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/product-variant-3se-06a8873e37e070c6#attribute-variant-allocation-06b27e6bf8637da1",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/product-variant-3se-06a8873e37e070c6"
@@ -118,7 +118,7 @@
       "sh:message": "A product variant allocates at least one attribute variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/product-variant-3se-06a8873e37e070c6#asset-can-be",
+      "@id": "https://www.3se.info/3se-onto/terms/product-variant-3se-06a8873e37e070c6#asset-can-be-06b27e6bf8637ddb",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/asset-3se-069c16c95ac27b16"
@@ -140,7 +140,7 @@
       "sh:message": "An asset may be an instance of a product variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/product-variant-3se-06a8873e37e070c6#asset-variant-can-be",
+      "@id": "https://www.3se.info/3se-onto/terms/product-variant-3se-06a8873e37e070c6#asset-variant-can-be-06b27e6bf8637e18",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/asset-variant-3se-06a8873e3730732e"
@@ -162,7 +162,7 @@
       "sh:message": "An asset variant may be an instance of a product variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/product-variant-3se-06a8873e37e070c6#service-mean-can-be",
+      "@id": "https://www.3se.info/3se-onto/terms/product-variant-3se-06a8873e37e070c6#service-mean-can-be-06b27e6bf8637e50",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/service-mean-3se-069c5aee6a337c05"
@@ -184,7 +184,7 @@
       "sh:message": "A service mean may be an instance of a product variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/product-variant-3se-06a8873e37e070c6#service-mean-variant-can-be",
+      "@id": "https://www.3se.info/3se-onto/terms/product-variant-3se-06a8873e37e070c6#service-mean-variant-can-be-06b27e6bf8637e8d",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/service-mean-variant-3se-06a8873e37ff788c"
@@ -206,7 +206,7 @@
       "sh:message": "A service mean variant may be an instance of a product variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/product-variant-3se-06a8873e37e070c6#product-element-composition",
+      "@id": "https://www.3se.info/3se-onto/terms/product-variant-3se-06a8873e37e070c6#product-element-composition-06b27e6bf8637ec8",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/product-variant-3se-06a8873e37e070c6"
@@ -226,7 +226,7 @@
       "sh:message": "A product variant is composed of at least one product element."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/product-variant-3se-06a8873e37e070c6#product-element-variant-composition",
+      "@id": "https://www.3se.info/3se-onto/terms/product-variant-3se-06a8873e37e070c6#product-element-variant-composition-06b27e6bf8637f03",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/product-variant-3se-06a8873e37e070c6"

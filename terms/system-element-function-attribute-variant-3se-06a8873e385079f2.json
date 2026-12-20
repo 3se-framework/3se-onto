@@ -20,14 +20,14 @@
     "https://www.3se.info/3se-onto/terms/variant-3se-06a8873e39297fe5"
   ],
   "entryCreated": "2026-08-21",
-  "entryModified": "2026-11-08",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-element-function-attribute-variant-3se-06a8873e385079f2#system-architecture-constraint-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-function-attribute-variant-3se-06a8873e385079f2#system-architecture-constraint-allocation-06b27e6bf8887650",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-architecture-constraint-3se-069c957ec9bf7e49"
@@ -49,7 +49,7 @@
       "sh:message": "A system architecture constraint is allocated to a system element function attribute variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-element-function-attribute-variant-3se-06a8873e385079f2#system-architecture-constraint-variant-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-function-attribute-variant-3se-06a8873e385079f2#system-architecture-constraint-variant-allocation-06b27e6bf88876e3",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-function-attribute-variant-3se-06a8873e385079f2"
@@ -69,7 +69,7 @@
       "sh:message": "A system element function attribute variant allocates at least one system architecture constraint variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-element-function-attribute-variant-3se-06a8873e385079f2#system-function-attribute-variant-can-be",
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-function-attribute-variant-3se-06a8873e385079f2#system-function-attribute-variant-can-be-06b27e6bf8887736",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-function-attribute-variant-3se-06a8873e38bb7ad7"

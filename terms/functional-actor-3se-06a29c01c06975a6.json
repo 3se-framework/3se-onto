@@ -18,14 +18,14 @@
     "https://www.3se.info/3se-onto/terms/actor-3se-069c1a2fb8cb746f"
   ],
   "entryCreated": "2026-06-10",
-  "entryModified": "2026-10-24",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/functional-actor-3se-06a29c01c06975a6#enabling-state-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/functional-actor-3se-06a29c01c06975a6#enabling-state-allocation-06b27e6bf83e7e78",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-actor-3se-06a29c01c06975a6"
@@ -45,7 +45,7 @@
       "sh:message": "A functional actor allocates at least one enabling state."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/functional-actor-3se-06a29c01c06975a6#functional-interface-exposure",
+      "@id": "https://www.3se.info/3se-onto/terms/functional-actor-3se-06a29c01c06975a6#functional-interface-exposure-06b27e6bf83e7f05",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-actor-3se-06a29c01c06975a6"

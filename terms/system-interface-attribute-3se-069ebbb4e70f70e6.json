@@ -40,7 +40,7 @@
       "sh:message": "A system interface attribute is composed of at least one system element interface attribute."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-interface-attribute-3se-069ebbb4e70f70e6#system-non-functional-req-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/system-interface-attribute-3se-069ebbb4e70f70e6#system-non-functional-req-allocation-06b27e6bf8977f5a",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-non-functional-req-3se-069be64e18a67d6e"
@@ -63,7 +63,7 @@
     }
   ],
   "entryCreated": "2026-04-24",
-  "entryModified": "2026-11-21",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"

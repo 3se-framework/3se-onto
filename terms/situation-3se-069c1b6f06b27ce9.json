@@ -19,14 +19,14 @@
     "https://www.3se.info/3se-onto/terms/opportunity-3se-06ae784110037f2e"
   ],
   "entryCreated": "2026-03-23",
-  "entryModified": "2026-11-21",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/situation-3se-069c1b6f06b27ce9#risk-involvement",
+      "@id": "https://www.3se.info/3se-onto/terms/situation-3se-069c1b6f06b27ce9#risk-involvement-06b27e6bf87671b2",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/risk-3se-069b5b3d9eda7fcf"

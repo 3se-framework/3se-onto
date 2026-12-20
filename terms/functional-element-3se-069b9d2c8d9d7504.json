@@ -87,7 +87,7 @@
       "sh:message": "A high level functional element may be an instance of a functional element."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/functional-element-3se-069b9d2c8d9d7504#functional-element-attribute-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/functional-element-3se-069b9d2c8d9d7504#functional-element-attribute-allocation-06b27e6bf83f7a0e",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-element-attribute-3se-069dcf93699c7864"
@@ -109,7 +109,7 @@
       "sh:message": "A functional element attribute is allocated to a functional element."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/functional-element-3se-069b9d2c8d9d7504#functional-interface-exposure",
+      "@id": "https://www.3se.info/3se-onto/terms/functional-element-3se-069b9d2c8d9d7504#functional-interface-exposure-06b27e6bf83f7a91",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-element-3se-069b9d2c8d9d7504"
@@ -130,7 +130,7 @@
     }
   ],
   "entryCreated": "2026-03-17",
-  "entryModified": "2026-11-21",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"

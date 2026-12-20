@@ -22,14 +22,14 @@
     "https://www.3se.info/3se-onto/terms/variability-analysis-3se-06a888a0c0817f9b"
   ],
   "entryCreated": "2026-08-21",
-  "entryModified": "2026-11-08",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/functional-element-attribute-variant-3se-06a8873e375b75b0#system-element-state-attribute-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/functional-element-attribute-variant-3se-06a8873e375b75b0#system-element-state-attribute-allocation-06b27e6bf84171a4",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-state-attribute-3se-069ebabe8f7a7daf"
@@ -51,7 +51,7 @@
       "sh:message": "A system element state attribute is allocated to a functional element attribute variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/functional-element-attribute-variant-3se-06a8873e375b75b0#system-element-state-attribute-variant-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/functional-element-attribute-variant-3se-06a8873e375b75b0#system-element-state-attribute-variant-allocation-06b27e6bf841723d",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-element-attribute-variant-3se-06a8873e375b75b0"
@@ -71,7 +71,7 @@
       "sh:message": "A functional element attribute variant allocates at least one system element state attribute variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/functional-element-attribute-variant-3se-06a8873e375b75b0#system-non-functional-req-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/functional-element-attribute-variant-3se-06a8873e375b75b0#system-non-functional-req-allocation-06b27e6bf8417285",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-non-functional-req-3se-069be64e18a67d6e"
@@ -93,7 +93,7 @@
       "sh:message": "A system non-functional requirement is allocated to a functional element attribute variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/functional-element-attribute-variant-3se-06a8873e375b75b0#system-non-functional-req-variant-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/functional-element-attribute-variant-3se-06a8873e375b75b0#system-non-functional-req-variant-allocation-06b27e6bf84172c4",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-element-attribute-variant-3se-06a8873e375b75b0"
@@ -113,7 +113,7 @@
       "sh:message": "A functional element attribute variant allocates at least one system non-functional requirement variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/functional-element-attribute-variant-3se-06a8873e375b75b0#high-level-functional-element-attribute-variant-can-be",
+      "@id": "https://www.3se.info/3se-onto/terms/functional-element-attribute-variant-3se-06a8873e375b75b0#high-level-functional-element-attribute-variant-can-be-06b27e6bf8417304",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/high-level-functional-element-attribute-variant-3se-06a8873e37847bdc"

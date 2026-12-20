@@ -19,7 +19,7 @@
     "https://www.3se.info/3se-onto/terms/software-3se-069bb0a752e7712e"
   ],
   "entryCreated": "2026-03-22",
-  "entryModified": "2026-09-11",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
@@ -30,7 +30,7 @@
   ],
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/software-product-3se-069c058ef51e7f93#software-feature-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/software-product-3se-069c058ef51e7f93#software-feature-allocation-06b27e6bf8797c65",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/software-product-3se-069c058ef51e7f93"
@@ -50,7 +50,7 @@
       "sh:message": "A software product allocates at least one software feature."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/software-product-3se-069c058ef51e7f93#software-attribute-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/software-product-3se-069c058ef51e7f93#software-attribute-allocation-06b27e6bf8797ce2",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/software-attribute-3se-069dcf9369bf7d0b"
@@ -72,7 +72,7 @@
       "sh:message": "A software attribute is allocated to a software product."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/software-product-3se-069c058ef51e7f93#software-composition",
+      "@id": "https://www.3se.info/3se-onto/terms/software-product-3se-069c058ef51e7f93#software-composition-06b27e6bf8797d2a",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/software-product-3se-069c058ef51e7f93"

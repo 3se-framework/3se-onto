@@ -20,14 +20,14 @@
     "https://www.3se.info/3se-onto/terms/variability-analysis-3se-06a888a0c0817f9b"
   ],
   "entryCreated": "2026-08-21",
-  "entryModified": "2026-11-08",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-state-attribute-variant-3se-06a8873e38fe7bff#system-function-attribute-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/system-state-attribute-variant-3se-06a8873e38fe7bff#system-function-attribute-allocation-06b27e6bf8a07331",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-function-attribute-3se-069dcf9369c8775d"
@@ -49,7 +49,7 @@
       "sh:message": "A system function attribute is allocated to a system state attribute variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-state-attribute-variant-3se-06a8873e38fe7bff#system-function-attribute-variant-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/system-state-attribute-variant-3se-06a8873e38fe7bff#system-function-attribute-variant-allocation-06b27e6bf8a07418",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-state-attribute-variant-3se-06a8873e38fe7bff"
@@ -69,7 +69,7 @@
       "sh:message": "A system state attribute variant allocates at least one system function attribute variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-state-attribute-variant-3se-06a8873e38fe7bff#system-non-functional-req-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/system-state-attribute-variant-3se-06a8873e38fe7bff#system-non-functional-req-allocation-06b27e6bf8a07484",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-non-functional-req-3se-069be64e18a67d6e"
@@ -91,7 +91,7 @@
       "sh:message": "A system non-functional requirement is allocated to a system state attribute variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-state-attribute-variant-3se-06a8873e38fe7bff#system-non-functional-req-variant-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/system-state-attribute-variant-3se-06a8873e38fe7bff#system-non-functional-req-variant-allocation-06b27e6bf8a074c7",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-state-attribute-variant-3se-06a8873e38fe7bff"
@@ -111,7 +111,7 @@
       "sh:message": "A system state attribute variant allocates at least one system non-functional requirement variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-state-attribute-variant-3se-06a8873e38fe7bff#system-element-state-attribute-variant-composition",
+      "@id": "https://www.3se.info/3se-onto/terms/system-state-attribute-variant-3se-06a8873e38fe7bff#system-element-state-attribute-variant-composition-06b27e6bf8a0750a",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-state-attribute-variant-3se-06a8873e38fe7bff"

@@ -23,14 +23,14 @@
     "https://www.3se.info/3se-onto/terms/variability-analysis-3se-06a888a0c0817f9b"
   ],
   "entryCreated": "2026-08-21",
-  "entryModified": "2026-11-08",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/functional-interface-variant-3se-06a8873e37797c71#flow-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/functional-interface-variant-3se-06a8873e37797c71#flow-allocation-06b27e6bf8457812",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-interface-variant-3se-06a8873e37797c71"
@@ -50,7 +50,7 @@
       "sh:message": "A functional interface variant allocates at least one flow."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/functional-interface-variant-3se-06a8873e37797c71#functional-interface-attribute-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/functional-interface-variant-3se-06a8873e37797c71#functional-interface-attribute-allocation-06b27e6bf84578ae",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-interface-attribute-3se-069dcf9369a571e6"
@@ -72,7 +72,7 @@
       "sh:message": "A functional interface attribute is allocated to a functional interface variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/functional-interface-variant-3se-06a8873e37797c71#functional-interface-attribute-variant-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/functional-interface-variant-3se-06a8873e37797c71#functional-interface-attribute-variant-allocation-06b27e6bf84578fc",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-interface-variant-3se-06a8873e37797c71"
@@ -92,7 +92,7 @@
       "sh:message": "A functional interface variant allocates at least one functional interface attribute variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/functional-interface-variant-3se-06a8873e37797c71#system-architecture-constraint-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/functional-interface-variant-3se-06a8873e37797c71#system-architecture-constraint-allocation-06b27e6bf8457942",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-architecture-constraint-3se-069c957ec9bf7e49"
@@ -114,7 +114,7 @@
       "sh:message": "A system architecture constraint is allocated to a functional interface variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/functional-interface-variant-3se-06a8873e37797c71#system-architecture-constraint-variant-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/functional-interface-variant-3se-06a8873e37797c71#system-architecture-constraint-variant-allocation-06b27e6bf845797e",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-interface-variant-3se-06a8873e37797c71"
@@ -134,7 +134,7 @@
       "sh:message": "A functional interface variant allocates at least one system architecture constraint variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/functional-interface-variant-3se-06a8873e37797c71#flow-conveyance",
+      "@id": "https://www.3se.info/3se-onto/terms/functional-interface-variant-3se-06a8873e37797c71#flow-conveyance-06b27e6bf84579ba",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-interface-variant-3se-06a8873e37797c71"

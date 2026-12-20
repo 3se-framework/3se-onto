@@ -28,7 +28,7 @@
     "https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933"
   ],
   "entryCreated": "2026-03-19",
-  "entryModified": "2026-11-25",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
@@ -57,7 +57,7 @@
       "sh:message": "A system architecture constraint is allocated to a functional interface."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b#flow-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b#flow-allocation-06b27e6bf8437d5d",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b"
@@ -77,7 +77,7 @@
       "sh:message": "A functional interface allocates at least one flow."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b#safety-flow-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b#safety-flow-allocation-06b27e6bf8437e00",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b"
@@ -97,7 +97,7 @@
       "sh:message": "A functional interface allocates at least one safety flow."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b#security-flow-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b#security-flow-allocation-06b27e6bf8437e51",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b"
@@ -117,7 +117,7 @@
       "sh:message": "A functional interface allocates at least one security flow."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b#parameter-flow-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b#parameter-flow-allocation-06b27e6bf8437e95",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b"
@@ -137,7 +137,7 @@
       "sh:message": "A functional interface allocates at least one parameter flow."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b#safety-parameter-flow-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b#safety-parameter-flow-allocation-06b27e6bf8437ed3",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b"
@@ -157,7 +157,7 @@
       "sh:message": "A functional interface allocates at least one safety parameter flow."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b#security-parameter-flow-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b#security-parameter-flow-allocation-06b27e6bf8437f0e",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b"
@@ -177,7 +177,7 @@
       "sh:message": "A functional interface allocates at least one security parameter flow."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b#functional-interface-attribute-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b#functional-interface-attribute-allocation-06b27e6bf8437f5a",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-interface-attribute-3se-069dcf9369a571e6"
@@ -199,7 +199,7 @@
       "sh:message": "A functional interface attribute is allocated to a functional interface."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b#flow-conveyance",
+      "@id": "https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b#flow-conveyance-06b27e6bf8437f95",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b"

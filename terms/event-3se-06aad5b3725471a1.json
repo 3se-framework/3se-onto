@@ -22,14 +22,14 @@
     "https://www.3se.info/3se-onto/terms/risk-3se-069b5b3d9eda7fcf"
   ],
   "entryCreated": "2026-09-18",
-  "entryModified": "2026-11-21",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/event-3se-06aad5b3725471a1#situation-trigger",
+      "@id": "https://www.3se.info/3se-onto/terms/event-3se-06aad5b3725471a1#situation-trigger-06b27e6bf83c745b",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/situation-3se-069c1b6f06b27ce9"
@@ -51,7 +51,7 @@
       "sh:message": "A situation is triggered by an event."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/event-3se-06aad5b3725471a1#exchange-elicitation",
+      "@id": "https://www.3se.info/3se-onto/terms/event-3se-06aad5b3725471a1#exchange-elicitation-06b27e6bf83c74ef",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/exchange-3se-069bc4ea5316749f"

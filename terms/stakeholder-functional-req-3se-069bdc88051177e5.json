@@ -39,7 +39,7 @@
       "sh:message": "A stakeholder functional requirement is composed of at least one system functional requirement."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/stakeholder-functional-req-3se-069bdc88051177e5#stakeholder-functional-validation-case-evaluation",
+      "@id": "https://www.3se.info/3se-onto/terms/stakeholder-functional-req-3se-069bdc88051177e5#stakeholder-functional-validation-case-evaluation-06b27e6bf87c797e",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/stakeholder-functional-req-3se-069bdc88051177e5"
@@ -62,7 +62,7 @@
     }
   ],
   "entryCreated": "2026-03-20",
-  "entryModified": "2026-11-21",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"

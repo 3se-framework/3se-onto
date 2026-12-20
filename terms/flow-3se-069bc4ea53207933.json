@@ -23,14 +23,14 @@
     "https://www.3se.info/3se-onto/terms/flow-attribute-3se-069dcf9369937bc7"
   ],
   "entryCreated": "2026-03-19",
-  "entryModified": "2026-11-16",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933#exchange-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933#exchange-allocation-06b27e6bf83e70dc",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933"
@@ -50,7 +50,7 @@
       "sh:message": "A flow allocates at least one exchange."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933#flow-attribute-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933#flow-attribute-allocation-06b27e6bf83e7172",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/flow-attribute-3se-069dcf9369937bc7"
@@ -72,7 +72,7 @@
       "sh:message": "A flow attribute is allocated to a flow."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933#transition-evaluation",
+      "@id": "https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933#transition-evaluation-06b27e6bf83e71be",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933"

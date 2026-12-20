@@ -123,7 +123,7 @@
       "sh:message": "A system element non-functional requirement is allocated to a system element state attribute."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-element-state-attribute-3se-069ebabe8f7a7daf#system-element-function-attribute-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-state-attribute-3se-069ebabe8f7a7daf#system-element-function-attribute-allocation-06b27e6bf88f7b47",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-function-attribute-3se-069ebabe8f72788b"
@@ -146,7 +146,7 @@
     }
   ],
   "entryCreated": "2026-04-24",
-  "entryModified": "2026-11-22",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"

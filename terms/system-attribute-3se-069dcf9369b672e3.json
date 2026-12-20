@@ -61,7 +61,7 @@
       "sh:message": "A system attribute allocates at least one high level physical element attribute."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-attribute-3se-069dcf9369b672e3#high-level-physical-element-attribute-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/system-attribute-3se-069dcf9369b672e3#high-level-physical-element-attribute-allocation-06b27e6bf882734d",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/high-level-physical-element-attribute-3se-069ebabe8f6076e4"
@@ -84,7 +84,7 @@
     }
   ],
   "entryCreated": "2026-04-13",
-  "entryModified": "2026-11-21",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"

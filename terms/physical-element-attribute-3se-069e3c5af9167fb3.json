@@ -76,7 +76,7 @@
       "sh:message": "A high level physical element attribute may be an instance of a physical element attribute."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/physical-element-attribute-3se-069e3c5af9167fb3#functional-element-attribute-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/physical-element-attribute-3se-069e3c5af9167fb3#functional-element-attribute-allocation-06b27e6bf85c7294",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-element-attribute-3se-069dcf93699c7864"
@@ -98,7 +98,7 @@
       "sh:message": "A functional element attribute is allocated to a physical element attribute."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/physical-element-attribute-3se-069e3c5af9167fb3#system-non-functional-req-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/physical-element-attribute-3se-069e3c5af9167fb3#system-non-functional-req-allocation-06b27e6bf85c739d",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-non-functional-req-3se-069be64e18a67d6e"
@@ -121,7 +121,7 @@
     }
   ],
   "entryCreated": "2026-04-13",
-  "entryModified": "2026-11-21",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"

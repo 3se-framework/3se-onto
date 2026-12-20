@@ -90,7 +90,7 @@
       "sh:message": "A system architecture constraint is allocated to a system element interface."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-element-interface-3se-069cd5b860d1741a#system-element-interface-attribute-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-interface-3se-069cd5b860d1741a#system-element-interface-attribute-allocation-06b27e6bf88a7a06",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-interface-attribute-3se-069ebbb4e70678ed"
@@ -112,7 +112,7 @@
       "sh:message": "A system element interface attribute is allocated to a system element interface."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-element-interface-3se-069cd5b860d1741a#flow-conveyance",
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-interface-3se-069cd5b860d1741a#flow-conveyance-06b27e6bf88a7a91",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-interface-3se-069cd5b860d1741a"
@@ -133,7 +133,7 @@
     }
   ],
   "entryCreated": "2026-04-01",
-  "entryModified": "2026-11-22",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"

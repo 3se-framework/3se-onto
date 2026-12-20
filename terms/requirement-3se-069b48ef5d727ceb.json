@@ -13,7 +13,7 @@
   },
   "@id": "https://www.3se.info/3se-onto/terms/requirement-3se-069b48ef5d727ceb",
   "entryCreated": "2026-03-13",
-  "entryModified": "2026-11-21",
+  "entryModified": "2026-12-20",
   "related": [
     "https://www.3se.info/3se-onto/terms/attribute-3se-069b72bee1327dcf",
     "https://www.3se.info/3se-onto/terms/goal-3se-069b48ef5d2171ed",
@@ -27,7 +27,7 @@
   ],
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/requirement-3se-069b48ef5d727ceb#requirement-validation-case-evaluation",
+      "@id": "https://www.3se.info/3se-onto/terms/requirement-3se-069b48ef5d727ceb#requirement-validation-case-evaluation-06b27e6bf8667d2e",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/requirement-3se-069b48ef5d727ceb"
@@ -49,7 +49,7 @@
       "sh:message": "A requirement is evaluated by a requirement validation case."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/requirement-3se-069b48ef5d727ceb#validation-case-evaluation",
+      "@id": "https://www.3se.info/3se-onto/terms/requirement-3se-069b48ef5d727ceb#validation-case-evaluation-06b27e6bf8667dd2",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/requirement-3se-069b48ef5d727ceb"

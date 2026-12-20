@@ -12,14 +12,14 @@
   ],
   "@id": "https://www.3se.info/3se-onto/terms/interdependent-system-physical-element-3se-069fde073ff3729e",
   "entryCreated": "2026-05-08",
-  "entryModified": "2026-11-21",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/interdependent-system-physical-element-3se-069fde073ff3729e#interdependent-system-functional-element-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/interdependent-system-physical-element-3se-069fde073ff3729e#interdependent-system-functional-element-allocation-06b27e6bf8567c1a",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/interdependent-system-physical-element-3se-069fde073ff3729e"
@@ -39,7 +39,7 @@
       "sh:message": "An interdependent system physical element allocates at least one interdependent system functional element."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/interdependent-system-physical-element-3se-069fde073ff3729e#physical-interface-exposure",
+      "@id": "https://www.3se.info/3se-onto/terms/interdependent-system-physical-element-3se-069fde073ff3729e#physical-interface-exposure-06b27e6bf8567c91",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/interdependent-system-physical-element-3se-069fde073ff3729e"

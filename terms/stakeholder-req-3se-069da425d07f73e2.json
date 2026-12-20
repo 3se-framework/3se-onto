@@ -21,14 +21,14 @@
   ],
   "@id": "https://www.3se.info/3se-onto/terms/stakeholder-req-3se-069da425d07f73e2",
   "entryCreated": "2026-04-11",
-  "entryModified": "2026-11-08",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/stakeholder-req-3se-069da425d07f73e2#system-req-composition",
+      "@id": "https://www.3se.info/3se-onto/terms/stakeholder-req-3se-069da425d07f73e2#system-req-composition-06b27e6bf87d7ba3",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/stakeholder-req-3se-069da425d07f73e2"
@@ -48,7 +48,7 @@
       "sh:message": "A stakeholder requirement is composed of at least one system requirement."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/stakeholder-req-3se-069da425d07f73e2#stakeholder-req-validation-case-evaluation",
+      "@id": "https://www.3se.info/3se-onto/terms/stakeholder-req-3se-069da425d07f73e2#stakeholder-req-validation-case-evaluation-06b27e6bf87d7c32",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/stakeholder-req-3se-069da425d07f73e2"
@@ -70,7 +70,7 @@
       "sh:message": "A stakeholder requirement is evaluated by a stakeholder requirement validation case."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/stakeholder-req-3se-069da425d07f73e2#stakeholder-validation-case-evaluation",
+      "@id": "https://www.3se.info/3se-onto/terms/stakeholder-req-3se-069da425d07f73e2#stakeholder-validation-case-evaluation-06b27e6bf87d7c7c",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/stakeholder-req-3se-069da425d07f73e2"

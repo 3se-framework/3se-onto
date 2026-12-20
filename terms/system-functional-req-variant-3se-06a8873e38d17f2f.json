@@ -16,14 +16,14 @@
     "https://www.3se.info/3se-onto/terms/variant-3se-06a8873e39297fe5"
   ],
   "entryCreated": "2026-08-21",
-  "entryModified": "2026-11-08",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-functional-req-variant-3se-06a8873e38d17f2f#system-element-functional-req-composition",
+      "@id": "https://www.3se.info/3se-onto/terms/system-functional-req-variant-3se-06a8873e38d17f2f#system-element-functional-req-composition-06b27e6bf8967c33",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-functional-req-variant-3se-06a8873e38d17f2f"
@@ -43,7 +43,7 @@
       "sh:message": "A system functional requirement variant is composed of at least one system element functional requirement."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-functional-req-variant-3se-06a8873e38d17f2f#system-element-functional-req-variant-composition",
+      "@id": "https://www.3se.info/3se-onto/terms/system-functional-req-variant-3se-06a8873e38d17f2f#system-element-functional-req-variant-composition-06b27e6bf8967d7a",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-functional-req-variant-3se-06a8873e38d17f2f"

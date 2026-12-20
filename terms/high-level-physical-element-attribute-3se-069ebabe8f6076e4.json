@@ -60,7 +60,7 @@
       "sh:message": "A high level physical element attribute allocates at least one high level functional element attribute."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/high-level-physical-element-attribute-3se-069ebabe8f6076e4#high-level-functional-element-attribute-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/high-level-physical-element-attribute-3se-069ebabe8f6076e4#high-level-functional-element-attribute-allocation-06b27e6bf8507f43",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/high-level-functional-element-attribute-3se-069ebabe8f57748e"
@@ -83,7 +83,7 @@
     }
   ],
   "entryCreated": "2026-04-24",
-  "entryModified": "2026-11-21",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"

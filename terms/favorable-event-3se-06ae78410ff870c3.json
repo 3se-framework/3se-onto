@@ -18,14 +18,14 @@
     "https://www.3se.info/3se-onto/terms/system-3se-069b85f238f3792d"
   ],
   "entryCreated": "2026-11-01",
-  "entryModified": "2026-11-21",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/favorable-event-3se-06ae78410ff870c3#promising-situation-trigger",
+      "@id": "https://www.3se.info/3se-onto/terms/favorable-event-3se-06ae78410ff870c3#promising-situation-trigger-06b27e6bf83d718f",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/promising-situation-3se-06ae78411036741e"

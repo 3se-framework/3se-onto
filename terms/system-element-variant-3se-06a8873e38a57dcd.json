@@ -83,7 +83,7 @@
       "sh:message": "A system variant may be an instance of a system element variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-element-variant-3se-06a8873e38a57dcd#physical-element-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-variant-3se-06a8873e38a57dcd#physical-element-allocation-06b27e6bf892709a",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-variant-3se-06a8873e38a57dcd"
@@ -103,7 +103,7 @@
       "sh:message": "A system element variant allocates at least one physical element."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-element-variant-3se-06a8873e38a57dcd#system-element-attribute-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-variant-3se-06a8873e38a57dcd#system-element-attribute-allocation-06b27e6bf8927181",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-attribute-3se-069dd064716473a4"
@@ -125,7 +125,7 @@
       "sh:message": "A system element attribute is allocated to a system element variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-element-variant-3se-06a8873e38a57dcd#system-element-attribute-variant-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-variant-3se-06a8873e38a57dcd#system-element-attribute-variant-allocation-06b27e6bf89271ef",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-variant-3se-06a8873e38a57dcd"
@@ -145,7 +145,7 @@
       "sh:message": "A system element variant allocates at least one system element attribute variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-element-variant-3se-06a8873e38a57dcd#system-element-interface-exposure",
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-variant-3se-06a8873e38a57dcd#system-element-interface-exposure-06b27e6bf8927232",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-variant-3se-06a8873e38a57dcd"
@@ -165,7 +165,7 @@
       "sh:message": "A system element variant exposes at least one system element interface."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-element-variant-3se-06a8873e38a57dcd#system-element-interface-variant-exposure",
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-variant-3se-06a8873e38a57dcd#system-element-interface-variant-exposure-06b27e6bf89272bb",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-variant-3se-06a8873e38a57dcd"
@@ -186,7 +186,7 @@
     }
   ],
   "entryCreated": "2026-03-16",
-  "entryModified": "2026-11-21",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"

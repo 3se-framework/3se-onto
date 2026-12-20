@@ -41,7 +41,7 @@
       "sh:message": "A hardware block state allocates at least one hardware block function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/hardware-block-state-3se-069dc15cd0fc7d86#transition-firing",
+      "@id": "https://www.3se.info/3se-onto/terms/hardware-block-state-3se-069dc15cd0fc7d86#transition-firing-06b27e6bf8497549",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/transition-3se-06a087faa8137596"
@@ -64,7 +64,7 @@
     }
   ],
   "entryCreated": "2026-04-12",
-  "entryModified": "2026-11-21",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"

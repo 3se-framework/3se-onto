@@ -26,14 +26,14 @@
     "https://www.3se.info/3se-onto/terms/variability-analysis-3se-06a888a0c0817f9b"
   ],
   "entryCreated": "2026-08-21",
-  "entryModified": "2026-11-21",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/functional-element-variant-3se-06a8873e37657804#system-element-state-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/functional-element-variant-3se-06a8873e37657804#system-element-state-allocation-06b27e6bf8427182",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-element-variant-3se-06a8873e37657804"
@@ -53,7 +53,7 @@
       "sh:message": "A functional element variant allocates at least one system element state."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/functional-element-variant-3se-06a8873e37657804#system-element-state-variant-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/functional-element-variant-3se-06a8873e37657804#system-element-state-variant-allocation-06b27e6bf8427252",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-element-variant-3se-06a8873e37657804"
@@ -73,7 +73,7 @@
       "sh:message": "A functional element variant allocates at least one system element state variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/functional-element-variant-3se-06a8873e37657804#functional-element-attribute-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/functional-element-variant-3se-06a8873e37657804#functional-element-attribute-allocation-06b27e6bf84272a2",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-element-attribute-3se-069dcf93699c7864"
@@ -95,7 +95,7 @@
       "sh:message": "A functional element attribute is allocated to a functional element variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/functional-element-variant-3se-06a8873e37657804#functional-element-attribute-variant-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/functional-element-variant-3se-06a8873e37657804#functional-element-attribute-variant-allocation-06b27e6bf84272dd",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-element-variant-3se-06a8873e37657804"
@@ -115,7 +115,7 @@
       "sh:message": "A functional element variant allocates at least one functional element attribute variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/functional-element-variant-3se-06a8873e37657804#high-level-functional-element-variant-can-be",
+      "@id": "https://www.3se.info/3se-onto/terms/functional-element-variant-3se-06a8873e37657804#high-level-functional-element-variant-can-be-06b27e6bf8427320",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/high-level-functional-element-variant-3se-06a8873e378f742b"
@@ -137,7 +137,7 @@
       "sh:message": "A high level functional element variant may be an instance of a functional element variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/functional-element-variant-3se-06a8873e37657804#functional-interface-exposure",
+      "@id": "https://www.3se.info/3se-onto/terms/functional-element-variant-3se-06a8873e37657804#functional-interface-exposure-06b27e6bf842735e",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-element-variant-3se-06a8873e37657804"
@@ -157,7 +157,7 @@
       "sh:message": "A functional element variant exposes at least one functional interface."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/functional-element-variant-3se-06a8873e37657804#functional-interface-variant-exposure",
+      "@id": "https://www.3se.info/3se-onto/terms/functional-element-variant-3se-06a8873e37657804#functional-interface-variant-exposure-06b27e6bf842739a",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/functional-element-variant-3se-06a8873e37657804"

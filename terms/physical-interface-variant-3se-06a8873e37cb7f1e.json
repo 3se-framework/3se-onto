@@ -25,14 +25,14 @@
     "https://www.3se.info/3se-onto/terms/variability-analysis-3se-06a888a0c0817f9b"
   ],
   "entryCreated": "2026-08-21",
-  "entryModified": "2026-11-08",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/physical-interface-variant-3se-06a8873e37cb7f1e#exchange-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/physical-interface-variant-3se-06a8873e37cb7f1e#exchange-allocation-06b27e6bf8607cf5",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-interface-variant-3se-06a8873e37cb7f1e"
@@ -52,7 +52,7 @@
       "sh:message": "A physical interface variant allocates at least one exchange."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/physical-interface-variant-3se-06a8873e37cb7f1e#physical-interface-attribute-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/physical-interface-variant-3se-06a8873e37cb7f1e#physical-interface-attribute-allocation-06b27e6bf8607d7f",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-interface-attribute-3se-069ebbb4e6e37c25"
@@ -74,7 +74,7 @@
       "sh:message": "A physical interface attribute is allocated to a physical interface variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/physical-interface-variant-3se-06a8873e37cb7f1e#physical-interface-attribute-variant-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/physical-interface-variant-3se-06a8873e37cb7f1e#physical-interface-attribute-variant-allocation-06b27e6bf8607dc8",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-interface-variant-3se-06a8873e37cb7f1e"
@@ -94,7 +94,7 @@
       "sh:message": "A physical interface variant allocates at least one physical interface attribute variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/physical-interface-variant-3se-06a8873e37cb7f1e#functional-interface-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/physical-interface-variant-3se-06a8873e37cb7f1e#functional-interface-allocation-06b27e6bf8607e05",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-interface-variant-3se-06a8873e37cb7f1e"
@@ -114,7 +114,7 @@
       "sh:message": "A physical interface variant allocates at least one functional interface."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/physical-interface-variant-3se-06a8873e37cb7f1e#functional-interface-variant-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/physical-interface-variant-3se-06a8873e37cb7f1e#functional-interface-variant-allocation-06b27e6bf8607e40",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-interface-variant-3se-06a8873e37cb7f1e"
@@ -134,7 +134,7 @@
       "sh:message": "A physical interface variant allocates at least one functional interface variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/physical-interface-variant-3se-06a8873e37cb7f1e#system-architecture-constraint-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/physical-interface-variant-3se-06a8873e37cb7f1e#system-architecture-constraint-allocation-06b27e6bf8607e7d",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-architecture-constraint-3se-069c957ec9bf7e49"
@@ -156,7 +156,7 @@
       "sh:message": "A system architecture constraint is allocated to a physical interface variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/physical-interface-variant-3se-06a8873e37cb7f1e#system-architecture-constraint-variant-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/physical-interface-variant-3se-06a8873e37cb7f1e#system-architecture-constraint-variant-allocation-06b27e6bf8607eb6",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-interface-variant-3se-06a8873e37cb7f1e"
@@ -176,7 +176,7 @@
       "sh:message": "A physical interface variant allocates at least one system architecture constraint variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/physical-interface-variant-3se-06a8873e37cb7f1e#exchange-conveyance",
+      "@id": "https://www.3se.info/3se-onto/terms/physical-interface-variant-3se-06a8873e37cb7f1e#exchange-conveyance-06b27e6bf8607ef1",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-interface-variant-3se-06a8873e37cb7f1e"

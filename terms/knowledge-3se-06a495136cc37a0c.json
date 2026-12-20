@@ -20,14 +20,14 @@
     "https://www.3se.info/3se-onto/terms/top-level-ontology-3se-06af0c17370c7695"
   ],
   "entryCreated": "2026-07-04",
-  "entryModified": "2026-11-21",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/knowledge-3se-06a495136cc37a0c#information-composition",
+      "@id": "https://www.3se.info/3se-onto/terms/knowledge-3se-06a495136cc37a0c#information-composition-06b27e6bf85872dc",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/knowledge-3se-06a495136cc37a0c"

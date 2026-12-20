@@ -24,14 +24,14 @@
     "https://www.3se.info/3se-onto/terms/variability-analysis-3se-06a888a0c0817f9b"
   ],
   "entryCreated": "2026-08-21",
-  "entryModified": "2026-11-08",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-function-variant-3se-06a8873e38c67db1#system-activity-variant-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/system-function-variant-3se-06a8873e38c67db1#system-activity-variant-allocation-06b27e6bf8957817",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-function-variant-3se-06a8873e38c67db1"
@@ -51,7 +51,7 @@
       "sh:message": "A system function variant allocates at least one system activity variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-function-variant-3se-06a8873e38c67db1#system-functional-req-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/system-function-variant-3se-06a8873e38c67db1#system-functional-req-allocation-06b27e6bf89578a9",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-functional-req-3se-069be64e189d7ee9"
@@ -73,7 +73,7 @@
       "sh:message": "A system functional requirement is allocated to a system function variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-function-variant-3se-06a8873e38c67db1#system-functional-req-variant-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/system-function-variant-3se-06a8873e38c67db1#system-functional-req-variant-allocation-06b27e6bf89578f1",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-function-variant-3se-06a8873e38c67db1"
@@ -93,7 +93,7 @@
       "sh:message": "A system function variant allocates at least one system functional requirement variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-function-variant-3se-06a8873e38c67db1#system-function-attribute-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/system-function-variant-3se-06a8873e38c67db1#system-function-attribute-allocation-06b27e6bf8957930",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-function-attribute-3se-069dcf9369c8775d"
@@ -115,7 +115,7 @@
       "sh:message": "A system function attribute is allocated to a system function variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-function-variant-3se-06a8873e38c67db1#system-function-attribute-variant-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/system-function-variant-3se-06a8873e38c67db1#system-function-attribute-variant-allocation-06b27e6bf8957969",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-function-variant-3se-06a8873e38c67db1"
@@ -135,7 +135,7 @@
       "sh:message": "A system function variant allocates at least one system function attribute variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-function-variant-3se-06a8873e38c67db1#system-element-function-composition",
+      "@id": "https://www.3se.info/3se-onto/terms/system-function-variant-3se-06a8873e38c67db1#system-element-function-composition-06b27e6bf89579a4",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-function-variant-3se-06a8873e38c67db1"
@@ -155,7 +155,7 @@
       "sh:message": "A system function variant is composed of at least one system element function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-function-variant-3se-06a8873e38c67db1#system-element-function-variant-composition",
+      "@id": "https://www.3se.info/3se-onto/terms/system-function-variant-3se-06a8873e38c67db1#system-element-function-variant-composition-06b27e6bf89579de",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-function-variant-3se-06a8873e38c67db1"

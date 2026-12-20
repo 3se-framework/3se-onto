@@ -17,7 +17,7 @@
     "https://www.3se.info/3se-onto/terms/data-3se-069bc4ea52e671c7"
   ],
   "entryCreated": "2026-03-21",
-  "entryModified": "2026-11-21",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
@@ -30,7 +30,7 @@
   ],
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/software-component-function-3se-069dc076d3e579da#software-unit-function-composition",
+      "@id": "https://www.3se.info/3se-onto/terms/software-component-function-3se-069dc076d3e579da#software-unit-function-composition-06b27e6bf877768e",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/software-component-function-3se-069dc076d3e579da"

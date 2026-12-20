@@ -31,14 +31,14 @@
     "https://www.3se.info/3se-onto/terms/variant-3se-06a8873e39297fe5"
   ],
   "entryCreated": "2026-08-21",
-  "entryModified": "2026-11-21",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39#system-feature-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39#system-feature-allocation-06b27e6bf89d7b79",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39"
@@ -58,7 +58,7 @@
       "sh:message": "A system service variant allocates at least one system feature."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39#system-feature-variant-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39#system-feature-variant-allocation-06b27e6bf89d7c07",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39"
@@ -78,7 +78,7 @@
       "sh:message": "A system service variant allocates at least one system feature variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39#system-attribute-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39#system-attribute-allocation-06b27e6bf89d7c96",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-attribute-3se-069dcf9369b672e3"
@@ -100,7 +100,7 @@
       "sh:message": "A system attribute is allocated to a system service variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39#system-attribute-variant-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39#system-attribute-variant-allocation-06b27e6bf89d7d07",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39"
@@ -120,7 +120,7 @@
       "sh:message": "A system service variant allocates at least one system attribute variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39#asset-can-be",
+      "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39#asset-can-be-06b27e6bf89d7d43",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/asset-3se-069c16c95ac27b16"
@@ -142,7 +142,7 @@
       "sh:message": "An asset may be an instance of a system service variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39#asset-variant-can-be",
+      "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39#asset-variant-can-be-06b27e6bf89d7d88",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/asset-variant-3se-06a8873e3730732e"
@@ -164,7 +164,7 @@
       "sh:message": "An asset variant may be an instance of a system service variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39#service-mean-composition",
+      "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39#service-mean-composition-06b27e6bf89d7dc3",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39"
@@ -184,7 +184,7 @@
       "sh:message": "A system service variant is composed of at least one service mean."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39#service-mean-variant-composition",
+      "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39#service-mean-variant-composition-06b27e6bf89d7dfc",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39"
@@ -204,7 +204,7 @@
       "sh:message": "A system service variant is composed of at least one service mean variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39#service-contract-variant-composition",
+      "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39#service-contract-variant-composition-06b27e6bf89d7e38",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39"
@@ -224,7 +224,7 @@
       "sh:message": "A system service variant is composed of at least one service contract variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39#service-level-agreement-variant-composition",
+      "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39#service-level-agreement-variant-composition-06b27e6bf89d7e72",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39"
@@ -244,7 +244,7 @@
       "sh:message": "A system service variant is composed of at least one service level agreement variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39#system-variant-representation",
+      "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39#system-variant-representation-06b27e6bf89d7ead",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39"

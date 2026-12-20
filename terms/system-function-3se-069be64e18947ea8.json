@@ -106,7 +106,7 @@
       "sh:message": "A system functional requirement is allocated to a system function."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-function-3se-069be64e18947ea8#system-function-attribute-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/system-function-3se-069be64e18947ea8#system-function-attribute-allocation-06b27e6bf893731f",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-function-attribute-3se-069dcf9369c8775d"
@@ -129,7 +129,7 @@
     }
   ],
   "entryCreated": "2026-03-21",
-  "entryModified": "2026-11-22",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"

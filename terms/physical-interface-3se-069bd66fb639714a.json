@@ -27,7 +27,7 @@
     "https://www.3se.info/3se-onto/terms/exchange-3se-069bc4ea5316749f"
   ],
   "entryCreated": "2026-03-20",
-  "entryModified": "2026-11-22",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
@@ -78,7 +78,7 @@
       "sh:message": "A system constraint is allocated to a physical interface."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/physical-interface-3se-069bd66fb639714a#physical-interface-attribute-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/physical-interface-3se-069bd66fb639714a#physical-interface-attribute-allocation-06b27e6bf85f7362",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-interface-attribute-3se-069ebbb4e6e37c25"
@@ -100,7 +100,7 @@
       "sh:message": "A physical interface attribute is allocated to a physical interface."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/physical-interface-3se-069bd66fb639714a#functional-interface-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/physical-interface-3se-069bd66fb639714a#functional-interface-allocation-06b27e6bf85f73e7",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-interface-3se-069bd66fb639714a"
@@ -120,7 +120,7 @@
       "sh:message": "A physical interface allocates at least one functional interface."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/physical-interface-3se-069bd66fb639714a#exchange-conveyance",
+      "@id": "https://www.3se.info/3se-onto/terms/physical-interface-3se-069bd66fb639714a#exchange-conveyance-06b27e6bf85f742f",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-interface-3se-069bd66fb639714a"

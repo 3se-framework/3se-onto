@@ -107,7 +107,7 @@
       "sh:message": "A system architecture constraint is allocated to a system element state."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-element-state-3se-069c995b153b7534#hardware-state-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-state-3se-069c995b153b7534#hardware-state-allocation-06b27e6bf88e7c39",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-state-3se-069c995b153b7534"
@@ -127,7 +127,7 @@
       "sh:message": "A system element state allocates at least one hardware state."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-element-state-3se-069c995b153b7534#software-state-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-state-3se-069c995b153b7534#software-state-allocation-06b27e6bf88e7cc0",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-state-3se-069c995b153b7534"
@@ -147,7 +147,7 @@
       "sh:message": "A system element state allocates at least one software state."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-element-state-3se-069c995b153b7534#system-element-state-attribute-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-state-3se-069c995b153b7534#system-element-state-attribute-allocation-06b27e6bf88e7d08",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-state-attribute-3se-069ebabe8f7a7daf"
@@ -169,7 +169,7 @@
       "sh:message": "A system element state attribute is allocated to a system element state."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-element-state-3se-069c995b153b7534#transition-firing",
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-state-3se-069c995b153b7534#transition-firing-06b27e6bf88e7d44",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/transition-3se-06a087faa8137596"
@@ -192,7 +192,7 @@
     }
   ],
   "entryCreated": "2026-03-29",
-  "entryModified": "2026-11-22",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"

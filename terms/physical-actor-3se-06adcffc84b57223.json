@@ -16,14 +16,14 @@
     "https://www.3se.info/3se-onto/terms/system-3se-069b85f238f3792d"
   ],
   "entryCreated": "2026-10-24",
-  "entryModified": "2026-11-21",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/physical-actor-3se-06adcffc84b57223#functional-actor-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/physical-actor-3se-06adcffc84b57223#functional-actor-allocation-06b27e6bf85a7cf6",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-actor-3se-06adcffc84b57223"
@@ -43,7 +43,7 @@
       "sh:message": "A physical actor allocates at least one functional actor."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/physical-actor-3se-06adcffc84b57223#physical-interface-exposure",
+      "@id": "https://www.3se.info/3se-onto/terms/physical-actor-3se-06adcffc84b57223#physical-interface-exposure-06b27e6bf85a7da1",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-actor-3se-06adcffc84b57223"

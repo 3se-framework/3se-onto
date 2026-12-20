@@ -43,7 +43,7 @@
       "sh:message": "A hardware interface is composed of at least one hardware block interface."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/hardware-interface-3se-069bd66fb6017920#exchange-conveyance",
+      "@id": "https://www.3se.info/3se-onto/terms/hardware-interface-3se-069bd66fb6017920#exchange-conveyance-06b27e6bf84a7cec",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/hardware-interface-3se-069bd66fb6017920"
@@ -64,7 +64,7 @@
     }
   ],
   "entryCreated": "2026-03-20",
-  "entryModified": "2026-11-21",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"

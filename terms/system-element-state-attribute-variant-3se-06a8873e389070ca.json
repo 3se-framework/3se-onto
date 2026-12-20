@@ -19,14 +19,14 @@
     "https://www.3se.info/3se-onto/terms/variant-3se-06a8873e39297fe5"
   ],
   "entryCreated": "2026-08-21",
-  "entryModified": "2026-11-08",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-element-state-attribute-variant-3se-06a8873e389070ca#system-architecture-constraint-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-state-attribute-variant-3se-06a8873e389070ca#system-architecture-constraint-allocation-06b27e6bf89075b2",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-architecture-constraint-3se-069c957ec9bf7e49"
@@ -48,7 +48,7 @@
       "sh:message": "A system architecture constraint is allocated to a system element state attribute variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-element-state-attribute-variant-3se-06a8873e389070ca#system-architecture-constraint-variant-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-state-attribute-variant-3se-06a8873e389070ca#system-architecture-constraint-variant-allocation-06b27e6bf8907701",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-state-attribute-variant-3se-06a8873e389070ca"
@@ -68,7 +68,7 @@
       "sh:message": "A system element state attribute variant allocates at least one system architecture constraint variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-element-state-attribute-variant-3se-06a8873e389070ca#system-state-attribute-variant-can-be",
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-state-attribute-variant-3se-06a8873e389070ca#system-state-attribute-variant-can-be-06b27e6bf8907758",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-state-attribute-variant-3se-06a8873e38fe7bff"

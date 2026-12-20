@@ -25,14 +25,14 @@
     "https://www.3se.info/3se-onto/terms/interdependent-system-physical-element-3se-069fde073ff3729e"
   ],
   "entryCreated": "2026-03-24",
-  "entryModified": "2026-11-21",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/interdependent-system-3se-069c2e3021d47617#interdependent-system-physical-element-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/interdependent-system-3se-069c2e3021d47617#interdependent-system-physical-element-allocation-06b27e6bf85575a8",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/interdependent-system-3se-069c2e3021d47617"
@@ -52,7 +52,7 @@
       "sh:message": "An interdependent system allocates at least one interdependent system physical element."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/interdependent-system-3se-069c2e3021d47617#system-interface-exposure",
+      "@id": "https://www.3se.info/3se-onto/terms/interdependent-system-3se-069c2e3021d47617#system-interface-exposure-06b27e6bf8557632",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/interdependent-system-3se-069c2e3021d47617"
@@ -72,7 +72,7 @@
       "sh:message": "An interdependent system exposes at least one system interface."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/interdependent-system-3se-069c2e3021d47617#system-element-interface-exposure",
+      "@id": "https://www.3se.info/3se-onto/terms/interdependent-system-3se-069c2e3021d47617#system-element-interface-exposure-06b27e6bf855767e",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/interdependent-system-3se-069c2e3021d47617"

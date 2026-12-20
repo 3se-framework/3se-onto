@@ -44,7 +44,7 @@
       "sh:message": "A system constraint is composed of at least one system element constraint."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-constraint-3se-069be64e188b7d26#system-constraint-validation-case-evaluation",
+      "@id": "https://www.3se.info/3se-onto/terms/system-constraint-3se-069be64e188b7d26#system-constraint-validation-case-evaluation-06b27e6bf883754d",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-constraint-3se-069be64e188b7d26"
@@ -66,7 +66,7 @@
       "sh:message": "A system constraint is evaluated by a system constraint validation case."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-constraint-3se-069be64e188b7d26#system-validation-case-evaluation",
+      "@id": "https://www.3se.info/3se-onto/terms/system-constraint-3se-069be64e188b7d26#system-validation-case-evaluation-06b27e6bf88375f7",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-constraint-3se-069be64e188b7d26"
@@ -89,7 +89,7 @@
     }
   ],
   "entryCreated": "2026-03-21",
-  "entryModified": "2026-11-21",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"

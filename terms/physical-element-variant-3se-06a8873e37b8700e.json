@@ -29,14 +29,14 @@
     "https://www.3se.info/3se-onto/terms/variability-analysis-3se-06a888a0c0817f9b"
   ],
   "entryCreated": "2026-08-21",
-  "entryModified": "2026-11-21",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e#functional-element-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e#functional-element-allocation-06b27e6bf85d7c01",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e"
@@ -56,7 +56,7 @@
       "sh:message": "A physical element variant allocates at least one functional element."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e#functional-element-variant-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e#functional-element-variant-allocation-06b27e6bf85d7c81",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e"
@@ -76,7 +76,7 @@
       "sh:message": "A physical element variant allocates at least one functional element variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e#physical-element-attribute-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e#physical-element-attribute-allocation-06b27e6bf85d7cc9",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-element-attribute-3se-069e3c5af9167fb3"
@@ -98,7 +98,7 @@
       "sh:message": "A physical element attribute is allocated to a physical element variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e#physical-element-attribute-variant-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e#physical-element-attribute-variant-allocation-06b27e6bf85d7d06",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e"
@@ -118,7 +118,7 @@
       "sh:message": "A physical element variant allocates at least one physical element attribute variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e#system-constraint-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e#system-constraint-allocation-06b27e6bf85d7d42",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-constraint-3se-069be64e188b7d26"
@@ -140,7 +140,7 @@
       "sh:message": "A system constraint is allocated to a physical element variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e#system-constraint-variant-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e#system-constraint-variant-allocation-06b27e6bf85d7d7d",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e"
@@ -160,7 +160,7 @@
       "sh:message": "A physical element variant allocates at least one system constraint variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e#high-level-physical-element-variant-can-be",
+      "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e#high-level-physical-element-variant-can-be-06b27e6bf85d7db8",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/high-level-physical-element-variant-3se-06a8873e37a378a2"
@@ -182,7 +182,7 @@
       "sh:message": "A high level physical element variant may be an instance of a physical element variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e#physical-interface-exposure",
+      "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e#physical-interface-exposure-06b27e6bf85d7df1",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e"
@@ -202,7 +202,7 @@
       "sh:message": "A physical element variant exposes at least one physical interface."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e#physical-interface-variant-exposure",
+      "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e#physical-interface-variant-exposure-06b27e6bf85d7e2a",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e"

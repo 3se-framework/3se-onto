@@ -16,14 +16,14 @@
     "https://www.3se.info/3se-onto/terms/physical-interface-3se-069bd66fb639714a"
   ],
   "entryCreated": "2026-08-31",
-  "entryModified": "2026-11-08",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/site-3se-06a95e75a9b67094#physical-element-hosting",
+      "@id": "https://www.3se.info/3se-onto/terms/site-3se-06a95e75a9b67094#physical-element-hosting-06b27e6bf87578b3",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-element-3se-069b9d2c8dce7f9b"
@@ -45,7 +45,7 @@
       "sh:message": "A physical element is hosted by a site."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/site-3se-06a95e75a9b67094#material-entity-hosting",
+      "@id": "https://www.3se.info/3se-onto/terms/site-3se-06a95e75a9b67094#material-entity-hosting-06b27e6bf8757942",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/material-entity-3se-06a95e75a9827211"
@@ -67,7 +67,7 @@
       "sh:message": "A material entity is hosted by a site."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/site-3se-06a95e75a9b67094#physical-interface-boundary",
+      "@id": "https://www.3se.info/3se-onto/terms/site-3se-06a95e75a9b67094#physical-interface-boundary-06b27e6bf8757990",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/site-3se-06a95e75a9b67094"

@@ -13,7 +13,7 @@
   },
   "@id": "https://www.3se.info/3se-onto/terms/epic-3se-069b48ef5cfd71ab",
   "entryCreated": "2026-03-13",
-  "entryModified": "2026-09-11",
+  "entryModified": "2026-12-20",
   "allocates": [
     "https://www.3se.info/3se-onto/terms/iteration-3se-069b48ef5d347061"
   ],
@@ -25,7 +25,7 @@
   ],
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/epic-3se-069b48ef5cfd71ab#iteration-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/epic-3se-069b48ef5cfd71ab#iteration-allocation-06b27e6bf83b7b18",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/epic-3se-069b48ef5cfd71ab"

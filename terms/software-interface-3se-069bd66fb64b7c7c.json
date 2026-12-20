@@ -44,7 +44,7 @@
       "sh:message": "A software interface is composed of at least one software component interface."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/software-interface-3se-069bd66fb64b7c7c#exchange-conveyance",
+      "@id": "https://www.3se.info/3se-onto/terms/software-interface-3se-069bd66fb64b7c7c#exchange-conveyance-06b27e6bf87973fb",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/software-interface-3se-069bd66fb64b7c7c"
@@ -65,7 +65,7 @@
     }
   ],
   "entryCreated": "2026-03-20",
-  "entryModified": "2026-11-21",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"

@@ -27,14 +27,14 @@
     "https://www.3se.info/3se-onto/terms/system-element-interface-3se-069cd5b860d1741a"
   ],
   "entryCreated": "2026-03-24",
-  "entryModified": "2026-11-21",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/interdependent-actor-3se-069c2e3021be796f#physical-interdependent-actor-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/interdependent-actor-3se-069c2e3021be796f#physical-interdependent-actor-allocation-06b27e6bf85470ea",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/interdependent-actor-3se-069c2e3021be796f"
@@ -54,7 +54,7 @@
       "sh:message": "An interdependent actor allocates at least one physical interdependent actor."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/interdependent-actor-3se-069c2e3021be796f#system-interface-exposure",
+      "@id": "https://www.3se.info/3se-onto/terms/interdependent-actor-3se-069c2e3021be796f#system-interface-exposure-06b27e6bf854716f",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/interdependent-actor-3se-069c2e3021be796f"
@@ -74,7 +74,7 @@
       "sh:message": "An interdependent actor exposes at least one system interface."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/interdependent-actor-3se-069c2e3021be796f#system-element-interface-exposure",
+      "@id": "https://www.3se.info/3se-onto/terms/interdependent-actor-3se-069c2e3021be796f#system-element-interface-exposure-06b27e6bf85471c2",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/interdependent-actor-3se-069c2e3021be796f"
@@ -94,7 +94,7 @@
       "sh:message": "An interdependent actor exposes at least one system element interface."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/interdependent-actor-3se-069c2e3021be796f#stakeholder-representation",
+      "@id": "https://www.3se.info/3se-onto/terms/interdependent-actor-3se-069c2e3021be796f#stakeholder-representation-06b27e6bf85471ff",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/interdependent-actor-3se-069c2e3021be796f"

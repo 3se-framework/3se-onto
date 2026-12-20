@@ -21,14 +21,14 @@
     "https://www.3se.info/3se-onto/terms/system-req-validation-3se-06ac91123ba37b2b"
   ],
   "entryCreated": "2026-03-25",
-  "entryModified": "2026-10-09",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-req-3se-069c3bf7714e7351#system-element-req-composition",
+      "@id": "https://www.3se.info/3se-onto/terms/system-req-3se-069c3bf7714e7351#system-element-req-composition-06b27e6bf89c73f3",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-req-3se-069c3bf7714e7351"
@@ -48,7 +48,7 @@
       "sh:message": "A system requirement is composed of at least one system element requirement."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-req-3se-069c3bf7714e7351#system-req-validation-case-evaluation",
+      "@id": "https://www.3se.info/3se-onto/terms/system-req-3se-069c3bf7714e7351#system-req-validation-case-evaluation-06b27e6bf89c74e2",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-req-3se-069c3bf7714e7351"
@@ -70,7 +70,7 @@
       "sh:message": "A system requirement is evaluated by a system requirement validation case."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-req-3se-069c3bf7714e7351#system-validation-case-evaluation",
+      "@id": "https://www.3se.info/3se-onto/terms/system-req-3se-069c3bf7714e7351#system-validation-case-evaluation-06b27e6bf89c7546",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-req-3se-069c3bf7714e7351"

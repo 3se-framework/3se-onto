@@ -40,7 +40,7 @@
       "sh:message": "A system architecture constraint is composed of at least one system element architecture constraint."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architecture-constraint-3se-069c957ec9bf7e49#system-architecture-validation-case-evaluation",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architecture-constraint-3se-069c957ec9bf7e49#system-architecture-validation-case-evaluation-06b27e6bf8817712",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-architecture-constraint-3se-069c957ec9bf7e49"
@@ -62,7 +62,7 @@
       "sh:message": "A system architecture constraint is evaluated by a system architecture validation case."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architecture-constraint-3se-069c957ec9bf7e49#system-validation-case-evaluation",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architecture-constraint-3se-069c957ec9bf7e49#system-validation-case-evaluation-06b27e6bf8817794",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-architecture-constraint-3se-069c957ec9bf7e49"
@@ -85,7 +85,7 @@
     }
   ],
   "entryCreated": "2026-03-29",
-  "entryModified": "2026-11-21",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"

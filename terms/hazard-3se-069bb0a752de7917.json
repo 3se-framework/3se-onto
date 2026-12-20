@@ -22,14 +22,14 @@
     "https://www.3se.info/3se-onto/terms/failure-and-effect-analysis-3se-06a42cbd0bd47657"
   ],
   "entryCreated": "2026-03-18",
-  "entryModified": "2026-11-08",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/hazard-3se-069bb0a752de7917#hazardous-situation-trigger",
+      "@id": "https://www.3se.info/3se-onto/terms/hazard-3se-069bb0a752de7917#hazardous-situation-trigger-06b27e6bf84c790d",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/hazardous-situation-3se-069c1b6f069e7ff8"

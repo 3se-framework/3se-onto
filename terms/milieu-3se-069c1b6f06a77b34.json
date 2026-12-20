@@ -15,14 +15,14 @@
     "https://www.3se.info/3se-onto/terms/interdependence-analysis-3se-069c316c191c7780"
   ],
   "entryCreated": "2026-03-23",
-  "entryModified": "2026-11-08",
+  "entryModified": "2026-12-20",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/milieu-3se-069c1b6f06a77b34#context-activation",
+      "@id": "https://www.3se.info/3se-onto/terms/milieu-3se-069c1b6f06a77b34#context-activation-06b27e6bf8587fd0",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/context-3se-069c1b6f066d7c1e"
