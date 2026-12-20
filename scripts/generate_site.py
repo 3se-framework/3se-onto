@@ -8,6 +8,8 @@
 #     terms/<stem>/index.jsonld           — raw JSON-LD for linked data clients
 #     references/<stem>/index.html        — HTML page for each reference
 #     references/<stem>/index.jsonld      — raw JSON-LD for linked data clients
+#     shacl/3se-shapes.ttl                — SHACL shapes (hasShape of the terms)
+#     shacl/3se-classes.ttl               — class hierarchy the shapes need
 #
 # Content negotiation:
 #   Each HTML page embeds a <script type="application/ld+json"> block and a
@@ -20,6 +22,8 @@ import shutil
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
+
+import generate_shacl
 
 TERMS_DIR = Path("terms")
 REFERENCES_DIR = Path("references")
@@ -3675,6 +3679,10 @@ def main() -> int:
     (SITE_DIR / "references").mkdir()
     (SITE_DIR / "properties").mkdir()
     (SITE_DIR / "domains").mkdir()
+
+    # SHACL files that models are validated against (scripts/generate_shacl.py)
+    n_shapes, n_links = generate_shacl.build(SITE_DIR / "shacl", TERMS_DIR)
+    print(f"  {n_shapes} shape(s), {n_links} subclass link(s) -> {SITE_DIR / 'shacl'}")
 
     # Index
     (SITE_DIR / "index.html").write_text(

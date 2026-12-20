@@ -21,7 +21,7 @@ scripts/            — validation, injection, generation and status scripts (se
 terms/              — one file per term, 3SE and external (standards, BFO, ...)
                       roles, analyses, breakdown structures and conceptual models are all terms
 glossary.md         — generated, do not edit by hand
-_site/              — generated site build, gitignored
+_site/              — generated site build, gitignored; _site/shacl/ holds the SHACL files 3se-mcp validates models against
 graph_out.json      — untracked scratch output, ignore it
 requirements.txt    — Python dependencies for the scripts
 README.md           — concepts, domains, releases, status lifecycle
@@ -60,7 +60,8 @@ Run from the repo root (scripts use relative `terms/` paths). `pip install -r re
 python scripts/validate_glossary.py          # must pass; CI blocks on it
 python scripts/inject_analysis_roles.py && python scripts/inject_responsible_roles.py
 python scripts/generate_glossary.py          # glossary.md (CI: workflow_dispatch "Generate glossary")
-python scripts/generate_site.py              # _site/ (published via GitHub Pages)
+python scripts/generate_site.py              # _site/ (published via GitHub Pages), incl. _site/shacl/
+python scripts/generate_shacl.py             # _site/shacl/3se-shapes.ttl + 3se-classes.ttl (also run by generate_site.py)
 python scripts/inject_shape_ids.py           # UUIDv7 suffix on bare shape @ids
 python scripts/generate_prolog.py            # axioms/facts.pl (CI regenerates it; not committed)
 swipl -q -g check -t halt axioms/load.pl   # lists violations and warnings; exit 1 on a violation (CI step)

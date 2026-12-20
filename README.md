@@ -105,6 +105,8 @@ Each entry is a JSON-LD file conforming to the `skos:Concept` type, identified b
 
 The ontology is published continuously at [www.3se.info/3se-onto/](https://www.3se.info/3se-onto/), which always reflects the current state of `main`.
 
+The SHACL files that models built with the ontology are validated against (e.g. by `3se-mcp`) are generated from the `hasShape` field of the terms and published with the site, in Turtle: `https://www.3se.info/3se-onto/shacl/3se-shapes.ttl` (the shapes) and `https://www.3se.info/3se-onto/shacl/3se-classes.ttl` (the class hierarchy, so that a shape targeting a class also applies to the instances of its subclasses; give it to the validator with the shapes, e.g. `pyshacl -s 3se-shapes.ttl -e 3se-classes.ttl model.ttl`). Each release snapshot carries its own copy under `<major>-<minor>/shacl/`.
+
 Each release additionally gets a permanent, frozen snapshot at `https://www.3se.info/3se-onto/<major>-<minor>/` — e.g. [www.3se.info/3se-onto/1-0/](https://www.3se.info/3se-onto/1-0/) for release `1.0`. A snapshot never changes once published: it captures the ontology exactly as it stood at that release's tag. Every page includes a version switcher for moving between the latest site and any past release.
 
 Term, reference, and property identifiers (`@id`) are permanent and version-independent — they always resolve under the unversioned `https://www.3se.info/3se-onto/terms/...` base regardless of which release introduced or last touched them. Only the browsable release snapshots are versioned; identifiers never are.
