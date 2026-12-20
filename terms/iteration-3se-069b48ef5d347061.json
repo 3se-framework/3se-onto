@@ -26,7 +26,7 @@
   ],
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/iteration-3se-069b48ef5d347061#release-allocation-06b27e6bf8577ad2",
+      "@id": "https://www.3se.info/3se-onto/terms/iteration-3se-069b48ef5d347061#allocation",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/iteration-3se-069b48ef5d347061"
@@ -37,33 +37,24 @@
           "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
         },
         "sh:qualifiedValueShape": {
-          "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/release-3se-069b48ef5d6a7595"
+          "sh:or": {
+            "@list": [
+              {
+                "sh:class": {
+                  "@id": "https://www.3se.info/3se-onto/terms/release-3se-069b48ef5d6a7595"
+                }
+              },
+              {
+                "sh:class": {
+                  "@id": "https://www.3se.info/3se-onto/terms/project-3se-069b48ef5d5877bf"
+                }
+              }
+            ]
           }
         },
         "sh:qualifiedMinCount": 1
       },
-      "sh:message": "An iteration allocates at least one release."
-    },
-    {
-      "@id": "https://www.3se.info/3se-onto/terms/iteration-3se-069b48ef5d347061#project-allocation-06b27e6bf8577b52",
-      "@type": "sh:NodeShape",
-      "sh:targetClass": {
-        "@id": "https://www.3se.info/3se-onto/terms/iteration-3se-069b48ef5d347061"
-      },
-      "sh:property": {
-        "@type": "sh:PropertyShape",
-        "sh:path": {
-          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
-        },
-        "sh:qualifiedValueShape": {
-          "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/project-3se-069b48ef5d5877bf"
-          }
-        },
-        "sh:qualifiedMinCount": 1
-      },
-      "sh:message": "An iteration allocates at least one project."
+      "sh:message": "An iteration allocates at least one release or project."
     }
   ]
 }

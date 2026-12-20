@@ -23,7 +23,7 @@
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-interface-variant-3se-06a8873e38e87c2b#system-element-interface-composition-06b27e6bf8997186",
+      "@id": "https://www.3se.info/3se-onto/terms/system-interface-variant-3se-06a8873e38e87c2b#composition",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-interface-variant-3se-06a8873e38e87c2b"
@@ -34,33 +34,24 @@
           "@id": "https://www.3se.info/3se-onto/properties/is-composed-of-3se-069c8410612d7439"
         },
         "sh:qualifiedValueShape": {
-          "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/system-element-interface-3se-069cd5b860d1741a"
+          "sh:or": {
+            "@list": [
+              {
+                "sh:class": {
+                  "@id": "https://www.3se.info/3se-onto/terms/system-element-interface-3se-069cd5b860d1741a"
+                }
+              },
+              {
+                "sh:class": {
+                  "@id": "https://www.3se.info/3se-onto/terms/system-element-interface-variant-3se-06a8873e387a7790"
+                }
+              }
+            ]
           }
         },
         "sh:qualifiedMinCount": 1
       },
-      "sh:message": "A system interface variant is composed of at least one system element interface."
-    },
-    {
-      "@id": "https://www.3se.info/3se-onto/terms/system-interface-variant-3se-06a8873e38e87c2b#system-element-interface-variant-composition-06b27e6bf8997211",
-      "@type": "sh:NodeShape",
-      "sh:targetClass": {
-        "@id": "https://www.3se.info/3se-onto/terms/system-interface-variant-3se-06a8873e38e87c2b"
-      },
-      "sh:property": {
-        "@type": "sh:PropertyShape",
-        "sh:path": {
-          "@id": "https://www.3se.info/3se-onto/properties/is-composed-of-3se-069c8410612d7439"
-        },
-        "sh:qualifiedValueShape": {
-          "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/system-element-interface-variant-3se-06a8873e387a7790"
-          }
-        },
-        "sh:qualifiedMinCount": 1
-      },
-      "sh:message": "A system interface variant is composed of at least one system element interface variant."
+      "sh:message": "A system interface variant is composed of at least one system element interface or system element interface variant."
     },
     {
       "@id": "https://www.3se.info/3se-onto/terms/system-interface-variant-3se-06a8873e38e87c2b#system-interface-variant-of-06b27e9f57eb7bb6",

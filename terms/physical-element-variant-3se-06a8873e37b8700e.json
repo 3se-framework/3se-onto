@@ -36,7 +36,7 @@
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e#functional-element-allocation-06b27e6bf85d7c01",
+      "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e#allocation",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e"
@@ -47,33 +47,24 @@
           "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
         },
         "sh:qualifiedValueShape": {
-          "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/functional-element-3se-069b9d2c8d9d7504"
+          "sh:or": {
+            "@list": [
+              {
+                "sh:class": {
+                  "@id": "https://www.3se.info/3se-onto/terms/functional-element-3se-069b9d2c8d9d7504"
+                }
+              },
+              {
+                "sh:class": {
+                  "@id": "https://www.3se.info/3se-onto/terms/functional-element-variant-3se-06a8873e37657804"
+                }
+              }
+            ]
           }
         },
         "sh:qualifiedMinCount": 1
       },
-      "sh:message": "A physical element variant allocates at least one functional element."
-    },
-    {
-      "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e#functional-element-variant-allocation-06b27e6bf85d7c81",
-      "@type": "sh:NodeShape",
-      "sh:targetClass": {
-        "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e"
-      },
-      "sh:property": {
-        "@type": "sh:PropertyShape",
-        "sh:path": {
-          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
-        },
-        "sh:qualifiedValueShape": {
-          "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/functional-element-variant-3se-06a8873e37657804"
-          }
-        },
-        "sh:qualifiedMinCount": 1
-      },
-      "sh:message": "A physical element variant allocates at least one functional element variant."
+      "sh:message": "A physical element variant allocates at least one functional element or functional element variant."
     },
     {
       "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e#physical-element-attribute-allocation-06b27e6bf85d7cc9",
@@ -101,21 +92,23 @@
       "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e#physical-element-attribute-variant-allocation-06b27e6bf85d7d06",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
-        "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e"
+        "@id": "https://www.3se.info/3se-onto/terms/physical-element-attribute-variant-3se-06a8873e37ae7244"
       },
       "sh:property": {
         "@type": "sh:PropertyShape",
         "sh:path": {
-          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+          }
         },
         "sh:qualifiedValueShape": {
           "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/physical-element-attribute-variant-3se-06a8873e37ae7244"
+            "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e"
           }
         },
-        "sh:qualifiedMinCount": 1
+        "sh:qualifiedMinCount": 0
       },
-      "sh:message": "A physical element variant allocates at least one physical element attribute variant."
+      "sh:message": "A physical element attribute variant is allocated to a physical element variant."
     },
     {
       "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e#system-constraint-allocation-06b27e6bf85d7d42",
@@ -143,21 +136,23 @@
       "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e#system-constraint-variant-allocation-06b27e6bf85d7d7d",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
-        "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e"
+        "@id": "https://www.3se.info/3se-onto/terms/system-constraint-variant-3se-06a8873e38317887"
       },
       "sh:property": {
         "@type": "sh:PropertyShape",
         "sh:path": {
-          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+          }
         },
         "sh:qualifiedValueShape": {
           "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/system-constraint-variant-3se-06a8873e38317887"
+            "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e"
           }
         },
-        "sh:qualifiedMinCount": 1
+        "sh:qualifiedMinCount": 0
       },
-      "sh:message": "A physical element variant allocates at least one system constraint variant."
+      "sh:message": "A system constraint variant is allocated to a physical element variant."
     },
     {
       "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e#high-level-physical-element-variant-can-be-06b27e6bf85d7db8",
@@ -182,7 +177,7 @@
       "sh:message": "A high level physical element variant may be an instance of a physical element variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e#physical-interface-exposure-06b27e6bf85d7df1",
+      "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e#exposure",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e"
@@ -193,33 +188,24 @@
           "@id": "https://www.3se.info/3se-onto/properties/exposes-3se-069cd94b8959766f"
         },
         "sh:qualifiedValueShape": {
-          "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/physical-interface-3se-069bd66fb639714a"
+          "sh:or": {
+            "@list": [
+              {
+                "sh:class": {
+                  "@id": "https://www.3se.info/3se-onto/terms/physical-interface-3se-069bd66fb639714a"
+                }
+              },
+              {
+                "sh:class": {
+                  "@id": "https://www.3se.info/3se-onto/terms/physical-interface-variant-3se-06a8873e37cb7f1e"
+                }
+              }
+            ]
           }
         },
         "sh:qualifiedMinCount": 1
       },
-      "sh:message": "A physical element variant exposes at least one physical interface."
-    },
-    {
-      "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e#physical-interface-variant-exposure-06b27e6bf85d7e2a",
-      "@type": "sh:NodeShape",
-      "sh:targetClass": {
-        "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e"
-      },
-      "sh:property": {
-        "@type": "sh:PropertyShape",
-        "sh:path": {
-          "@id": "https://www.3se.info/3se-onto/properties/exposes-3se-069cd94b8959766f"
-        },
-        "sh:qualifiedValueShape": {
-          "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/physical-interface-variant-3se-06a8873e37cb7f1e"
-          }
-        },
-        "sh:qualifiedMinCount": 1
-      },
-      "sh:message": "A physical element variant exposes at least one physical interface variant."
+      "sh:message": "A physical element variant exposes at least one physical interface or physical interface variant."
     },
     {
       "@id": "https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e#physical-element-variant-of-06b27e9f5792790c",

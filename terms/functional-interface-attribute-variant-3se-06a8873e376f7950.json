@@ -49,21 +49,23 @@
       "@id": "https://www.3se.info/3se-onto/terms/functional-interface-attribute-variant-3se-06a8873e376f7950#system-architecture-constraint-variant-allocation-06b27e6bf8447e62",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
-        "@id": "https://www.3se.info/3se-onto/terms/functional-interface-attribute-variant-3se-06a8873e376f7950"
+        "@id": "https://www.3se.info/3se-onto/terms/system-architecture-constraint-variant-3se-06a8873e381d7cb6"
       },
       "sh:property": {
         "@type": "sh:PropertyShape",
         "sh:path": {
-          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+          }
         },
         "sh:qualifiedValueShape": {
           "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/system-architecture-constraint-variant-3se-06a8873e381d7cb6"
+            "@id": "https://www.3se.info/3se-onto/terms/functional-interface-attribute-variant-3se-06a8873e376f7950"
           }
         },
-        "sh:qualifiedMinCount": 1
+        "sh:qualifiedMinCount": 0
       },
-      "sh:message": "A functional interface attribute variant allocates at least one system architecture constraint variant."
+      "sh:message": "A system architecture constraint variant is allocated to a functional interface attribute variant."
     },
     {
       "@id": "https://www.3se.info/3se-onto/terms/functional-interface-attribute-variant-3se-06a8873e376f7950#functional-interface-attribute-variant-of-06b27e9f5782726b",

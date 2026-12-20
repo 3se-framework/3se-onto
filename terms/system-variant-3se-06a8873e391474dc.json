@@ -41,13 +41,24 @@
           "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
         },
         "sh:qualifiedValueShape": {
-          "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/high-level-physical-element-variant-3se-06a8873e37a378a2"
+          "sh:or": {
+            "@list": [
+              {
+                "sh:class": {
+                  "@id": "https://www.3se.info/3se-onto/terms/high-level-physical-element-variant-3se-06a8873e37a378a2"
+                }
+              },
+              {
+                "sh:class": {
+                  "@id": "https://www.3se.info/3se-onto/terms/high-level-physical-element-3se-069c03464ae07399"
+                }
+              }
+            ]
           }
         },
         "sh:qualifiedMinCount": 1
       },
-      "sh:message": "A system variant allocates at least one high level physical element variant."
+      "sh:message": "A system variant allocates at least one high level physical element variant or high level physical element."
     },
     {
       "@id": "https://www.3se.info/3se-onto/terms/system-variant-3se-06a8873e391474dc#system-element-or-variant-composition-06b022bd5af975f3",
@@ -81,26 +92,6 @@
       "sh:message": "A system variant is composed of at least one system element or system element variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-variant-3se-06a8873e391474dc#high-level-physical-element-allocation-06b27e6bf8a27106",
-      "@type": "sh:NodeShape",
-      "sh:targetClass": {
-        "@id": "https://www.3se.info/3se-onto/terms/system-variant-3se-06a8873e391474dc"
-      },
-      "sh:property": {
-        "@type": "sh:PropertyShape",
-        "sh:path": {
-          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
-        },
-        "sh:qualifiedValueShape": {
-          "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/high-level-physical-element-3se-069c03464ae07399"
-          }
-        },
-        "sh:qualifiedMinCount": 1
-      },
-      "sh:message": "A system variant allocates at least one high level physical element."
-    },
-    {
       "@id": "https://www.3se.info/3se-onto/terms/system-variant-3se-06a8873e391474dc#system-attribute-allocation-06b27e6bf8a2718d",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
@@ -126,24 +117,26 @@
       "@id": "https://www.3se.info/3se-onto/terms/system-variant-3se-06a8873e391474dc#system-attribute-variant-allocation-06b27e6bf8a271d9",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
-        "@id": "https://www.3se.info/3se-onto/terms/system-variant-3se-06a8873e391474dc"
+        "@id": "https://www.3se.info/3se-onto/terms/system-attribute-variant-3se-06a8873e38277bc3"
       },
       "sh:property": {
         "@type": "sh:PropertyShape",
         "sh:path": {
-          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+          }
         },
         "sh:qualifiedValueShape": {
           "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/system-attribute-variant-3se-06a8873e38277bc3"
+            "@id": "https://www.3se.info/3se-onto/terms/system-variant-3se-06a8873e391474dc"
           }
         },
-        "sh:qualifiedMinCount": 1
+        "sh:qualifiedMinCount": 0
       },
-      "sh:message": "A system variant allocates at least one system attribute variant."
+      "sh:message": "A system attribute variant is allocated to a system variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-variant-3se-06a8873e391474dc#system-interface-exposure-06b27e6bf8a27218",
+      "@id": "https://www.3se.info/3se-onto/terms/system-variant-3se-06a8873e391474dc#exposure",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-variant-3se-06a8873e391474dc"
@@ -154,33 +147,24 @@
           "@id": "https://www.3se.info/3se-onto/properties/exposes-3se-069cd94b8959766f"
         },
         "sh:qualifiedValueShape": {
-          "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/system-interface-3se-069bd66fb6547971"
+          "sh:or": {
+            "@list": [
+              {
+                "sh:class": {
+                  "@id": "https://www.3se.info/3se-onto/terms/system-interface-3se-069bd66fb6547971"
+                }
+              },
+              {
+                "sh:class": {
+                  "@id": "https://www.3se.info/3se-onto/terms/system-interface-variant-3se-06a8873e38e87c2b"
+                }
+              }
+            ]
           }
         },
         "sh:qualifiedMinCount": 1
       },
-      "sh:message": "A system variant exposes at least one system interface."
-    },
-    {
-      "@id": "https://www.3se.info/3se-onto/terms/system-variant-3se-06a8873e391474dc#system-interface-variant-exposure-06b27e6bf8a27252",
-      "@type": "sh:NodeShape",
-      "sh:targetClass": {
-        "@id": "https://www.3se.info/3se-onto/terms/system-variant-3se-06a8873e391474dc"
-      },
-      "sh:property": {
-        "@type": "sh:PropertyShape",
-        "sh:path": {
-          "@id": "https://www.3se.info/3se-onto/properties/exposes-3se-069cd94b8959766f"
-        },
-        "sh:qualifiedValueShape": {
-          "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/system-interface-variant-3se-06a8873e38e87c2b"
-          }
-        },
-        "sh:qualifiedMinCount": 1
-      },
-      "sh:message": "A system variant exposes at least one system interface variant."
+      "sh:message": "A system variant exposes at least one system interface or system interface variant."
     },
     {
       "@id": "https://www.3se.info/3se-onto/terms/system-variant-3se-06a8873e391474dc#system-variant-of-06b27e9f57fe729d",

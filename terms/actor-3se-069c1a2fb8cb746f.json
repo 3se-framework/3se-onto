@@ -56,7 +56,7 @@
       "sh:message": "An actor allocates at least one physical actor."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/actor-3se-069c1a2fb8cb746f#system-interface-exposure-06b27e6bf83079ec",
+      "@id": "https://www.3se.info/3se-onto/terms/actor-3se-069c1a2fb8cb746f#exposure",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/actor-3se-069c1a2fb8cb746f"
@@ -67,33 +67,24 @@
           "@id": "https://www.3se.info/3se-onto/properties/exposes-3se-069cd94b8959766f"
         },
         "sh:qualifiedValueShape": {
-          "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/system-interface-3se-069bd66fb6547971"
+          "sh:or": {
+            "@list": [
+              {
+                "sh:class": {
+                  "@id": "https://www.3se.info/3se-onto/terms/system-interface-3se-069bd66fb6547971"
+                }
+              },
+              {
+                "sh:class": {
+                  "@id": "https://www.3se.info/3se-onto/terms/system-element-interface-3se-069cd5b860d1741a"
+                }
+              }
+            ]
           }
         },
         "sh:qualifiedMinCount": 1
       },
-      "sh:message": "An actor exposes at least one system interface."
-    },
-    {
-      "@id": "https://www.3se.info/3se-onto/terms/actor-3se-069c1a2fb8cb746f#system-element-interface-exposure-06b27e6bf8307a98",
-      "@type": "sh:NodeShape",
-      "sh:targetClass": {
-        "@id": "https://www.3se.info/3se-onto/terms/actor-3se-069c1a2fb8cb746f"
-      },
-      "sh:property": {
-        "@type": "sh:PropertyShape",
-        "sh:path": {
-          "@id": "https://www.3se.info/3se-onto/properties/exposes-3se-069cd94b8959766f"
-        },
-        "sh:qualifiedValueShape": {
-          "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/system-element-interface-3se-069cd5b860d1741a"
-          }
-        },
-        "sh:qualifiedMinCount": 1
-      },
-      "sh:message": "An actor exposes at least one system element interface."
+      "sh:message": "An actor exposes at least one system interface or system element interface."
     },
     {
       "@id": "https://www.3se.info/3se-onto/terms/actor-3se-069c1a2fb8cb746f#stakeholder-representation-06b27e6bf8307af5",

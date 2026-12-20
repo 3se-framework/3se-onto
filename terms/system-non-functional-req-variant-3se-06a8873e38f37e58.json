@@ -23,7 +23,7 @@
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-non-functional-req-variant-3se-06a8873e38f37e58#system-element-non-functional-req-composition-06b27e6bf89a7225",
+      "@id": "https://www.3se.info/3se-onto/terms/system-non-functional-req-variant-3se-06a8873e38f37e58#composition",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-non-functional-req-variant-3se-06a8873e38f37e58"
@@ -34,33 +34,24 @@
           "@id": "https://www.3se.info/3se-onto/properties/is-composed-of-3se-069c8410612d7439"
         },
         "sh:qualifiedValueShape": {
-          "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/system-element-non-functional-req-3se-069ee425ebbb7edc"
+          "sh:or": {
+            "@list": [
+              {
+                "sh:class": {
+                  "@id": "https://www.3se.info/3se-onto/terms/system-element-non-functional-req-3se-069ee425ebbb7edc"
+                }
+              },
+              {
+                "sh:class": {
+                  "@id": "https://www.3se.info/3se-onto/terms/system-element-non-functional-req-variant-3se-06a8873e3885733f"
+                }
+              }
+            ]
           }
         },
         "sh:qualifiedMinCount": 1
       },
-      "sh:message": "A system non-functional requirement variant is composed of at least one system element non-functional requirement."
-    },
-    {
-      "@id": "https://www.3se.info/3se-onto/terms/system-non-functional-req-variant-3se-06a8873e38f37e58#system-element-non-functional-req-variant-composition-06b27e6bf89a7364",
-      "@type": "sh:NodeShape",
-      "sh:targetClass": {
-        "@id": "https://www.3se.info/3se-onto/terms/system-non-functional-req-variant-3se-06a8873e38f37e58"
-      },
-      "sh:property": {
-        "@type": "sh:PropertyShape",
-        "sh:path": {
-          "@id": "https://www.3se.info/3se-onto/properties/is-composed-of-3se-069c8410612d7439"
-        },
-        "sh:qualifiedValueShape": {
-          "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/system-element-non-functional-req-variant-3se-06a8873e3885733f"
-          }
-        },
-        "sh:qualifiedMinCount": 1
-      },
-      "sh:message": "A system non-functional requirement variant is composed of at least one system element non-functional requirement variant."
+      "sh:message": "A system non-functional requirement variant is composed of at least one system element non-functional requirement or system element non-functional requirement variant."
     },
     {
       "@id": "https://www.3se.info/3se-onto/terms/system-non-functional-req-variant-3se-06a8873e38f37e58#system-non-functional-req-variant-of-06b27e9f57ec73cd",

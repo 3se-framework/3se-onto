@@ -107,7 +107,7 @@
       "sh:message": "A system architecture constraint is allocated to a system element state."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-element-state-3se-069c995b153b7534#hardware-state-allocation-06b27e6bf88e7c39",
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-state-3se-069c995b153b7534#allocation",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-state-3se-069c995b153b7534"
@@ -118,33 +118,24 @@
           "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
         },
         "sh:qualifiedValueShape": {
-          "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/hardware-state-3se-069c98e055d57d9c"
+          "sh:or": {
+            "@list": [
+              {
+                "sh:class": {
+                  "@id": "https://www.3se.info/3se-onto/terms/hardware-state-3se-069c98e055d57d9c"
+                }
+              },
+              {
+                "sh:class": {
+                  "@id": "https://www.3se.info/3se-onto/terms/software-state-3se-069c98e056107597"
+                }
+              }
+            ]
           }
         },
         "sh:qualifiedMinCount": 1
       },
-      "sh:message": "A system element state allocates at least one hardware state."
-    },
-    {
-      "@id": "https://www.3se.info/3se-onto/terms/system-element-state-3se-069c995b153b7534#software-state-allocation-06b27e6bf88e7cc0",
-      "@type": "sh:NodeShape",
-      "sh:targetClass": {
-        "@id": "https://www.3se.info/3se-onto/terms/system-element-state-3se-069c995b153b7534"
-      },
-      "sh:property": {
-        "@type": "sh:PropertyShape",
-        "sh:path": {
-          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
-        },
-        "sh:qualifiedValueShape": {
-          "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/software-state-3se-069c98e056107597"
-          }
-        },
-        "sh:qualifiedMinCount": 1
-      },
-      "sh:message": "A system element state allocates at least one software state."
+      "sh:message": "A system element state allocates at least one hardware state or software state."
     },
     {
       "@id": "https://www.3se.info/3se-onto/terms/system-element-state-3se-069c995b153b7534#system-element-state-attribute-allocation-06b27e6bf88e7d08",

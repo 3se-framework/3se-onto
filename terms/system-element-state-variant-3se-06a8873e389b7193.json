@@ -31,7 +31,7 @@
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-element-state-variant-3se-06a8873e389b7193#system-element-function-allocation-06b27e6bf8907fd9",
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-state-variant-3se-06a8873e389b7193#allocation",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-state-variant-3se-06a8873e389b7193"
@@ -42,73 +42,34 @@
           "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
         },
         "sh:qualifiedValueShape": {
-          "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/system-element-function-3se-069c995b151972b2"
+          "sh:or": {
+            "@list": [
+              {
+                "sh:class": {
+                  "@id": "https://www.3se.info/3se-onto/terms/system-element-function-3se-069c995b151972b2"
+                }
+              },
+              {
+                "sh:class": {
+                  "@id": "https://www.3se.info/3se-onto/terms/system-element-function-variant-3se-06a8873e385a7ed5"
+                }
+              },
+              {
+                "sh:class": {
+                  "@id": "https://www.3se.info/3se-onto/terms/hardware-state-3se-069c98e055d57d9c"
+                }
+              },
+              {
+                "sh:class": {
+                  "@id": "https://www.3se.info/3se-onto/terms/software-state-3se-069c98e056107597"
+                }
+              }
+            ]
           }
         },
         "sh:qualifiedMinCount": 1
       },
-      "sh:message": "A system element state variant allocates at least one system element function."
-    },
-    {
-      "@id": "https://www.3se.info/3se-onto/terms/system-element-state-variant-3se-06a8873e389b7193#system-element-function-variant-allocation-06b27e6bf891706e",
-      "@type": "sh:NodeShape",
-      "sh:targetClass": {
-        "@id": "https://www.3se.info/3se-onto/terms/system-element-state-variant-3se-06a8873e389b7193"
-      },
-      "sh:property": {
-        "@type": "sh:PropertyShape",
-        "sh:path": {
-          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
-        },
-        "sh:qualifiedValueShape": {
-          "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/system-element-function-variant-3se-06a8873e385a7ed5"
-          }
-        },
-        "sh:qualifiedMinCount": 1
-      },
-      "sh:message": "A system element state variant allocates at least one system element function variant."
-    },
-    {
-      "@id": "https://www.3se.info/3se-onto/terms/system-element-state-variant-3se-06a8873e389b7193#hardware-state-allocation-06b27e6bf89170bd",
-      "@type": "sh:NodeShape",
-      "sh:targetClass": {
-        "@id": "https://www.3se.info/3se-onto/terms/system-element-state-variant-3se-06a8873e389b7193"
-      },
-      "sh:property": {
-        "@type": "sh:PropertyShape",
-        "sh:path": {
-          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
-        },
-        "sh:qualifiedValueShape": {
-          "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/hardware-state-3se-069c98e055d57d9c"
-          }
-        },
-        "sh:qualifiedMinCount": 1
-      },
-      "sh:message": "A system element state variant allocates at least one hardware state."
-    },
-    {
-      "@id": "https://www.3se.info/3se-onto/terms/system-element-state-variant-3se-06a8873e389b7193#software-state-allocation-06b27e6bf89170fc",
-      "@type": "sh:NodeShape",
-      "sh:targetClass": {
-        "@id": "https://www.3se.info/3se-onto/terms/system-element-state-variant-3se-06a8873e389b7193"
-      },
-      "sh:property": {
-        "@type": "sh:PropertyShape",
-        "sh:path": {
-          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
-        },
-        "sh:qualifiedValueShape": {
-          "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/software-state-3se-069c98e056107597"
-          }
-        },
-        "sh:qualifiedMinCount": 1
-      },
-      "sh:message": "A system element state variant allocates at least one software state."
+      "sh:message": "A system element state variant allocates at least one system element function, system element function variant, hardware state or software state."
     },
     {
       "@id": "https://www.3se.info/3se-onto/terms/system-element-state-variant-3se-06a8873e389b7193#system-architecture-constraint-allocation-06b27e6bf8917138",
@@ -136,41 +97,45 @@
       "@id": "https://www.3se.info/3se-onto/terms/system-element-state-variant-3se-06a8873e389b7193#system-architecture-constraint-variant-allocation-06b27e6bf8917176",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
-        "@id": "https://www.3se.info/3se-onto/terms/system-element-state-variant-3se-06a8873e389b7193"
+        "@id": "https://www.3se.info/3se-onto/terms/system-architecture-constraint-variant-3se-06a8873e381d7cb6"
       },
       "sh:property": {
         "@type": "sh:PropertyShape",
         "sh:path": {
-          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+          }
         },
         "sh:qualifiedValueShape": {
           "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/system-architecture-constraint-variant-3se-06a8873e381d7cb6"
+            "@id": "https://www.3se.info/3se-onto/terms/system-element-state-variant-3se-06a8873e389b7193"
           }
         },
-        "sh:qualifiedMinCount": 1
+        "sh:qualifiedMinCount": 0
       },
-      "sh:message": "A system element state variant allocates at least one system architecture constraint variant."
+      "sh:message": "A system architecture constraint variant is allocated to a system element state variant."
     },
     {
       "@id": "https://www.3se.info/3se-onto/terms/system-element-state-variant-3se-06a8873e389b7193#system-element-state-attribute-variant-allocation-06b27e6bf89171b2",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
-        "@id": "https://www.3se.info/3se-onto/terms/system-element-state-variant-3se-06a8873e389b7193"
+        "@id": "https://www.3se.info/3se-onto/terms/system-element-state-attribute-variant-3se-06a8873e389070ca"
       },
       "sh:property": {
         "@type": "sh:PropertyShape",
         "sh:path": {
-          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+          }
         },
         "sh:qualifiedValueShape": {
           "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/system-element-state-attribute-variant-3se-06a8873e389070ca"
+            "@id": "https://www.3se.info/3se-onto/terms/system-element-state-variant-3se-06a8873e389b7193"
           }
         },
-        "sh:qualifiedMinCount": 1
+        "sh:qualifiedMinCount": 0
       },
-      "sh:message": "A system element state variant allocates at least one system element state attribute variant."
+      "sh:message": "A system element state attribute variant is allocated to a system element state variant."
     },
     {
       "@id": "https://www.3se.info/3se-onto/terms/system-element-state-variant-3se-06a8873e389b7193#system-state-variant-can-be-06b27e6bf891725b",

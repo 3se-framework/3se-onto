@@ -33,7 +33,7 @@
   ],
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/state-3se-069b48ef5d787fea#function-allocation-06b27e6bf87e7b3d",
+      "@id": "https://www.3se.info/3se-onto/terms/state-3se-069b48ef5d787fea#allocation",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/state-3se-069b48ef5d787fea"
@@ -44,53 +44,29 @@
           "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
         },
         "sh:qualifiedValueShape": {
-          "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/function-3se-069b48ef5d187435"
+          "sh:or": {
+            "@list": [
+              {
+                "sh:class": {
+                  "@id": "https://www.3se.info/3se-onto/terms/function-3se-069b48ef5d187435"
+                }
+              },
+              {
+                "sh:class": {
+                  "@id": "https://www.3se.info/3se-onto/terms/safety-function-3se-06a8df23e04a79c0"
+                }
+              },
+              {
+                "sh:class": {
+                  "@id": "https://www.3se.info/3se-onto/terms/security-function-3se-06a8f2fcfdeb7848"
+                }
+              }
+            ]
           }
         },
         "sh:qualifiedMinCount": 1
       },
-      "sh:message": "A state allocates at least one function."
-    },
-    {
-      "@id": "https://www.3se.info/3se-onto/terms/state-3se-069b48ef5d787fea#safety-function-allocation-06b27e6bf87e7bc0",
-      "@type": "sh:NodeShape",
-      "sh:targetClass": {
-        "@id": "https://www.3se.info/3se-onto/terms/state-3se-069b48ef5d787fea"
-      },
-      "sh:property": {
-        "@type": "sh:PropertyShape",
-        "sh:path": {
-          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
-        },
-        "sh:qualifiedValueShape": {
-          "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/safety-function-3se-06a8df23e04a79c0"
-          }
-        },
-        "sh:qualifiedMinCount": 1
-      },
-      "sh:message": "A state allocates at least one safety function."
-    },
-    {
-      "@id": "https://www.3se.info/3se-onto/terms/state-3se-069b48ef5d787fea#security-function-allocation-06b27e6bf87e7d3a",
-      "@type": "sh:NodeShape",
-      "sh:targetClass": {
-        "@id": "https://www.3se.info/3se-onto/terms/state-3se-069b48ef5d787fea"
-      },
-      "sh:property": {
-        "@type": "sh:PropertyShape",
-        "sh:path": {
-          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
-        },
-        "sh:qualifiedValueShape": {
-          "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/security-function-3se-06a8f2fcfdeb7848"
-          }
-        },
-        "sh:qualifiedMinCount": 1
-      },
-      "sh:message": "A state allocates at least one security function."
+      "sh:message": "A state allocates at least one function, safety function or security function."
     },
     {
       "@id": "https://www.3se.info/3se-onto/terms/state-3se-069b48ef5d787fea#transition-firing-06b27e6bf87e7d84",

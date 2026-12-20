@@ -23,7 +23,7 @@
   ],
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/task-3se-069b48ef5d8579f8#epic-allocation-06b27e6bf8a3741e",
+      "@id": "https://www.3se.info/3se-onto/terms/task-3se-069b48ef5d8579f8#allocation",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/task-3se-069b48ef5d8579f8"
@@ -34,33 +34,24 @@
           "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
         },
         "sh:qualifiedValueShape": {
-          "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/epic-3se-069b48ef5cfd71ab"
+          "sh:or": {
+            "@list": [
+              {
+                "sh:class": {
+                  "@id": "https://www.3se.info/3se-onto/terms/epic-3se-069b48ef5cfd71ab"
+                }
+              },
+              {
+                "sh:class": {
+                  "@id": "https://www.3se.info/3se-onto/terms/iteration-3se-069b48ef5d347061"
+                }
+              }
+            ]
           }
         },
         "sh:qualifiedMinCount": 1
       },
-      "sh:message": "A task allocates at least one epic."
-    },
-    {
-      "@id": "https://www.3se.info/3se-onto/terms/task-3se-069b48ef5d8579f8#iteration-allocation-06b27e6bf8a374ac",
-      "@type": "sh:NodeShape",
-      "sh:targetClass": {
-        "@id": "https://www.3se.info/3se-onto/terms/task-3se-069b48ef5d8579f8"
-      },
-      "sh:property": {
-        "@type": "sh:PropertyShape",
-        "sh:path": {
-          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
-        },
-        "sh:qualifiedValueShape": {
-          "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/iteration-3se-069b48ef5d347061"
-          }
-        },
-        "sh:qualifiedMinCount": 1
-      },
-      "sh:message": "A task allocates at least one iteration."
+      "sh:message": "A task allocates at least one epic or iteration."
     }
   ]
 }

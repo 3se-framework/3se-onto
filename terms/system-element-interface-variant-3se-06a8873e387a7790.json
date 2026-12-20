@@ -30,7 +30,7 @@
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-element-interface-variant-3se-06a8873e387a7790#physical-interface-allocation-06b27e6bf88c7b9f",
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-interface-variant-3se-06a8873e387a7790#allocation",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-element-interface-variant-3se-06a8873e387a7790"
@@ -41,33 +41,24 @@
           "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
         },
         "sh:qualifiedValueShape": {
-          "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/physical-interface-3se-069bd66fb639714a"
+          "sh:or": {
+            "@list": [
+              {
+                "sh:class": {
+                  "@id": "https://www.3se.info/3se-onto/terms/physical-interface-3se-069bd66fb639714a"
+                }
+              },
+              {
+                "sh:class": {
+                  "@id": "https://www.3se.info/3se-onto/terms/physical-interface-variant-3se-06a8873e37cb7f1e"
+                }
+              }
+            ]
           }
         },
         "sh:qualifiedMinCount": 1
       },
-      "sh:message": "A system element interface variant allocates at least one physical interface."
-    },
-    {
-      "@id": "https://www.3se.info/3se-onto/terms/system-element-interface-variant-3se-06a8873e387a7790#physical-interface-variant-allocation-06b27e6bf88c7c32",
-      "@type": "sh:NodeShape",
-      "sh:targetClass": {
-        "@id": "https://www.3se.info/3se-onto/terms/system-element-interface-variant-3se-06a8873e387a7790"
-      },
-      "sh:property": {
-        "@type": "sh:PropertyShape",
-        "sh:path": {
-          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
-        },
-        "sh:qualifiedValueShape": {
-          "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/physical-interface-variant-3se-06a8873e37cb7f1e"
-          }
-        },
-        "sh:qualifiedMinCount": 1
-      },
-      "sh:message": "A system element interface variant allocates at least one physical interface variant."
+      "sh:message": "A system element interface variant allocates at least one physical interface or physical interface variant."
     },
     {
       "@id": "https://www.3se.info/3se-onto/terms/system-element-interface-variant-3se-06a8873e387a7790#system-architecture-constraint-allocation-06b27e6bf88c7c76",
@@ -95,21 +86,23 @@
       "@id": "https://www.3se.info/3se-onto/terms/system-element-interface-variant-3se-06a8873e387a7790#system-architecture-constraint-variant-allocation-06b27e6bf88c7cb2",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
-        "@id": "https://www.3se.info/3se-onto/terms/system-element-interface-variant-3se-06a8873e387a7790"
+        "@id": "https://www.3se.info/3se-onto/terms/system-architecture-constraint-variant-3se-06a8873e381d7cb6"
       },
       "sh:property": {
         "@type": "sh:PropertyShape",
         "sh:path": {
-          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+          }
         },
         "sh:qualifiedValueShape": {
           "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/system-architecture-constraint-variant-3se-06a8873e381d7cb6"
+            "@id": "https://www.3se.info/3se-onto/terms/system-element-interface-variant-3se-06a8873e387a7790"
           }
         },
-        "sh:qualifiedMinCount": 1
+        "sh:qualifiedMinCount": 0
       },
-      "sh:message": "A system element interface variant allocates at least one system architecture constraint variant."
+      "sh:message": "A system architecture constraint variant is allocated to a system element interface variant."
     },
     {
       "@id": "https://www.3se.info/3se-onto/terms/system-element-interface-variant-3se-06a8873e387a7790#system-element-interface-attribute-allocation-06b27e6bf88c7d51",
@@ -137,21 +130,23 @@
       "@id": "https://www.3se.info/3se-onto/terms/system-element-interface-variant-3se-06a8873e387a7790#system-element-interface-attribute-variant-allocation-06b27e6bf88c7da6",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
-        "@id": "https://www.3se.info/3se-onto/terms/system-element-interface-variant-3se-06a8873e387a7790"
+        "@id": "https://www.3se.info/3se-onto/terms/system-element-interface-attribute-variant-3se-06a8873e386f7e0c"
       },
       "sh:property": {
         "@type": "sh:PropertyShape",
         "sh:path": {
-          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+          }
         },
         "sh:qualifiedValueShape": {
           "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/system-element-interface-attribute-variant-3se-06a8873e386f7e0c"
+            "@id": "https://www.3se.info/3se-onto/terms/system-element-interface-variant-3se-06a8873e387a7790"
           }
         },
-        "sh:qualifiedMinCount": 1
+        "sh:qualifiedMinCount": 0
       },
-      "sh:message": "A system element interface variant allocates at least one system element interface attribute variant."
+      "sh:message": "A system element interface attribute variant is allocated to a system element interface variant."
     },
     {
       "@id": "https://www.3se.info/3se-onto/terms/system-element-interface-variant-3se-06a8873e387a7790#system-interface-variant-can-be-06b27e6bf88c7de3",

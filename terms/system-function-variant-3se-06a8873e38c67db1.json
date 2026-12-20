@@ -76,21 +76,23 @@
       "@id": "https://www.3se.info/3se-onto/terms/system-function-variant-3se-06a8873e38c67db1#system-functional-req-variant-allocation-06b27e6bf89578f1",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
-        "@id": "https://www.3se.info/3se-onto/terms/system-function-variant-3se-06a8873e38c67db1"
+        "@id": "https://www.3se.info/3se-onto/terms/system-functional-req-variant-3se-06a8873e38d17f2f"
       },
       "sh:property": {
         "@type": "sh:PropertyShape",
         "sh:path": {
-          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+          }
         },
         "sh:qualifiedValueShape": {
           "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/system-functional-req-variant-3se-06a8873e38d17f2f"
+            "@id": "https://www.3se.info/3se-onto/terms/system-function-variant-3se-06a8873e38c67db1"
           }
         },
-        "sh:qualifiedMinCount": 1
+        "sh:qualifiedMinCount": 0
       },
-      "sh:message": "A system function variant allocates at least one system functional requirement variant."
+      "sh:message": "A system functional requirement variant is allocated to a system function variant."
     },
     {
       "@id": "https://www.3se.info/3se-onto/terms/system-function-variant-3se-06a8873e38c67db1#system-function-attribute-allocation-06b27e6bf8957930",
@@ -118,24 +120,26 @@
       "@id": "https://www.3se.info/3se-onto/terms/system-function-variant-3se-06a8873e38c67db1#system-function-attribute-variant-allocation-06b27e6bf8957969",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
-        "@id": "https://www.3se.info/3se-onto/terms/system-function-variant-3se-06a8873e38c67db1"
+        "@id": "https://www.3se.info/3se-onto/terms/system-function-attribute-variant-3se-06a8873e38bb7ad7"
       },
       "sh:property": {
         "@type": "sh:PropertyShape",
         "sh:path": {
-          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+          }
         },
         "sh:qualifiedValueShape": {
           "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/system-function-attribute-variant-3se-06a8873e38bb7ad7"
+            "@id": "https://www.3se.info/3se-onto/terms/system-function-variant-3se-06a8873e38c67db1"
           }
         },
-        "sh:qualifiedMinCount": 1
+        "sh:qualifiedMinCount": 0
       },
-      "sh:message": "A system function variant allocates at least one system function attribute variant."
+      "sh:message": "A system function attribute variant is allocated to a system function variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-function-variant-3se-06a8873e38c67db1#system-element-function-composition-06b27e6bf89579a4",
+      "@id": "https://www.3se.info/3se-onto/terms/system-function-variant-3se-06a8873e38c67db1#composition",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-function-variant-3se-06a8873e38c67db1"
@@ -146,33 +150,24 @@
           "@id": "https://www.3se.info/3se-onto/properties/is-composed-of-3se-069c8410612d7439"
         },
         "sh:qualifiedValueShape": {
-          "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/system-element-function-3se-069c995b151972b2"
+          "sh:or": {
+            "@list": [
+              {
+                "sh:class": {
+                  "@id": "https://www.3se.info/3se-onto/terms/system-element-function-3se-069c995b151972b2"
+                }
+              },
+              {
+                "sh:class": {
+                  "@id": "https://www.3se.info/3se-onto/terms/system-element-function-variant-3se-06a8873e385a7ed5"
+                }
+              }
+            ]
           }
         },
         "sh:qualifiedMinCount": 1
       },
-      "sh:message": "A system function variant is composed of at least one system element function."
-    },
-    {
-      "@id": "https://www.3se.info/3se-onto/terms/system-function-variant-3se-06a8873e38c67db1#system-element-function-variant-composition-06b27e6bf89579de",
-      "@type": "sh:NodeShape",
-      "sh:targetClass": {
-        "@id": "https://www.3se.info/3se-onto/terms/system-function-variant-3se-06a8873e38c67db1"
-      },
-      "sh:property": {
-        "@type": "sh:PropertyShape",
-        "sh:path": {
-          "@id": "https://www.3se.info/3se-onto/properties/is-composed-of-3se-069c8410612d7439"
-        },
-        "sh:qualifiedValueShape": {
-          "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/system-element-function-variant-3se-06a8873e385a7ed5"
-          }
-        },
-        "sh:qualifiedMinCount": 1
-      },
-      "sh:message": "A system function variant is composed of at least one system element function variant."
+      "sh:message": "A system function variant is composed of at least one system element function or system element function variant."
     },
     {
       "@id": "https://www.3se.info/3se-onto/terms/system-function-variant-3se-06a8873e38c67db1#system-function-variant-of-06b27e9f57e9792a",

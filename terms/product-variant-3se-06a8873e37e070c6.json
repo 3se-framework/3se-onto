@@ -36,7 +36,7 @@
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/product-variant-3se-06a8873e37e070c6#feature-allocation-06b27e6bf8637c94",
+      "@id": "https://www.3se.info/3se-onto/terms/product-variant-3se-06a8873e37e070c6#allocation",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/product-variant-3se-06a8873e37e070c6"
@@ -47,33 +47,24 @@
           "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
         },
         "sh:qualifiedValueShape": {
-          "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/feature-3se-069b48ef5d0f7505"
+          "sh:or": {
+            "@list": [
+              {
+                "sh:class": {
+                  "@id": "https://www.3se.info/3se-onto/terms/feature-3se-069b48ef5d0f7505"
+                }
+              },
+              {
+                "sh:class": {
+                  "@id": "https://www.3se.info/3se-onto/terms/feature-variant-3se-06a8873e37477117"
+                }
+              }
+            ]
           }
         },
         "sh:qualifiedMinCount": 1
       },
-      "sh:message": "A product variant allocates at least one feature."
-    },
-    {
-      "@id": "https://www.3se.info/3se-onto/terms/product-variant-3se-06a8873e37e070c6#feature-variant-allocation-06b27e6bf8637d18",
-      "@type": "sh:NodeShape",
-      "sh:targetClass": {
-        "@id": "https://www.3se.info/3se-onto/terms/product-variant-3se-06a8873e37e070c6"
-      },
-      "sh:property": {
-        "@type": "sh:PropertyShape",
-        "sh:path": {
-          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
-        },
-        "sh:qualifiedValueShape": {
-          "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/feature-variant-3se-06a8873e37477117"
-          }
-        },
-        "sh:qualifiedMinCount": 1
-      },
-      "sh:message": "A product variant allocates at least one feature variant."
+      "sh:message": "A product variant allocates at least one feature or feature variant."
     },
     {
       "@id": "https://www.3se.info/3se-onto/terms/product-variant-3se-06a8873e37e070c6#attribute-allocation-06b27e6bf8637d62",
@@ -101,21 +92,23 @@
       "@id": "https://www.3se.info/3se-onto/terms/product-variant-3se-06a8873e37e070c6#attribute-variant-allocation-06b27e6bf8637da1",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
-        "@id": "https://www.3se.info/3se-onto/terms/product-variant-3se-06a8873e37e070c6"
+        "@id": "https://www.3se.info/3se-onto/terms/attribute-variant-3se-06a8873e373c71af"
       },
       "sh:property": {
         "@type": "sh:PropertyShape",
         "sh:path": {
-          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+          }
         },
         "sh:qualifiedValueShape": {
           "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/attribute-variant-3se-06a8873e373c71af"
+            "@id": "https://www.3se.info/3se-onto/terms/product-variant-3se-06a8873e37e070c6"
           }
         },
-        "sh:qualifiedMinCount": 1
+        "sh:qualifiedMinCount": 0
       },
-      "sh:message": "A product variant allocates at least one attribute variant."
+      "sh:message": "An attribute variant is allocated to a product variant."
     },
     {
       "@id": "https://www.3se.info/3se-onto/terms/product-variant-3se-06a8873e37e070c6#asset-can-be-06b27e6bf8637ddb",
@@ -206,7 +199,7 @@
       "sh:message": "A service mean variant may be an instance of a product variant."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/product-variant-3se-06a8873e37e070c6#product-element-composition-06b27e6bf8637ec8",
+      "@id": "https://www.3se.info/3se-onto/terms/product-variant-3se-06a8873e37e070c6#composition",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/product-variant-3se-06a8873e37e070c6"
@@ -217,33 +210,24 @@
           "@id": "https://www.3se.info/3se-onto/properties/is-composed-of-3se-069c8410612d7439"
         },
         "sh:qualifiedValueShape": {
-          "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/product-element-3se-069c01ba91f77631"
+          "sh:or": {
+            "@list": [
+              {
+                "sh:class": {
+                  "@id": "https://www.3se.info/3se-onto/terms/product-element-3se-069c01ba91f77631"
+                }
+              },
+              {
+                "sh:class": {
+                  "@id": "https://www.3se.info/3se-onto/terms/product-element-variant-3se-06a8873e37d6705b"
+                }
+              }
+            ]
           }
         },
         "sh:qualifiedMinCount": 1
       },
-      "sh:message": "A product variant is composed of at least one product element."
-    },
-    {
-      "@id": "https://www.3se.info/3se-onto/terms/product-variant-3se-06a8873e37e070c6#product-element-variant-composition-06b27e6bf8637f03",
-      "@type": "sh:NodeShape",
-      "sh:targetClass": {
-        "@id": "https://www.3se.info/3se-onto/terms/product-variant-3se-06a8873e37e070c6"
-      },
-      "sh:property": {
-        "@type": "sh:PropertyShape",
-        "sh:path": {
-          "@id": "https://www.3se.info/3se-onto/properties/is-composed-of-3se-069c8410612d7439"
-        },
-        "sh:qualifiedValueShape": {
-          "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/product-element-variant-3se-06a8873e37d6705b"
-          }
-        },
-        "sh:qualifiedMinCount": 1
-      },
-      "sh:message": "A product variant is composed of at least one product element variant."
+      "sh:message": "A product variant is composed of at least one product element or product element variant."
     },
     {
       "@id": "https://www.3se.info/3se-onto/terms/product-variant-3se-06a8873e37e070c6#product-variant-of-06b27e9f57997751",

@@ -34,7 +34,7 @@
   ],
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/release-3se-069b48ef5d6a7595#product-allocation-06b27e6bf8657e21",
+      "@id": "https://www.3se.info/3se-onto/terms/release-3se-069b48ef5d6a7595#allocation",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/release-3se-069b48ef5d6a7595"
@@ -45,73 +45,34 @@
           "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
         },
         "sh:qualifiedValueShape": {
-          "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/product-3se-069b48ef5d4e7ef8"
+          "sh:or": {
+            "@list": [
+              {
+                "sh:class": {
+                  "@id": "https://www.3se.info/3se-onto/terms/product-3se-069b48ef5d4e7ef8"
+                }
+              },
+              {
+                "sh:class": {
+                  "@id": "https://www.3se.info/3se-onto/terms/product-variant-3se-06a8873e37e070c6"
+                }
+              },
+              {
+                "sh:class": {
+                  "@id": "https://www.3se.info/3se-onto/terms/service-3se-069c5aee69f47c9d"
+                }
+              },
+              {
+                "sh:class": {
+                  "@id": "https://www.3se.info/3se-onto/terms/service-variant-3se-06a8873e380978f4"
+                }
+              }
+            ]
           }
         },
         "sh:qualifiedMinCount": 1
       },
-      "sh:message": "A release allocates at least one product."
-    },
-    {
-      "@id": "https://www.3se.info/3se-onto/terms/release-3se-069b48ef5d6a7595#product-variant-allocation-06b27e6bf8657e9f",
-      "@type": "sh:NodeShape",
-      "sh:targetClass": {
-        "@id": "https://www.3se.info/3se-onto/terms/release-3se-069b48ef5d6a7595"
-      },
-      "sh:property": {
-        "@type": "sh:PropertyShape",
-        "sh:path": {
-          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
-        },
-        "sh:qualifiedValueShape": {
-          "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/product-variant-3se-06a8873e37e070c6"
-          }
-        },
-        "sh:qualifiedMinCount": 1
-      },
-      "sh:message": "A release allocates at least one product variant."
-    },
-    {
-      "@id": "https://www.3se.info/3se-onto/terms/release-3se-069b48ef5d6a7595#service-allocation-06b27e6bf8657eea",
-      "@type": "sh:NodeShape",
-      "sh:targetClass": {
-        "@id": "https://www.3se.info/3se-onto/terms/release-3se-069b48ef5d6a7595"
-      },
-      "sh:property": {
-        "@type": "sh:PropertyShape",
-        "sh:path": {
-          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
-        },
-        "sh:qualifiedValueShape": {
-          "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/service-3se-069c5aee69f47c9d"
-          }
-        },
-        "sh:qualifiedMinCount": 1
-      },
-      "sh:message": "A release allocates at least one service."
-    },
-    {
-      "@id": "https://www.3se.info/3se-onto/terms/release-3se-069b48ef5d6a7595#service-variant-allocation-06b27e6bf8657f2a",
-      "@type": "sh:NodeShape",
-      "sh:targetClass": {
-        "@id": "https://www.3se.info/3se-onto/terms/release-3se-069b48ef5d6a7595"
-      },
-      "sh:property": {
-        "@type": "sh:PropertyShape",
-        "sh:path": {
-          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
-        },
-        "sh:qualifiedValueShape": {
-          "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/service-variant-3se-06a8873e380978f4"
-          }
-        },
-        "sh:qualifiedMinCount": 1
-      },
-      "sh:message": "A release allocates at least one service variant."
+      "sh:message": "A release allocates at least one product, product variant, service or service variant."
     }
   ]
 }
