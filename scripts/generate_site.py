@@ -3730,8 +3730,7 @@ def render_shapes(graph: dict, n_shapes: int) -> str:
   <p style="margin-top:.75rem;color:var(--muted);font-size:.95rem;max-width:560px">
     For validation, download
     <a href="{SITE_ROOT}/shapes/3se-shapes.ttl">3se-shapes.ttl</a> (the shapes) and
-    <a href="{SITE_ROOT}/shapes/3se-classes.ttl">3se-classes.ttl</a> (the class hierarchy):
-    <code>pyshacl -s 3se-shapes.ttl -e 3se-classes.ttl model.ttl</code>.
+    <a href="{SITE_ROOT}/shapes/3se-classes.ttl">3se-classes.ttl</a> (the class hierarchy).
   </p>
 </div>
 
