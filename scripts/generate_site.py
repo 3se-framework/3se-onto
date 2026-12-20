@@ -3721,11 +3721,11 @@ def render_shapes(graph: dict, n_shapes: int) -> str:
   <h1>Shapes</h1>
   <p style="margin-top:.75rem;color:var(--muted);font-size:.95rem;max-width:560px">
     The constraints that models built with the ontology must satisfy, drawn as the
-    classes they constrain and the relations between them. A solid edge needs at
-    least one value, a dashed edge documents a relation without requiring it.<br><br>
+    classes they constrain and the relations between them. A solid link needs at
+    least one value, a dashed link documents a relation without requiring it.<br><br>
     {n_shapes} shapes &nbsp;·&nbsp;
     {len(graph["nodes"])} classes &nbsp;·&nbsp;
-    {len(graph["edges"])} constraints.
+    {len(graph["edges"])} links.
   </p>
   <p style="margin-top:.75rem;color:var(--muted);font-size:.95rem;max-width:560px">
     For validation, download
