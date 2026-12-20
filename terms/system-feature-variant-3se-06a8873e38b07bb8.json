@@ -19,5 +19,27 @@
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
-  }
+  },
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-feature-variant-3se-06a8873e38b07bb8#system-feature-variant-of",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-feature-variant-3se-06a8873e38b07bb8"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/is-variant-of-3se-06a8842c30427ccf"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-feature-3se-069da52308aa7bcf"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A system feature variant is a variant of at least one system feature."
+    }
+  ]
 }

@@ -54,5 +54,711 @@
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
-  }
+  },
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d#feature-responsibility",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/feature-3se-069b48ef5d0f7505"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-responsible-for-3se-069c50dd4d64710e"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A feature is the responsibility of a service owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d#service-responsibility",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/service-3se-069c5aee69f47c9d"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-responsible-for-3se-069c50dd4d64710e"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A service is the responsibility of a service owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d#release-responsibility",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/release-3se-069b48ef5d6a7595"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-responsible-for-3se-069c50dd4d64710e"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A release is the responsibility of a service owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d#goal-responsibility",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/goal-3se-069b48ef5d2171ed"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-responsible-for-3se-069c50dd4d64710e"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A goal is the responsibility of a service owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d#product-responsibility",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/product-3se-069b48ef5d4e7ef8"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-responsible-for-3se-069c50dd4d64710e"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A product is the responsibility of a service owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d#high-level-feature-responsibility",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/high-level-feature-3se-069c96f861687327"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-responsible-for-3se-069c50dd4d64710e"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A high level feature is the responsibility of a service owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d#actor-responsibility",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/actor-3se-069c1a2fb8cb746f"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-responsible-for-3se-069c50dd4d64710e"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "An actor is the responsibility of a service owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d#interdependent-actor-responsibility",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/interdependent-actor-3se-069c2e3021be796f"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-responsible-for-3se-069c50dd4d64710e"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "An interdependent actor is the responsibility of a service owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d#stakeholder-responsibility",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/stakeholder-3se-069bc40b97d97d03"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-responsible-for-3se-069c50dd4d64710e"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A stakeholder is the responsibility of a service owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d#entity-responsibility",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/entity-3se-06ad9ee61f8977f7"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-responsible-for-3se-069c50dd4d64710e"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "An entity is the responsibility of a service owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d#feature-analysis-accountability",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/feature-analysis-3se-069b9d2c8d747c84"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A feature analysis is under the accountability of a service owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d#service-analysis-accountability",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/service-analysis-3se-069c5aee69fd7eeb"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A service analysis is under the accountability of a service owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d#release-analysis-accountability",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/release-analysis-3se-069b9d2c8de871b3"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A release analysis is under the accountability of a service owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d#feature-breakdown-structure-accountability",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/feature-breakdown-structure-3se-069c96f861447442"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A feature breakdown structure is under the accountability of a service owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d#feature-model-accountability",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/feature-model-3se-069d3f26ae067509"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A feature model is under the accountability of a service owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d#goal-analysis-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/goal-analysis-3se-069b9d2c8da575a4"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A goal analysis is supported by a service owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d#operational-analysis-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/operational-analysis-3se-069b9d2c8dbe721c"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "An operational analysis is supported by a service owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d#interdependence-analysis-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/interdependence-analysis-3se-069c316c191c7780"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "An interdependence analysis is supported by a service owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d#value-analysis-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/value-analysis-3se-069d52ba2c597844"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A value analysis is supported by a service owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d#variability-analysis-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/variability-analysis-3se-06a888a0c0817f9b"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A variability analysis is supported by a service owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d#service-architecture-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/service-architecture-3se-069d3f26ae477c53"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A service architecture is supported by a service owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d#risk-analysis-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/risk-analysis-3se-069bda7c99d17d32"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A risk analysis is supported by a service owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d#opportunity-analysis-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/opportunity-analysis-3se-06ae7841100d7f9d"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "An opportunity analysis is supported by a service owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d#goal-breakdown-structure-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/goal-breakdown-structure-3se-069c96f8615f7b6a"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A goal breakdown structure is supported by a service owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d#goal-model-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/goal-model-3se-069d3f26ae1e7e10"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A goal model is supported by a service owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d#operating-model-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/operating-model-3se-069d3f26ae27722b"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "An operating model is supported by a service owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d#value-breakdown-structure-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/value-breakdown-structure-3se-069d6aadc05c7722"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A value breakdown structure is supported by a service owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d#value-model-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/value-model-3se-069d6aadc065744f"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A value model is supported by a service owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d#system-variant-breakdown-structure-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-variant-breakdown-structure-3se-06a888a0c0777eae"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system variant breakdown structure is supported by a service owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d#system-variability-model-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-variability-model-3se-06a888a0c0497ff5"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system variability model is supported by a service owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d#service-breakdown-structure-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/service-breakdown-structure-3se-069c5aee6a067e93"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A service breakdown structure is supported by a service owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d#service-architecture-model-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/service-architecture-model-3se-069d3f26ae4f7f1c"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A service architecture model is supported by a service owner."
+    }
+  ]
 }

@@ -193,6 +193,26 @@
         "sh:qualifiedMinCount": 0
       },
       "sh:message": "A system state variant may be an instance of a system element state variant."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-state-variant-3se-06a8873e389b7193#system-element-state-variant-of",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-element-state-variant-3se-06a8873e389b7193"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/is-variant-of-3se-06a8842c30427ccf"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-element-state-3se-069c995b153b7534"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A system element state variant is a variant of at least one system element state."
     }
   ]
 }

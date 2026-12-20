@@ -13,5 +13,1479 @@
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
-  }
+  },
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#epic-analysis-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/epic-analysis-3se-069b9d2c8d6c7640"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "An epic analysis has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#feature-analysis-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/feature-analysis-3se-069b9d2c8d747c84"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A feature analysis has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#feature-breakdown-structure-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/feature-breakdown-structure-3se-069c96f861447442"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A feature breakdown structure has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#feature-model-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/feature-model-3se-069d3f26ae067509"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A feature model has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#functional-architecture-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/functional-architecture-3se-069b9d2c8d957426"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A functional architecture has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#functional-architecture-model-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/functional-architecture-model-3se-069d3f26ae167abc"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A functional architecture model has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#functional-element-attribute-breakdown-structure-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/functional-element-attribute-breakdown-structure-3se-069ebabe8f347361"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A functional element attribute breakdown structure has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#functional-element-breakdown-structure-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/functional-element-breakdown-structure-3se-069c03f8a40b7253"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A functional element breakdown structure has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#goal-analysis-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/goal-analysis-3se-069b9d2c8da575a4"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A goal analysis has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#goal-breakdown-structure-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/goal-breakdown-structure-3se-069c96f8615f7b6a"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A goal breakdown structure has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#goal-model-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/goal-model-3se-069d3f26ae1e7e10"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A goal model has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#interdependence-analysis-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/interdependence-analysis-3se-069c316c191c7780"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "An interdependence analysis has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#iteration-analysis-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/iteration-analysis-3se-069b9d2c8db57db4"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "An iteration analysis has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#operating-model-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/operating-model-3se-069d3f26ae27722b"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "An operating model has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#operational-analysis-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/operational-analysis-3se-069b9d2c8dbe721c"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "An operational analysis has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#opportunity-analysis-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/opportunity-analysis-3se-06ae7841100d7f9d"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "An opportunity analysis has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#physical-architecture-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/physical-architecture-3se-069b9d2c8dc67374"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A physical architecture has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#physical-architecture-model-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/physical-architecture-model-3se-069d3f26ae2f7408"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A physical architecture model has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#physical-element-attribute-breakdown-structure-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/physical-element-attribute-breakdown-structure-3se-069ebabe8f697368"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A physical element attribute breakdown structure has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#physical-element-breakdown-structure-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/physical-element-breakdown-structure-3se-069c03464b5670d2"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A physical element breakdown structure has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#product-analysis-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/product-analysis-3se-069b9d2c8dd77a8d"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A product analysis has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#product-architecture-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/product-architecture-3se-069d3f26ae3773b9"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A product architecture has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#product-architecture-model-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/product-architecture-model-3se-069d3f26ae3f7580"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A product architecture model has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#product-breakdown-structure-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/product-breakdown-structure-3se-069c01ba91ef747d"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A product breakdown structure has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#project-analysis-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/project-analysis-3se-069b9d2c8ddf7fa8"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A project analysis has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#release-analysis-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/release-analysis-3se-069b9d2c8de871b3"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A release analysis has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#risk-analysis-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/risk-analysis-3se-069bda7c99d17d32"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A risk analysis has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#service-analysis-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/service-analysis-3se-069c5aee69fd7eeb"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A service analysis has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#service-architecture-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/service-architecture-3se-069d3f26ae477c53"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A service architecture has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#service-architecture-model-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/service-architecture-model-3se-069d3f26ae4f7f1c"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A service architecture model has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#service-breakdown-structure-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/service-breakdown-structure-3se-069c5aee6a067e93"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A service breakdown structure has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#stakeholder-req-analysis-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/stakeholder-req-analysis-3se-069b9d2c8df07af5"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A stakeholder requirement analysis has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#stakeholder-req-breakdown-structure-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/stakeholder-req-breakdown-structure-3se-069da425d0607787"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A stakeholder requirement breakdown structure has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#stakeholder-req-model-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/stakeholder-req-model-3se-069dce2d73c47476"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A stakeholder requirement model has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#stakeholder-validation-analysis-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/stakeholder-validation-analysis-3se-06ab8e3756aa7996"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A stakeholder validation analysis has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#system-architecture-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-architecture-3se-069cfe7e566773ac"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A system architecture has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#system-architecture-model-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-architecture-model-3se-069d3f26ae587442"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A system architecture model has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#system-attribute-analysis-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-attribute-analysis-3se-069dcf9368b37c5a"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A system attribute analysis has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#system-attribute-breakdown-structure-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-attribute-breakdown-structure-3se-069dcf9368c6750e"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A system attribute breakdown structure has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#system-attribute-model-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-attribute-model-3se-069dcf9369887f72"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A system attribute model has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#system-breakdown-structure-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-breakdown-structure-3se-069bee1cdb507cf6"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A system breakdown structure has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#system-element-req-analysis-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-element-req-analysis-3se-06aac05ed9e9792f"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A system element requirement analysis has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#system-element-req-breakdown-structure-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-element-req-breakdown-structure-3se-06aac05ed9f178ce"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A system element requirement breakdown structure has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#system-element-req-model-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-element-req-model-3se-06aac13a4035725f"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A system element requirement model has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#system-function-attribute-breakdown-structure-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-function-attribute-breakdown-structure-3se-069ebabe8f837237"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A system function attribute breakdown structure has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#system-function-breakdown-structure-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-function-breakdown-structure-3se-069c03f8a3ee7e9d"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A system function breakdown structure has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#system-function-model-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-function-model-3se-069d3f26ae0e7b05"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A system function model has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#system-functional-analysis-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-functional-analysis-3se-069b9d2c8d85724b"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A system functional analysis has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#system-interface-attribute-breakdown-structure-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-interface-attribute-breakdown-structure-3se-069cd5b860b47815"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A system interface attribute breakdown structure has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#system-interface-breakdown-structure-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-interface-breakdown-structure-3se-069cd5b860b47815"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A system interface breakdown structure has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#system-req-analysis-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-req-analysis-3se-069ee3cda5ec743c"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A system requirement analysis has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#system-req-breakdown-structure-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-req-breakdown-structure-3se-069ee3cda6097bec"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A system requirement breakdown structure has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#system-req-model-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-req-model-3se-069dce2d73c47476"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A system requirement model has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#system-state-attribute-breakdown-structure-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-state-attribute-breakdown-structure-3se-069ebabe8f8b77c3"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A system state attribute breakdown structure has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#system-state-breakdown-structure-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-state-breakdown-structure-3se-069c062b365f7e5d"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A system state breakdown structure has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#system-validation-analysis-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-validation-analysis-3se-069c957ec9f072de"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A system validation analysis has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#system-variability-model-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-variability-model-3se-06a888a0c0497ff5"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A system variability model has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#system-variant-breakdown-structure-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-variant-breakdown-structure-3se-06a888a0c0777eae"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A system variant breakdown structure has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#system-verification-analysis-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-verification-analysis-3se-06a49189cc247891"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A system verification analysis has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#task-analysis-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/task-analysis-3se-069b9d2c8df9750e"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A task analysis has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#value-analysis-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/value-analysis-3se-069d52ba2c597844"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A value analysis has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#value-breakdown-structure-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/value-breakdown-structure-3se-069d6aadc05c7722"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A value breakdown structure has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#value-model-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/value-model-3se-069d6aadc065744f"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A value model has at most one accountable role."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773#variability-analysis-single-accountable-role",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/variability-analysis-3se-06a888a0c0817f9b"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773"
+          }
+        },
+        "sh:qualifiedMinCount": 0,
+        "sh:qualifiedMaxCount": 1
+      },
+      "sh:message": "A variability analysis has at most one accountable role."
+    }
+  ]
 }

@@ -78,6 +78,182 @@
         "sh:qualifiedMinCount": 1
       },
       "sh:message": "A software function is composed of at least one software component function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/software-function-3se-069be64e18717acd#data-production",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/data-3se-069bc4ea52e671c7"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/produces-3se-069efa20ebe573ff"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/software-function-3se-069be64e18717acd"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A data is produced by a software function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/software-function-3se-069be64e18717acd#software-failure-production",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/software-failure-3se-069f11b2ffa17964"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/produces-3se-069efa20ebe573ff"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/software-function-3se-069be64e18717acd"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A software failure is produced by a software function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/software-function-3se-069be64e18717acd#software-weakness-production",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/software-weakness-3se-069f11b2ffb2798c"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/produces-3se-069efa20ebe573ff"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/software-function-3se-069be64e18717acd"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A software weakness is produced by a software function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/software-function-3se-069be64e18717acd#data-consumption",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/data-3se-069bc4ea52e671c7"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/consumes-3se-069efa20ebc17ef1"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/software-function-3se-069be64e18717acd"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A data is consumed by a software function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/software-function-3se-069be64e18717acd#software-failure-consumption",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/software-failure-3se-069f11b2ffa17964"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/consumes-3se-069efa20ebc17ef1"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/software-function-3se-069be64e18717acd"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A software failure is consumed by a software function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/software-function-3se-069be64e18717acd#hardware-failure-consumption",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/hardware-failure-3se-069f11b2ff6b7e63"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/consumes-3se-069efa20ebc17ef1"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/software-function-3se-069be64e18717acd"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A hardware failure is consumed by a software function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/software-function-3se-069be64e18717acd#software-weakness-consumption",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/software-weakness-3se-069f11b2ffb2798c"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/consumes-3se-069efa20ebc17ef1"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/software-function-3se-069be64e18717acd"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A software weakness is consumed by a software function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/software-function-3se-069be64e18717acd#hardware-weakness-consumption",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/hardware-weakness-3se-069f11b2ff977ed6"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/consumes-3se-069efa20ebc17ef1"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/software-function-3se-069be64e18717acd"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A hardware weakness is consumed by a software function."
     }
   ]
 }

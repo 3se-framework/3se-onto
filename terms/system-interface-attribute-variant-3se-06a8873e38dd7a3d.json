@@ -84,6 +84,26 @@
         "sh:qualifiedMinCount": 1
       },
       "sh:message": "A system interface attribute variant is composed of at least one system element interface attribute variant."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-interface-attribute-variant-3se-06a8873e38dd7a3d#system-interface-attribute-variant-of",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-interface-attribute-variant-3se-06a8873e38dd7a3d"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/is-variant-of-3se-06a8842c30427ccf"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-interface-attribute-3se-069ebbb4e70f70e6"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A system interface attribute variant is a variant of at least one system interface attribute."
     }
   ]
 }

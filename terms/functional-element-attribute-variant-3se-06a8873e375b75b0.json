@@ -133,6 +133,26 @@
         "sh:qualifiedMinCount": 0
       },
       "sh:message": "A high level functional element attribute variant may be an instance of a functional element attribute variant."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/functional-element-attribute-variant-3se-06a8873e375b75b0#functional-element-attribute-variant-of",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/functional-element-attribute-variant-3se-06a8873e375b75b0"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/is-variant-of-3se-06a8842c30427ccf"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/functional-element-attribute-3se-069dcf93699c7864"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A functional element attribute variant is a variant of at least one functional element attribute."
     }
   ]
 }

@@ -181,6 +181,26 @@
         "sh:qualifiedMinCount": 1
       },
       "sh:message": "A system variant exposes at least one system interface variant."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-variant-3se-06a8873e391474dc#system-variant-of",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-variant-3se-06a8873e391474dc"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/is-variant-of-3se-06a8842c30427ccf"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-3se-069b85f238f3792d"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A system variant is a variant of at least one system."
     }
   ],
   "entryCreated": "2026-08-21",

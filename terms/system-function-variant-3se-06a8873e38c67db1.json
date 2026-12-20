@@ -173,6 +173,26 @@
         "sh:qualifiedMinCount": 1
       },
       "sh:message": "A system function variant is composed of at least one system element function variant."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-function-variant-3se-06a8873e38c67db1#system-function-variant-of",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-function-variant-3se-06a8873e38c67db1"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/is-variant-of-3se-06a8842c30427ccf"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-function-3se-069be64e18947ea8"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A system function variant is a variant of at least one system function."
     }
   ]
 }

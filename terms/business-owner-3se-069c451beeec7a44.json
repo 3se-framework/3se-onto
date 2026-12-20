@@ -41,5 +41,491 @@
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
-  }
+  },
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#goal-responsibility",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/goal-3se-069b48ef5d2171ed"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-responsible-for-3se-069c50dd4d64710e"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A goal is the responsibility of a business owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#value-responsibility",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/value-3se-069d52ba2c5171d4"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-responsible-for-3se-069c50dd4d64710e"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A value is the responsibility of a business owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#feature-responsibility",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/feature-3se-069b48ef5d0f7505"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-responsible-for-3se-069c50dd4d64710e"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A feature is the responsibility of a business owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#systems-principles-responsibility",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/systems-principles-3se-069b85f2390b7e20"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-responsible-for-3se-069c50dd4d64710e"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A systems principles is the responsibility of a business owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#high-level-goal-responsibility",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/high-level-goal-3se-069c96f8617073e0"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-responsible-for-3se-069c50dd4d64710e"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A high level goal is the responsibility of a business owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#stakeholder-responsibility",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/stakeholder-3se-069bc40b97d97d03"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-responsible-for-3se-069c50dd4d64710e"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A stakeholder is the responsibility of a business owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#high-level-value-responsibility",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/high-level-value-3se-069d6aadc03d7608"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-responsible-for-3se-069c50dd4d64710e"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A high level value is the responsibility of a business owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#attribute-responsibility",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/attribute-3se-069b72bee1327dcf"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-responsible-for-3se-069c50dd4d64710e"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "An attribute is the responsibility of a business owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#goal-analysis-accountability",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/goal-analysis-3se-069b9d2c8da575a4"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A goal analysis is under the accountability of a business owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#goal-breakdown-structure-accountability",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/goal-breakdown-structure-3se-069c96f8615f7b6a"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A goal breakdown structure is under the accountability of a business owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#goal-model-accountability",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/goal-model-3se-069d3f26ae1e7e10"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A goal model is under the accountability of a business owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#value-analysis-accountability",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/value-analysis-3se-069d52ba2c597844"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A value analysis is under the accountability of a business owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#value-breakdown-structure-accountability",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/value-breakdown-structure-3se-069d6aadc05c7722"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A value breakdown structure is under the accountability of a business owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#value-model-accountability",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/value-model-3se-069d6aadc065744f"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A value model is under the accountability of a business owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#feature-analysis-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/feature-analysis-3se-069b9d2c8d747c84"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A feature analysis is supported by a business owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#stakeholder-req-analysis-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/stakeholder-req-analysis-3se-069b9d2c8df07af5"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A stakeholder requirement analysis is supported by a business owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#risk-analysis-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/risk-analysis-3se-069bda7c99d17d32"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A risk analysis is supported by a business owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#opportunity-analysis-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/opportunity-analysis-3se-06ae7841100d7f9d"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "An opportunity analysis is supported by a business owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#feature-breakdown-structure-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/feature-breakdown-structure-3se-069c96f861447442"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A feature breakdown structure is supported by a business owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#feature-model-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/feature-model-3se-069d3f26ae067509"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A feature model is supported by a business owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#stakeholder-req-breakdown-structure-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/stakeholder-req-breakdown-structure-3se-069da425d0607787"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A stakeholder requirement breakdown structure is supported by a business owner."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44#stakeholder-req-model-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/stakeholder-req-model-3se-069dce2d73c47476"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A stakeholder requirement model is supported by a business owner."
+    }
+  ]
 }

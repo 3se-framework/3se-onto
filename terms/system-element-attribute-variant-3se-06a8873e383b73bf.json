@@ -88,6 +88,26 @@
         "sh:qualifiedMinCount": 0
       },
       "sh:message": "A system attribute variant may be an instance of a system element attribute variant."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-attribute-variant-3se-06a8873e383b73bf#system-element-attribute-variant-of",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-element-attribute-variant-3se-06a8873e383b73bf"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/is-variant-of-3se-06a8842c30427ccf"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-element-attribute-3se-069dd064716473a4"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A system element attribute variant is a variant of at least one system element attribute."
     }
   ]
 }

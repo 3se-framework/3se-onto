@@ -22,5 +22,51 @@
   "@id": "https://www.3se.info/3se-onto/terms/software-unit-function-3se-069dc076d3ee71b8",
   "related": [
     "https://www.3se.info/3se-onto/terms/software-component-breakdown-structure-3se-069dc076d3dc7c81"
+  ],
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/software-unit-function-3se-069dc076d3ee71b8#data-production",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/data-3se-069bc4ea52e671c7"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/produces-3se-069efa20ebe573ff"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/software-unit-function-3se-069dc076d3ee71b8"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A data is produced by a software unit function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/software-unit-function-3se-069dc076d3ee71b8#data-consumption",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/data-3se-069bc4ea52e671c7"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/consumes-3se-069efa20ebc17ef1"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/software-unit-function-3se-069dc076d3ee71b8"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A data is consumed by a software unit function."
+    }
   ]
 }

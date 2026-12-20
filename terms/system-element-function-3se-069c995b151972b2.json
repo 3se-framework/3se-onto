@@ -168,6 +168,226 @@
         "sh:qualifiedMinCount": 0
       },
       "sh:message": "A system element function attribute is allocated to a system element function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-function-3se-069c995b151972b2#flow-production",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/produces-3se-069efa20ebe573ff"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-element-function-3se-069c995b151972b2"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A flow is produced by a system element function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-function-3se-069c995b151972b2#parameter-flow-production",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/parameter-flow-3se-06a8df23e0387c43"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/produces-3se-069efa20ebe573ff"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-element-function-3se-069c995b151972b2"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A parameter flow is produced by a system element function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-function-3se-069c995b151972b2#system-failure-production",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-failure-3se-069efaf702f27778"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/produces-3se-069efa20ebe573ff"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-element-function-3se-069c995b151972b2"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system failure is produced by a system element function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-function-3se-069c995b151972b2#system-weakness-production",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-weakness-3se-069efaf7031577c5"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/produces-3se-069efa20ebe573ff"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-element-function-3se-069c995b151972b2"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system weakness is produced by a system element function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-function-3se-069c995b151972b2#flow-consumption",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/consumes-3se-069efa20ebc17ef1"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-element-function-3se-069c995b151972b2"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A flow is consumed by a system element function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-function-3se-069c995b151972b2#parameter-flow-consumption",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/parameter-flow-3se-06a8df23e0387c43"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/consumes-3se-069efa20ebc17ef1"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-element-function-3se-069c995b151972b2"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A parameter flow is consumed by a system element function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-function-3se-069c995b151972b2#safety-flow-consumption",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/safety-flow-3se-06a8df23e0427a54"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/consumes-3se-069efa20ebc17ef1"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-element-function-3se-069c995b151972b2"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A safety flow is consumed by a system element function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-function-3se-069c995b151972b2#safety-parameter-flow-consumption",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/safety-parameter-flow-3se-06a8df23e0597d30"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/consumes-3se-069efa20ebc17ef1"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-element-function-3se-069c995b151972b2"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A safety parameter flow is consumed by a system element function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-function-3se-069c995b151972b2#system-failure-consumption",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-failure-3se-069efaf702f27778"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/consumes-3se-069efa20ebc17ef1"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-element-function-3se-069c995b151972b2"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system failure is consumed by a system element function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-element-function-3se-069c995b151972b2#system-weakness-consumption",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-weakness-3se-069efaf7031577c5"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/consumes-3se-069efa20ebc17ef1"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-element-function-3se-069c995b151972b2"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system weakness is consumed by a system element function."
     }
   ],
   "entryCreated": "2026-03-29",

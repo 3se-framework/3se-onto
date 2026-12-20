@@ -16,5 +16,27 @@
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
-  }
+  },
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/service-contract-variant-3se-06a8873e37ea78aa#service-contract-variant-of",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/service-contract-variant-3se-06a8873e37ea78aa"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/is-variant-of-3se-06a8842c30427ccf"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/service-contract-3se-069c5aee6a10702a"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A service contract variant is a variant of at least one service contract."
+    }
+  ]
 }

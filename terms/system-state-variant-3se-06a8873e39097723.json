@@ -150,6 +150,26 @@
         "sh:qualifiedMinCount": 1
       },
       "sh:message": "A system state variant is composed of at least one system element state variant."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-state-variant-3se-06a8873e39097723#system-state-variant-of",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-state-variant-3se-06a8873e39097723"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/is-variant-of-3se-06a8842c30427ccf"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-state-3se-069c98e0564a72af"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A system state variant is a variant of at least one system state."
     }
   ]
 }

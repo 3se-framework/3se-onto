@@ -42,5 +42,337 @@
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
-  }
+  },
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/security-software-function-3se-069bdc8804ff7f51#flow-production",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/produces-3se-069efa20ebe573ff"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/security-software-function-3se-069bdc8804ff7f51"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A flow is produced by a security software function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/security-software-function-3se-069bdc8804ff7f51#security-flow-production",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/security-flow-3se-06a8f2fcfcbf72b4"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/produces-3se-069efa20ebe573ff"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/security-software-function-3se-069bdc8804ff7f51"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A security flow is produced by a security software function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/security-software-function-3se-069bdc8804ff7f51#parameter-flow-production",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/parameter-flow-3se-06a8df23e0387c43"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/produces-3se-069efa20ebe573ff"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/security-software-function-3se-069bdc8804ff7f51"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A parameter flow is produced by a security software function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/security-software-function-3se-069bdc8804ff7f51#security-parameter-flow-production",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/security-parameter-flow-3se-06a8f2fcffd37dd0"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/produces-3se-069efa20ebe573ff"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/security-software-function-3se-069bdc8804ff7f51"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A security parameter flow is produced by a security software function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/security-software-function-3se-069bdc8804ff7f51#software-failure-production",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/software-failure-3se-069f11b2ffa17964"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/produces-3se-069efa20ebe573ff"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/security-software-function-3se-069bdc8804ff7f51"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A software failure is produced by a security software function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/security-software-function-3se-069bdc8804ff7f51#flow-consumption",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/consumes-3se-069efa20ebc17ef1"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/security-software-function-3se-069bdc8804ff7f51"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A flow is consumed by a security software function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/security-software-function-3se-069bdc8804ff7f51#security-flow-consumption",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/security-flow-3se-06a8f2fcfcbf72b4"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/consumes-3se-069efa20ebc17ef1"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/security-software-function-3se-069bdc8804ff7f51"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A security flow is consumed by a security software function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/security-software-function-3se-069bdc8804ff7f51#safety-flow-consumption",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/safety-flow-3se-06a8df23e0427a54"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/consumes-3se-069efa20ebc17ef1"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/security-software-function-3se-069bdc8804ff7f51"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A safety flow is consumed by a security software function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/security-software-function-3se-069bdc8804ff7f51#parameter-flow-consumption",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/parameter-flow-3se-06a8df23e0387c43"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/consumes-3se-069efa20ebc17ef1"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/security-software-function-3se-069bdc8804ff7f51"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A parameter flow is consumed by a security software function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/security-software-function-3se-069bdc8804ff7f51#security-parameter-flow-consumption",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/security-parameter-flow-3se-06a8f2fcffd37dd0"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/consumes-3se-069efa20ebc17ef1"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/security-software-function-3se-069bdc8804ff7f51"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A security parameter flow is consumed by a security software function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/security-software-function-3se-069bdc8804ff7f51#safety-parameter-flow-consumption",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/safety-parameter-flow-3se-06a8df23e0597d30"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/consumes-3se-069efa20ebc17ef1"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/security-software-function-3se-069bdc8804ff7f51"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A safety parameter flow is consumed by a security software function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/security-software-function-3se-069bdc8804ff7f51#software-failure-consumption",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/software-failure-3se-069f11b2ffa17964"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/consumes-3se-069efa20ebc17ef1"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/security-software-function-3se-069bdc8804ff7f51"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A software failure is consumed by a security software function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/security-software-function-3se-069bdc8804ff7f51#hardware-failure-consumption",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/hardware-failure-3se-069f11b2ff6b7e63"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/consumes-3se-069efa20ebc17ef1"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/security-software-function-3se-069bdc8804ff7f51"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A hardware failure is consumed by a security software function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/security-software-function-3se-069bdc8804ff7f51#software-weakness-consumption",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/software-weakness-3se-069f11b2ffb2798c"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/consumes-3se-069efa20ebc17ef1"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/security-software-function-3se-069bdc8804ff7f51"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A software weakness is consumed by a security software function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/security-software-function-3se-069bdc8804ff7f51#hardware-weakness-consumption",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/hardware-weakness-3se-069f11b2ff977ed6"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/consumes-3se-069efa20ebc17ef1"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/security-software-function-3se-069bdc8804ff7f51"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A hardware weakness is consumed by a security software function."
+    }
+  ]
 }

@@ -74,5 +74,1217 @@
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
-  }
+  },
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#system-req-responsibility",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-req-3se-069c3bf7714e7351"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-responsible-for-3se-069c50dd4d64710e"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system requirement is the responsibility of a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#system-validation-case-responsibility",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-validation-case-3se-069b5b3d9ee67de5"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-responsible-for-3se-069c50dd4d64710e"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system validation case is the responsibility of a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#system-constraint-responsibility",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-constraint-3se-069be64e188b7d26"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-responsible-for-3se-069c50dd4d64710e"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system constraint is the responsibility of a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#system-architecture-constraint-responsibility",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-architecture-constraint-3se-069c957ec9bf7e49"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-responsible-for-3se-069c50dd4d64710e"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system architecture constraint is the responsibility of a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#stakeholder-constraint-responsibility",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/stakeholder-constraint-3se-069bdc8805087d03"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-responsible-for-3se-069c50dd4d64710e"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A stakeholder constraint is the responsibility of a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#stakeholder-constraint-validation-case-responsibility",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/stakeholder-constraint-validation-case-3se-06ab8e375692780c"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-responsible-for-3se-069c50dd4d64710e"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A stakeholder constraint validation case is the responsibility of a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#stakeholder-req-responsibility",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/stakeholder-req-3se-069da425d07f73e2"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-responsible-for-3se-069c50dd4d64710e"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A stakeholder requirement is the responsibility of a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#stakeholder-req-validation-case-responsibility",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/stakeholder-req-validation-case-3se-06ab8e37569b7c91"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-responsible-for-3se-069c50dd4d64710e"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A stakeholder requirement validation case is the responsibility of a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#system-architecture-validation-case-responsibility",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-architecture-validation-case-3se-069b5b3d9ee67de5"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-responsible-for-3se-069c50dd4d64710e"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system architecture validation case is the responsibility of a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#system-constraint-validation-case-responsibility",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-constraint-validation-case-3se-06a270c85e847647"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-responsible-for-3se-069c50dd4d64710e"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system constraint validation case is the responsibility of a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#stakeholder-validation-analysis-accountability",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/stakeholder-validation-analysis-3se-06ab8e3756aa7996"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A stakeholder validation analysis is under the accountability of a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#system-validation-analysis-accountability",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-validation-analysis-3se-069c957ec9f072de"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system validation analysis is under the accountability of a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#operational-analysis-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/operational-analysis-3se-069b9d2c8dbe721c"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "An operational analysis is supported by a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#interdependence-analysis-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/interdependence-analysis-3se-069c316c191c7780"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "An interdependence analysis is supported by a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#system-functional-analysis-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-functional-analysis-3se-069b9d2c8d85724b"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system functional analysis is supported by a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#functional-architecture-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/functional-architecture-3se-069b9d2c8d957426"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A functional architecture is supported by a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#physical-architecture-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/physical-architecture-3se-069b9d2c8dc67374"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A physical architecture is supported by a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#system-architecture-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-architecture-3se-069cfe7e566773ac"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system architecture is supported by a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#product-architecture-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/product-architecture-3se-069d3f26ae3773b9"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A product architecture is supported by a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#service-architecture-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/service-architecture-3se-069d3f26ae477c53"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A service architecture is supported by a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#system-attribute-analysis-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-attribute-analysis-3se-069dcf9368b37c5a"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system attribute analysis is supported by a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#risk-analysis-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/risk-analysis-3se-069bda7c99d17d32"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A risk analysis is supported by a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#opportunity-analysis-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/opportunity-analysis-3se-06ae7841100d7f9d"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "An opportunity analysis is supported by a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#system-req-analysis-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-req-analysis-3se-069ee3cda5ec743c"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system requirement analysis is supported by a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#system-element-req-analysis-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-element-req-analysis-3se-06aac05ed9e9792f"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system element requirement analysis is supported by a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#epic-analysis-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/epic-analysis-3se-069b9d2c8d6c7640"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "An epic analysis is supported by a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#stakeholder-req-analysis-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/stakeholder-req-analysis-3se-069b9d2c8df07af5"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A stakeholder requirement analysis is supported by a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#system-state-breakdown-structure-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-state-breakdown-structure-3se-069c062b365f7e5d"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system state breakdown structure is supported by a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#physical-element-breakdown-structure-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/physical-element-breakdown-structure-3se-069c03464b5670d2"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A physical element breakdown structure is supported by a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#system-interface-breakdown-structure-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-interface-breakdown-structure-3se-069cd5b860b47815"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system interface breakdown structure is supported by a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#system-breakdown-structure-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-breakdown-structure-3se-069bee1cdb507cf6"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system breakdown structure is supported by a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#functional-element-breakdown-structure-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/functional-element-breakdown-structure-3se-069c03f8a40b7253"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A functional element breakdown structure is supported by a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#system-function-breakdown-structure-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-function-breakdown-structure-3se-069c03f8a3ee7e9d"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system function breakdown structure is supported by a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#operating-model-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/operating-model-3se-069d3f26ae27722b"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "An operating model is supported by a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#system-function-model-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-function-model-3se-069d3f26ae0e7b05"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system function model is supported by a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#functional-architecture-model-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/functional-architecture-model-3se-069d3f26ae167abc"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A functional architecture model is supported by a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#physical-architecture-model-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/physical-architecture-model-3se-069d3f26ae2f7408"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A physical architecture model is supported by a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#system-architecture-model-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-architecture-model-3se-069d3f26ae587442"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system architecture model is supported by a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#stakeholder-req-breakdown-structure-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/stakeholder-req-breakdown-structure-3se-069da425d0607787"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A stakeholder requirement breakdown structure is supported by a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#stakeholder-req-model-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/stakeholder-req-model-3se-069dce2d73c47476"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A stakeholder requirement model is supported by a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#product-architecture-model-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/product-architecture-model-3se-069d3f26ae3f7580"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A product architecture model is supported by a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#service-architecture-model-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/service-architecture-model-3se-069d3f26ae4f7f1c"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A service architecture model is supported by a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#system-attribute-breakdown-structure-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-attribute-breakdown-structure-3se-069dcf9368c6750e"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system attribute breakdown structure is supported by a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#system-attribute-model-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-attribute-model-3se-069dcf9369887f72"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system attribute model is supported by a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#functional-element-attribute-breakdown-structure-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/functional-element-attribute-breakdown-structure-3se-069ebabe8f347361"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A functional element attribute breakdown structure is supported by a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#system-state-attribute-breakdown-structure-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-state-attribute-breakdown-structure-3se-069ebabe8f8b77c3"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system state attribute breakdown structure is supported by a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#physical-element-attribute-breakdown-structure-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/physical-element-attribute-breakdown-structure-3se-069ebabe8f697368"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A physical element attribute breakdown structure is supported by a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#system-function-attribute-breakdown-structure-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-function-attribute-breakdown-structure-3se-069ebabe8f837237"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system function attribute breakdown structure is supported by a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#system-interface-attribute-breakdown-structure-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-interface-attribute-breakdown-structure-3se-069cd5b860b47815"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system interface attribute breakdown structure is supported by a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#system-req-breakdown-structure-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-req-breakdown-structure-3se-069ee3cda6097bec"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system requirement breakdown structure is supported by a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#system-req-model-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-req-model-3se-069dce2d73c47476"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system requirement model is supported by a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#product-breakdown-structure-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/product-breakdown-structure-3se-069c01ba91ef747d"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A product breakdown structure is supported by a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#service-breakdown-structure-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/service-breakdown-structure-3se-069c5aee6a067e93"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A service breakdown structure is supported by a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#system-element-req-breakdown-structure-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-element-req-breakdown-structure-3se-06aac05ed9f178ce"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system element requirement breakdown structure is supported by a system validation engineer."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63#system-element-req-model-support",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-element-req-model-3se-06aac13a4035725f"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system element requirement model is supported by a system validation engineer."
+    }
+  ]
 }

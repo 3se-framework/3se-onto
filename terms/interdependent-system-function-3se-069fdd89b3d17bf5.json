@@ -53,6 +53,182 @@
         "sh:qualifiedMinCount": 1
       },
       "sh:message": "An interdependent system function allocates at least one interdependent system activity."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/interdependent-system-function-3se-069fdd89b3d17bf5#flow-production",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/produces-3se-069efa20ebe573ff"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/interdependent-system-function-3se-069fdd89b3d17bf5"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A flow is produced by an interdependent system function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/interdependent-system-function-3se-069fdd89b3d17bf5#parameter-flow-production",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/parameter-flow-3se-06a8df23e0387c43"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/produces-3se-069efa20ebe573ff"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/interdependent-system-function-3se-069fdd89b3d17bf5"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A parameter flow is produced by an interdependent system function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/interdependent-system-function-3se-069fdd89b3d17bf5#safety-flow-production",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/safety-flow-3se-06a8df23e0427a54"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/produces-3se-069efa20ebe573ff"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/interdependent-system-function-3se-069fdd89b3d17bf5"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A safety flow is produced by an interdependent system function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/interdependent-system-function-3se-069fdd89b3d17bf5#safety-parameter-flow-production",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/safety-parameter-flow-3se-06a8df23e0597d30"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/produces-3se-069efa20ebe573ff"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/interdependent-system-function-3se-069fdd89b3d17bf5"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A safety parameter flow is produced by an interdependent system function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/interdependent-system-function-3se-069fdd89b3d17bf5#flow-consumption",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/consumes-3se-069efa20ebc17ef1"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/interdependent-system-function-3se-069fdd89b3d17bf5"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A flow is consumed by an interdependent system function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/interdependent-system-function-3se-069fdd89b3d17bf5#parameter-flow-consumption",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/parameter-flow-3se-06a8df23e0387c43"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/consumes-3se-069efa20ebc17ef1"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/interdependent-system-function-3se-069fdd89b3d17bf5"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A parameter flow is consumed by an interdependent system function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/interdependent-system-function-3se-069fdd89b3d17bf5#safety-flow-consumption",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/safety-flow-3se-06a8df23e0427a54"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/consumes-3se-069efa20ebc17ef1"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/interdependent-system-function-3se-069fdd89b3d17bf5"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A safety flow is consumed by an interdependent system function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/interdependent-system-function-3se-069fdd89b3d17bf5#safety-parameter-flow-consumption",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/safety-parameter-flow-3se-06a8df23e0597d30"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/consumes-3se-069efa20ebc17ef1"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/interdependent-system-function-3se-069fdd89b3d17bf5"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A safety parameter flow is consumed by an interdependent system function."
     }
   ]
 }
