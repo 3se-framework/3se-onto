@@ -1,6 +1,6 @@
 # 3SE Glossary
 
-*Generated on 2026-12-20 17:49 UTC*
+*Generated on 2026-12-21 10:53 UTC*
 
 This glossary contains **8 3SE domain(s)**, **470 3SE term(s)**, **122 other term(s)**, **27 3SE property(ies)**, **12 other property(ies)**, and **35 reference(s)**.
 
@@ -3574,18 +3574,18 @@ graph TD
     N2 -.->|allocates| N21
     N2 -.->|allocates| N14
     N2 -.->|allocates| N22
-    N20 -.->|allocates| N17
     N18 -.->|allocates| N14
     N13 -.->|allocates| N14
-    N22 -.->|allocates| N18
-    N22 -.->|allocates| N14
     N21 -.->|allocates| N16
     N3 -.->|allocates| N22
+    N22 -.->|allocates| N18
+    N22 -.->|allocates| N14
+    N20 -.->|allocates| N17
+    N10 -->|subclass of| N4
     N8 -->|subclass of| N4
     N12 -->|subclass of| N10
     N11 -->|subclass of| N10
     N9 -->|subclass of| N4
-    N10 -->|subclass of| N4
 ```
 
 **Architecture**
@@ -4061,10 +4061,10 @@ graph TD
     N5 -->|composed of| N2
     N5 -.->|allocates| N12
     N5 -.->|allocates| N13
-    N3 -.->|allocates| N11
     N7 -.->|allocates| N10
-    N11 -.->|allocates| N10
+    N3 -.->|allocates| N11
     N6 -.->|allocates| N13
+    N11 -.->|allocates| N10
 ```
 
 *Created: 2026-03-22 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -8500,16 +8500,16 @@ graph TD
     N16 -.->|allocates| N7
     N16 -.->|allocates| N15
     N16 -.->|allocates| N6
-    N5 -.->|allocates| N3
     N14 -.->|allocates| N15
+    N2 -.->|allocates| N15
     N17 -.->|allocates| N14
     N17 -.->|allocates| N15
-    N2 -.->|allocates| N15
-    N12 -->|subclass of| N11
-    N9 -->|subclass of| N8
-    N13 -->|subclass of| N11
-    N10 -->|subclass of| N8
+    N5 -.->|allocates| N3
     N11 -->|subclass of| N8
+    N12 -->|subclass of| N11
+    N13 -->|subclass of| N11
+    N9 -->|subclass of| N8
+    N10 -->|subclass of| N8
 ```
 
 **Architecture**
@@ -10453,15 +10453,15 @@ graph TD
     N2 -.->|allocates| N9
     N2 -.->|allocates| N10
     N2 -.->|allocates| N11
-    N7 -.->|allocates| N2
-    N7 -.->|allocates| N3
-    N6 -.->|allocates| N2
-    N6 -.->|allocates| N3
-    N5 -.->|allocates| N2
-    N5 -.->|allocates| N3
     N3 -.->|allocates| N8
     N3 -.->|allocates| N10
     N3 -.->|allocates| N11
+    N6 -.->|allocates| N2
+    N6 -.->|allocates| N3
+    N7 -.->|allocates| N2
+    N7 -.->|allocates| N3
+    N5 -.->|allocates| N2
+    N5 -.->|allocates| N3
 ```
 
 *Created: 2026-03-17 · Modified: 2026-10-16 · Creator: @rcasteran*
@@ -15753,7 +15753,7 @@ graph TD
 | Related | [physical-element-3se-069b9d2c8dce7f9b](https://www.3se.info/3se-onto/terms/physical-element-3se-069b9d2c8dce7f9b), [systems-engineering-3se-069b85f239037c11](https://www.3se.info/3se-onto/terms/systems-engineering-3se-069b85f239037c11), [hazard-3se-069bb0a752de7917](https://www.3se.info/3se-onto/terms/hazard-3se-069bb0a752de7917), [fault-3se-069bb0f6e7f77cb3](https://www.3se.info/3se-onto/terms/fault-3se-069bb0f6e7f77cb3), [solution-3se-069bc40b97cf7f18](https://www.3se.info/3se-onto/terms/solution-3se-069bc40b97cf7f18), [goal-3se-069b48ef5d2171ed](https://www.3se.info/3se-onto/terms/goal-3se-069b48ef5d2171ed), [system-constraint-3se-069be64e188b7d26](https://www.3se.info/3se-onto/terms/system-constraint-3se-069be64e188b7d26), [system-function-3se-069be64e18947ea8](https://www.3se.info/3se-onto/terms/system-function-3se-069be64e18947ea8), [system-functional-req-3se-069be64e189d7ee9](https://www.3se.info/3se-onto/terms/system-functional-req-3se-069be64e189d7ee9), [system-non-functional-req-3se-069be64e18a67d6e](https://www.3se.info/3se-onto/terms/system-non-functional-req-3se-069be64e18a67d6e), [system-breakdown-structure-3se-069bee1cdb507cf6](https://www.3se.info/3se-onto/terms/system-breakdown-structure-3se-069bee1cdb507cf6), [safety-hardware-product-3se-069c058ef4ec7f65](https://www.3se.info/3se-onto/terms/safety-hardware-product-3se-069c058ef4ec7f65), [safety-software-product-3se-069c058ef4f97b55](https://www.3se.info/3se-onto/terms/safety-software-product-3se-069c058ef4f97b55), [security-hardware-product-3se-069c058ef506753d](https://www.3se.info/3se-onto/terms/security-hardware-product-3se-069c058ef506753d), [security-software-product-3se-069c058ef5127ddb](https://www.3se.info/3se-onto/terms/security-software-product-3se-069c058ef5127ddb), [asset-3se-069c16c95ac27b16](https://www.3se.info/3se-onto/terms/asset-3se-069c16c95ac27b16), [threatening-situation-3se-069c1784758674a5](https://www.3se.info/3se-onto/terms/threatening-situation-3se-069c1784758674a5), [actor-3se-069c1a2fb8cb746f](https://www.3se.info/3se-onto/terms/actor-3se-069c1a2fb8cb746f), [context-3se-069c1b6f066d7c1e](https://www.3se.info/3se-onto/terms/context-3se-069c1b6f066d7c1e), [environment-3se-069c1b6f0688798a](https://www.3se.info/3se-onto/terms/environment-3se-069c1b6f0688798a), [hazardous-situation-3se-069c1b6f069e7ff8](https://www.3se.info/3se-onto/terms/hazardous-situation-3se-069c1b6f069e7ff8), [milieu-3se-069c1b6f06a77b34](https://www.3se.info/3se-onto/terms/milieu-3se-069c1b6f06a77b34), [situation-3se-069c1b6f06b27ce9](https://www.3se.info/3se-onto/terms/situation-3se-069c1b6f06b27ce9), [interdependent-actor-3se-069c2e3021be796f](https://www.3se.info/3se-onto/terms/interdependent-actor-3se-069c2e3021be796f), [holism-3se-069c316c19067fbe](https://www.3se.info/3se-onto/terms/holism-3se-069c316c19067fbe), [interdependence-analysis-3se-069c316c191c7780](https://www.3se.info/3se-onto/terms/interdependence-analysis-3se-069c316c191c7780), [mechanism-3se-069c316c1925769b](https://www.3se.info/3se-onto/terms/mechanism-3se-069c316c1925769b), [reductionism-3se-069c316c193771cc](https://www.3se.info/3se-onto/terms/reductionism-3se-069c316c193771cc), [teleology-3se-069c316c19527b40](https://www.3se.info/3se-onto/terms/teleology-3se-069c316c19527b40), [system-req-3se-069c3bf7714e7351](https://www.3se.info/3se-onto/terms/system-req-3se-069c3bf7714e7351), [system-validation-3se-069c3bf77159739b](https://www.3se.info/3se-onto/terms/system-validation-3se-069c3bf77159739b), [safety-system-feature-3se-069ab4192b867336](https://www.3se.info/3se-onto/terms/safety-system-feature-3se-069ab4192b867336), [security-system-feature-3se-069ab4192b977269](https://www.3se.info/3se-onto/terms/security-system-feature-3se-069ab4192b977269), [system-interface-breakdown-structure-3se-069cd5b860b47815](https://www.3se.info/3se-onto/terms/system-interface-breakdown-structure-3se-069cd5b860b47815), [safety-system-function-3se-069b85f238b97282](https://www.3se.info/3se-onto/terms/safety-system-function-3se-069b85f238b97282), [security-system-function-3se-069b85f238da748f](https://www.3se.info/3se-onto/terms/security-system-function-3se-069b85f238da748f), [system-failure-3se-069efaf702f27778](https://www.3se.info/3se-onto/terms/system-failure-3se-069efaf702f27778), [system-weakness-3se-069efaf7031577c5](https://www.3se.info/3se-onto/terms/system-weakness-3se-069efaf7031577c5), [hardware-fault-3se-069f11b2ff8f72c6](https://www.3se.info/3se-onto/terms/hardware-fault-3se-069f11b2ff8f72c6), [software-fault-3se-069f11b2ffaa700f](https://www.3se.info/3se-onto/terms/software-fault-3se-069f11b2ffaa700f), [operational-analysis-3se-069b9d2c8dbe721c](https://www.3se.info/3se-onto/terms/operational-analysis-3se-069b9d2c8dbe721c), [system-functional-validation-3se-06a27237d3977414](https://www.3se.info/3se-onto/terms/system-functional-validation-3se-06a27237d3977414), [system-non-functional-validation-3se-06a27237d3a07ad9](https://www.3se.info/3se-onto/terms/system-non-functional-validation-3se-06a27237d3a07ad9), [system-constraint-validation-3se-06a2726ff02a7fbd](https://www.3se.info/3se-onto/terms/system-constraint-validation-3se-06a2726ff02a7fbd), [functional-actor-3se-06a29c01c06975a6](https://www.3se.info/3se-onto/terms/functional-actor-3se-06a29c01c06975a6), [system-verification-3se-06a49189cc197f2a](https://www.3se.info/3se-onto/terms/system-verification-3se-06a49189cc197f2a), [system-verification-analysis-3se-06a49189cc247891](https://www.3se.info/3se-onto/terms/system-verification-analysis-3se-06a49189cc247891), [system-attribute-variant-3se-06a8873e38277bc3](https://www.3se.info/3se-onto/terms/system-attribute-variant-3se-06a8873e38277bc3), [variability-analysis-3se-06a888a0c0817f9b](https://www.3se.info/3se-onto/terms/variability-analysis-3se-06a888a0c0817f9b), [system-architecture-3se-069cfe7e566773ac](https://www.3se.info/3se-onto/terms/system-architecture-3se-069cfe7e566773ac), [system-req-validation-3se-06ac91123ba37b2b](https://www.3se.info/3se-onto/terms/system-req-validation-3se-06ac91123ba37b2b), [physical-actor-3se-06adcffc84b57223](https://www.3se.info/3se-onto/terms/physical-actor-3se-06adcffc84b57223), [physical-interdependent-actor-3se-06adcffc84fd7cb3](https://www.3se.info/3se-onto/terms/physical-interdependent-actor-3se-06adcffc84fd7cb3), [favorable-event-3se-06ae78410ff870c3](https://www.3se.info/3se-onto/terms/favorable-event-3se-06ae78410ff870c3), [opportunity-analysis-3se-06ae7841100d7f9d](https://www.3se.info/3se-onto/terms/opportunity-analysis-3se-06ae7841100d7f9d), [promising-situation-3se-06ae78411036741e](https://www.3se.info/3se-onto/terms/promising-situation-3se-06ae78411036741e), [emergent-system-attribute-3se-06af62da8e7c7115](https://www.3se.info/3se-onto/terms/emergent-system-attribute-3se-06af62da8e7c7115), [emergent-system-feature-3se-06af62da8e88712d](https://www.3se.info/3se-onto/terms/emergent-system-feature-3se-06af62da8e88712d), [system-state-3se-069c98e0564a72af](https://www.3se.info/3se-onto/terms/system-state-3se-069c98e0564a72af), [risk-analysis-3se-069bda7c99d17d32](https://www.3se.info/3se-onto/terms/risk-analysis-3se-069bda7c99d17d32) |
 | Subclass of | [role-bfo-2-0-069f666ab53d7732](https://www.3se.info/3se-onto/terms/role-bfo-2-0-069f666ab53d7732) |
 | Superclass of | [enabling-system-3se-069b9d2c8d64720e](https://www.3se.info/3se-onto/terms/enabling-system-3se-069b9d2c8d64720e), [interdependent-system-3se-069c2e3021d47617](https://www.3se.info/3se-onto/terms/interdependent-system-3se-069c2e3021d47617) |
-| Represents | [system-product-3se-06b01eaa48737a7f](https://www.3se.info/3se-onto/terms/system-product-3se-06b01eaa48737a7f), [system-product-variant-3se-06b01f9fb98170e3](https://www.3se.info/3se-onto/terms/system-product-variant-3se-06b01f9fb98170e3), [system-service-3se-06b01fe81b647ea2](https://www.3se.info/3se-onto/terms/system-service-3se-06b01fe81b647ea2) |
+| Represents | [system-product-3se-06b01eaa48737a7f](https://www.3se.info/3se-onto/terms/system-product-3se-06b01eaa48737a7f), [system-service-3se-06b01fe81b647ea2](https://www.3se.info/3se-onto/terms/system-service-3se-06b01fe81b647ea2) |
 | Narrow match | [system-15288-2015-069a98bf0f617409](https://www.3se.info/3se-onto/terms/system-15288-2015-069a98bf0f617409) |
 | Composed of | [system-element-3se-069b85f238fb79eb](https://www.3se.info/3se-onto/terms/system-element-3se-069b85f238fb79eb) |
 | Allocates | [high-level-physical-element-3se-069c03464ae07399](https://www.3se.info/3se-onto/terms/high-level-physical-element-3se-069c03464ae07399), [system-attribute-3se-069dcf9369b672e3](https://www.3se.info/3se-onto/terms/system-attribute-3se-069dcf9369b672e3) |
@@ -16688,39 +16688,36 @@ graph TD
     N3["High level physical element"]
     N4["System attribute"]
     N5["System product"]
-    N6["System product variant"]
-    N7["System service"]
-    N8["Physical element"]
-    N9["System element attribute"]
-    N10["System element constraint"]
-    N11["High level functional element"]
-    N12["High level physical element attribute"]
-    N13["Functional element"]
-    N14["Physical element attribute"]
-    N15["System constraint"]
+    N6["System service"]
+    N7["Physical element"]
+    N8["System element attribute"]
+    N9["System element constraint"]
+    N10["High level functional element"]
+    N11["High level physical element attribute"]
+    N12["Functional element"]
+    N13["Physical element attribute"]
+    N14["System constraint"]
 
     N1 -->|composed of| N2
     N1 -.->|allocates| N3
     N1 -.->|allocates| N4
     N5 -.->|represented by| N1
     N6 -.->|represented by| N1
-    N7 -.->|represented by| N1
+    N2 -.->|allocates| N7
     N2 -.->|allocates| N8
     N2 -.->|allocates| N9
-    N2 -.->|allocates| N10
     N2 -.->|can be| N1
-    N3 -->|composed of| N8
+    N3 -->|composed of| N7
+    N3 -.->|allocates| N10
     N3 -.->|allocates| N11
-    N3 -.->|allocates| N12
-    N8 -.->|allocates| N13
-    N8 -.->|allocates| N14
-    N8 -.->|allocates| N15
-    N8 -.->|can be| N3
+    N7 -.->|allocates| N12
+    N7 -.->|allocates| N13
+    N7 -.->|allocates| N14
+    N7 -.->|can be| N3
+    N4 -.->|allocates| N11
     N6 -.->|allocates| N4
-    N7 -.->|allocates| N4
-    N9 -.->|allocates| N14
     N5 -.->|allocates| N4
-    N4 -.->|allocates| N12
+    N8 -.->|allocates| N13
 ```
 
 *Created: 2026-03-21 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -18412,16 +18409,16 @@ graph TD
     N18 -.->|exposes| N36
     N28 -->|subclass of| N31
     N3 -->|subclass of| N31
+    N22 -.->|exposes| N35
+    N27 -.->|allocates| N24
+    N19 -.->|allocates| N25
+    N30 -->|subclass of| N32
+    N29 -.->|allocates| N30
     N34 -.->|allocates| N2
+    N17 -.->|allocates| N12
     N36 -.->|allocates| N24
     N2 -->|subclass of| N32
-    N19 -.->|allocates| N25
-    N22 -.->|exposes| N35
-    N30 -->|subclass of| N32
-    N27 -.->|allocates| N24
-    N17 -.->|allocates| N12
     N10 -.->|allocates| N5
-    N29 -.->|allocates| N30
 ```
 
 *Created: 2026-09-17 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -20239,10 +20236,9 @@ graph TD
     N12["High level physical element"]
     N13["System attribute"]
     N14["System product"]
-    N15["System product variant"]
-    N16["System service"]
-    N17["Physical element"]
-    N18["System element attribute"]
+    N15["System service"]
+    N16["Physical element"]
+    N17["System element attribute"]
 
     N1 -.->|allocates| N2
     N1 -.->|allocates| N3
@@ -20259,22 +20255,20 @@ graph TD
     N10 -.->|allocates| N13
     N14 -.->|represented by| N10
     N15 -.->|represented by| N10
-    N16 -.->|represented by| N10
+    N11 -.->|allocates| N16
     N11 -.->|allocates| N17
-    N11 -.->|allocates| N18
     N11 -.->|allocates| N9
     N11 -.->|can be| N10
     N10 -.->|exposes| N8
     N11 -.->|exposes| N6
-    N17 -.->|exposes| N1
-    N17 -.->|allocates| N5
-    N15 -.->|allocates| N13
-    N16 -.->|allocates| N13
-    N2 -.->|allocates| N4
     N3 -.->|allocates| N4
+    N15 -.->|allocates| N13
     N7 -.->|allocates| N2
     N7 -.->|allocates| N4
     N14 -.->|allocates| N13
+    N2 -.->|allocates| N4
+    N16 -.->|exposes| N1
+    N16 -.->|allocates| N5
 ```
 
 *Created: 2026-04-01 · Modified: 2026-09-11 · Creator: @rcasteran*
@@ -20684,14 +20678,14 @@ graph TD
 
 ### System product variant - 3SE
 
-![approved](https://img.shields.io/badge/status-approved-green)
+![draft](https://img.shields.io/badge/status-draft-lightgrey)
 
 > Variant of a system product.
 
 | Relation | Terms |
 |---|---|
 | Related | [variant-3se-06a8873e39297fe5](https://www.3se.info/3se-onto/terms/variant-3se-06a8873e39297fe5) |
-| Represented by | [system-3se-069b85f238f3792d](https://www.3se.info/3se-onto/terms/system-3se-069b85f238f3792d), [system-variant-3se-06a8873e391474dc](https://www.3se.info/3se-onto/terms/system-variant-3se-06a8873e391474dc) |
+| Represented by | [system-variant-3se-06a8873e391474dc](https://www.3se.info/3se-onto/terms/system-variant-3se-06a8873e391474dc) |
 | Allocates | [system-feature-3se-069da52308aa7bcf](https://www.3se.info/3se-onto/terms/system-feature-3se-069da52308aa7bcf), [system-feature-variant-3se-06a8873e38b07bb8](https://www.3se.info/3se-onto/terms/system-feature-variant-3se-06a8873e38b07bb8), [system-attribute-3se-069dcf9369b672e3](https://www.3se.info/3se-onto/terms/system-attribute-3se-069dcf9369b672e3), [system-attribute-variant-3se-06a8873e38277bc3](https://www.3se.info/3se-onto/terms/system-attribute-variant-3se-06a8873e38277bc3) |
 | Variant of | [system-product-3se-06b01eaa48737a7f](https://www.3se.info/3se-onto/terms/system-product-3se-06b01eaa48737a7f) |
 
@@ -20755,7 +20749,7 @@ graph TD
     N1 -.->|allocates| N11
 ```
 
-*Created: 2026-11-21 · Modified: 2026-12-20 · Creator: @rcasteran*
+*Created: 2026-11-21 · Modified: 2026-12-21 · Creator: @rcasteran*
 
 ---
 
@@ -21007,26 +21001,26 @@ graph TD
     N2 -->|subclass of| N35
     N23 -->|subclass of| N36
     N3 -->|subclass of| N36
+    N31 -.->|allocates| N24
+    N31 -.->|allocates| N37
+    N44 -.->|allocates| N2
+    N41 -->|subclass of| N38
+    N11 -.->|allocates| N4
+    N11 -.->|allocates| N2
+    N30 -.->|allocates| N20
+    N39 -->|subclass of| N38
     N6 -.->|allocates| N37
     N6 -.->|allocates| N2
+    N43 -->|subclass of| N41
+    N38 -.->|allocates| N1
+    N42 -->|subclass of| N41
+    N40 -->|subclass of| N38
+    N34 -.->|allocates| N2
+    N27 -.->|allocates| N18
     N10 -.->|exposes| N16
     N10 -.->|allocates| N28
     N10 -.->|allocates| N4
     N29 -.->|allocates| N21
-    N27 -.->|allocates| N18
-    N38 -.->|allocates| N1
-    N44 -.->|allocates| N2
-    N39 -->|subclass of| N38
-    N43 -->|subclass of| N41
-    N42 -->|subclass of| N41
-    N31 -.->|allocates| N24
-    N31 -.->|allocates| N37
-    N30 -.->|allocates| N20
-    N11 -.->|allocates| N4
-    N11 -.->|allocates| N2
-    N34 -.->|allocates| N2
-    N40 -->|subclass of| N38
-    N41 -->|subclass of| N38
 ```
 
 *Created: 2026-04-26 · Modified: 2026-11-08 · Creator: @rcasteran*
@@ -21624,10 +21618,10 @@ graph TD
     N2 -.->|allocates| N13
     N2 -.->|allocates| N16
     N2 -.->|can be| N1
-    N14 -.->|allocates| N10
+    N15 -.->|allocates| N9
     N4 -.->|allocates| N8
     N11 -.->|allocates| N13
-    N15 -.->|allocates| N9
+    N14 -.->|allocates| N10
     N16 -.->|allocates| N11
     N16 -.->|allocates| N13
 ```
@@ -22204,21 +22198,21 @@ graph TD
     N20 -.->|allocates| N23
     N24 -.->|represented by| N20
     N25 -.->|represented by| N20
-    N19 -.->|allocates| N10
-    N19 -.->|allocates| N11
-    N22 -.->|allocates| N6
+    N17 -.->|allocates| N21
+    N17 -.->|allocates| N22
     N2 -.->|allocates| N8
     N2 -.->|allocates| N10
     N2 -.->|allocates| N12
-    N17 -.->|allocates| N21
-    N17 -.->|allocates| N22
     N24 -.->|allocates| N22
     N24 -.->|allocates| N23
-    N15 -.->|allocates| N10
-    N21 -.->|allocates| N4
-    N21 -.->|allocates| N6
+    N19 -.->|allocates| N10
+    N19 -.->|allocates| N11
     N25 -.->|allocates| N22
     N25 -.->|allocates| N23
+    N22 -.->|allocates| N6
+    N21 -.->|allocates| N4
+    N21 -.->|allocates| N6
+    N15 -.->|allocates| N10
 ```
 
 *Created: 2026-08-21 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -23109,33 +23103,33 @@ graph TD
     N43 -.->|allocates| N38
     N43 -.->|allocates| N45
     N43 -.->|allocates| N42
-    N45 -.->|allocates| N41
-    N45 -.->|allocates| N10
-    N31 -.->|allocates| N21
-    N31 -.->|allocates| N17
-    N24 -.->|allocates| N13
-    N24 -.->|allocates| N15
-    N20 -.->|allocates| N30
-    N21 -.->|allocates| N17
-    N13 -.->|allocates| N17
-    N13 -.->|allocates| N8
-    N8 -.->|allocates| N17
-    N15 -.->|allocates| N8
-    N15 -.->|allocates| N10
     N32 -.->|allocates| N20
     N32 -.->|allocates| N21
     N32 -.->|allocates| N17
+    N21 -.->|allocates| N17
+    N25 -.->|allocates| N15
+    N25 -.->|allocates| N10
     N14 -.->|allocates| N17
     N14 -.->|allocates| N18
     N14 -.->|allocates| N9
-    N25 -.->|allocates| N15
-    N25 -.->|allocates| N10
-    N41 -.->|allocates| N10
+    N15 -.->|allocates| N8
+    N15 -.->|allocates| N10
+    N13 -.->|allocates| N17
+    N13 -.->|allocates| N8
     N44 -.->|allocates| N33
     N44 -.->|allocates| N39
     N44 -.->|allocates| N41
+    N31 -.->|allocates| N21
+    N31 -.->|allocates| N17
+    N8 -.->|allocates| N17
+    N45 -.->|allocates| N41
+    N45 -.->|allocates| N10
+    N20 -.->|allocates| N30
+    N41 -.->|allocates| N10
     N9 -.->|allocates| N17
     N9 -.->|allocates| N18
+    N24 -.->|allocates| N13
+    N24 -.->|allocates| N15
 ```
 
 *Created: 2026-08-21 · Modified: 2026-11-21 · Creator: @rcasteran*
