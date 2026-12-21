@@ -2661,7 +2661,8 @@ def render_term_page(term: dict, ref_index: dict, superclass_index: dict | None 
                      accountable_role_index: dict[str, list[dict]] | None = None,
                      supporting_role_index: dict[str, list[dict]] | None = None,
                      elaborated_by_index: dict[str, list[dict]] | None = None,
-                     expressed_by_index: dict[str, list[dict]] | None = None) -> str:
+                     expressed_by_index: dict[str, list[dict]] | None = None,
+                     shapes_data: dict | None = None) -> str:
     title = term.get("title", "*(untitled)*")
     status = term.get("status", "")
     deprecated = term.get("deprecated", False)
@@ -2703,6 +2704,24 @@ def render_term_page(term: dict, ref_index: dict, superclass_index: dict | None 
     if desc := term.get("description"):
         desc_escaped = desc.replace("\n", "<br>")
         description_html = f'<blockquote class="definition">{desc_escaped}</blockquote>'
+
+    # Shapes graph: the shapes that involve this class, shown first
+    shapes_html = ""
+    if shapes_data and term.get("@id"):
+        iri = term["@id"]
+        edges = [e for e in shapes_data["edges"] if iri in (e["source"], e["target"])]
+        if edges:
+            ids = {iri} | {e["source"] for e in edges} | {e["target"] for e in edges}
+            subgraph = {"nodes": [n for n in shapes_data["nodes"] if n["id"] in ids], "edges": edges}
+            shapes_html = f"""
+<div class="card" style="margin-bottom:1.5rem">
+  <h3 style="margin-bottom:.75rem">Shapes</h3>
+  <p style="font-size:.88rem;color:var(--muted);margin-bottom:1rem">
+    The constraints on models that involve this class. A solid link needs at least one value, a dashed link documents a relation without requiring it.
+    <a href="{SITE_ROOT}/shapes/">All shapes</a>.
+  </p>
+  {shapes_widget(subgraph, focus=iri, compact=True)}
+</div>"""
 
     # Classification diagram (recursive subclass/superclass hierarchy)
     classification_html = render_classification_diagram(
@@ -3174,6 +3193,7 @@ def render_term_page(term: dict, ref_index: dict, superclass_index: dict | None 
   {description_html}
 </div>
 
+{shapes_html}
 {classification_html}
 {term_allocates_html}
 {breakdown_html}
@@ -3582,6 +3602,7 @@ SHAPES_CSS = """
 .filter-bar label.check input { flex:none; min-width:0; padding:0; }
 .filter-bar label.check { display:flex; align-items:center; gap:.4rem; font-size:.88rem; color:var(--text2); cursor:pointer; white-space:nowrap; }
 #shapes-canvas { background:#fff; border:1px solid var(--border); border-radius:var(--radius); height:78vh; min-height:420px; }
+.shapes-compact #shapes-canvas { height:60vh; }
 #shapes-canvas svg { width:100%; height:100%; display:block; cursor:grab; }
 #shapes-panel .shape-item { border-top:1px solid var(--border); padding:.5rem 0; }
 #shapes-panel .shape-item:first-of-type { border-top:0; }
@@ -3706,34 +3727,21 @@ document.getElementById('shapes-zout').addEventListener('click', () => zoomBy(1 
 document.getElementById('shapes-fit').addEventListener('click', () => fit(new Set(node.data().map(n => n.id))));
 svg.on('click', () => { state.selected = null; document.getElementById('shapes-panel').innerHTML = '<p class="meta">Click a class to list its shapes.</p>'; highlight(); });
 draw();
+const focus = __FOCUS__;
+if (focus) select(focus);
 """
 
 
-def render_shapes(graph: dict, n_shapes: int) -> str:
-    payload = json.dumps(graph, ensure_ascii=False).replace("</", "<\\/")
-    script = SHAPES_JS.replace("__DATA__", payload)
-    body = f"""
-<style>{SHAPES_CSS}</style>
-<div style="margin-top:3rem; margin-bottom:3rem">
-  <p class="section-label">
-    The Ontology
-  </p>
-  <h1>Shapes</h1>
-  <p style="margin-top:.75rem;color:var(--muted);font-size:.95rem;max-width:560px">
-    The constraints that models built with the ontology must satisfy, drawn as the
-    classes they constrain and the relations between them. A solid link needs at
-    least one value, a dashed link documents a relation without requiring it.<br><br>
-    {n_shapes} shapes &nbsp;·&nbsp;
-    {len(graph["nodes"])} classes &nbsp;·&nbsp;
-    {len(graph["edges"])} links.
-  </p>
-  <p style="margin-top:.75rem;color:var(--muted);font-size:.95rem;max-width:560px">
-    For validation, download
-    <a href="{SITE_ROOT}/shapes/3se-shapes.ttl">3se-shapes.ttl</a> (the shapes) and
-    <a href="{SITE_ROOT}/shapes/3se-vocabulary.ttl">3se-vocabulary.ttl</a> (the terms, the properties and the class hierarchy).
-  </p>
-</div>
+def shapes_widget(graph: dict, focus: str | None = None, compact: bool = False) -> str:
+    """Return the interactive graph of shapes (styles, markup and script).
 
+    *focus* is the IRI of the class to select at load; *compact* makes the
+    canvas shorter, for a term page.
+    """
+    payload = json.dumps(graph, ensure_ascii=False).replace("</", "<\\/")
+    script = SHAPES_JS.replace("__DATA__", payload).replace("__FOCUS__", json.dumps(focus))
+    return f"""<style>{SHAPES_CSS}</style>
+<div class="{'shapes-compact' if compact else ''}">
 <div class="filter-bar">
   <input id="shapes-search" type="search" list="shapes-terms" placeholder="Search a class…" autocomplete="off">
   <datalist id="shapes-terms"></datalist>
@@ -3758,8 +3766,35 @@ def render_shapes(graph: dict, n_shapes: int) -> str:
   </div>
   <div class="shapes-box" id="shapes-panel"><p class="meta">Click a class to list its shapes.</p></div>
 </div>
+</div>
 <script src="https://cdn.jsdelivr.net/npm/d3@7" onerror="document.getElementById('shapes-canvas').innerHTML='<p style=&quot;padding:1rem;color:var(--muted)&quot;>The graph library (d3) could not be loaded: reload the page.</p>'"></script>
 <script>{script}</script>
+"""
+
+
+def render_shapes(graph: dict, n_shapes: int) -> str:
+    body = f"""
+<div style="margin-top:3rem; margin-bottom:3rem">
+  <p class="section-label">
+    The Ontology
+  </p>
+  <h1>Shapes</h1>
+  <p style="margin-top:.75rem;color:var(--muted);font-size:.95rem;max-width:560px">
+    The constraints that models built with the ontology must satisfy, drawn as the
+    classes they constrain and the relations between them. A solid link needs at
+    least one value, a dashed link documents a relation without requiring it.<br><br>
+    {n_shapes} shapes &nbsp;·&nbsp;
+    {len(graph["nodes"])} classes &nbsp;·&nbsp;
+    {len(graph["edges"])} links.
+  </p>
+  <p style="margin-top:.75rem;color:var(--muted);font-size:.95rem;max-width:560px">
+    For validation, download
+    <a href="{SITE_ROOT}/shapes/3se-shapes.ttl">3se-shapes.ttl</a> (the shapes) and
+    <a href="{SITE_ROOT}/shapes/3se-vocabulary.ttl">3se-vocabulary.ttl</a> (the terms, the properties and the class hierarchy).
+  </p>
+</div>
+
+{shapes_widget(graph)}
 """
     return html_shell("Shapes", body,
                       description="Graph of the SHACL shapes declared in the 3SE ontology terms.")
@@ -3888,10 +3923,11 @@ def main() -> int:
     (SITE_DIR / "domains").mkdir()
 
     # SHACL files that models are validated against (scripts/generate_shacl.py)
+    shapes_data = generate_shacl.shape_graph_data(terms, SITE_ROOT)
     n_shapes, n_links = generate_shacl.build(SITE_DIR / "shapes", TERMS_DIR)
     print(f"  {n_shapes} shape(s), {n_links} subclass link(s) -> {SITE_DIR / 'shapes'}")
     (SITE_DIR / "shapes" / "index.html").write_text(
-        render_shapes(generate_shacl.shape_graph_data(terms, SITE_ROOT), n_shapes),
+        render_shapes(shapes_data, n_shapes),
         encoding="utf-8",
     )
 
@@ -3965,7 +4001,7 @@ def main() -> int:
                              accountable_role_index,
                              supporting_role_index,
                              elaborated_by_index,
-                             expressed_by_index), encoding="utf-8"
+                             expressed_by_index, shapes_data), encoding="utf-8"
         )
         (out_dir / "index.jsonld").write_text(
             json.dumps(clean_jsonld(term), indent=2, ensure_ascii=False) + "\n",
