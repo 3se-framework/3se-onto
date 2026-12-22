@@ -1,6 +1,6 @@
 # 3SE Glossary
 
-*Generated on 2026-12-21 10:53 UTC*
+*Generated on 2026-12-22 15:30 UTC*
 
 This glossary contains **8 3SE domain(s)**, **470 3SE term(s)**, **122 other term(s)**, **27 3SE property(ies)**, **12 other property(ies)**, and **35 reference(s)**.
 
@@ -2771,7 +2771,7 @@ graph TD
 | Subclass of | [generically-dependent-continuant-bfo-2-0-069f666ab52177b6](https://www.3se.info/3se-onto/terms/generically-dependent-continuant-bfo-2-0-069f666ab52177b6) |
 | Superclass of | [information-3se-069bc4ea53337e0e](https://www.3se.info/3se-onto/terms/information-3se-069bc4ea53337e0e) |
 | Close match | [operational-interaction-arcadia-2023-069bc4ea533d7044](https://www.3se.info/3se-onto/terms/operational-interaction-arcadia-2023-069bc4ea533d7044) |
-| Allocated by | [flow-3se-069bc4ea53207933](https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933), [physical-interface-variant-3se-06a8873e37cb7f1e](https://www.3se.info/3se-onto/terms/physical-interface-variant-3se-06a8873e37cb7f1e) |
+| Allocated by | [flow-3se-069bc4ea53207933](https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933) |
 | Elicited by | [event-3se-06aad5b3725471a1](https://www.3se.info/3se-onto/terms/event-3se-06aad5b3725471a1) |
 | Responsible role | [system-engineer-3se-069c451bef3578a3](https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3) |
 
@@ -2795,23 +2795,8 @@ graph TD
 graph TD
     N1["Exchange"]
     N2["Flow"]
-    N3["Functional interface"]
-    N4["Physical interface"]
-    N5["System element interface"]
-    N6["System element interface variant"]
-    N7["Physical interface variant"]
-    N8["Functional interface variant"]
 
     N2 -.->|allocates| N1
-    N3 -.->|allocates| N2
-    N4 -.->|allocates| N3
-    N5 -.->|allocates| N4
-    N6 -.->|allocates| N4
-    N7 -.->|allocates| N3
-    N6 -.->|allocates| N7
-    N8 -.->|allocates| N2
-    N7 -.->|allocates| N8
-    N7 -.->|allocates| N1
 ```
 
 *Created: 2026-03-19 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -3242,7 +3227,6 @@ graph TD
 | Superclass of | [data-3se-069bc4ea52e671c7](https://www.3se.info/3se-onto/terms/data-3se-069bc4ea52e671c7), [hardware-failure-3se-069f11b2ff6b7e63](https://www.3se.info/3se-onto/terms/hardware-failure-3se-069f11b2ff6b7e63), [hardware-weakness-3se-069f11b2ff977ed6](https://www.3se.info/3se-onto/terms/hardware-weakness-3se-069f11b2ff977ed6), [parameter-flow-3se-06a8df23e0387c43](https://www.3se.info/3se-onto/terms/parameter-flow-3se-06a8df23e0387c43), [safety-flow-3se-06a8df23e0427a54](https://www.3se.info/3se-onto/terms/safety-flow-3se-06a8df23e0427a54), [security-flow-3se-06a8f2fcfcbf72b4](https://www.3se.info/3se-onto/terms/security-flow-3se-06a8f2fcfcbf72b4), [software-failure-3se-069f11b2ffa17964](https://www.3se.info/3se-onto/terms/software-failure-3se-069f11b2ffa17964), [software-weakness-3se-069f11b2ffb2798c](https://www.3se.info/3se-onto/terms/software-weakness-3se-069f11b2ffb2798c), [system-failure-3se-069efaf702f27778](https://www.3se.info/3se-onto/terms/system-failure-3se-069efaf702f27778), [system-weakness-3se-069efaf7031577c5](https://www.3se.info/3se-onto/terms/system-weakness-3se-069efaf7031577c5) |
 | Close match | [functional-exchange-arcadia-2023-069bc4ea532a72d7](https://www.3se.info/3se-onto/terms/functional-exchange-arcadia-2023-069bc4ea532a72d7) |
 | Allocates | [exchange-3se-069bc4ea5316749f](https://www.3se.info/3se-onto/terms/exchange-3se-069bc4ea5316749f), [flow-attribute-3se-069dcf9369937bc7](https://www.3se.info/3se-onto/terms/flow-attribute-3se-069dcf9369937bc7) |
-| Allocated by | [functional-interface-3se-069bc53af258726b](https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b), [functional-interface-variant-3se-06a8873e37797c71](https://www.3se.info/3se-onto/terms/functional-interface-variant-3se-06a8873e37797c71) |
 | Evaluated by | [transition-3se-06a087faa8137596](https://www.3se.info/3se-onto/terms/transition-3se-06a087faa8137596) |
 | Responsible role | [system-architect-3se-069c451bef267e68](https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68) |
 
@@ -3289,25 +3273,11 @@ graph TD
     N3["Flow attribute"]
     N4["System non-functional requirement"]
     N5["System element non-functional requirement"]
-    N6["Functional interface"]
-    N7["Physical interface"]
-    N8["System element interface"]
-    N9["System element interface variant"]
-    N10["Physical interface variant"]
-    N11["Functional interface variant"]
 
     N1 -.->|allocates| N2
     N1 -.->|allocates| N3
     N3 -.->|allocates| N4
     N3 -.->|allocates| N5
-    N6 -.->|allocates| N1
-    N7 -.->|allocates| N6
-    N8 -.->|allocates| N7
-    N9 -.->|allocates| N7
-    N10 -.->|allocates| N6
-    N9 -.->|allocates| N10
-    N11 -.->|allocates| N1
-    N10 -.->|allocates| N11
 ```
 
 *Created: 2026-03-19 · Modified: 2026-12-20 · Creator: @rcasteran*
@@ -3348,24 +3318,10 @@ graph TD
     N2["System non-functional requirement"]
     N3["System element non-functional requirement"]
     N4["Flow"]
-    N5["Functional interface"]
-    N6["Physical interface"]
-    N7["System element interface"]
-    N8["System element interface variant"]
-    N9["Physical interface variant"]
-    N10["Functional interface variant"]
 
     N1 -.->|allocates| N2
     N1 -.->|allocates| N3
     N4 -.->|allocates| N1
-    N5 -.->|allocates| N4
-    N6 -.->|allocates| N5
-    N7 -.->|allocates| N6
-    N8 -.->|allocates| N6
-    N9 -.->|allocates| N5
-    N8 -.->|allocates| N9
-    N10 -.->|allocates| N4
-    N9 -.->|allocates| N10
 ```
 
 *Created: 2026-04-13 · Modified: 2026-11-22 · Creator: @rcasteran*
@@ -3501,11 +3457,11 @@ graph TD
 
 ### Functional architecture - 3SE
 
-![approved](https://img.shields.io/badge/status-approved-green)
+![draft](https://img.shields.io/badge/status-draft-lightgrey)
 
 > Analysis of the system element function to determine:
 (1) what system element states of a functional element are activating it.
-(2) what functional interface of a functional element is allocating its consumed flows and its produced flows.
+(2) what functional interface of a functional element is conveying its consumed flows and its produced flows.
 
 | Relation | Terms |
 |---|---|
@@ -3536,56 +3492,40 @@ graph TD
     N5["Exchange"]
     N6["Flow attribute"]
     N7["Functional interface"]
-    N8["Safety flow"]
-    N9["Security flow"]
-    N10["Parameter flow"]
-    N11["Safety parameter flow"]
-    N12["Security parameter flow"]
-    N13["Functional interface attribute"]
-    N14["System architecture constraint"]
-    N15["System element function"]
-    N16["Software function"]
-    N17["Hardware function"]
-    N18["System element function attribute"]
-    N19["System element functional requirement"]
-    N20["Hardware state"]
-    N21["Software state"]
-    N22["System element state attribute"]
+    N8["Functional interface attribute"]
+    N9["System architecture constraint"]
+    N10["System element function"]
+    N11["Software function"]
+    N12["Hardware function"]
+    N13["System element function attribute"]
+    N14["System element functional requirement"]
+    N15["Hardware state"]
+    N16["Software state"]
+    N17["System element state attribute"]
 
     N1 -.->|allocates| N2
     N1 -.->|allocates| N3
     N4 -.->|allocates| N5
     N4 -.->|allocates| N6
-    N7 -.->|allocates| N4
     N7 -.->|allocates| N8
     N7 -.->|allocates| N9
-    N7 -.->|allocates| N10
-    N7 -.->|allocates| N11
-    N7 -.->|allocates| N12
-    N7 -.->|allocates| N13
-    N7 -.->|allocates| N14
-    N15 -.->|allocates| N16
-    N15 -.->|allocates| N17
-    N15 -.->|allocates| N18
-    N15 -.->|allocates| N19
-    N15 -.->|allocates| N14
+    N10 -.->|allocates| N11
+    N10 -.->|allocates| N12
+    N10 -.->|allocates| N13
+    N10 -.->|allocates| N14
+    N10 -.->|allocates| N9
+    N2 -.->|allocates| N10
     N2 -.->|allocates| N15
-    N2 -.->|allocates| N20
-    N2 -.->|allocates| N21
-    N2 -.->|allocates| N14
-    N2 -.->|allocates| N22
-    N18 -.->|allocates| N14
-    N13 -.->|allocates| N14
-    N21 -.->|allocates| N16
-    N3 -.->|allocates| N22
-    N22 -.->|allocates| N18
-    N22 -.->|allocates| N14
-    N20 -.->|allocates| N17
-    N10 -->|subclass of| N4
-    N8 -->|subclass of| N4
-    N12 -->|subclass of| N10
-    N11 -->|subclass of| N10
-    N9 -->|subclass of| N4
+    N2 -.->|allocates| N16
+    N2 -.->|allocates| N9
+    N2 -.->|allocates| N17
+    N8 -.->|allocates| N9
+    N15 -.->|allocates| N12
+    N3 -.->|allocates| N17
+    N17 -.->|allocates| N13
+    N17 -.->|allocates| N9
+    N13 -.->|allocates| N9
+    N16 -.->|allocates| N11
 ```
 
 **Architecture**
@@ -3594,53 +3534,42 @@ graph TD
 graph TD
     N1["Functional element"]
     N2["Functional interface"]
-    N3["Flow"]
-    N4["Safety flow"]
-    N5["Security flow"]
-    N6["Parameter flow"]
-    N7["Safety parameter flow"]
-    N8["Security parameter flow"]
-    N9["Functional interface attribute"]
-    N10["System architecture constraint"]
-    N11["System element state"]
-    N12["Functional element attribute"]
-    N13["Exchange"]
-    N14["Flow attribute"]
-    N15["System element function"]
-    N16["Software function"]
-    N17["Hardware function"]
-    N18["System element function attribute"]
-    N19["System element functional requirement"]
-    N20["Hardware state"]
-    N21["Software state"]
-    N22["System element state attribute"]
+    N3["Functional interface attribute"]
+    N4["System architecture constraint"]
+    N5["System element state"]
+    N6["Functional element attribute"]
+    N7["Flow"]
+    N8["Exchange"]
+    N9["Flow attribute"]
+    N10["System element function"]
+    N11["Software function"]
+    N12["Hardware function"]
+    N13["System element function attribute"]
+    N14["System element functional requirement"]
+    N15["Hardware state"]
+    N16["Software state"]
+    N17["System element state attribute"]
 
     N1 -.->|exposes| N2
     N2 -.->|allocates| N3
     N2 -.->|allocates| N4
-    N2 -.->|allocates| N5
-    N2 -.->|allocates| N6
-    N2 -.->|allocates| N7
-    N2 -.->|allocates| N8
-    N2 -.->|allocates| N9
-    N2 -.->|allocates| N10
-    N1 -.->|allocates| N11
-    N1 -.->|allocates| N12
-    N3 -.->|allocates| N13
-    N3 -.->|allocates| N14
-    N15 -.->|allocates| N16
-    N15 -.->|allocates| N17
-    N15 -.->|allocates| N18
-    N15 -.->|allocates| N19
-    N15 -.->|allocates| N10
-    N11 -.->|allocates| N15
-    N11 -.->|allocates| N20
-    N11 -.->|allocates| N21
-    N11 -.->|allocates| N10
-    N11 -.->|allocates| N22
+    N1 -.->|allocates| N5
+    N1 -.->|allocates| N6
+    N7 -.->|allocates| N8
+    N7 -.->|allocates| N9
+    N10 -.->|allocates| N11
+    N10 -.->|allocates| N12
+    N10 -.->|allocates| N13
+    N10 -.->|allocates| N14
+    N10 -.->|allocates| N4
+    N5 -.->|allocates| N10
+    N5 -.->|allocates| N15
+    N5 -.->|allocates| N16
+    N5 -.->|allocates| N4
+    N5 -.->|allocates| N17
 ```
 
-*Created: 2026-03-17 · Modified: 2026-10-16 · Creator: @rcasteran*
+*Created: 2026-03-17 · Modified: 2026-12-22 · Creator: @rcasteran*
 
 ---
 
@@ -3903,8 +3832,8 @@ graph TD
     N5 -->|composed of| N2
     N5 -.->|allocates| N9
     N5 -.->|allocates| N3
-    N6 -.->|allocates| N7
     N9 -.->|allocates| N3
+    N6 -.->|allocates| N7
 ```
 
 *Created: 2026-04-24 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -4292,7 +4221,7 @@ graph TD
 
 ### Functional interface - 3SE
 
-![reviewed](https://img.shields.io/badge/status-reviewed-blue)
+![draft](https://img.shields.io/badge/status-draft-lightgrey)
 
 > Part of a system element interface responsible for conveying some of the flows exchanged across the system element interface.
 
@@ -4300,7 +4229,7 @@ graph TD
 |---|---|
 | Related | [system-element-interface-3se-069cd5b860d1741a](https://www.3se.info/3se-onto/terms/system-element-interface-3se-069cd5b860d1741a), [functional-architecture-3se-069b9d2c8d957426](https://www.3se.info/3se-onto/terms/functional-architecture-3se-069b9d2c8d957426), [physical-architecture-3se-069b9d2c8dc67374](https://www.3se.info/3se-onto/terms/physical-architecture-3se-069b9d2c8dc67374), [system-req-breakdown-structure-3se-069ee3cda6097bec](https://www.3se.info/3se-onto/terms/system-req-breakdown-structure-3se-069ee3cda6097bec) |
 | Related match | [behavioral-port-arcadia-2023-069bc53af24b724a](https://www.3se.info/3se-onto/terms/behavioral-port-arcadia-2023-069bc53af24b724a) |
-| Allocates | [flow-3se-069bc4ea53207933](https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933), [safety-flow-3se-06a8df23e0427a54](https://www.3se.info/3se-onto/terms/safety-flow-3se-06a8df23e0427a54), [security-flow-3se-06a8f2fcfcbf72b4](https://www.3se.info/3se-onto/terms/security-flow-3se-06a8f2fcfcbf72b4), [parameter-flow-3se-06a8df23e0387c43](https://www.3se.info/3se-onto/terms/parameter-flow-3se-06a8df23e0387c43), [safety-parameter-flow-3se-06a8df23e0597d30](https://www.3se.info/3se-onto/terms/safety-parameter-flow-3se-06a8df23e0597d30), [security-parameter-flow-3se-06a8f2fcffd37dd0](https://www.3se.info/3se-onto/terms/security-parameter-flow-3se-06a8f2fcffd37dd0), [functional-interface-attribute-3se-069dcf9369a571e6](https://www.3se.info/3se-onto/terms/functional-interface-attribute-3se-069dcf9369a571e6), [system-architecture-constraint-3se-069c957ec9bf7e49](https://www.3se.info/3se-onto/terms/system-architecture-constraint-3se-069c957ec9bf7e49) |
+| Allocates | [functional-interface-attribute-3se-069dcf9369a571e6](https://www.3se.info/3se-onto/terms/functional-interface-attribute-3se-069dcf9369a571e6), [system-architecture-constraint-3se-069c957ec9bf7e49](https://www.3se.info/3se-onto/terms/system-architecture-constraint-3se-069c957ec9bf7e49) |
 | Conveys | [flow-3se-069bc4ea53207933](https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933) |
 | Allocated by | [physical-interface-3se-069bd66fb639714a](https://www.3se.info/3se-onto/terms/physical-interface-3se-069bd66fb639714a), [physical-interface-variant-3se-06a8873e37cb7f1e](https://www.3se.info/3se-onto/terms/physical-interface-variant-3se-06a8873e37cb7f1e) |
 | Has variant | [functional-interface-variant-3se-06a8873e37797c71](https://www.3se.info/3se-onto/terms/functional-interface-variant-3se-06a8873e37797c71) |
@@ -4311,44 +4240,24 @@ graph TD
 ```mermaid
 graph TD
     N1["Functional interface"]
-    N2["Flow"]
-    N3["Exchange"]
-    N4["Flow attribute"]
-    N5["System non-functional requirement"]
-    N6["System element non-functional requirement"]
-    N7["Safety flow"]
-    N8["Security flow"]
-    N9["Parameter flow"]
-    N10["Safety parameter flow"]
-    N11["Security parameter flow"]
-    N12["Functional interface attribute"]
-    N13["System architecture constraint"]
-    N14["Physical interface"]
-    N15["System element interface"]
-    N16["System element interface variant"]
-    N17["Physical interface variant"]
+    N2["Functional interface attribute"]
+    N3["System architecture constraint"]
+    N4["Physical interface"]
+    N5["System element interface"]
+    N6["System element interface variant"]
+    N7["Physical interface variant"]
 
     N1 -.->|allocates| N2
     N2 -.->|allocates| N3
-    N2 -.->|allocates| N4
-    N4 -.->|allocates| N5
-    N4 -.->|allocates| N6
-    N1 -.->|allocates| N7
-    N1 -.->|allocates| N8
-    N1 -.->|allocates| N9
-    N1 -.->|allocates| N10
-    N1 -.->|allocates| N11
-    N1 -.->|allocates| N12
-    N12 -.->|allocates| N13
-    N1 -.->|allocates| N13
-    N14 -.->|allocates| N1
-    N15 -.->|allocates| N14
-    N16 -.->|allocates| N14
-    N17 -.->|allocates| N1
-    N16 -.->|allocates| N17
+    N1 -.->|allocates| N3
+    N4 -.->|allocates| N1
+    N5 -.->|allocates| N4
+    N6 -.->|allocates| N4
+    N7 -.->|allocates| N1
+    N6 -.->|allocates| N7
 ```
 
-*Created: 2026-03-19 · Modified: 2026-12-20 · Creator: @rcasteran*
+*Created: 2026-03-19 · Modified: 2026-12-22 · Creator: @rcasteran*
 
 ---
 
@@ -4481,14 +4390,14 @@ graph TD
 
 ### Functional interface variant - 3SE
 
-![approved](https://img.shields.io/badge/status-approved-green)
+![draft](https://img.shields.io/badge/status-draft-lightgrey)
 
 > Variant of a functional interface.
 
 | Relation | Terms |
 |---|---|
 | Related | [variant-3se-06a8873e39297fe5](https://www.3se.info/3se-onto/terms/variant-3se-06a8873e39297fe5), [variability-analysis-3se-06a888a0c0817f9b](https://www.3se.info/3se-onto/terms/variability-analysis-3se-06a888a0c0817f9b) |
-| Allocates | [flow-3se-069bc4ea53207933](https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933), [functional-interface-attribute-3se-069dcf9369a571e6](https://www.3se.info/3se-onto/terms/functional-interface-attribute-3se-069dcf9369a571e6), [functional-interface-attribute-variant-3se-06a8873e376f7950](https://www.3se.info/3se-onto/terms/functional-interface-attribute-variant-3se-06a8873e376f7950), [system-architecture-constraint-3se-069c957ec9bf7e49](https://www.3se.info/3se-onto/terms/system-architecture-constraint-3se-069c957ec9bf7e49), [system-architecture-constraint-variant-3se-06a8873e381d7cb6](https://www.3se.info/3se-onto/terms/system-architecture-constraint-variant-3se-06a8873e381d7cb6) |
+| Allocates | [functional-interface-attribute-3se-069dcf9369a571e6](https://www.3se.info/3se-onto/terms/functional-interface-attribute-3se-069dcf9369a571e6), [functional-interface-attribute-variant-3se-06a8873e376f7950](https://www.3se.info/3se-onto/terms/functional-interface-attribute-variant-3se-06a8873e376f7950), [system-architecture-constraint-3se-069c957ec9bf7e49](https://www.3se.info/3se-onto/terms/system-architecture-constraint-3se-069c957ec9bf7e49), [system-architecture-constraint-variant-3se-06a8873e381d7cb6](https://www.3se.info/3se-onto/terms/system-architecture-constraint-variant-3se-06a8873e381d7cb6) |
 | Conveys | [flow-3se-069bc4ea53207933](https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933) |
 | Variant of | [functional-interface-3se-069bc53af258726b](https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b) |
 | Allocated by | [physical-interface-variant-3se-06a8873e37cb7f1e](https://www.3se.info/3se-onto/terms/physical-interface-variant-3se-06a8873e37cb7f1e) |
@@ -4499,32 +4408,22 @@ graph TD
 ```mermaid
 graph TD
     N1["Functional interface variant"]
-    N2["Flow"]
-    N3["Exchange"]
-    N4["Flow attribute"]
-    N5["System non-functional requirement"]
-    N6["System element non-functional requirement"]
-    N7["Functional interface attribute"]
-    N8["System architecture constraint"]
-    N9["Functional interface attribute variant"]
-    N10["System architecture constraint variant"]
-    N11["Physical interface variant"]
-    N12["System element interface variant"]
+    N2["Functional interface attribute"]
+    N3["System architecture constraint"]
+    N4["Functional interface attribute variant"]
+    N5["System architecture constraint variant"]
+    N6["Physical interface variant"]
+    N7["System element interface variant"]
 
     N1 -.->|allocates| N2
     N2 -.->|allocates| N3
-    N2 -.->|allocates| N4
+    N1 -.->|allocates| N4
+    N4 -.->|allocates| N3
     N4 -.->|allocates| N5
-    N4 -.->|allocates| N6
-    N1 -.->|allocates| N7
-    N7 -.->|allocates| N8
-    N1 -.->|allocates| N9
-    N9 -.->|allocates| N8
-    N9 -.->|allocates| N10
-    N1 -.->|allocates| N8
-    N1 -.->|allocates| N10
-    N11 -.->|allocates| N1
-    N12 -.->|allocates| N11
+    N1 -.->|allocates| N3
+    N1 -.->|allocates| N5
+    N6 -.->|allocates| N1
+    N7 -.->|allocates| N6
 ```
 
 **Variability**
@@ -4533,34 +4432,24 @@ graph TD
 graph TD
     N1["Functional interface variant"]
     N2["Functional interface"]
-    N3["Flow"]
-    N4["Exchange"]
-    N5["Flow attribute"]
-    N6["System non-functional requirement"]
-    N7["System element non-functional requirement"]
-    N8["Functional interface attribute"]
-    N9["System architecture constraint"]
-    N10["Functional interface attribute variant"]
-    N11["System architecture constraint variant"]
+    N3["Functional interface attribute"]
+    N4["System architecture constraint"]
+    N5["Functional interface attribute variant"]
+    N6["System architecture constraint variant"]
 
     N1 -.->|variant of| N2
-    N10 -.->|variant of| N8
-    N11 -.->|variant of| N9
+    N5 -.->|variant of| N3
+    N6 -.->|variant of| N4
     N1 -.->|allocates| N3
     N3 -.->|allocates| N4
-    N3 -.->|allocates| N5
+    N1 -.->|allocates| N5
+    N5 -.->|allocates| N4
     N5 -.->|allocates| N6
-    N5 -.->|allocates| N7
-    N1 -.->|allocates| N8
-    N8 -.->|allocates| N9
-    N1 -.->|allocates| N10
-    N10 -.->|allocates| N9
-    N10 -.->|allocates| N11
-    N1 -.->|allocates| N9
-    N1 -.->|allocates| N11
+    N1 -.->|allocates| N4
+    N1 -.->|allocates| N6
 ```
 
-*Created: 2026-08-21 · Modified: 2026-12-20 · Creator: @rcasteran*
+*Created: 2026-08-21 · Modified: 2026-12-22 · Creator: @rcasteran*
 
 ---
 
@@ -8360,7 +8249,6 @@ graph TD
 | Related | [function-3se-069b48ef5d187435](https://www.3se.info/3se-onto/terms/function-3se-069b48ef5d187435) |
 | Subclass of | [flow-3se-069bc4ea53207933](https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933) |
 | Superclass of | [safety-parameter-flow-3se-06a8df23e0597d30](https://www.3se.info/3se-onto/terms/safety-parameter-flow-3se-06a8df23e0597d30), [security-parameter-flow-3se-06a8f2fcffd37dd0](https://www.3se.info/3se-onto/terms/security-parameter-flow-3se-06a8f2fcffd37dd0) |
-| Allocated by | [functional-interface-3se-069bc53af258726b](https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b) |
 
 **Classification**
 
@@ -8376,25 +8264,6 @@ graph TD
     N2 -->|subclass of| N3
     N4 -->|subclass of| N1
     N5 -->|subclass of| N1
-```
-
-**Allocations**
-
-```mermaid
-graph TD
-    N1["Parameter flow"]
-    N2["Functional interface"]
-    N3["Physical interface"]
-    N4["System element interface"]
-    N5["System element interface variant"]
-    N6["Physical interface variant"]
-
-    N2 -.->|allocates| N1
-    N3 -.->|allocates| N2
-    N4 -.->|allocates| N3
-    N5 -.->|allocates| N3
-    N6 -.->|allocates| N2
-    N5 -.->|allocates| N6
 ```
 
 *Created: 2026-08-25 · Modified: 2026-11-08 · Creator: @rcasteran*
@@ -8472,16 +8341,10 @@ graph TD
     N5["Physical element attribute"]
     N6["System constraint"]
     N7["Functional interface"]
-    N8["Flow"]
-    N9["Safety flow"]
-    N10["Security flow"]
-    N11["Parameter flow"]
-    N12["Safety parameter flow"]
-    N13["Security parameter flow"]
-    N14["Functional interface attribute"]
-    N15["System architecture constraint"]
-    N16["Physical interface"]
-    N17["Physical interface attribute"]
+    N8["Functional interface attribute"]
+    N9["System architecture constraint"]
+    N10["Physical interface"]
+    N11["Physical interface attribute"]
 
     N1 -.->|allocates| N2
     N1 -.->|allocates| N3
@@ -8490,26 +8353,15 @@ graph TD
     N4 -.->|allocates| N6
     N7 -.->|allocates| N8
     N7 -.->|allocates| N9
-    N7 -.->|allocates| N10
-    N7 -.->|allocates| N11
-    N7 -.->|allocates| N12
-    N7 -.->|allocates| N13
-    N7 -.->|allocates| N14
-    N7 -.->|allocates| N15
-    N16 -.->|allocates| N17
-    N16 -.->|allocates| N7
-    N16 -.->|allocates| N15
-    N16 -.->|allocates| N6
-    N14 -.->|allocates| N15
-    N2 -.->|allocates| N15
-    N17 -.->|allocates| N14
-    N17 -.->|allocates| N15
+    N10 -.->|allocates| N11
+    N10 -.->|allocates| N7
+    N10 -.->|allocates| N9
+    N10 -.->|allocates| N6
+    N2 -.->|allocates| N9
     N5 -.->|allocates| N3
-    N11 -->|subclass of| N8
-    N12 -->|subclass of| N11
-    N13 -->|subclass of| N11
-    N9 -->|subclass of| N8
-    N10 -->|subclass of| N8
+    N8 -.->|allocates| N9
+    N11 -.->|allocates| N8
+    N11 -.->|allocates| N9
 ```
 
 **Architecture**
@@ -8518,41 +8370,29 @@ graph TD
 graph TD
     N1["Functional element"]
     N2["Functional interface"]
-    N3["Flow"]
-    N4["Safety flow"]
-    N5["Security flow"]
-    N6["Parameter flow"]
-    N7["Safety parameter flow"]
-    N8["Security parameter flow"]
-    N9["Functional interface attribute"]
-    N10["System architecture constraint"]
-    N11["System element state"]
-    N12["Functional element attribute"]
-    N13["Physical element"]
-    N14["Physical interface"]
-    N15["Physical interface attribute"]
-    N16["System constraint"]
-    N17["Physical element attribute"]
+    N3["Functional interface attribute"]
+    N4["System architecture constraint"]
+    N5["System element state"]
+    N6["Functional element attribute"]
+    N7["Physical element"]
+    N8["Physical interface"]
+    N9["Physical interface attribute"]
+    N10["System constraint"]
+    N11["Physical element attribute"]
 
     N1 -.->|exposes| N2
-    N13 -.->|exposes| N14
+    N7 -.->|exposes| N8
     N2 -.->|allocates| N3
     N2 -.->|allocates| N4
-    N2 -.->|allocates| N5
-    N2 -.->|allocates| N6
-    N2 -.->|allocates| N7
-    N2 -.->|allocates| N8
-    N2 -.->|allocates| N9
-    N2 -.->|allocates| N10
-    N1 -.->|allocates| N11
-    N1 -.->|allocates| N12
-    N14 -.->|allocates| N15
-    N14 -.->|allocates| N2
-    N14 -.->|allocates| N10
-    N14 -.->|allocates| N16
-    N13 -.->|allocates| N1
-    N13 -.->|allocates| N17
-    N13 -.->|allocates| N16
+    N1 -.->|allocates| N5
+    N1 -.->|allocates| N6
+    N8 -.->|allocates| N9
+    N8 -.->|allocates| N2
+    N8 -.->|allocates| N4
+    N8 -.->|allocates| N10
+    N7 -.->|allocates| N1
+    N7 -.->|allocates| N11
+    N7 -.->|allocates| N10
 ```
 
 *Created: 2026-03-17 · Modified: 2026-09-11 · Creator: @rcasteran*
@@ -9295,41 +9135,21 @@ graph TD
     N3["Functional interface attribute"]
     N4["System architecture constraint"]
     N5["Functional interface"]
-    N6["Flow"]
-    N7["Exchange"]
-    N8["Flow attribute"]
-    N9["System non-functional requirement"]
-    N10["System element non-functional requirement"]
-    N11["Safety flow"]
-    N12["Security flow"]
-    N13["Parameter flow"]
-    N14["Safety parameter flow"]
-    N15["Security parameter flow"]
-    N16["System constraint"]
-    N17["System element interface"]
-    N18["System element interface variant"]
+    N6["System constraint"]
+    N7["System element interface"]
+    N8["System element interface variant"]
 
     N1 -.->|allocates| N2
     N2 -.->|allocates| N3
     N3 -.->|allocates| N4
     N2 -.->|allocates| N4
     N1 -.->|allocates| N5
-    N5 -.->|allocates| N6
-    N6 -.->|allocates| N7
-    N6 -.->|allocates| N8
-    N8 -.->|allocates| N9
-    N8 -.->|allocates| N10
-    N5 -.->|allocates| N11
-    N5 -.->|allocates| N12
-    N5 -.->|allocates| N13
-    N5 -.->|allocates| N14
-    N5 -.->|allocates| N15
     N5 -.->|allocates| N3
     N5 -.->|allocates| N4
     N1 -.->|allocates| N4
-    N1 -.->|allocates| N16
-    N17 -.->|allocates| N1
-    N18 -.->|allocates| N1
+    N1 -.->|allocates| N6
+    N7 -.->|allocates| N1
+    N8 -.->|allocates| N1
 ```
 
 *Created: 2026-03-20 · Modified: 2026-12-20 · Creator: @rcasteran*
@@ -9465,14 +9285,14 @@ graph TD
 
 ### Physical interface variant - 3SE
 
-![approved](https://img.shields.io/badge/status-approved-green)
+![draft](https://img.shields.io/badge/status-draft-lightgrey)
 
 > Variant of a physical interface
 
 | Relation | Terms |
 |---|---|
 | Related | [variant-3se-06a8873e39297fe5](https://www.3se.info/3se-onto/terms/variant-3se-06a8873e39297fe5), [variability-analysis-3se-06a888a0c0817f9b](https://www.3se.info/3se-onto/terms/variability-analysis-3se-06a888a0c0817f9b) |
-| Allocates | [exchange-3se-069bc4ea5316749f](https://www.3se.info/3se-onto/terms/exchange-3se-069bc4ea5316749f), [physical-interface-attribute-3se-069ebbb4e6e37c25](https://www.3se.info/3se-onto/terms/physical-interface-attribute-3se-069ebbb4e6e37c25), [physical-interface-attribute-variant-3se-06a8873e37c17ca8](https://www.3se.info/3se-onto/terms/physical-interface-attribute-variant-3se-06a8873e37c17ca8), [functional-interface-3se-069bc53af258726b](https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b), [functional-interface-variant-3se-06a8873e37797c71](https://www.3se.info/3se-onto/terms/functional-interface-variant-3se-06a8873e37797c71), [system-architecture-constraint-3se-069c957ec9bf7e49](https://www.3se.info/3se-onto/terms/system-architecture-constraint-3se-069c957ec9bf7e49), [system-architecture-constraint-variant-3se-06a8873e381d7cb6](https://www.3se.info/3se-onto/terms/system-architecture-constraint-variant-3se-06a8873e381d7cb6) |
+| Allocates | [physical-interface-attribute-3se-069ebbb4e6e37c25](https://www.3se.info/3se-onto/terms/physical-interface-attribute-3se-069ebbb4e6e37c25), [physical-interface-attribute-variant-3se-06a8873e37c17ca8](https://www.3se.info/3se-onto/terms/physical-interface-attribute-variant-3se-06a8873e37c17ca8), [functional-interface-3se-069bc53af258726b](https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b), [functional-interface-variant-3se-06a8873e37797c71](https://www.3se.info/3se-onto/terms/functional-interface-variant-3se-06a8873e37797c71), [system-architecture-constraint-3se-069c957ec9bf7e49](https://www.3se.info/3se-onto/terms/system-architecture-constraint-3se-069c957ec9bf7e49), [system-architecture-constraint-variant-3se-06a8873e381d7cb6](https://www.3se.info/3se-onto/terms/system-architecture-constraint-variant-3se-06a8873e381d7cb6) |
 | Conveys | [exchange-3se-069bc4ea5316749f](https://www.3se.info/3se-onto/terms/exchange-3se-069bc4ea5316749f) |
 | Variant of | [physical-interface-3se-069bd66fb639714a](https://www.3se.info/3se-onto/terms/physical-interface-3se-069bd66fb639714a) |
 | Allocated by | [system-element-interface-variant-3se-06a8873e387a7790](https://www.3se.info/3se-onto/terms/system-element-interface-variant-3se-06a8873e387a7790) |
@@ -9483,7 +9303,46 @@ graph TD
 ```mermaid
 graph TD
     N1["Physical interface variant"]
-    N2["Exchange"]
+    N2["Physical interface attribute"]
+    N3["Functional interface attribute"]
+    N4["System architecture constraint"]
+    N5["Physical interface attribute variant"]
+    N6["Functional interface attribute variant"]
+    N7["System architecture constraint variant"]
+    N8["Functional interface"]
+    N9["Functional interface variant"]
+    N10["System element interface variant"]
+
+    N1 -.->|allocates| N2
+    N2 -.->|allocates| N3
+    N3 -.->|allocates| N4
+    N2 -.->|allocates| N4
+    N1 -.->|allocates| N5
+    N5 -.->|allocates| N3
+    N5 -.->|allocates| N6
+    N6 -.->|allocates| N4
+    N6 -.->|allocates| N7
+    N5 -.->|allocates| N4
+    N5 -.->|allocates| N7
+    N1 -.->|allocates| N8
+    N8 -.->|allocates| N3
+    N8 -.->|allocates| N4
+    N1 -.->|allocates| N9
+    N9 -.->|allocates| N3
+    N9 -.->|allocates| N6
+    N9 -.->|allocates| N4
+    N9 -.->|allocates| N7
+    N1 -.->|allocates| N4
+    N1 -.->|allocates| N7
+    N10 -.->|allocates| N1
+```
+
+**Variability**
+
+```mermaid
+graph TD
+    N1["Physical interface variant"]
+    N2["Physical interface"]
     N3["Physical interface attribute"]
     N4["Functional interface attribute"]
     N5["System architecture constraint"]
@@ -9491,19 +9350,13 @@ graph TD
     N7["Functional interface attribute variant"]
     N8["System architecture constraint variant"]
     N9["Functional interface"]
-    N10["Flow"]
-    N11["Flow attribute"]
-    N12["System non-functional requirement"]
-    N13["System element non-functional requirement"]
-    N14["Safety flow"]
-    N15["Security flow"]
-    N16["Parameter flow"]
-    N17["Safety parameter flow"]
-    N18["Security parameter flow"]
-    N19["Functional interface variant"]
-    N20["System element interface variant"]
+    N10["Functional interface variant"]
 
-    N1 -.->|allocates| N2
+    N1 -.->|variant of| N2
+    N6 -.->|variant of| N3
+    N7 -.->|variant of| N4
+    N8 -.->|variant of| N5
+    N10 -.->|variant of| N9
     N1 -.->|allocates| N3
     N3 -.->|allocates| N4
     N4 -.->|allocates| N5
@@ -9516,95 +9369,18 @@ graph TD
     N6 -.->|allocates| N5
     N6 -.->|allocates| N8
     N1 -.->|allocates| N9
-    N9 -.->|allocates| N10
-    N10 -.->|allocates| N2
-    N10 -.->|allocates| N11
-    N11 -.->|allocates| N12
-    N11 -.->|allocates| N13
-    N9 -.->|allocates| N14
-    N9 -.->|allocates| N15
-    N9 -.->|allocates| N16
-    N9 -.->|allocates| N17
-    N9 -.->|allocates| N18
     N9 -.->|allocates| N4
     N9 -.->|allocates| N5
-    N1 -.->|allocates| N19
-    N19 -.->|allocates| N10
-    N19 -.->|allocates| N4
-    N19 -.->|allocates| N7
-    N19 -.->|allocates| N5
-    N19 -.->|allocates| N8
+    N1 -.->|allocates| N10
+    N10 -.->|allocates| N4
+    N10 -.->|allocates| N7
+    N10 -.->|allocates| N5
+    N10 -.->|allocates| N8
     N1 -.->|allocates| N5
     N1 -.->|allocates| N8
-    N20 -.->|allocates| N1
 ```
 
-**Variability**
-
-```mermaid
-graph TD
-    N1["Physical interface variant"]
-    N2["Physical interface"]
-    N3["Exchange"]
-    N4["Physical interface attribute"]
-    N5["Functional interface attribute"]
-    N6["System architecture constraint"]
-    N7["Physical interface attribute variant"]
-    N8["Functional interface attribute variant"]
-    N9["System architecture constraint variant"]
-    N10["Functional interface"]
-    N11["Flow"]
-    N12["Flow attribute"]
-    N13["System non-functional requirement"]
-    N14["System element non-functional requirement"]
-    N15["Safety flow"]
-    N16["Security flow"]
-    N17["Parameter flow"]
-    N18["Safety parameter flow"]
-    N19["Security parameter flow"]
-    N20["Functional interface variant"]
-
-    N1 -.->|variant of| N2
-    N7 -.->|variant of| N4
-    N8 -.->|variant of| N5
-    N9 -.->|variant of| N6
-    N20 -.->|variant of| N10
-    N1 -.->|allocates| N3
-    N1 -.->|allocates| N4
-    N4 -.->|allocates| N5
-    N5 -.->|allocates| N6
-    N4 -.->|allocates| N6
-    N1 -.->|allocates| N7
-    N7 -.->|allocates| N5
-    N7 -.->|allocates| N8
-    N8 -.->|allocates| N6
-    N8 -.->|allocates| N9
-    N7 -.->|allocates| N6
-    N7 -.->|allocates| N9
-    N1 -.->|allocates| N10
-    N10 -.->|allocates| N11
-    N11 -.->|allocates| N3
-    N11 -.->|allocates| N12
-    N12 -.->|allocates| N13
-    N12 -.->|allocates| N14
-    N10 -.->|allocates| N15
-    N10 -.->|allocates| N16
-    N10 -.->|allocates| N17
-    N10 -.->|allocates| N18
-    N10 -.->|allocates| N19
-    N10 -.->|allocates| N5
-    N10 -.->|allocates| N6
-    N1 -.->|allocates| N20
-    N20 -.->|allocates| N11
-    N20 -.->|allocates| N5
-    N20 -.->|allocates| N8
-    N20 -.->|allocates| N6
-    N20 -.->|allocates| N9
-    N1 -.->|allocates| N6
-    N1 -.->|allocates| N9
-```
-
-*Created: 2026-08-21 · Modified: 2026-12-20 · Creator: @rcasteran*
+*Created: 2026-08-21 · Modified: 2026-12-22 · Creator: @rcasteran*
 
 ---
 
@@ -10453,15 +10229,15 @@ graph TD
     N2 -.->|allocates| N9
     N2 -.->|allocates| N10
     N2 -.->|allocates| N11
-    N3 -.->|allocates| N8
-    N3 -.->|allocates| N10
-    N3 -.->|allocates| N11
+    N5 -.->|allocates| N2
+    N5 -.->|allocates| N3
     N6 -.->|allocates| N2
     N6 -.->|allocates| N3
     N7 -.->|allocates| N2
     N7 -.->|allocates| N3
-    N5 -.->|allocates| N2
-    N5 -.->|allocates| N3
+    N3 -.->|allocates| N8
+    N3 -.->|allocates| N10
+    N3 -.->|allocates| N11
 ```
 
 *Created: 2026-03-17 · Modified: 2026-10-16 · Creator: @rcasteran*
@@ -10907,7 +10683,6 @@ graph TD
 |---|---|
 | Related | [function-3se-069b48ef5d187435](https://www.3se.info/3se-onto/terms/function-3se-069b48ef5d187435) |
 | Subclass of | [flow-3se-069bc4ea53207933](https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933) |
-| Allocated by | [functional-interface-3se-069bc53af258726b](https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b) |
 
 **Classification**
 
@@ -10919,25 +10694,6 @@ graph TD
 
     N1 -->|subclass of| N2
     N2 -->|subclass of| N3
-```
-
-**Allocations**
-
-```mermaid
-graph TD
-    N1["Safety flow"]
-    N2["Functional interface"]
-    N3["Physical interface"]
-    N4["System element interface"]
-    N5["System element interface variant"]
-    N6["Physical interface variant"]
-
-    N2 -.->|allocates| N1
-    N3 -.->|allocates| N2
-    N4 -.->|allocates| N3
-    N5 -.->|allocates| N3
-    N6 -.->|allocates| N2
-    N5 -.->|allocates| N6
 ```
 
 *Created: 2026-08-25 · Modified: 2026-11-08 · Creator: @rcasteran*
@@ -11298,7 +11054,6 @@ graph TD
 |---|---|
 | Related | [function-3se-069b48ef5d187435](https://www.3se.info/3se-onto/terms/function-3se-069b48ef5d187435) |
 | Subclass of | [parameter-flow-3se-06a8df23e0387c43](https://www.3se.info/3se-onto/terms/parameter-flow-3se-06a8df23e0387c43) |
-| Allocated by | [functional-interface-3se-069bc53af258726b](https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b) |
 
 **Classification**
 
@@ -11312,25 +11067,6 @@ graph TD
     N1 -->|subclass of| N2
     N2 -->|subclass of| N3
     N3 -->|subclass of| N4
-```
-
-**Allocations**
-
-```mermaid
-graph TD
-    N1["Safety parameter flow"]
-    N2["Functional interface"]
-    N3["Physical interface"]
-    N4["System element interface"]
-    N5["System element interface variant"]
-    N6["Physical interface variant"]
-
-    N2 -.->|allocates| N1
-    N3 -.->|allocates| N2
-    N4 -.->|allocates| N3
-    N5 -.->|allocates| N3
-    N6 -.->|allocates| N2
-    N5 -.->|allocates| N6
 ```
 
 *Created: 2026-08-25 · Modified: 2026-11-08 · Creator: @rcasteran*
@@ -11933,7 +11669,6 @@ graph TD
 |---|---|
 | Related | [function-3se-069b48ef5d187435](https://www.3se.info/3se-onto/terms/function-3se-069b48ef5d187435) |
 | Subclass of | [flow-3se-069bc4ea53207933](https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933) |
-| Allocated by | [functional-interface-3se-069bc53af258726b](https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b) |
 
 **Classification**
 
@@ -11945,25 +11680,6 @@ graph TD
 
     N1 -->|subclass of| N2
     N2 -->|subclass of| N3
-```
-
-**Allocations**
-
-```mermaid
-graph TD
-    N1["Security flow"]
-    N2["Functional interface"]
-    N3["Physical interface"]
-    N4["System element interface"]
-    N5["System element interface variant"]
-    N6["Physical interface variant"]
-
-    N2 -.->|allocates| N1
-    N3 -.->|allocates| N2
-    N4 -.->|allocates| N3
-    N5 -.->|allocates| N3
-    N6 -.->|allocates| N2
-    N5 -.->|allocates| N6
 ```
 
 *Created: 2026-08-26 · Modified: 2026-11-08 · Creator: @rcasteran*
@@ -12323,7 +12039,6 @@ graph TD
 |---|---|
 | Related | [function-3se-069b48ef5d187435](https://www.3se.info/3se-onto/terms/function-3se-069b48ef5d187435) |
 | Subclass of | [parameter-flow-3se-06a8df23e0387c43](https://www.3se.info/3se-onto/terms/parameter-flow-3se-06a8df23e0387c43) |
-| Allocated by | [functional-interface-3se-069bc53af258726b](https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b) |
 
 **Classification**
 
@@ -12337,25 +12052,6 @@ graph TD
     N1 -->|subclass of| N2
     N2 -->|subclass of| N3
     N3 -->|subclass of| N4
-```
-
-**Allocations**
-
-```mermaid
-graph TD
-    N1["Security parameter flow"]
-    N2["Functional interface"]
-    N3["Physical interface"]
-    N4["System element interface"]
-    N5["System element interface variant"]
-    N6["Physical interface variant"]
-
-    N2 -.->|allocates| N1
-    N3 -.->|allocates| N2
-    N4 -.->|allocates| N3
-    N5 -.->|allocates| N3
-    N6 -.->|allocates| N2
-    N5 -.->|allocates| N6
 ```
 
 *Created: 2026-08-26 · Modified: 2026-11-08 · Creator: @rcasteran*
@@ -16714,10 +16410,10 @@ graph TD
     N7 -.->|allocates| N13
     N7 -.->|allocates| N14
     N7 -.->|can be| N3
-    N4 -.->|allocates| N11
-    N6 -.->|allocates| N4
     N5 -.->|allocates| N4
+    N4 -.->|allocates| N11
     N8 -.->|allocates| N13
+    N6 -.->|allocates| N4
 ```
 
 *Created: 2026-03-21 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -17749,18 +17445,8 @@ graph TD
     N4["Functional interface attribute"]
     N5["System architecture constraint"]
     N6["Functional interface"]
-    N7["Flow"]
-    N8["Exchange"]
-    N9["Flow attribute"]
-    N10["System non-functional requirement"]
-    N11["System element non-functional requirement"]
-    N12["Safety flow"]
-    N13["Security flow"]
-    N14["Parameter flow"]
-    N15["Safety parameter flow"]
-    N16["Security parameter flow"]
-    N17["System constraint"]
-    N18["System element interface attribute"]
+    N7["System constraint"]
+    N8["System element interface attribute"]
 
     N1 -.->|allocates| N2
     N2 -.->|allocates| N3
@@ -17768,24 +17454,14 @@ graph TD
     N4 -.->|allocates| N5
     N3 -.->|allocates| N5
     N2 -.->|allocates| N6
-    N6 -.->|allocates| N7
-    N7 -.->|allocates| N8
-    N7 -.->|allocates| N9
-    N9 -.->|allocates| N10
-    N9 -.->|allocates| N11
-    N6 -.->|allocates| N12
-    N6 -.->|allocates| N13
-    N6 -.->|allocates| N14
-    N6 -.->|allocates| N15
-    N6 -.->|allocates| N16
     N6 -.->|allocates| N4
     N6 -.->|allocates| N5
     N2 -.->|allocates| N5
-    N2 -.->|allocates| N17
+    N2 -.->|allocates| N7
     N1 -.->|allocates| N5
-    N1 -.->|allocates| N18
-    N18 -.->|allocates| N3
-    N18 -.->|allocates| N5
+    N1 -.->|allocates| N8
+    N8 -.->|allocates| N3
+    N8 -.->|allocates| N5
 ```
 
 *Created: 2026-04-01 · Modified: 2026-12-20 · Creator: @rcasteran*
@@ -17949,24 +17625,14 @@ graph TD
     N4["Functional interface attribute"]
     N5["System architecture constraint"]
     N6["Functional interface"]
-    N7["Flow"]
-    N8["Exchange"]
-    N9["Flow attribute"]
-    N10["System non-functional requirement"]
-    N11["System element non-functional requirement"]
-    N12["Safety flow"]
-    N13["Security flow"]
-    N14["Parameter flow"]
-    N15["Safety parameter flow"]
-    N16["Security parameter flow"]
-    N17["System constraint"]
-    N18["Physical interface variant"]
-    N19["Physical interface attribute variant"]
-    N20["Functional interface attribute variant"]
-    N21["System architecture constraint variant"]
-    N22["Functional interface variant"]
-    N23["System element interface attribute"]
-    N24["System element interface attribute variant"]
+    N7["System constraint"]
+    N8["Physical interface variant"]
+    N9["Physical interface attribute variant"]
+    N10["Functional interface attribute variant"]
+    N11["System architecture constraint variant"]
+    N12["Functional interface variant"]
+    N13["System element interface attribute"]
+    N14["System element interface attribute variant"]
 
     N1 -.->|allocates| N2
     N2 -.->|allocates| N3
@@ -17974,49 +17640,37 @@ graph TD
     N4 -.->|allocates| N5
     N3 -.->|allocates| N5
     N2 -.->|allocates| N6
-    N6 -.->|allocates| N7
-    N7 -.->|allocates| N8
-    N7 -.->|allocates| N9
-    N9 -.->|allocates| N10
-    N9 -.->|allocates| N11
-    N6 -.->|allocates| N12
-    N6 -.->|allocates| N13
-    N6 -.->|allocates| N14
-    N6 -.->|allocates| N15
-    N6 -.->|allocates| N16
     N6 -.->|allocates| N4
     N6 -.->|allocates| N5
     N2 -.->|allocates| N5
-    N2 -.->|allocates| N17
-    N1 -.->|allocates| N18
-    N18 -.->|allocates| N8
-    N18 -.->|allocates| N3
-    N18 -.->|allocates| N19
-    N19 -.->|allocates| N4
-    N19 -.->|allocates| N20
-    N20 -.->|allocates| N5
-    N20 -.->|allocates| N21
-    N19 -.->|allocates| N5
-    N19 -.->|allocates| N21
-    N18 -.->|allocates| N6
-    N18 -.->|allocates| N22
-    N22 -.->|allocates| N7
-    N22 -.->|allocates| N4
-    N22 -.->|allocates| N20
-    N22 -.->|allocates| N5
-    N22 -.->|allocates| N21
-    N18 -.->|allocates| N5
-    N18 -.->|allocates| N21
+    N2 -.->|allocates| N7
+    N1 -.->|allocates| N8
+    N8 -.->|allocates| N3
+    N8 -.->|allocates| N9
+    N9 -.->|allocates| N4
+    N9 -.->|allocates| N10
+    N10 -.->|allocates| N5
+    N10 -.->|allocates| N11
+    N9 -.->|allocates| N5
+    N9 -.->|allocates| N11
+    N8 -.->|allocates| N6
+    N8 -.->|allocates| N12
+    N12 -.->|allocates| N4
+    N12 -.->|allocates| N10
+    N12 -.->|allocates| N5
+    N12 -.->|allocates| N11
+    N8 -.->|allocates| N5
+    N8 -.->|allocates| N11
     N1 -.->|allocates| N5
-    N1 -.->|allocates| N21
-    N1 -.->|allocates| N23
-    N23 -.->|allocates| N3
-    N23 -.->|allocates| N5
-    N1 -.->|allocates| N24
-    N24 -.->|allocates| N3
-    N24 -.->|allocates| N19
-    N24 -.->|allocates| N5
-    N24 -.->|allocates| N21
+    N1 -.->|allocates| N11
+    N1 -.->|allocates| N13
+    N13 -.->|allocates| N3
+    N13 -.->|allocates| N5
+    N1 -.->|allocates| N14
+    N14 -.->|allocates| N3
+    N14 -.->|allocates| N9
+    N14 -.->|allocates| N5
+    N14 -.->|allocates| N11
 ```
 
 **Variability**
@@ -18030,81 +17684,59 @@ graph TD
     N5["Functional interface attribute"]
     N6["System architecture constraint"]
     N7["Functional interface"]
-    N8["Flow"]
-    N9["Exchange"]
-    N10["Flow attribute"]
-    N11["System non-functional requirement"]
-    N12["System element non-functional requirement"]
-    N13["Safety flow"]
-    N14["Security flow"]
-    N15["Parameter flow"]
-    N16["Safety parameter flow"]
-    N17["Security parameter flow"]
-    N18["System constraint"]
-    N19["Physical interface variant"]
-    N20["Physical interface attribute variant"]
-    N21["Functional interface attribute variant"]
-    N22["System architecture constraint variant"]
-    N23["Functional interface variant"]
-    N24["System element interface attribute"]
-    N25["System element interface attribute variant"]
+    N8["System constraint"]
+    N9["Physical interface variant"]
+    N10["Physical interface attribute variant"]
+    N11["Functional interface attribute variant"]
+    N12["System architecture constraint variant"]
+    N13["Functional interface variant"]
+    N14["System element interface attribute"]
+    N15["System element interface attribute variant"]
 
     N1 -.->|variant of| N2
-    N19 -.->|variant of| N3
-    N20 -.->|variant of| N4
-    N21 -.->|variant of| N5
-    N22 -.->|variant of| N6
-    N23 -.->|variant of| N7
-    N25 -.->|variant of| N24
+    N9 -.->|variant of| N3
+    N10 -.->|variant of| N4
+    N11 -.->|variant of| N5
+    N12 -.->|variant of| N6
+    N13 -.->|variant of| N7
+    N15 -.->|variant of| N14
     N1 -.->|allocates| N3
     N3 -.->|allocates| N4
     N4 -.->|allocates| N5
     N5 -.->|allocates| N6
     N4 -.->|allocates| N6
     N3 -.->|allocates| N7
-    N7 -.->|allocates| N8
-    N8 -.->|allocates| N9
-    N8 -.->|allocates| N10
-    N10 -.->|allocates| N11
-    N10 -.->|allocates| N12
-    N7 -.->|allocates| N13
-    N7 -.->|allocates| N14
-    N7 -.->|allocates| N15
-    N7 -.->|allocates| N16
-    N7 -.->|allocates| N17
     N7 -.->|allocates| N5
     N7 -.->|allocates| N6
     N3 -.->|allocates| N6
-    N3 -.->|allocates| N18
-    N1 -.->|allocates| N19
-    N19 -.->|allocates| N9
-    N19 -.->|allocates| N4
-    N19 -.->|allocates| N20
-    N20 -.->|allocates| N5
-    N20 -.->|allocates| N21
-    N21 -.->|allocates| N6
-    N21 -.->|allocates| N22
-    N20 -.->|allocates| N6
-    N20 -.->|allocates| N22
-    N19 -.->|allocates| N7
-    N19 -.->|allocates| N23
-    N23 -.->|allocates| N8
-    N23 -.->|allocates| N5
-    N23 -.->|allocates| N21
-    N23 -.->|allocates| N6
-    N23 -.->|allocates| N22
-    N19 -.->|allocates| N6
-    N19 -.->|allocates| N22
+    N3 -.->|allocates| N8
+    N1 -.->|allocates| N9
+    N9 -.->|allocates| N4
+    N9 -.->|allocates| N10
+    N10 -.->|allocates| N5
+    N10 -.->|allocates| N11
+    N11 -.->|allocates| N6
+    N11 -.->|allocates| N12
+    N10 -.->|allocates| N6
+    N10 -.->|allocates| N12
+    N9 -.->|allocates| N7
+    N9 -.->|allocates| N13
+    N13 -.->|allocates| N5
+    N13 -.->|allocates| N11
+    N13 -.->|allocates| N6
+    N13 -.->|allocates| N12
+    N9 -.->|allocates| N6
+    N9 -.->|allocates| N12
     N1 -.->|allocates| N6
-    N1 -.->|allocates| N22
-    N1 -.->|allocates| N24
-    N24 -.->|allocates| N4
-    N24 -.->|allocates| N6
-    N1 -.->|allocates| N25
-    N25 -.->|allocates| N4
-    N25 -.->|allocates| N20
-    N25 -.->|allocates| N6
-    N25 -.->|allocates| N22
+    N1 -.->|allocates| N12
+    N1 -.->|allocates| N14
+    N14 -.->|allocates| N4
+    N14 -.->|allocates| N6
+    N1 -.->|allocates| N15
+    N15 -.->|allocates| N4
+    N15 -.->|allocates| N10
+    N15 -.->|allocates| N6
+    N15 -.->|allocates| N12
 ```
 
 *Created: 2026-08-21 · Modified: 2026-12-20 · Creator: @rcasteran*
@@ -18149,64 +17781,50 @@ graph TD
     N1["System element non-functional requirement"]
     N2["Flow attribute"]
     N3["Flow"]
-    N4["Functional interface"]
-    N5["Physical interface"]
-    N6["System element interface"]
-    N7["System element interface variant"]
-    N8["Physical interface variant"]
-    N9["Functional interface variant"]
-    N10["System element state attribute"]
-    N11["Functional element attribute"]
-    N12["Functional element"]
-    N13["Physical element"]
-    N14["System element"]
-    N15["System element variant"]
-    N16["Physical element variant"]
-    N17["Functional element variant"]
-    N18["Physical element attribute"]
-    N19["System element attribute"]
-    N20["System element attribute variant"]
-    N21["Physical element attribute variant"]
-    N22["Functional element attribute variant"]
-    N23["System element state"]
+    N4["System element state attribute"]
+    N5["Functional element attribute"]
+    N6["Functional element"]
+    N7["Physical element"]
+    N8["System element"]
+    N9["System element variant"]
+    N10["Physical element variant"]
+    N11["Functional element variant"]
+    N12["Physical element attribute"]
+    N13["System element attribute"]
+    N14["System element attribute variant"]
+    N15["Physical element attribute variant"]
+    N16["Functional element attribute variant"]
+    N17["System element state"]
 
     N2 -.->|allocates| N1
     N3 -.->|allocates| N2
-    N4 -.->|allocates| N3
+    N4 -.->|allocates| N1
     N5 -.->|allocates| N4
     N6 -.->|allocates| N5
-    N7 -.->|allocates| N5
-    N8 -.->|allocates| N4
-    N7 -.->|allocates| N8
-    N9 -.->|allocates| N3
-    N8 -.->|allocates| N9
-    N10 -.->|allocates| N1
-    N11 -.->|allocates| N10
-    N12 -.->|allocates| N11
+    N7 -.->|allocates| N6
+    N8 -.->|allocates| N7
+    N9 -.->|allocates| N7
+    N10 -.->|allocates| N6
+    N9 -.->|allocates| N10
+    N11 -.->|allocates| N5
+    N10 -.->|allocates| N11
+    N12 -.->|allocates| N5
+    N7 -.->|allocates| N12
+    N10 -.->|allocates| N12
     N13 -.->|allocates| N12
-    N14 -.->|allocates| N13
-    N15 -.->|allocates| N13
-    N16 -.->|allocates| N12
+    N8 -.->|allocates| N13
+    N9 -.->|allocates| N13
+    N14 -.->|allocates| N12
+    N9 -.->|allocates| N14
+    N15 -.->|allocates| N5
+    N10 -.->|allocates| N15
+    N14 -.->|allocates| N15
+    N16 -.->|allocates| N4
+    N11 -.->|allocates| N16
     N15 -.->|allocates| N16
-    N17 -.->|allocates| N11
-    N16 -.->|allocates| N17
-    N18 -.->|allocates| N11
-    N13 -.->|allocates| N18
-    N16 -.->|allocates| N18
-    N19 -.->|allocates| N18
-    N14 -.->|allocates| N19
-    N15 -.->|allocates| N19
-    N20 -.->|allocates| N18
-    N15 -.->|allocates| N20
-    N21 -.->|allocates| N11
-    N16 -.->|allocates| N21
-    N20 -.->|allocates| N21
-    N22 -.->|allocates| N10
-    N17 -.->|allocates| N22
-    N21 -.->|allocates| N22
-    N23 -.->|allocates| N10
-    N12 -.->|allocates| N23
-    N17 -.->|allocates| N23
+    N17 -.->|allocates| N4
+    N6 -.->|allocates| N17
+    N11 -.->|allocates| N17
 ```
 
 *Created: 2026-04-26 · Modified: 2026-11-22 · Creator: @rcasteran*
@@ -18409,16 +18027,16 @@ graph TD
     N18 -.->|exposes| N36
     N28 -->|subclass of| N31
     N3 -->|subclass of| N31
+    N36 -.->|allocates| N24
+    N29 -.->|allocates| N30
     N22 -.->|exposes| N35
+    N17 -.->|allocates| N12
     N27 -.->|allocates| N24
     N19 -.->|allocates| N25
-    N30 -->|subclass of| N32
-    N29 -.->|allocates| N30
-    N34 -.->|allocates| N2
-    N17 -.->|allocates| N12
-    N36 -.->|allocates| N24
     N2 -->|subclass of| N32
     N10 -.->|allocates| N5
+    N30 -->|subclass of| N32
+    N34 -.->|allocates| N2
 ```
 
 *Created: 2026-09-17 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -20261,14 +19879,14 @@ graph TD
     N11 -.->|can be| N10
     N10 -.->|exposes| N8
     N11 -.->|exposes| N6
-    N3 -.->|allocates| N4
+    N14 -.->|allocates| N13
+    N16 -.->|exposes| N1
+    N16 -.->|allocates| N5
     N15 -.->|allocates| N13
     N7 -.->|allocates| N2
     N7 -.->|allocates| N4
-    N14 -.->|allocates| N13
+    N3 -.->|allocates| N4
     N2 -.->|allocates| N4
-    N16 -.->|exposes| N1
-    N16 -.->|allocates| N5
 ```
 
 *Created: 2026-04-01 · Modified: 2026-09-11 · Creator: @rcasteran*
@@ -20345,133 +19963,119 @@ graph TD
     N1["System non-functional requirement"]
     N2["Flow attribute"]
     N3["Flow"]
-    N4["Functional interface"]
-    N5["Physical interface"]
-    N6["System element interface"]
-    N7["System element interface variant"]
-    N8["Physical interface variant"]
-    N9["Functional interface variant"]
-    N10["Functional element attribute"]
-    N11["Functional element"]
-    N12["Physical element"]
-    N13["System element"]
-    N14["System element variant"]
-    N15["Physical element variant"]
-    N16["Functional element variant"]
-    N17["Physical element attribute"]
-    N18["System element attribute"]
-    N19["System element attribute variant"]
-    N20["Physical element attribute variant"]
-    N21["Functional element attribute variant"]
-    N22["High level functional element attribute"]
-    N23["High level functional element"]
-    N24["High level physical element"]
-    N25["Stakeholder"]
-    N26["System"]
-    N27["System variant"]
-    N28["High level physical element variant"]
-    N29["High level functional element variant"]
-    N30["High level physical element attribute"]
-    N31["System attribute"]
-    N32["System product"]
-    N33["System product variant"]
-    N34["System service"]
-    N35["System service variant"]
-    N36["High level physical element attribute variant"]
-    N37["High level functional element attribute variant"]
-    N38["System function attribute"]
-    N39["System function"]
-    N40["System state"]
-    N41["System state variant"]
-    N42["System function variant"]
-    N43["System state attribute"]
-    N44["System state attribute variant"]
-    N45["System function attribute variant"]
-    N46["System interface attribute"]
+    N4["Functional element attribute"]
+    N5["Functional element"]
+    N6["Physical element"]
+    N7["System element"]
+    N8["System element variant"]
+    N9["Physical element variant"]
+    N10["Functional element variant"]
+    N11["Physical element attribute"]
+    N12["System element attribute"]
+    N13["System element attribute variant"]
+    N14["Physical element attribute variant"]
+    N15["Functional element attribute variant"]
+    N16["High level functional element attribute"]
+    N17["High level functional element"]
+    N18["High level physical element"]
+    N19["Stakeholder"]
+    N20["System"]
+    N21["System variant"]
+    N22["High level physical element variant"]
+    N23["High level functional element variant"]
+    N24["High level physical element attribute"]
+    N25["System attribute"]
+    N26["System product"]
+    N27["System product variant"]
+    N28["System service"]
+    N29["System service variant"]
+    N30["High level physical element attribute variant"]
+    N31["High level functional element attribute variant"]
+    N32["System function attribute"]
+    N33["System function"]
+    N34["System state"]
+    N35["System state variant"]
+    N36["System function variant"]
+    N37["System state attribute"]
+    N38["System state attribute variant"]
+    N39["System function attribute variant"]
+    N40["System interface attribute"]
 
     N2 -.->|allocates| N1
     N3 -.->|allocates| N2
-    N4 -.->|allocates| N3
+    N4 -.->|allocates| N1
     N5 -.->|allocates| N4
     N6 -.->|allocates| N5
-    N7 -.->|allocates| N5
-    N8 -.->|allocates| N4
-    N7 -.->|allocates| N8
-    N9 -.->|allocates| N3
+    N7 -.->|allocates| N6
+    N8 -.->|allocates| N6
+    N9 -.->|allocates| N5
     N8 -.->|allocates| N9
-    N10 -.->|allocates| N1
-    N11 -.->|allocates| N10
+    N10 -.->|allocates| N4
+    N9 -.->|allocates| N10
+    N11 -.->|allocates| N4
+    N6 -.->|allocates| N11
+    N9 -.->|allocates| N11
     N12 -.->|allocates| N11
-    N13 -.->|allocates| N12
-    N14 -.->|allocates| N12
-    N15 -.->|allocates| N11
+    N7 -.->|allocates| N12
+    N8 -.->|allocates| N12
+    N13 -.->|allocates| N11
+    N8 -.->|allocates| N13
+    N14 -.->|allocates| N4
+    N9 -.->|allocates| N14
+    N13 -.->|allocates| N14
+    N15 -.->|allocates| N1
+    N10 -.->|allocates| N15
     N14 -.->|allocates| N15
-    N16 -.->|allocates| N10
-    N15 -.->|allocates| N16
-    N17 -.->|allocates| N10
-    N12 -.->|allocates| N17
-    N15 -.->|allocates| N17
+    N16 -.->|allocates| N1
+    N17 -.->|allocates| N16
     N18 -.->|allocates| N17
-    N13 -.->|allocates| N18
-    N14 -.->|allocates| N18
-    N19 -.->|allocates| N17
-    N14 -.->|allocates| N19
-    N20 -.->|allocates| N10
-    N15 -.->|allocates| N20
-    N19 -.->|allocates| N20
-    N21 -.->|allocates| N1
-    N16 -.->|allocates| N21
-    N20 -.->|allocates| N21
-    N22 -.->|allocates| N1
-    N23 -.->|allocates| N22
-    N24 -.->|allocates| N23
+    N19 -.->|allocates| N18
+    N20 -.->|allocates| N18
+    N21 -.->|allocates| N18
+    N22 -.->|allocates| N17
+    N21 -.->|allocates| N22
+    N23 -.->|allocates| N16
+    N22 -.->|allocates| N23
+    N24 -.->|allocates| N16
+    N18 -.->|allocates| N24
+    N22 -.->|allocates| N24
     N25 -.->|allocates| N24
-    N26 -.->|allocates| N24
-    N27 -.->|allocates| N24
-    N28 -.->|allocates| N23
-    N27 -.->|allocates| N28
-    N29 -.->|allocates| N22
-    N28 -.->|allocates| N29
-    N30 -.->|allocates| N22
-    N24 -.->|allocates| N30
-    N28 -.->|allocates| N30
-    N31 -.->|allocates| N30
-    N26 -.->|allocates| N31
-    N32 -.->|allocates| N31
-    N33 -.->|allocates| N31
-    N34 -.->|allocates| N31
-    N35 -.->|allocates| N31
-    N27 -.->|allocates| N31
-    N36 -.->|allocates| N22
-    N28 -.->|allocates| N36
+    N20 -.->|allocates| N25
+    N26 -.->|allocates| N25
+    N27 -.->|allocates| N25
+    N28 -.->|allocates| N25
+    N29 -.->|allocates| N25
+    N21 -.->|allocates| N25
+    N30 -.->|allocates| N16
+    N22 -.->|allocates| N30
+    N31 -.->|allocates| N1
+    N23 -.->|allocates| N31
+    N30 -.->|allocates| N31
+    N11 -.->|allocates| N1
+    N14 -.->|allocates| N1
+    N32 -.->|allocates| N1
+    N33 -.->|allocates| N32
+    N34 -.->|allocates| N33
+    N17 -.->|allocates| N34
+    N23 -.->|allocates| N34
+    N35 -.->|allocates| N33
+    N23 -.->|allocates| N35
+    N36 -.->|allocates| N32
+    N35 -.->|allocates| N36
+    N37 -.->|allocates| N32
+    N16 -.->|allocates| N37
+    N31 -.->|allocates| N37
+    N34 -.->|allocates| N37
+    N35 -.->|allocates| N37
+    N38 -.->|allocates| N32
+    N31 -.->|allocates| N38
+    N35 -.->|allocates| N38
+    N39 -.->|allocates| N1
+    N36 -.->|allocates| N39
+    N38 -.->|allocates| N39
+    N40 -.->|allocates| N1
     N37 -.->|allocates| N1
-    N29 -.->|allocates| N37
-    N36 -.->|allocates| N37
-    N17 -.->|allocates| N1
-    N20 -.->|allocates| N1
     N38 -.->|allocates| N1
-    N39 -.->|allocates| N38
-    N40 -.->|allocates| N39
-    N23 -.->|allocates| N40
-    N29 -.->|allocates| N40
-    N41 -.->|allocates| N39
-    N29 -.->|allocates| N41
-    N42 -.->|allocates| N38
-    N41 -.->|allocates| N42
-    N43 -.->|allocates| N38
-    N22 -.->|allocates| N43
-    N37 -.->|allocates| N43
-    N40 -.->|allocates| N43
-    N41 -.->|allocates| N43
-    N44 -.->|allocates| N38
-    N37 -.->|allocates| N44
-    N41 -.->|allocates| N44
-    N45 -.->|allocates| N1
-    N42 -.->|allocates| N45
-    N44 -.->|allocates| N45
-    N46 -.->|allocates| N1
-    N43 -.->|allocates| N1
-    N44 -.->|allocates| N1
 ```
 
 *Created: 2026-03-21 · Modified: 2026-12-20 · Creator: @rcasteran*
@@ -20923,13 +20527,7 @@ graph TD
     N35["System requirement"]
     N36["System element requirement"]
     N37["System state attribute"]
-    N38["Flow"]
-    N39["Safety flow"]
-    N40["Security flow"]
-    N41["Parameter flow"]
-    N42["Safety parameter flow"]
-    N43["Security parameter flow"]
-    N44["System interface attribute"]
+    N38["System interface attribute"]
 
     N1 -.->|allocates| N2
     N1 -.->|allocates| N3
@@ -20976,12 +20574,6 @@ graph TD
     N18 -.->|can be| N12
     N23 -.->|can be| N33
     N3 -.->|can be| N2
-    N16 -.->|allocates| N38
-    N16 -.->|allocates| N39
-    N16 -.->|allocates| N40
-    N16 -.->|allocates| N41
-    N16 -.->|allocates| N42
-    N16 -.->|allocates| N43
     N16 -.->|allocates| N7
     N16 -.->|allocates| N8
     N15 -.->|allocates| N7
@@ -20990,7 +20582,7 @@ graph TD
     N22 -.->|can be| N34
     N26 -.->|allocates| N15
     N26 -.->|allocates| N8
-    N26 -.->|can be| N44
+    N26 -.->|can be| N38
     N17 -.->|can be| N8
     N5 -.->|allocates| N22
     N5 -.->|allocates| N8
@@ -21003,24 +20595,18 @@ graph TD
     N3 -->|subclass of| N36
     N31 -.->|allocates| N24
     N31 -.->|allocates| N37
-    N44 -.->|allocates| N2
-    N41 -->|subclass of| N38
+    N38 -.->|allocates| N2
+    N34 -.->|allocates| N2
     N11 -.->|allocates| N4
     N11 -.->|allocates| N2
     N30 -.->|allocates| N20
-    N39 -->|subclass of| N38
-    N6 -.->|allocates| N37
-    N6 -.->|allocates| N2
-    N43 -->|subclass of| N41
-    N38 -.->|allocates| N1
-    N42 -->|subclass of| N41
-    N40 -->|subclass of| N38
-    N34 -.->|allocates| N2
     N27 -.->|allocates| N18
+    N29 -.->|allocates| N21
     N10 -.->|exposes| N16
     N10 -.->|allocates| N28
     N10 -.->|allocates| N4
-    N29 -.->|allocates| N21
+    N6 -.->|allocates| N37
+    N6 -.->|allocates| N2
 ```
 
 *Created: 2026-04-26 · Modified: 2026-11-08 · Creator: @rcasteran*
@@ -21618,12 +21204,12 @@ graph TD
     N2 -.->|allocates| N13
     N2 -.->|allocates| N16
     N2 -.->|can be| N1
-    N15 -.->|allocates| N9
-    N4 -.->|allocates| N8
-    N11 -.->|allocates| N13
     N14 -.->|allocates| N10
+    N4 -.->|allocates| N8
     N16 -.->|allocates| N11
     N16 -.->|allocates| N13
+    N11 -.->|allocates| N13
+    N15 -.->|allocates| N9
 ```
 
 *Created: 2026-03-22 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -22198,21 +21784,21 @@ graph TD
     N20 -.->|allocates| N23
     N24 -.->|represented by| N20
     N25 -.->|represented by| N20
-    N17 -.->|allocates| N21
-    N17 -.->|allocates| N22
-    N2 -.->|allocates| N8
-    N2 -.->|allocates| N10
-    N2 -.->|allocates| N12
-    N24 -.->|allocates| N22
-    N24 -.->|allocates| N23
     N19 -.->|allocates| N10
     N19 -.->|allocates| N11
-    N25 -.->|allocates| N22
-    N25 -.->|allocates| N23
-    N22 -.->|allocates| N6
     N21 -.->|allocates| N4
     N21 -.->|allocates| N6
     N15 -.->|allocates| N10
+    N17 -.->|allocates| N21
+    N17 -.->|allocates| N22
+    N25 -.->|allocates| N22
+    N25 -.->|allocates| N23
+    N24 -.->|allocates| N22
+    N24 -.->|allocates| N23
+    N2 -.->|allocates| N8
+    N2 -.->|allocates| N10
+    N2 -.->|allocates| N12
+    N22 -.->|allocates| N6
 ```
 
 *Created: 2026-08-21 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -23016,32 +22602,30 @@ graph TD
     N17["System architecture constraint"]
     N18["System architecture constraint variant"]
     N19["Functional interface variant"]
-    N20["Flow"]
-    N21["Functional interface attribute"]
-    N22["Physical element attribute variant"]
-    N23["Physical element variant"]
-    N24["Functional element"]
-    N25["Physical element attribute"]
-    N26["System constraint"]
-    N27["System constraint variant"]
-    N28["Physical interface attribute variant"]
-    N29["Physical interface variant"]
-    N30["Exchange"]
-    N31["Physical interface attribute"]
-    N32["Functional interface"]
-    N33["System activity"]
-    N34["System feature"]
-    N35["System activity variant"]
-    N36["System feature variant"]
-    N37["System function attribute variant"]
-    N38["System function variant"]
-    N39["System functional requirement"]
-    N40["System functional requirement variant"]
-    N41["System function attribute"]
-    N42["System state attribute variant"]
-    N43["System state variant"]
-    N44["System function"]
-    N45["System state attribute"]
+    N20["Functional interface attribute"]
+    N21["Physical element attribute variant"]
+    N22["Physical element variant"]
+    N23["Functional element"]
+    N24["Physical element attribute"]
+    N25["System constraint"]
+    N26["System constraint variant"]
+    N27["Physical interface attribute variant"]
+    N28["Physical interface variant"]
+    N29["Physical interface attribute"]
+    N30["Functional interface"]
+    N31["System activity"]
+    N32["System feature"]
+    N33["System activity variant"]
+    N34["System feature variant"]
+    N35["System function attribute variant"]
+    N36["System function variant"]
+    N37["System functional requirement"]
+    N38["System functional requirement variant"]
+    N39["System function attribute"]
+    N40["System state attribute variant"]
+    N41["System state variant"]
+    N42["System function"]
+    N43["System state attribute"]
 
     N1 -.->|allocates| N2
     N1 -.->|allocates| N3
@@ -23060,76 +22644,72 @@ graph TD
     N16 -.->|allocates| N17
     N16 -.->|allocates| N18
     N19 -.->|allocates| N20
-    N19 -.->|allocates| N21
     N19 -.->|allocates| N16
     N19 -.->|allocates| N17
     N19 -.->|allocates| N18
-    N22 -.->|allocates| N15
-    N22 -.->|allocates| N7
-    N22 -.->|allocates| N10
-    N22 -.->|allocates| N11
-    N23 -.->|allocates| N24
-    N23 -.->|allocates| N12
-    N23 -.->|allocates| N25
-    N23 -.->|allocates| N22
-    N23 -.->|allocates| N26
-    N23 -.->|allocates| N27
-    N28 -.->|allocates| N21
-    N28 -.->|allocates| N16
+    N21 -.->|allocates| N15
+    N21 -.->|allocates| N7
+    N21 -.->|allocates| N10
+    N21 -.->|allocates| N11
+    N22 -.->|allocates| N23
+    N22 -.->|allocates| N12
+    N22 -.->|allocates| N24
+    N22 -.->|allocates| N21
+    N22 -.->|allocates| N25
+    N22 -.->|allocates| N26
+    N27 -.->|allocates| N20
+    N27 -.->|allocates| N16
+    N27 -.->|allocates| N17
+    N27 -.->|allocates| N18
+    N28 -.->|allocates| N29
+    N28 -.->|allocates| N27
+    N28 -.->|allocates| N30
+    N28 -.->|allocates| N19
     N28 -.->|allocates| N17
     N28 -.->|allocates| N18
-    N29 -.->|allocates| N30
-    N29 -.->|allocates| N31
-    N29 -.->|allocates| N28
-    N29 -.->|allocates| N32
-    N29 -.->|allocates| N19
-    N29 -.->|allocates| N17
-    N29 -.->|allocates| N18
+    N31 -.->|allocates| N32
+    N33 -.->|allocates| N32
     N33 -.->|allocates| N34
-    N35 -.->|allocates| N34
-    N35 -.->|allocates| N36
-    N37 -.->|allocates| N10
-    N37 -.->|allocates| N11
-    N38 -.->|allocates| N35
-    N38 -.->|allocates| N39
-    N38 -.->|allocates| N40
-    N38 -.->|allocates| N41
-    N38 -.->|allocates| N37
-    N42 -.->|allocates| N41
+    N35 -.->|allocates| N10
+    N35 -.->|allocates| N11
+    N36 -.->|allocates| N33
+    N36 -.->|allocates| N37
+    N36 -.->|allocates| N38
+    N36 -.->|allocates| N39
+    N36 -.->|allocates| N35
+    N40 -.->|allocates| N39
+    N40 -.->|allocates| N35
+    N40 -.->|allocates| N10
+    N40 -.->|allocates| N11
+    N41 -.->|allocates| N42
+    N41 -.->|allocates| N36
+    N41 -.->|allocates| N43
+    N41 -.->|allocates| N40
+    N30 -.->|allocates| N20
+    N30 -.->|allocates| N17
+    N39 -.->|allocates| N10
+    N8 -.->|allocates| N17
+    N42 -.->|allocates| N31
     N42 -.->|allocates| N37
-    N42 -.->|allocates| N10
-    N42 -.->|allocates| N11
-    N43 -.->|allocates| N44
-    N43 -.->|allocates| N38
-    N43 -.->|allocates| N45
-    N43 -.->|allocates| N42
-    N32 -.->|allocates| N20
-    N32 -.->|allocates| N21
-    N32 -.->|allocates| N17
-    N21 -.->|allocates| N17
-    N25 -.->|allocates| N15
-    N25 -.->|allocates| N10
+    N42 -.->|allocates| N39
+    N24 -.->|allocates| N15
+    N24 -.->|allocates| N10
     N14 -.->|allocates| N17
     N14 -.->|allocates| N18
     N14 -.->|allocates| N9
-    N15 -.->|allocates| N8
-    N15 -.->|allocates| N10
     N13 -.->|allocates| N17
     N13 -.->|allocates| N8
-    N44 -.->|allocates| N33
-    N44 -.->|allocates| N39
-    N44 -.->|allocates| N41
-    N31 -.->|allocates| N21
-    N31 -.->|allocates| N17
-    N8 -.->|allocates| N17
-    N45 -.->|allocates| N41
-    N45 -.->|allocates| N10
-    N20 -.->|allocates| N30
-    N41 -.->|allocates| N10
+    N20 -.->|allocates| N17
+    N15 -.->|allocates| N8
+    N15 -.->|allocates| N10
+    N23 -.->|allocates| N13
+    N23 -.->|allocates| N15
+    N43 -.->|allocates| N39
+    N43 -.->|allocates| N10
     N9 -.->|allocates| N17
     N9 -.->|allocates| N18
-    N24 -.->|allocates| N13
-    N24 -.->|allocates| N15
+    N29 -.->|allocates| N20
+    N29 -.->|allocates| N17
 ```
 
 *Created: 2026-08-21 · Modified: 2026-11-21 · Creator: @rcasteran*
