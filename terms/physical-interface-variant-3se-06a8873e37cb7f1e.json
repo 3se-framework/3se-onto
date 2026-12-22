@@ -3,12 +3,11 @@
   "@type": "skos:Concept",
   "title": "Physical interface variant - 3SE",
   "description": "Variant of a physical interface",
-  "status": "approved",
+  "status": "draft",
   "isVariantOf": [
     "https://www.3se.info/3se-onto/terms/physical-interface-3se-069bd66fb639714a"
   ],
   "allocates": [
-    "https://www.3se.info/3se-onto/terms/exchange-3se-069bc4ea5316749f",
     "https://www.3se.info/3se-onto/terms/physical-interface-attribute-3se-069ebbb4e6e37c25",
     "https://www.3se.info/3se-onto/terms/physical-interface-attribute-variant-3se-06a8873e37c17ca8",
     "https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b",
@@ -47,11 +46,6 @@
             "@list": [
               {
                 "sh:class": {
-                  "@id": "https://www.3se.info/3se-onto/terms/exchange-3se-069bc4ea5316749f"
-                }
-              },
-              {
-                "sh:class": {
                   "@id": "https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b"
                 }
               },
@@ -65,7 +59,7 @@
         },
         "sh:qualifiedMinCount": 1
       },
-      "sh:message": "A physical interface variant allocates at least one exchange, functional interface or functional interface variant."
+      "sh:message": "A physical interface variant allocates at least one functional interface or functional interface variant."
     },
     {
       "@id": "https://www.3se.info/3se-onto/terms/physical-interface-variant-3se-06a8873e37cb7f1e#physical-interface-attribute-allocation-06b27e6bf8607d7f",
