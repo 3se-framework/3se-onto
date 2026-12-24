@@ -28,3 +28,4 @@
 :- ensure_loaded('domain/entity').
 :- ensure_loaded('domain/thing').
 :- ensure_loaded('domain/risk').
+:- ensure_loaded('domain/validation').
