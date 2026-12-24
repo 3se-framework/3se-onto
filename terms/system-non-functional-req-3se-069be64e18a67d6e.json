@@ -60,6 +60,28 @@
         "sh:qualifiedMinCount": 0
       },
       "sh:message": "A system non-functional requirement is evaluated by a system non-functional validation case."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-non-functional-req-3se-069be64e18a67d6e#system-non-functional-validation-validation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-non-functional-req-3se-069be64e18a67d6e"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/validates-3se-06b2d3e8ebc17dcc"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-non-functional-validation-3se-06a27237d3a07ad9"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system non-functional requirement is validated by a system non-functional validation."
     }
   ],
   "entryCreated": "2026-03-21",

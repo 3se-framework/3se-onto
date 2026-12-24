@@ -60,6 +60,28 @@
         "sh:qualifiedMinCount": 0
       },
       "sh:message": "A system functional requirement is evaluated by a system functional validation case."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-functional-req-3se-069be64e189d7ee9#system-functional-validation-validation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-functional-req-3se-069be64e189d7ee9"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/validates-3se-06b2d3e8ebc17dcc"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-functional-validation-3se-06a27237d3977414"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system functional requirement is validated by a system functional validation."
     }
   ],
   "entryCreated": "2026-03-21",

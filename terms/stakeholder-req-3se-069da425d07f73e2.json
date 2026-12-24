@@ -88,6 +88,50 @@
         "sh:qualifiedMinCount": 0
       },
       "sh:message": "A stakeholder requirement is evaluated by a stakeholder validation case."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/stakeholder-req-3se-069da425d07f73e2#stakeholder-req-validation-validation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/stakeholder-req-3se-069da425d07f73e2"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/validates-3se-06b2d3e8ebc17dcc"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/stakeholder-req-validation-3se-06ac91123b6d79dc"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A stakeholder requirement is validated by a stakeholder requirement validation."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/stakeholder-req-3se-069da425d07f73e2#stakeholder-validation-validation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/stakeholder-req-3se-069da425d07f73e2"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/validates-3se-06b2d3e8ebc17dcc"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/stakeholder-validation-3se-06ab8e3756a37932"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A stakeholder requirement is validated by a stakeholder validation."
     }
   ]
 }

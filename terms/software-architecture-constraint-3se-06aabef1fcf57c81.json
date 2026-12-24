@@ -44,6 +44,28 @@
         "sh:qualifiedMinCount": 0
       },
       "sh:message": "A software architecture constraint is evaluated by a software architecture validation case."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/software-architecture-constraint-3se-06aabef1fcf57c81#software-architecture-validation-validation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/software-architecture-constraint-3se-06aabef1fcf57c81"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/validates-3se-06b2d3e8ebc17dcc"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/software-architecture-validation-3se-06ab19c1f097799b"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A software architecture constraint is validated by a software architecture validation."
     }
   ]
 }

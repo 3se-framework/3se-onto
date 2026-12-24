@@ -44,6 +44,28 @@
         "sh:qualifiedMinCount": 0
       },
       "sh:message": "A hardware architecture constraint is evaluated by a hardware architecture validation case."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/hardware-architecture-constraint-3se-06aabef1fcbb721b#hardware-architecture-validation-validation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/hardware-architecture-constraint-3se-06aabef1fcbb721b"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/validates-3se-06b2d3e8ebc17dcc"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/hardware-architecture-validation-3se-06ab19c1f04f70c0"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A hardware architecture constraint is validated by a hardware architecture validation."
     }
   ]
 }

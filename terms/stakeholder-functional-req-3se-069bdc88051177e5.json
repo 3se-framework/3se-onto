@@ -58,6 +58,28 @@
         "sh:qualifiedMinCount": 0
       },
       "sh:message": "A stakeholder functional requirement is evaluated by a stakeholder functional validation case."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/stakeholder-functional-req-3se-069bdc88051177e5#stakeholder-functional-validation-validation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/stakeholder-functional-req-3se-069bdc88051177e5"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/validates-3se-06b2d3e8ebc17dcc"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/stakeholder-functional-validation-3se-06abfeeeb9d9753d"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A stakeholder functional requirement is validated by a stakeholder functional validation."
     }
   ],
   "entryCreated": "2026-03-20",
