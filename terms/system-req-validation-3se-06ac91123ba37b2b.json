@@ -13,11 +13,10 @@
   ],
   "related": [
     "https://www.3se.info/3se-onto/terms/system-3se-069b85f238f3792d",
-    "https://www.3se.info/3se-onto/terms/system-req-3se-069c3bf7714e7351",
     "https://www.3se.info/3se-onto/terms/system-req-validation-case-3se-06ac90d4d3e17951"
   ],
   "entryCreated": "2026-10-09",
-  "entryModified": "2026-11-21",
+  "entryModified": "2026-12-24",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"

@@ -14,9 +14,7 @@
   "related": [
     "https://www.3se.info/3se-onto/terms/system-architecture-3se-069cfe7e566773ac",
     "https://www.3se.info/3se-onto/terms/system-req-breakdown-structure-3se-069ee3cda6097bec",
-    "https://www.3se.info/3se-onto/terms/system-validation-analysis-3se-069c957ec9f072de",
-    "https://www.3se.info/3se-onto/terms/system-architecture-validation-3se-069c957ec9dd7473",
-    "https://www.3se.info/3se-onto/terms/system-validation-3se-069c3bf77159739b"
+    "https://www.3se.info/3se-onto/terms/system-validation-analysis-3se-069c957ec9f072de"
   ],
   "hasShape": [
     {
@@ -85,7 +83,7 @@
     }
   ],
   "entryCreated": "2026-03-29",
-  "entryModified": "2026-12-20",
+  "entryModified": "2026-12-24",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
