@@ -62,7 +62,7 @@
       "sh:message": "A system functional requirement is evaluated by a system functional validation case."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-functional-req-3se-069be64e189d7ee9#system-functional-validation-validation",
+      "@id": "https://www.3se.info/3se-onto/terms/system-functional-req-3se-069be64e189d7ee9#system-functional-validation-validation-06b2d43f34a47dfb",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-functional-req-3se-069be64e189d7ee9"

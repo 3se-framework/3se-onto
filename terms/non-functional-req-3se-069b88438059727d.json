@@ -50,7 +50,7 @@
       "sh:message": "A non-functional requirement is evaluated by a non-functional validation case."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/non-functional-req-3se-069b88438059727d#non-functional-validation-validation",
+      "@id": "https://www.3se.info/3se-onto/terms/non-functional-req-3se-069b88438059727d#non-functional-validation-validation-06b2d43f346a7154",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/non-functional-req-3se-069b88438059727d"

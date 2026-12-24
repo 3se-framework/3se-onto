@@ -46,7 +46,7 @@
       "sh:message": "A hardware architecture constraint is evaluated by a hardware architecture validation case."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/hardware-architecture-constraint-3se-06aabef1fcbb721b#hardware-architecture-validation-validation",
+      "@id": "https://www.3se.info/3se-onto/terms/hardware-architecture-constraint-3se-06aabef1fcbb721b#hardware-architecture-validation-validation-06b2d43f345e71da",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/hardware-architecture-constraint-3se-06aabef1fcbb721b"

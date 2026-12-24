@@ -82,7 +82,7 @@
       "sh:message": "A system architecture constraint is evaluated by a system validation case."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architecture-constraint-3se-069c957ec9bf7e49#system-architecture-validation-validation",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architecture-constraint-3se-069c957ec9bf7e49#system-architecture-validation-validation-06b2d43f34957a11",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-architecture-constraint-3se-069c957ec9bf7e49"
@@ -104,7 +104,7 @@
       "sh:message": "A system architecture constraint is validated by a system architecture validation."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architecture-constraint-3se-069c957ec9bf7e49#system-validation-validation",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architecture-constraint-3se-069c957ec9bf7e49#system-validation-validation-06b2d43f34957b33",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-architecture-constraint-3se-069c957ec9bf7e49"

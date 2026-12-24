@@ -46,7 +46,7 @@
       "sh:message": "A software architecture constraint is evaluated by a software architecture validation case."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/software-architecture-constraint-3se-06aabef1fcf57c81#software-architecture-validation-validation",
+      "@id": "https://www.3se.info/3se-onto/terms/software-architecture-constraint-3se-06aabef1fcf57c81#software-architecture-validation-validation-06b2d43f34837a19",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/software-architecture-constraint-3se-06aabef1fcf57c81"

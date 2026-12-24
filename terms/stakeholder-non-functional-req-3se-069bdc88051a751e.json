@@ -60,7 +60,7 @@
       "sh:message": "A stakeholder non-functional requirement is evaluated by a stakeholder non-functional validation case."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/stakeholder-non-functional-req-3se-069bdc88051a751e#stakeholder-non-functional-validation-validation",
+      "@id": "https://www.3se.info/3se-onto/terms/stakeholder-non-functional-req-3se-069bdc88051a751e#stakeholder-non-functional-validation-validation-06b2d43f348e70a9",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/stakeholder-non-functional-req-3se-069bdc88051a751e"
