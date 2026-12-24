@@ -8,6 +8,10 @@
     "https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945"
   ],
   "@id": "https://www.3se.info/3se-onto/terms/stakeholder-validation-3se-06ab8e3756a37932",
+  "validates": [
+    "https://www.3se.info/3se-onto/terms/stakeholder-req-3se-069da425d07f73e2",
+    "https://www.3se.info/3se-onto/terms/stakeholder-constraint-3se-069bdc8805087d03"
+  ],
   "related": [
     "https://www.3se.info/3se-onto/terms/feature-3se-069b48ef5d0f7505",
     "https://www.3se.info/3se-onto/terms/stakeholder-constraint-3se-069bdc8805087d03",

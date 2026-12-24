@@ -9,6 +9,9 @@
     "https://www.3se.info/3se-onto/terms/constraint-validation-3se-06a2726feffc7e13"
   ],
   "@id": "https://www.3se.info/3se-onto/terms/software-architecture-validation-3se-06ab19c1f097799b",
+  "validates": [
+    "https://www.3se.info/3se-onto/terms/software-architecture-constraint-3se-06aabef1fcf57c81"
+  ],
   "related": [
     "https://www.3se.info/3se-onto/terms/software-architecture-constraint-3se-06aabef1fcf57c81",
     "https://www.3se.info/3se-onto/terms/software-architecture-validation-case-3se-06ab19c1f0a277bf",
