@@ -109,6 +109,11 @@ def shape_graph_data(terms: list[dict], site_root: str) -> dict:
     to, labelled with the relation. The shape counts the values of the relation
     on its `focus` class: along the path of the relation when the focus is the
     source, along its inverse when the focus is the target.
+
+    The graph also holds the subClassOf links (``rel`` "subClassOf", from the
+    subclass to its parent, no focus nor cardinality), since a subclass is
+    bound by the shapes of its parents: those between two 3SE terms, or
+    between two classes a shape involves.
     """
     by_iri = {t["@id"]: t for t in terms if t.get("@id")}
     stems = {}
@@ -163,6 +168,17 @@ def shape_graph_data(terms: list[dict], site_root: str) -> dict:
                                for e in _ids({"sh:class": value["sh:not"]["sh:class"]}) if e in by_iri]
                               if isinstance(value.get("sh:not"), dict) else [],
                 }
+    def is_3se(iri: str) -> bool:
+        return by_iri.get(iri, {}).get("title", "").endswith("- 3SE")
+
+    constrained = set(nodes)
+    for iri, term in by_iri.items():
+        parents = term.get("subClassOf") or []
+        for parent in [parents] if isinstance(parents, str) else parents:
+            if (is_3se(iri) and is_3se(parent)) or {iri, parent} <= constrained:
+                node(iri), node(parent)
+                edges[(iri, parent, "subClassOf")] = {
+                    "source": iri, "target": parent, "rel": "subClassOf"}
     return {"nodes": sorted(nodes.values(), key=lambda n: n["label"].lower()),
             "edges": sorted(edges.values(), key=lambda e: (e["rel"], e["source"], e["target"]))}
 

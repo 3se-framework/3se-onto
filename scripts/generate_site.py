@@ -2710,14 +2710,14 @@ def render_term_page(term: dict, ref_index: dict, superclass_index: dict | None 
     if shapes_data and term.get("@id"):
         iri = term["@id"]
         edges = [e for e in shapes_data["edges"] if iri in (e["source"], e["target"])]
-        if edges:
+        if any(e["rel"] != "subClassOf" for e in edges):
             ids = {iri} | {e["source"] for e in edges} | {e["target"] for e in edges}
             subgraph = {"nodes": [n for n in shapes_data["nodes"] if n["id"] in ids], "edges": edges}
             shapes_html = f"""
 <div class="card" style="margin-bottom:1.5rem">
   <h3 style="margin-bottom:.75rem">Shapes</h3>
   <p style="font-size:.88rem;color:var(--muted);margin-bottom:1rem">
-    The constraints on models that involve this class. A solid link needs at least one value, a dashed link documents a relation without requiring it.
+    The constraints on models that involve this class. A solid link needs at least one value, a dashed link documents a relation without requiring it, a hollow arrow is a subClassOf.
     <a href="{SITE_ROOT}/shapes/">All shapes</a>.
   </p>
   {shapes_widget(subgraph, focus=iri, compact=True)}
@@ -3615,6 +3615,8 @@ const data = __DATA__;
 const palette = ['#1a5faa','#c2410c','#15803d','#7e22ce','#b91c1c','#0e7490','#a16207','#be185d','#4d7c0f','#334155','#0369a1','#9a3412','#6d28d9','#047857'];
 const rels = [...new Set(data.edges.map(e => e.rel))].sort();
 const color = Object.fromEntries(rels.map((r, i) => [r, palette[i % palette.length]]));
+const isSub = e => e.rel === 'subClassOf';
+color.subClassOf = '#6b7280';
 const nodeById = Object.fromEntries(data.nodes.map(n => [n.id, n]));
 const state = {hidden: new Set(), minOnly: false, selected: null};
 const svg = d3.select('#shapes-canvas svg');
@@ -3624,7 +3626,9 @@ const zoom = d3.zoom().scaleExtent([0.1, 6]).on('zoom', ev => { scale = ev.trans
 svg.call(zoom);
 const defs = svg.append('defs');
 rels.forEach(r => defs.append('marker').attr('id', 'arrow-' + r).attr('viewBox', '0 -4 8 8').attr('refX', 16).attr('refY', 0)
-  .attr('markerWidth', 6).attr('markerHeight', 6).attr('orient', 'auto').append('path').attr('d', 'M0,-4L8,0L0,4').attr('fill', color[r]));
+  .attr('markerWidth', r === 'subClassOf' ? 9 : 6).attr('markerHeight', r === 'subClassOf' ? 9 : 6).attr('orient', 'auto').append('path')
+  .attr('d', r === 'subClassOf' ? 'M0,-3.5L7,0L0,3.5Z' : 'M0,-4L8,0L0,4').attr('fill', r === 'subClassOf' ? '#fff' : color[r])
+  .attr('stroke', r === 'subClassOf' ? color[r] : null));
 let link = root.append('g').selectAll('line'), node = root.append('g').selectAll('circle'), labels = root.append('g').selectAll('text');
 let sim = null;
 const counts = {};
@@ -3647,7 +3651,7 @@ document.getElementById('shapes-search').addEventListener('change', ev => {
   if (n) select(n.id);
 });
 
-function visibleEdges() { return data.edges.filter(e => !state.hidden.has(e.rel) && (!state.minOnly || e.min >= 1)); }
+function visibleEdges() { return data.edges.filter(e => !state.hidden.has(e.rel) && (!state.minOnly || isSub(e) || e.min >= 1)); }
 function neighbours(id) {
   const s = new Set([id]);
   visibleEdges().forEach(e => { if (e.source === id || e.source.id === id) s.add(e.target.id || e.target); if (e.target === id || e.target.id === id) s.add(e.source.id || e.source); });
@@ -3660,12 +3664,13 @@ function draw() {
   const ids = new Set(edges.flatMap(e => [e.source, e.target]));
   const nodes = data.nodes.filter(n => ids.has(n.id) || n.id === state.selected).map(n => ({...n}));
   const degree = {}; edges.forEach(e => { degree[e.source] = (degree[e.source] || 0) + 1; degree[e.target] = (degree[e.target] || 0) + 1; });
-  document.getElementById('shapes-count').textContent = nodes.length + ' classes, ' + edges.length + ' constraints shown';
+  const nSub = edges.filter(isSub).length;
+  document.getElementById('shapes-count').textContent = nodes.length + ' classes, ' + (edges.length - nSub) + ' constraints and ' + nSub + ' subClassOf shown';
   link = link.data(edges, e => e.source + e.target + e.rel + e.focus + e.min + e.max).join('line')
     .attr('stroke', e => color[e.rel]).attr('stroke-width', e => e.min >= 1 ? 1.8 : 1)
-    .attr('stroke-dasharray', e => e.min >= 1 ? null : '4 3').attr('marker-end', e => 'url(#arrow-' + e.rel + ')');
+    .attr('stroke-dasharray', e => isSub(e) || e.min >= 1 ? null : '4 3').attr('marker-end', e => 'url(#arrow-' + e.rel + ')');
   link.selectAll('title').remove();
-  link.append('title').text(e => e.message);
+  link.append('title').text(e => isSub(e) ? nodeById[e.source.id || e.source].label + ' subClassOf ' + nodeById[e.target.id || e.target].label : e.message);
   node = node.data(nodes, n => n.id).join('circle')
     .attr('r', n => 4 + Math.min(10, Math.sqrt(degree[n.id] || 1) * 1.6))
     .attr('fill', n => n.external ? '#9ca3af' : '#1a5faa').attr('stroke', '#fff').attr('stroke-width', 1.5).style('cursor', 'pointer')
@@ -3713,13 +3718,14 @@ function select(id) {
   const card = e => {
     const out = e.source === id;
     const other = nodeById[out ? e.target : e.source].label;
+    if (isSub(e)) return '<div class="shape-item"><b style="color:' + color[e.rel] + '">' + e.rel + '</b> ' + (out ? '&rarr; ' : '&larr; ') + other + '</div>';
     const card = e.max == null ? (e.min >= 1 ? 'at least ' + e.min : 'any number') : (e.min === e.max ? 'exactly ' + e.min : e.min + ' to ' + e.max);
     return '<div class="shape-item"><b style="color:' + color[e.rel] + '">' + e.rel + '</b> ' + (out ? '&rarr; ' : '&larr; ') + other +
       '<div>' + e.message + '</div><div class="meta">' + card + ' on ' + nodeById[e.focus].label +
       (e.exempt.length ? ' · except ' + e.exempt.join(', ') : '') + (e.except.length ? ' · not ' + e.except.join(', ') : '') + ' · declared in ' + e.owner + '</div></div>';
   };
   panel.innerHTML = '<h2>' + (n.href ? '<a href="' + n.href + '">' + n.label + '</a>' : n.label) + '</h2>' +
-    '<p class="meta">' + mine.length + ' shape(s) involve this class</p>' + mine.map(card).join('');
+    '<p class="meta">' + mine.filter(e => !isSub(e)).length + ' shape(s) involve this class</p>' + mine.map(card).join('');
 }
 const zoomBy = k => svg.transition().duration(250).call(zoom.scaleBy, k);
 document.getElementById('shapes-zin').addEventListener('click', () => zoomBy(1.5));
@@ -3782,7 +3788,9 @@ def render_shapes(graph: dict, n_shapes: int) -> str:
   <p style="margin-top:.75rem;color:var(--muted);font-size:.95rem;max-width:560px">
     The constraints that models built with the ontology must satisfy, drawn as the
     classes they constrain and the relations between them. A solid link needs at
-    least one value, a dashed link documents a relation without requiring it.<br><br>
+    least one value, a dashed link documents a relation without requiring it.
+    A grey link with a hollow arrow is a subClassOf: the subclass is bound by the
+    shapes of its parent.<br><br>
     {n_shapes} shapes &nbsp;·&nbsp;
     {len(graph["nodes"])} classes &nbsp;·&nbsp;
     {len(graph["edges"])} links.
