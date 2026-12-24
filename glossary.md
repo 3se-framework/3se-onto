@@ -1,6 +1,6 @@
 # 3SE Glossary
 
-*Generated on 2026-12-24 16:15 UTC*
+*Generated on 2026-12-24 16:37 UTC*
 
 This glossary contains **8 3SE domain(s)**, **470 3SE term(s)**, **122 other term(s)**, **28 3SE property(ies)**, **12 other property(ies)**, and **35 reference(s)**.
 
@@ -1828,6 +1828,7 @@ graph TD
 | Related | [entity-3se-06ad9ee61f8977f7](https://www.3se.info/3se-onto/terms/entity-3se-06ad9ee61f8977f7) |
 | Subclass of | [validation-3se-069b5a912a1a7945](https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945) |
 | Superclass of | [hardware-architecture-validation-3se-06ab19c1f04f70c0](https://www.3se.info/3se-onto/terms/hardware-architecture-validation-3se-06ab19c1f04f70c0), [software-architecture-validation-3se-06ab19c1f097799b](https://www.3se.info/3se-onto/terms/software-architecture-validation-3se-06ab19c1f097799b), [stakeholder-constraint-validation-3se-06abfeeeb9a17d5f](https://www.3se.info/3se-onto/terms/stakeholder-constraint-validation-3se-06abfeeeb9a17d5f), [system-architecture-validation-3se-069c957ec9dd7473](https://www.3se.info/3se-onto/terms/system-architecture-validation-3se-069c957ec9dd7473), [system-constraint-validation-3se-06a2726ff02a7fbd](https://www.3se.info/3se-onto/terms/system-constraint-validation-3se-06a2726ff02a7fbd) |
+| Allocates | [constraint-validation-case-3se-06a270c85e5671eb](https://www.3se.info/3se-onto/terms/constraint-validation-case-3se-06a270c85e5671eb) |
 | Validates | [constraint-3se-069b8843802f7569](https://www.3se.info/3se-onto/terms/constraint-3se-069b8843802f7569) |
 
 **Classification**
@@ -1850,6 +1851,16 @@ graph TD
     N7 -->|subclass of| N1
 ```
 
+**Allocations**
+
+```mermaid
+graph TD
+    N1["Constraint validation"]
+    N2["Constraint validation case"]
+
+    N1 -.->|allocates| N2
+```
+
 *Created: 2026-06-08 · Modified: 2026-12-24 · Creator: @rcasteran*
 
 ---
@@ -1866,6 +1877,7 @@ graph TD
 | Subclass of | [validation-case-3se-069b5b3d9ee67de5](https://www.3se.info/3se-onto/terms/validation-case-3se-069b5b3d9ee67de5) |
 | Superclass of | [hardware-architecture-validation-case-3se-06ab19c1f0897528](https://www.3se.info/3se-onto/terms/hardware-architecture-validation-case-3se-06ab19c1f0897528), [software-architecture-validation-case-3se-06ab19c1f0a277bf](https://www.3se.info/3se-onto/terms/software-architecture-validation-case-3se-06ab19c1f0a277bf), [stakeholder-constraint-validation-case-3se-06ab8e375692780c](https://www.3se.info/3se-onto/terms/stakeholder-constraint-validation-case-3se-06ab8e375692780c), [system-architecture-validation-case-3se-069b5b3d9ee67de5](https://www.3se.info/3se-onto/terms/system-architecture-validation-case-3se-069b5b3d9ee67de5), [system-constraint-validation-case-3se-06a270c85e847647](https://www.3se.info/3se-onto/terms/system-constraint-validation-case-3se-06a270c85e847647) |
 | Evaluates | [constraint-3se-069b8843802f7569](https://www.3se.info/3se-onto/terms/constraint-3se-069b8843802f7569) |
+| Allocated by | [constraint-validation-3se-06a2726feffc7e13](https://www.3se.info/3se-onto/terms/constraint-validation-3se-06a2726feffc7e13) |
 
 **Classification**
 
@@ -1887,7 +1899,17 @@ graph TD
     N7 -->|subclass of| N1
 ```
 
-*Created: 2026-06-08 · Modified: 2026-10-09 · Creator: @rcasteran*
+**Allocations**
+
+```mermaid
+graph TD
+    N1["Constraint validation case"]
+    N2["Constraint validation"]
+
+    N2 -.->|allocates| N1
+```
+
+*Created: 2026-06-08 · Modified: 2026-12-24 · Creator: @rcasteran*
 
 ---
 
@@ -3522,13 +3544,13 @@ graph TD
     N2 -.->|allocates| N16
     N2 -.->|allocates| N9
     N2 -.->|allocates| N17
-    N13 -.->|allocates| N9
+    N15 -.->|allocates| N12
     N16 -.->|allocates| N11
+    N8 -.->|allocates| N9
+    N13 -.->|allocates| N9
+    N3 -.->|allocates| N17
     N17 -.->|allocates| N13
     N17 -.->|allocates| N9
-    N3 -.->|allocates| N17
-    N8 -.->|allocates| N9
-    N15 -.->|allocates| N12
 ```
 
 **Architecture**
@@ -3993,9 +4015,9 @@ graph TD
     N5 -->|composed of| N2
     N5 -.->|allocates| N12
     N5 -.->|allocates| N13
+    N3 -.->|allocates| N11
     N6 -.->|allocates| N13
     N11 -.->|allocates| N10
-    N3 -.->|allocates| N11
     N7 -.->|allocates| N10
 ```
 
@@ -4519,6 +4541,7 @@ graph TD
 | Subclass of | [requirement-validation-3se-069b5a912a1a7945](https://www.3se.info/3se-onto/terms/requirement-validation-3se-069b5a912a1a7945) |
 | Superclass of | [stakeholder-functional-validation-3se-06abfeeeb9d9753d](https://www.3se.info/3se-onto/terms/stakeholder-functional-validation-3se-06abfeeeb9d9753d), [system-functional-validation-3se-06a27237d3977414](https://www.3se.info/3se-onto/terms/system-functional-validation-3se-06a27237d3977414) |
 | Broad match | [functional-testing-istqb-06a270455c6e746e](https://www.3se.info/3se-onto/terms/functional-testing-istqb-06a270455c6e746e) |
+| Allocates | [functional-validation-case-3se-06a270455cae75d2](https://www.3se.info/3se-onto/terms/functional-validation-case-3se-06a270455cae75d2) |
 | Validates | [functional-req-3se-069b88438050789a](https://www.3se.info/3se-onto/terms/functional-req-3se-069b88438050789a) |
 
 **Classification**
@@ -4537,6 +4560,16 @@ graph TD
     N5 -->|subclass of| N1
 ```
 
+**Allocations**
+
+```mermaid
+graph TD
+    N1["Functional validation"]
+    N2["Functional validation case"]
+
+    N1 -.->|allocates| N2
+```
+
 *Created: 2026-06-08 · Modified: 2026-12-24 · Creator: @rcasteran*
 
 ---
@@ -4553,6 +4586,7 @@ graph TD
 | Subclass of | [requirement-validation-case-3se-069b5b3d9ee67de5](https://www.3se.info/3se-onto/terms/requirement-validation-case-3se-069b5b3d9ee67de5) |
 | Superclass of | [stakeholder-functional-validation-case-3se-06ac90d4d3b47a17](https://www.3se.info/3se-onto/terms/stakeholder-functional-validation-case-3se-06ac90d4d3b47a17), [system-functional-validation-case-3se-06a270455cbb7fa4](https://www.3se.info/3se-onto/terms/system-functional-validation-case-3se-06a270455cbb7fa4) |
 | Evaluates | [functional-req-3se-069b88438050789a](https://www.3se.info/3se-onto/terms/functional-req-3se-069b88438050789a) |
+| Allocated by | [functional-validation-3se-06a27237d360762c](https://www.3se.info/3se-onto/terms/functional-validation-3se-06a27237d360762c) |
 
 **Classification**
 
@@ -4570,7 +4604,17 @@ graph TD
     N5 -->|subclass of| N1
 ```
 
-*Created: 2026-06-08 · Modified: 2026-11-08 · Creator: @rcasteran*
+**Allocations**
+
+```mermaid
+graph TD
+    N1["Functional validation case"]
+    N2["Functional validation"]
+
+    N2 -.->|allocates| N1
+```
+
+*Created: 2026-06-08 · Modified: 2026-12-24 · Creator: @rcasteran*
 
 ---
 
@@ -4952,8 +4996,9 @@ graph TD
 
 | Relation | Terms |
 |---|---|
-| Related | [hardware-architecture-validation-case-3se-06ab19c1f0897528](https://www.3se.info/3se-onto/terms/hardware-architecture-validation-case-3se-06ab19c1f0897528), [hardware-block-3se-069a9bc4a33c79b5](https://www.3se.info/3se-onto/terms/hardware-block-3se-069a9bc4a33c79b5) |
+| Related | [hardware-block-3se-069a9bc4a33c79b5](https://www.3se.info/3se-onto/terms/hardware-block-3se-069a9bc4a33c79b5) |
 | Subclass of | [integration-3se-069b5a9129ef793b](https://www.3se.info/3se-onto/terms/integration-3se-069b5a9129ef793b), [constraint-validation-3se-06a2726feffc7e13](https://www.3se.info/3se-onto/terms/constraint-validation-3se-06a2726feffc7e13) |
+| Allocates | [hardware-architecture-validation-case-3se-06ab19c1f0897528](https://www.3se.info/3se-onto/terms/hardware-architecture-validation-case-3se-06ab19c1f0897528) |
 | Validates | [hardware-architecture-constraint-3se-06aabef1fcbb721b](https://www.3se.info/3se-onto/terms/hardware-architecture-constraint-3se-06aabef1fcbb721b) |
 
 **Classification**
@@ -4968,6 +5013,16 @@ graph TD
     N1 -->|subclass of| N2
     N1 -->|subclass of| N3
     N3 -->|subclass of| N4
+```
+
+**Allocations**
+
+```mermaid
+graph TD
+    N1["Hardware architecture validation"]
+    N2["Hardware architecture validation case"]
+
+    N1 -.->|allocates| N2
 ```
 
 **Architecture**
@@ -4996,9 +5051,10 @@ graph TD
 
 | Relation | Terms |
 |---|---|
-| Related | [hardware-architecture-validation-3se-06ab19c1f04f70c0](https://www.3se.info/3se-onto/terms/hardware-architecture-validation-3se-06ab19c1f04f70c0), [validation-3se-069b5a912a1a7945](https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945) |
+| Related | [validation-3se-069b5a912a1a7945](https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945) |
 | Subclass of | [constraint-validation-case-3se-06a270c85e5671eb](https://www.3se.info/3se-onto/terms/constraint-validation-case-3se-06a270c85e5671eb) |
 | Evaluates | [hardware-architecture-constraint-3se-06aabef1fcbb721b](https://www.3se.info/3se-onto/terms/hardware-architecture-constraint-3se-06aabef1fcbb721b) |
+| Allocated by | [hardware-architecture-validation-3se-06ab19c1f04f70c0](https://www.3se.info/3se-onto/terms/hardware-architecture-validation-3se-06ab19c1f04f70c0) |
 
 **Classification**
 
@@ -5012,7 +5068,27 @@ graph TD
     N2 -->|subclass of| N3
 ```
 
-*Created: 2026-09-21 · Modified: 2026-11-21 · Creator: @rcasteran*
+**Allocations**
+
+```mermaid
+graph TD
+    N1["Hardware architecture validation case"]
+    N2["Hardware architecture validation"]
+
+    N2 -.->|allocates| N1
+```
+
+**Architecture**
+
+```mermaid
+graph TD
+    N1["Validation"]
+    N2["Validation case"]
+
+    N1 -.->|allocates| N2
+```
+
+*Created: 2026-09-21 · Modified: 2026-12-24 · Creator: @rcasteran*
 
 ---
 
@@ -7950,6 +8026,7 @@ graph TD
 | Subclass of | [requirement-validation-3se-069b5a912a1a7945](https://www.3se.info/3se-onto/terms/requirement-validation-3se-069b5a912a1a7945) |
 | Superclass of | [stakeholder-non-functional-validation-3se-06abfeeeb9ea7517](https://www.3se.info/3se-onto/terms/stakeholder-non-functional-validation-3se-06abfeeeb9ea7517), [system-non-functional-validation-3se-06a27237d3a07ad9](https://www.3se.info/3se-onto/terms/system-non-functional-validation-3se-06a27237d3a07ad9) |
 | Broad match | [non-functional-testing-istqb-06a2708d05be712d](https://www.3se.info/3se-onto/terms/non-functional-testing-istqb-06a2708d05be712d) |
+| Allocates | [non-functional-validation-case-3se-06a2708d05e87078](https://www.3se.info/3se-onto/terms/non-functional-validation-case-3se-06a2708d05e87078) |
 | Validates | [non-functional-req-3se-069b88438059727d](https://www.3se.info/3se-onto/terms/non-functional-req-3se-069b88438059727d) |
 
 **Classification**
@@ -7968,6 +8045,16 @@ graph TD
     N5 -->|subclass of| N1
 ```
 
+**Allocations**
+
+```mermaid
+graph TD
+    N1["Non-functional validation"]
+    N2["Non-functional validation case"]
+
+    N1 -.->|allocates| N2
+```
+
 *Created: 2026-06-08 · Modified: 2026-12-24 · Creator: @rcasteran*
 
 ---
@@ -7984,6 +8071,7 @@ graph TD
 | Subclass of | [requirement-validation-case-3se-069b5b3d9ee67de5](https://www.3se.info/3se-onto/terms/requirement-validation-case-3se-069b5b3d9ee67de5) |
 | Superclass of | [stakeholder-non-functional-validation-case-3se-06ac90d4d3d973a8](https://www.3se.info/3se-onto/terms/stakeholder-non-functional-validation-case-3se-06ac90d4d3d973a8), [system-non-functional-validation-case-3se-06a2708d05f376c4](https://www.3se.info/3se-onto/terms/system-non-functional-validation-case-3se-06a2708d05f376c4) |
 | Evaluates | [non-functional-req-3se-069b88438059727d](https://www.3se.info/3se-onto/terms/non-functional-req-3se-069b88438059727d) |
+| Allocated by | [non-functional-validation-3se-06a27237d38c7197](https://www.3se.info/3se-onto/terms/non-functional-validation-3se-06a27237d38c7197) |
 
 **Classification**
 
@@ -8001,7 +8089,17 @@ graph TD
     N5 -->|subclass of| N1
 ```
 
-*Created: 2026-06-08 · Modified: 2026-10-09 · Creator: @rcasteran*
+**Allocations**
+
+```mermaid
+graph TD
+    N1["Non-functional validation case"]
+    N2["Non-functional validation"]
+
+    N2 -.->|allocates| N1
+```
+
+*Created: 2026-06-08 · Modified: 2026-12-24 · Creator: @rcasteran*
 
 ---
 
@@ -8368,11 +8466,11 @@ graph TD
     N10 -.->|allocates| N7
     N10 -.->|allocates| N9
     N10 -.->|allocates| N6
+    N8 -.->|allocates| N9
+    N2 -.->|allocates| N9
     N11 -.->|allocates| N8
     N11 -.->|allocates| N9
-    N2 -.->|allocates| N9
     N5 -.->|allocates| N3
-    N8 -.->|allocates| N9
 ```
 
 **Architecture**
@@ -8832,8 +8930,8 @@ graph TD
     N3 -->|composed of| N5
     N3 -.->|allocates| N10
     N3 -.->|allocates| N11
-    N4 -.->|allocates| N11
     N6 -.->|allocates| N9
+    N4 -.->|allocates| N11
 ```
 
 *Created: 2026-03-22 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -10240,15 +10338,15 @@ graph TD
     N2 -.->|allocates| N9
     N2 -.->|allocates| N10
     N2 -.->|allocates| N11
-    N6 -.->|allocates| N2
-    N6 -.->|allocates| N3
     N5 -.->|allocates| N2
     N5 -.->|allocates| N3
+    N7 -.->|allocates| N2
+    N7 -.->|allocates| N3
+    N6 -.->|allocates| N2
+    N6 -.->|allocates| N3
     N3 -.->|allocates| N8
     N3 -.->|allocates| N10
     N3 -.->|allocates| N11
-    N7 -.->|allocates| N2
-    N7 -.->|allocates| N3
 ```
 
 *Created: 2026-03-17 · Modified: 2026-10-16 · Creator: @rcasteran*
@@ -10408,6 +10506,7 @@ graph TD
 | Related | [entity-3se-06ad9ee61f8977f7](https://www.3se.info/3se-onto/terms/entity-3se-06ad9ee61f8977f7) |
 | Subclass of | [validation-3se-069b5a912a1a7945](https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945) |
 | Superclass of | [functional-validation-3se-06a27237d360762c](https://www.3se.info/3se-onto/terms/functional-validation-3se-06a27237d360762c), [non-functional-validation-3se-06a27237d38c7197](https://www.3se.info/3se-onto/terms/non-functional-validation-3se-06a27237d38c7197) |
+| Allocates | [requirement-validation-case-3se-069b5b3d9ee67de5](https://www.3se.info/3se-onto/terms/requirement-validation-case-3se-069b5b3d9ee67de5) |
 | Validates | [requirement-3se-069b48ef5d727ceb](https://www.3se.info/3se-onto/terms/requirement-3se-069b48ef5d727ceb) |
 
 **Classification**
@@ -10432,6 +10531,16 @@ graph TD
     N8 -->|subclass of| N6
 ```
 
+**Allocations**
+
+```mermaid
+graph TD
+    N1["Requirement validation"]
+    N2["Requirement validation case"]
+
+    N1 -.->|allocates| N2
+```
+
 *Created: 2026-09-27 · Modified: 2026-12-24 · Creator: @rcasteran*
 
 ---
@@ -10448,6 +10557,7 @@ graph TD
 | Subclass of | [validation-case-3se-069b5b3d9ee67de5](https://www.3se.info/3se-onto/terms/validation-case-3se-069b5b3d9ee67de5) |
 | Superclass of | [functional-validation-case-3se-06a270455cae75d2](https://www.3se.info/3se-onto/terms/functional-validation-case-3se-06a270455cae75d2), [non-functional-validation-case-3se-06a2708d05e87078](https://www.3se.info/3se-onto/terms/non-functional-validation-case-3se-06a2708d05e87078), [stakeholder-req-validation-case-3se-06ab8e37569b7c91](https://www.3se.info/3se-onto/terms/stakeholder-req-validation-case-3se-06ab8e37569b7c91), [system-req-validation-case-3se-06ac90d4d3e17951](https://www.3se.info/3se-onto/terms/system-req-validation-case-3se-06ac90d4d3e17951) |
 | Evaluates | [requirement-3se-069b48ef5d727ceb](https://www.3se.info/3se-onto/terms/requirement-3se-069b48ef5d727ceb) |
+| Allocated by | [requirement-validation-3se-069b5a912a1a7945](https://www.3se.info/3se-onto/terms/requirement-validation-3se-069b5a912a1a7945) |
 
 **Classification**
 
@@ -10479,7 +10589,17 @@ graph TD
     N8 -->|subclass of| N10
 ```
 
-*Created: 2026-09-27 · Modified: 2026-11-21 · Creator: @rcasteran*
+**Allocations**
+
+```mermaid
+graph TD
+    N1["Requirement validation case"]
+    N2["Requirement validation"]
+
+    N2 -.->|allocates| N1
+```
+
+*Created: 2026-09-27 · Modified: 2026-12-24 · Creator: @rcasteran*
 
 ---
 
@@ -13412,8 +13532,9 @@ graph TD
 
 | Relation | Terms |
 |---|---|
-| Related | [software-architecture-validation-case-3se-06ab19c1f0a277bf](https://www.3se.info/3se-onto/terms/software-architecture-validation-case-3se-06ab19c1f0a277bf), [software-component-3se-069b85f238e370c5](https://www.3se.info/3se-onto/terms/software-component-3se-069b85f238e370c5) |
+| Related | [software-component-3se-069b85f238e370c5](https://www.3se.info/3se-onto/terms/software-component-3se-069b85f238e370c5) |
 | Subclass of | [integration-3se-069b5a9129ef793b](https://www.3se.info/3se-onto/terms/integration-3se-069b5a9129ef793b), [constraint-validation-3se-06a2726feffc7e13](https://www.3se.info/3se-onto/terms/constraint-validation-3se-06a2726feffc7e13) |
+| Allocates | [software-architecture-validation-case-3se-06ab19c1f0a277bf](https://www.3se.info/3se-onto/terms/software-architecture-validation-case-3se-06ab19c1f0a277bf) |
 | Validates | [software-architecture-constraint-3se-06aabef1fcf57c81](https://www.3se.info/3se-onto/terms/software-architecture-constraint-3se-06aabef1fcf57c81) |
 
 **Classification**
@@ -13428,6 +13549,16 @@ graph TD
     N1 -->|subclass of| N2
     N1 -->|subclass of| N3
     N3 -->|subclass of| N4
+```
+
+**Allocations**
+
+```mermaid
+graph TD
+    N1["Software architecture validation"]
+    N2["Software architecture validation case"]
+
+    N1 -.->|allocates| N2
 ```
 
 **Architecture**
@@ -13456,9 +13587,10 @@ graph TD
 
 | Relation | Terms |
 |---|---|
-| Related | [software-architecture-validation-3se-06ab19c1f097799b](https://www.3se.info/3se-onto/terms/software-architecture-validation-3se-06ab19c1f097799b), [validation-3se-069b5a912a1a7945](https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945) |
+| Related | [validation-3se-069b5a912a1a7945](https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945) |
 | Subclass of | [constraint-validation-case-3se-06a270c85e5671eb](https://www.3se.info/3se-onto/terms/constraint-validation-case-3se-06a270c85e5671eb) |
 | Evaluates | [software-architecture-constraint-3se-06aabef1fcf57c81](https://www.3se.info/3se-onto/terms/software-architecture-constraint-3se-06aabef1fcf57c81) |
+| Allocated by | [software-architecture-validation-3se-06ab19c1f097799b](https://www.3se.info/3se-onto/terms/software-architecture-validation-3se-06ab19c1f097799b) |
 
 **Classification**
 
@@ -13472,7 +13604,27 @@ graph TD
     N2 -->|subclass of| N3
 ```
 
-*Created: 2026-09-21 · Modified: 2026-11-21 · Creator: @rcasteran*
+**Allocations**
+
+```mermaid
+graph TD
+    N1["Software architecture validation case"]
+    N2["Software architecture validation"]
+
+    N2 -.->|allocates| N1
+```
+
+**Architecture**
+
+```mermaid
+graph TD
+    N1["Validation"]
+    N2["Validation case"]
+
+    N1 -.->|allocates| N2
+```
+
+*Created: 2026-09-21 · Modified: 2026-12-24 · Creator: @rcasteran*
 
 ---
 
@@ -14724,8 +14876,9 @@ graph TD
 
 | Relation | Terms |
 |---|---|
-| Related | [feature-3se-069b48ef5d0f7505](https://www.3se.info/3se-onto/terms/feature-3se-069b48ef5d0f7505), [stakeholder-constraint-validation-case-3se-06ab8e375692780c](https://www.3se.info/3se-onto/terms/stakeholder-constraint-validation-case-3se-06ab8e375692780c) |
+| Related | [feature-3se-069b48ef5d0f7505](https://www.3se.info/3se-onto/terms/feature-3se-069b48ef5d0f7505) |
 | Subclass of | [constraint-validation-3se-06a2726feffc7e13](https://www.3se.info/3se-onto/terms/constraint-validation-3se-06a2726feffc7e13), [stakeholder-validation-3se-06ab8e3756a37932](https://www.3se.info/3se-onto/terms/stakeholder-validation-3se-06ab8e3756a37932) |
+| Allocates | [stakeholder-constraint-validation-case-3se-06ab8e375692780c](https://www.3se.info/3se-onto/terms/stakeholder-constraint-validation-case-3se-06ab8e375692780c) |
 | Validates | [stakeholder-constraint-3se-069bdc8805087d03](https://www.3se.info/3se-onto/terms/stakeholder-constraint-3se-069bdc8805087d03) |
 
 **Classification**
@@ -14743,6 +14896,16 @@ graph TD
     N4 -->|subclass of| N3
 ```
 
+**Allocations**
+
+```mermaid
+graph TD
+    N1["Stakeholder constraint validation"]
+    N2["Stakeholder constraint validation case"]
+
+    N1 -.->|allocates| N2
+```
+
 *Created: 2026-10-02 · Modified: 2026-12-24 · Creator: @rcasteran*
 
 ---
@@ -14755,9 +14918,10 @@ graph TD
 
 | Relation | Terms |
 |---|---|
-| Related | [analysis-3se-069b5a9129c37ebe](https://www.3se.info/3se-onto/terms/analysis-3se-069b5a9129c37ebe), [inspection-3se-069b5a9129e67fcd](https://www.3se.info/3se-onto/terms/inspection-3se-069b5a9129e67fcd), [stakeholder-validation-3se-06ab8e3756a37932](https://www.3se.info/3se-onto/terms/stakeholder-validation-3se-06ab8e3756a37932), [stakeholder-validation-analysis-3se-06ab8e3756aa7996](https://www.3se.info/3se-onto/terms/stakeholder-validation-analysis-3se-06ab8e3756aa7996), [validation-3se-069b5a912a1a7945](https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945), [stakeholder-constraint-validation-3se-06abfeeeb9a17d5f](https://www.3se.info/3se-onto/terms/stakeholder-constraint-validation-3se-06abfeeeb9a17d5f) |
+| Related | [analysis-3se-069b5a9129c37ebe](https://www.3se.info/3se-onto/terms/analysis-3se-069b5a9129c37ebe), [inspection-3se-069b5a9129e67fcd](https://www.3se.info/3se-onto/terms/inspection-3se-069b5a9129e67fcd), [stakeholder-validation-3se-06ab8e3756a37932](https://www.3se.info/3se-onto/terms/stakeholder-validation-3se-06ab8e3756a37932), [stakeholder-validation-analysis-3se-06ab8e3756aa7996](https://www.3se.info/3se-onto/terms/stakeholder-validation-analysis-3se-06ab8e3756aa7996), [validation-3se-069b5a912a1a7945](https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945) |
 | Subclass of | [constraint-validation-case-3se-06a270c85e5671eb](https://www.3se.info/3se-onto/terms/constraint-validation-case-3se-06a270c85e5671eb) |
 | Evaluates | [stakeholder-constraint-3se-069bdc8805087d03](https://www.3se.info/3se-onto/terms/stakeholder-constraint-3se-069bdc8805087d03) |
+| Allocated by | [stakeholder-constraint-validation-3se-06abfeeeb9a17d5f](https://www.3se.info/3se-onto/terms/stakeholder-constraint-validation-3se-06abfeeeb9a17d5f) |
 | Responsible role | [system-validation-engineer-3se-069c451bef3c7b63](https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63) |
 
 **Classification**
@@ -14772,7 +14936,17 @@ graph TD
     N2 -->|subclass of| N3
 ```
 
-*Created: 2026-09-27 · Modified: 2026-11-21 · Creator: @rcasteran*
+**Allocations**
+
+```mermaid
+graph TD
+    N1["Stakeholder constraint validation case"]
+    N2["Stakeholder constraint validation"]
+
+    N2 -.->|allocates| N1
+```
+
+*Created: 2026-09-27 · Modified: 2026-12-24 · Creator: @rcasteran*
 
 ---
 
@@ -14852,8 +15026,9 @@ graph TD
 
 | Relation | Terms |
 |---|---|
-| Related | [feature-3se-069b48ef5d0f7505](https://www.3se.info/3se-onto/terms/feature-3se-069b48ef5d0f7505), [stakeholder-functional-validation-case-3se-06ac90d4d3b47a17](https://www.3se.info/3se-onto/terms/stakeholder-functional-validation-case-3se-06ac90d4d3b47a17) |
+| Related | [feature-3se-069b48ef5d0f7505](https://www.3se.info/3se-onto/terms/feature-3se-069b48ef5d0f7505) |
 | Subclass of | [functional-validation-3se-06a27237d360762c](https://www.3se.info/3se-onto/terms/functional-validation-3se-06a27237d360762c), [stakeholder-validation-3se-06ab8e3756a37932](https://www.3se.info/3se-onto/terms/stakeholder-validation-3se-06ab8e3756a37932), [stakeholder-req-validation-3se-06ac91123b6d79dc](https://www.3se.info/3se-onto/terms/stakeholder-req-validation-3se-06ac91123b6d79dc) |
+| Allocates | [stakeholder-functional-validation-case-3se-06ac90d4d3b47a17](https://www.3se.info/3se-onto/terms/stakeholder-functional-validation-case-3se-06ac90d4d3b47a17) |
 | Validates | [stakeholder-functional-req-3se-069bdc88051177e5](https://www.3se.info/3se-onto/terms/stakeholder-functional-req-3se-069bdc88051177e5) |
 
 **Classification**
@@ -14876,6 +15051,16 @@ graph TD
     N6 -->|subclass of| N4
 ```
 
+**Allocations**
+
+```mermaid
+graph TD
+    N1["Stakeholder functional validation"]
+    N2["Stakeholder functional validation case"]
+
+    N1 -.->|allocates| N2
+```
+
 *Created: 2026-10-02 · Modified: 2026-12-24 · Creator: @rcasteran*
 
 ---
@@ -14888,9 +15073,10 @@ graph TD
 
 | Relation | Terms |
 |---|---|
-| Related | [stakeholder-functional-validation-3se-06abfeeeb9d9753d](https://www.3se.info/3se-onto/terms/stakeholder-functional-validation-3se-06abfeeeb9d9753d), [validation-3se-069b5a912a1a7945](https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945) |
+| Related | [validation-3se-069b5a912a1a7945](https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945) |
 | Subclass of | [stakeholder-validation-case-3se-06ab8e37569b7c91](https://www.3se.info/3se-onto/terms/stakeholder-validation-case-3se-06ab8e37569b7c91), [functional-validation-case-3se-06a270455cae75d2](https://www.3se.info/3se-onto/terms/functional-validation-case-3se-06a270455cae75d2), [stakeholder-req-validation-case-3se-06ab8e37569b7c91](https://www.3se.info/3se-onto/terms/stakeholder-req-validation-case-3se-06ab8e37569b7c91) |
 | Evaluates | [stakeholder-functional-req-3se-069bdc88051177e5](https://www.3se.info/3se-onto/terms/stakeholder-functional-req-3se-069bdc88051177e5) |
+| Allocated by | [stakeholder-functional-validation-3se-06abfeeeb9d9753d](https://www.3se.info/3se-onto/terms/stakeholder-functional-validation-3se-06abfeeeb9d9753d) |
 
 **Classification**
 
@@ -14912,7 +15098,17 @@ graph TD
     N6 -->|subclass of| N5
 ```
 
-*Created: 2026-10-09 · Modified: 2026-11-21 · Creator: @rcasteran*
+**Allocations**
+
+```mermaid
+graph TD
+    N1["Stakeholder functional validation case"]
+    N2["Stakeholder functional validation"]
+
+    N2 -.->|allocates| N1
+```
+
+*Created: 2026-10-09 · Modified: 2026-12-24 · Creator: @rcasteran*
 
 ---
 
@@ -14998,8 +15194,9 @@ graph TD
 
 | Relation | Terms |
 |---|---|
-| Related | [feature-3se-069b48ef5d0f7505](https://www.3se.info/3se-onto/terms/feature-3se-069b48ef5d0f7505), [stakeholder-non-functional-validation-case-3se-06ac90d4d3d973a8](https://www.3se.info/3se-onto/terms/stakeholder-non-functional-validation-case-3se-06ac90d4d3d973a8) |
+| Related | [feature-3se-069b48ef5d0f7505](https://www.3se.info/3se-onto/terms/feature-3se-069b48ef5d0f7505) |
 | Subclass of | [non-functional-validation-3se-06a27237d38c7197](https://www.3se.info/3se-onto/terms/non-functional-validation-3se-06a27237d38c7197), [stakeholder-validation-3se-06ab8e3756a37932](https://www.3se.info/3se-onto/terms/stakeholder-validation-3se-06ab8e3756a37932), [stakeholder-req-validation-3se-06ac91123b6d79dc](https://www.3se.info/3se-onto/terms/stakeholder-req-validation-3se-06ac91123b6d79dc) |
+| Allocates | [stakeholder-non-functional-validation-case-3se-06ac90d4d3d973a8](https://www.3se.info/3se-onto/terms/stakeholder-non-functional-validation-case-3se-06ac90d4d3d973a8) |
 | Validates | [stakeholder-non-functional-req-3se-069bdc88051a751e](https://www.3se.info/3se-onto/terms/stakeholder-non-functional-req-3se-069bdc88051a751e) |
 
 **Classification**
@@ -15022,6 +15219,16 @@ graph TD
     N6 -->|subclass of| N4
 ```
 
+**Allocations**
+
+```mermaid
+graph TD
+    N1["Stakeholder non-functional validation"]
+    N2["Stakeholder non-functional validation case"]
+
+    N1 -.->|allocates| N2
+```
+
 *Created: 2026-10-02 · Modified: 2026-12-24 · Creator: @rcasteran*
 
 ---
@@ -15034,9 +15241,10 @@ graph TD
 
 | Relation | Terms |
 |---|---|
-| Related | [stakeholder-non-functional-validation-3se-06abfeeeb9ea7517](https://www.3se.info/3se-onto/terms/stakeholder-non-functional-validation-3se-06abfeeeb9ea7517), [validation-3se-069b5a912a1a7945](https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945) |
+| Related | [validation-3se-069b5a912a1a7945](https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945) |
 | Subclass of | [stakeholder-validation-case-3se-06ab8e37569b7c91](https://www.3se.info/3se-onto/terms/stakeholder-validation-case-3se-06ab8e37569b7c91), [non-functional-validation-case-3se-06a2708d05e87078](https://www.3se.info/3se-onto/terms/non-functional-validation-case-3se-06a2708d05e87078), [stakeholder-req-validation-case-3se-06ab8e37569b7c91](https://www.3se.info/3se-onto/terms/stakeholder-req-validation-case-3se-06ab8e37569b7c91) |
 | Evaluates | [stakeholder-non-functional-req-3se-069bdc88051a751e](https://www.3se.info/3se-onto/terms/stakeholder-non-functional-req-3se-069bdc88051a751e) |
+| Allocated by | [stakeholder-non-functional-validation-3se-06abfeeeb9ea7517](https://www.3se.info/3se-onto/terms/stakeholder-non-functional-validation-3se-06abfeeeb9ea7517) |
 
 **Classification**
 
@@ -15058,7 +15266,17 @@ graph TD
     N6 -->|subclass of| N5
 ```
 
-*Created: 2026-10-09 · Modified: 2026-11-21 · Creator: @rcasteran*
+**Allocations**
+
+```mermaid
+graph TD
+    N1["Stakeholder non-functional validation case"]
+    N2["Stakeholder non-functional validation"]
+
+    N2 -.->|allocates| N1
+```
+
+*Created: 2026-10-09 · Modified: 2026-12-24 · Creator: @rcasteran*
 
 ---
 
@@ -15257,9 +15475,10 @@ graph TD
 
 | Relation | Terms |
 |---|---|
-| Related | [feature-3se-069b48ef5d0f7505](https://www.3se.info/3se-onto/terms/feature-3se-069b48ef5d0f7505), [stakeholder-req-validation-case-3se-06ab8e37569b7c91](https://www.3se.info/3se-onto/terms/stakeholder-req-validation-case-3se-06ab8e37569b7c91) |
+| Related | [feature-3se-069b48ef5d0f7505](https://www.3se.info/3se-onto/terms/feature-3se-069b48ef5d0f7505) |
 | Subclass of | [validation-3se-069b5a912a1a7945](https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945) |
 | Superclass of | [stakeholder-functional-validation-3se-06abfeeeb9d9753d](https://www.3se.info/3se-onto/terms/stakeholder-functional-validation-3se-06abfeeeb9d9753d), [stakeholder-non-functional-validation-3se-06abfeeeb9ea7517](https://www.3se.info/3se-onto/terms/stakeholder-non-functional-validation-3se-06abfeeeb9ea7517) |
+| Allocates | [stakeholder-req-validation-case-3se-06ab8e37569b7c91](https://www.3se.info/3se-onto/terms/stakeholder-req-validation-case-3se-06ab8e37569b7c91) |
 | Validates | [stakeholder-req-3se-069da425d07f73e2](https://www.3se.info/3se-onto/terms/stakeholder-req-3se-069da425d07f73e2) |
 
 **Classification**
@@ -15276,6 +15495,16 @@ graph TD
     N4 -->|subclass of| N1
 ```
 
+**Allocations**
+
+```mermaid
+graph TD
+    N1["Stakeholder requirement validation"]
+    N2["Stakeholder requirement validation case"]
+
+    N1 -.->|allocates| N2
+```
+
 *Created: 2026-10-09 · Modified: 2026-12-24 · Creator: @rcasteran*
 
 ---
@@ -15288,10 +15517,11 @@ graph TD
 
 | Relation | Terms |
 |---|---|
-| Related | [validation-3se-069b5a912a1a7945](https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945), [stakeholder-validation-3se-06ab8e3756a37932](https://www.3se.info/3se-onto/terms/stakeholder-validation-3se-06ab8e3756a37932), [stakeholder-validation-analysis-3se-06ab8e3756aa7996](https://www.3se.info/3se-onto/terms/stakeholder-validation-analysis-3se-06ab8e3756aa7996), [stakeholder-req-validation-3se-06ac91123b6d79dc](https://www.3se.info/3se-onto/terms/stakeholder-req-validation-3se-06ac91123b6d79dc) |
+| Related | [validation-3se-069b5a912a1a7945](https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945), [stakeholder-validation-3se-06ab8e3756a37932](https://www.3se.info/3se-onto/terms/stakeholder-validation-3se-06ab8e3756a37932), [stakeholder-validation-analysis-3se-06ab8e3756aa7996](https://www.3se.info/3se-onto/terms/stakeholder-validation-analysis-3se-06ab8e3756aa7996) |
 | Subclass of | [requirement-validation-case-3se-069b5b3d9ee67de5](https://www.3se.info/3se-onto/terms/requirement-validation-case-3se-069b5b3d9ee67de5) |
 | Superclass of | [stakeholder-functional-validation-case-3se-06ac90d4d3b47a17](https://www.3se.info/3se-onto/terms/stakeholder-functional-validation-case-3se-06ac90d4d3b47a17), [stakeholder-non-functional-validation-case-3se-06ac90d4d3d973a8](https://www.3se.info/3se-onto/terms/stakeholder-non-functional-validation-case-3se-06ac90d4d3d973a8) |
 | Evaluates | [stakeholder-req-3se-069da425d07f73e2](https://www.3se.info/3se-onto/terms/stakeholder-req-3se-069da425d07f73e2) |
+| Allocated by | [stakeholder-req-validation-3se-06ac91123b6d79dc](https://www.3se.info/3se-onto/terms/stakeholder-req-validation-3se-06ac91123b6d79dc) |
 | Responsible role | [system-validation-engineer-3se-069c451bef3c7b63](https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63) |
 
 **Classification**
@@ -15310,7 +15540,17 @@ graph TD
     N5 -->|subclass of| N1
 ```
 
-*Created: 2026-09-27 · Modified: 2026-11-21 · Creator: @rcasteran*
+**Allocations**
+
+```mermaid
+graph TD
+    N1["Stakeholder requirement validation case"]
+    N2["Stakeholder requirement validation"]
+
+    N2 -.->|allocates| N1
+```
+
+*Created: 2026-09-27 · Modified: 2026-12-24 · Creator: @rcasteran*
 
 ---
 
@@ -15325,6 +15565,7 @@ graph TD
 | Related | [feature-3se-069b48ef5d0f7505](https://www.3se.info/3se-onto/terms/feature-3se-069b48ef5d0f7505), [stakeholder-constraint-validation-case-3se-06ab8e375692780c](https://www.3se.info/3se-onto/terms/stakeholder-constraint-validation-case-3se-06ab8e375692780c), [stakeholder-req-validation-case-3se-06ab8e37569b7c91](https://www.3se.info/3se-onto/terms/stakeholder-req-validation-case-3se-06ab8e37569b7c91), [attribute-3se-069b72bee1327dcf](https://www.3se.info/3se-onto/terms/attribute-3se-069b72bee1327dcf) |
 | Subclass of | [validation-3se-069b5a912a1a7945](https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945) |
 | Superclass of | [stakeholder-constraint-validation-3se-06abfeeeb9a17d5f](https://www.3se.info/3se-onto/terms/stakeholder-constraint-validation-3se-06abfeeeb9a17d5f), [stakeholder-functional-validation-3se-06abfeeeb9d9753d](https://www.3se.info/3se-onto/terms/stakeholder-functional-validation-3se-06abfeeeb9d9753d), [stakeholder-non-functional-validation-3se-06abfeeeb9ea7517](https://www.3se.info/3se-onto/terms/stakeholder-non-functional-validation-3se-06abfeeeb9ea7517) |
+| Allocates | [stakeholder-validation-case-3se-06ab8e37569b7c91](https://www.3se.info/3se-onto/terms/stakeholder-validation-case-3se-06ab8e37569b7c91) |
 | Validates | [stakeholder-req-3se-069da425d07f73e2](https://www.3se.info/3se-onto/terms/stakeholder-req-3se-069da425d07f73e2), [stakeholder-constraint-3se-069bdc8805087d03](https://www.3se.info/3se-onto/terms/stakeholder-constraint-3se-069bdc8805087d03) |
 
 **Classification**
@@ -15341,6 +15582,16 @@ graph TD
     N3 -->|subclass of| N1
     N4 -->|subclass of| N1
     N5 -->|subclass of| N1
+```
+
+**Allocations**
+
+```mermaid
+graph TD
+    N1["Stakeholder validation"]
+    N2["Stakeholder validation case"]
+
+    N1 -.->|allocates| N2
 ```
 
 *Created: 2026-09-27 · Modified: 2026-12-24 · Creator: @rcasteran*
@@ -15385,6 +15636,7 @@ graph TD
 | Subclass of | [validation-case-3se-069b5b3d9ee67de5](https://www.3se.info/3se-onto/terms/validation-case-3se-069b5b3d9ee67de5) |
 | Superclass of | [stakeholder-functional-validation-case-3se-06ac90d4d3b47a17](https://www.3se.info/3se-onto/terms/stakeholder-functional-validation-case-3se-06ac90d4d3b47a17), [stakeholder-non-functional-validation-case-3se-06ac90d4d3d973a8](https://www.3se.info/3se-onto/terms/stakeholder-non-functional-validation-case-3se-06ac90d4d3d973a8) |
 | Evaluates | [stakeholder-req-3se-069da425d07f73e2](https://www.3se.info/3se-onto/terms/stakeholder-req-3se-069da425d07f73e2), [stakeholder-constraint-3se-069bdc8805087d03](https://www.3se.info/3se-onto/terms/stakeholder-constraint-3se-069bdc8805087d03) |
+| Allocated by | [stakeholder-validation-3se-06ab8e3756a37932](https://www.3se.info/3se-onto/terms/stakeholder-validation-3se-06ab8e3756a37932) |
 
 **Classification**
 
@@ -15400,7 +15652,17 @@ graph TD
     N4 -->|subclass of| N1
 ```
 
-*Created: 2026-10-09 · Modified: 2026-11-21 · Creator: @rcasteran*
+**Allocations**
+
+```mermaid
+graph TD
+    N1["Stakeholder validation case"]
+    N2["Stakeholder validation"]
+
+    N2 -.->|allocates| N1
+```
+
+*Created: 2026-10-09 · Modified: 2026-12-24 · Creator: @rcasteran*
 
 ---
 
@@ -16063,8 +16325,9 @@ graph TD
 
 | Relation | Terms |
 |---|---|
-| Related | [system-architecture-validation-case-3se-069b5b3d9ee67de5](https://www.3se.info/3se-onto/terms/system-architecture-validation-case-3se-069b5b3d9ee67de5), [system-element-3se-069b85f238fb79eb](https://www.3se.info/3se-onto/terms/system-element-3se-069b85f238fb79eb) |
+| Related | [system-element-3se-069b85f238fb79eb](https://www.3se.info/3se-onto/terms/system-element-3se-069b85f238fb79eb) |
 | Subclass of | [integration-3se-069b5a9129ef793b](https://www.3se.info/3se-onto/terms/integration-3se-069b5a9129ef793b), [constraint-validation-3se-06a2726feffc7e13](https://www.3se.info/3se-onto/terms/constraint-validation-3se-06a2726feffc7e13) |
+| Allocates | [system-architecture-validation-case-3se-069b5b3d9ee67de5](https://www.3se.info/3se-onto/terms/system-architecture-validation-case-3se-069b5b3d9ee67de5) |
 | Validates | [system-architecture-constraint-3se-069c957ec9bf7e49](https://www.3se.info/3se-onto/terms/system-architecture-constraint-3se-069c957ec9bf7e49) |
 
 **Classification**
@@ -16079,6 +16342,16 @@ graph TD
     N1 -->|subclass of| N2
     N1 -->|subclass of| N3
     N3 -->|subclass of| N4
+```
+
+**Allocations**
+
+```mermaid
+graph TD
+    N1["System architecture validation"]
+    N2["System architecture validation case"]
+
+    N1 -.->|allocates| N2
 ```
 
 **Architecture**
@@ -16115,9 +16388,10 @@ graph TD
 
 | Relation | Terms |
 |---|---|
-| Related | [system-architecture-validation-3se-069c957ec9dd7473](https://www.3se.info/3se-onto/terms/system-architecture-validation-3se-069c957ec9dd7473), [validation-3se-069b5a912a1a7945](https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945), [system-validation-analysis-3se-069c957ec9f072de](https://www.3se.info/3se-onto/terms/system-validation-analysis-3se-069c957ec9f072de) |
+| Related | [validation-3se-069b5a912a1a7945](https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945), [system-validation-analysis-3se-069c957ec9f072de](https://www.3se.info/3se-onto/terms/system-validation-analysis-3se-069c957ec9f072de) |
 | Subclass of | [constraint-validation-case-3se-06a270c85e5671eb](https://www.3se.info/3se-onto/terms/constraint-validation-case-3se-06a270c85e5671eb) |
 | Evaluates | [system-architecture-constraint-3se-069c957ec9bf7e49](https://www.3se.info/3se-onto/terms/system-architecture-constraint-3se-069c957ec9bf7e49) |
+| Allocated by | [system-architecture-validation-3se-069c957ec9dd7473](https://www.3se.info/3se-onto/terms/system-architecture-validation-3se-069c957ec9dd7473) |
 | Responsible role | [system-validation-engineer-3se-069c451bef3c7b63](https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63) |
 
 **Classification**
@@ -16132,7 +16406,27 @@ graph TD
     N2 -->|subclass of| N3
 ```
 
-*Created: 2026-03-29 · Modified: 2026-10-09 · Creator: @rcasteran*
+**Allocations**
+
+```mermaid
+graph TD
+    N1["System architecture validation case"]
+    N2["System architecture validation"]
+
+    N2 -.->|allocates| N1
+```
+
+**Architecture**
+
+```mermaid
+graph TD
+    N1["Validation"]
+    N2["Validation case"]
+
+    N1 -.->|allocates| N2
+```
+
+*Created: 2026-03-29 · Modified: 2026-12-24 · Creator: @rcasteran*
 
 ---
 
@@ -16296,8 +16590,8 @@ graph TD
     N4 -.->|can be| N3
     N3 -->|composed of| N4
     N3 -.->|allocates| N7
-    N7 -.->|allocates| N6
     N5 -.->|allocates| N6
+    N7 -.->|allocates| N6
 ```
 
 *Created: 2026-04-13 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -16441,9 +16735,9 @@ graph TD
     N7 -.->|allocates| N14
     N7 -.->|can be| N3
     N5 -.->|allocates| N4
-    N8 -.->|allocates| N13
-    N6 -.->|allocates| N4
     N4 -.->|allocates| N11
+    N6 -.->|allocates| N4
+    N8 -.->|allocates| N13
 ```
 
 *Created: 2026-03-21 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -16545,8 +16839,9 @@ graph TD
 
 | Relation | Terms |
 |---|---|
-| Related | [system-3se-069b85f238f3792d](https://www.3se.info/3se-onto/terms/system-3se-069b85f238f3792d), [system-constraint-validation-case-3se-06a270c85e847647](https://www.3se.info/3se-onto/terms/system-constraint-validation-case-3se-06a270c85e847647) |
+| Related | [system-3se-069b85f238f3792d](https://www.3se.info/3se-onto/terms/system-3se-069b85f238f3792d) |
 | Subclass of | [constraint-validation-3se-06a2726feffc7e13](https://www.3se.info/3se-onto/terms/constraint-validation-3se-06a2726feffc7e13), [system-validation-3se-069c3bf77159739b](https://www.3se.info/3se-onto/terms/system-validation-3se-069c3bf77159739b) |
+| Allocates | [system-constraint-validation-case-3se-06a270c85e847647](https://www.3se.info/3se-onto/terms/system-constraint-validation-case-3se-06a270c85e847647) |
 | Validates | [system-constraint-3se-069be64e188b7d26](https://www.3se.info/3se-onto/terms/system-constraint-3se-069be64e188b7d26) |
 
 **Classification**
@@ -16564,6 +16859,16 @@ graph TD
     N4 -->|subclass of| N3
 ```
 
+**Allocations**
+
+```mermaid
+graph TD
+    N1["System constraint validation"]
+    N2["System constraint validation case"]
+
+    N1 -.->|allocates| N2
+```
+
 *Created: 2026-06-08 · Modified: 2026-12-24 · Creator: @rcasteran*
 
 ---
@@ -16576,9 +16881,10 @@ graph TD
 
 | Relation | Terms |
 |---|---|
-| Related | [analysis-3se-069b5a9129c37ebe](https://www.3se.info/3se-onto/terms/analysis-3se-069b5a9129c37ebe), [inspection-3se-069b5a9129e67fcd](https://www.3se.info/3se-onto/terms/inspection-3se-069b5a9129e67fcd), [validation-3se-069b5a912a1a7945](https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945), [system-constraint-validation-3se-06a2726ff02a7fbd](https://www.3se.info/3se-onto/terms/system-constraint-validation-3se-06a2726ff02a7fbd), [system-validation-3se-069c3bf77159739b](https://www.3se.info/3se-onto/terms/system-validation-3se-069c3bf77159739b), [system-validation-analysis-3se-069c957ec9f072de](https://www.3se.info/3se-onto/terms/system-validation-analysis-3se-069c957ec9f072de) |
+| Related | [analysis-3se-069b5a9129c37ebe](https://www.3se.info/3se-onto/terms/analysis-3se-069b5a9129c37ebe), [inspection-3se-069b5a9129e67fcd](https://www.3se.info/3se-onto/terms/inspection-3se-069b5a9129e67fcd), [validation-3se-069b5a912a1a7945](https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945), [system-validation-3se-069c3bf77159739b](https://www.3se.info/3se-onto/terms/system-validation-3se-069c3bf77159739b), [system-validation-analysis-3se-069c957ec9f072de](https://www.3se.info/3se-onto/terms/system-validation-analysis-3se-069c957ec9f072de) |
 | Subclass of | [constraint-validation-case-3se-06a270c85e5671eb](https://www.3se.info/3se-onto/terms/constraint-validation-case-3se-06a270c85e5671eb), [system-validation-case-3se-069b5b3d9ee67de5](https://www.3se.info/3se-onto/terms/system-validation-case-3se-069b5b3d9ee67de5) |
 | Evaluates | [system-constraint-3se-069be64e188b7d26](https://www.3se.info/3se-onto/terms/system-constraint-3se-069be64e188b7d26) |
+| Allocated by | [system-constraint-validation-3se-06a2726ff02a7fbd](https://www.3se.info/3se-onto/terms/system-constraint-validation-3se-06a2726ff02a7fbd) |
 | Responsible role | [system-validation-engineer-3se-069c451bef3c7b63](https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63) |
 
 **Classification**
@@ -16596,7 +16902,17 @@ graph TD
     N4 -->|subclass of| N3
 ```
 
-*Created: 2026-06-08 · Modified: 2026-10-09 · Creator: @rcasteran*
+**Allocations**
+
+```mermaid
+graph TD
+    N1["System constraint validation case"]
+    N2["System constraint validation"]
+
+    N2 -.->|allocates| N1
+```
+
+*Created: 2026-06-08 · Modified: 2026-12-24 · Creator: @rcasteran*
 
 ---
 
@@ -18060,16 +18376,16 @@ graph TD
     N18 -.->|exposes| N36
     N28 -->|subclass of| N31
     N3 -->|subclass of| N31
-    N19 -.->|allocates| N25
-    N34 -.->|allocates| N2
+    N27 -.->|allocates| N24
+    N30 -->|subclass of| N32
     N22 -.->|exposes| N35
     N29 -.->|allocates| N30
+    N19 -.->|allocates| N25
     N36 -.->|allocates| N24
-    N30 -->|subclass of| N32
+    N34 -.->|allocates| N2
     N2 -->|subclass of| N32
-    N27 -.->|allocates| N24
-    N10 -.->|allocates| N5
     N17 -.->|allocates| N12
+    N10 -.->|allocates| N5
 ```
 
 *Created: 2026-09-17 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -18481,8 +18797,9 @@ graph TD
 
 | Relation | Terms |
 |---|---|
-| Related | [system-element-3se-069b85f238fb79eb](https://www.3se.info/3se-onto/terms/system-element-3se-069b85f238fb79eb), [system-element-validation-case-3se-069c957ec9e77311](https://www.3se.info/3se-onto/terms/system-element-validation-case-3se-069c957ec9e77311) |
+| Related | [system-element-3se-069b85f238fb79eb](https://www.3se.info/3se-onto/terms/system-element-3se-069b85f238fb79eb) |
 | Subclass of | [validation-3se-069b5a912a1a7945](https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945) |
+| Allocates | [system-element-validation-case-3se-069c957ec9e77311](https://www.3se.info/3se-onto/terms/system-element-validation-case-3se-069c957ec9e77311) |
 | Validates | [system-element-req-3se-069c3bf771277d2d](https://www.3se.info/3se-onto/terms/system-element-req-3se-069c3bf771277d2d) |
 
 **Classification**
@@ -18493,6 +18810,16 @@ graph TD
     N2["Validation"]
 
     N1 -->|subclass of| N2
+```
+
+**Allocations**
+
+```mermaid
+graph TD
+    N1["System element validation"]
+    N2["System element validation case"]
+
+    N1 -.->|allocates| N2
 ```
 
 *Created: 2026-03-25 · Modified: 2026-12-24 · Creator: @rcasteran*
@@ -18507,9 +18834,10 @@ graph TD
 
 | Relation | Terms |
 |---|---|
-| Related | [system-element-validation-3se-069c3bf771427f12](https://www.3se.info/3se-onto/terms/system-element-validation-3se-069c3bf771427f12), [validation-3se-069b5a912a1a7945](https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945) |
+| Related | [validation-3se-069b5a912a1a7945](https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945) |
 | Subclass of | [validation-case-3se-069b5b3d9ee67de5](https://www.3se.info/3se-onto/terms/validation-case-3se-069b5b3d9ee67de5) |
 | Evaluates | [system-element-req-3se-069c3bf771277d2d](https://www.3se.info/3se-onto/terms/system-element-req-3se-069c3bf771277d2d) |
+| Allocated by | [system-element-validation-3se-069c3bf771427f12](https://www.3se.info/3se-onto/terms/system-element-validation-3se-069c3bf771427f12) |
 
 **Classification**
 
@@ -18521,7 +18849,17 @@ graph TD
     N1 -->|subclass of| N2
 ```
 
-*Created: 2026-03-29 · Modified: 2026-09-11 · Creator: @rcasteran*
+**Allocations**
+
+```mermaid
+graph TD
+    N1["System element validation case"]
+    N2["System element validation"]
+
+    N2 -.->|allocates| N1
+```
+
+*Created: 2026-03-29 · Modified: 2026-12-24 · Creator: @rcasteran*
 
 ---
 
@@ -19606,8 +19944,9 @@ graph TD
 
 | Relation | Terms |
 |---|---|
-| Related | [system-3se-069b85f238f3792d](https://www.3se.info/3se-onto/terms/system-3se-069b85f238f3792d), [system-functional-validation-case-3se-06a270455cbb7fa4](https://www.3se.info/3se-onto/terms/system-functional-validation-case-3se-06a270455cbb7fa4) |
+| Related | [system-3se-069b85f238f3792d](https://www.3se.info/3se-onto/terms/system-3se-069b85f238f3792d) |
 | Subclass of | [functional-validation-3se-06a27237d360762c](https://www.3se.info/3se-onto/terms/functional-validation-3se-06a27237d360762c), [system-validation-3se-069c3bf77159739b](https://www.3se.info/3se-onto/terms/system-validation-3se-069c3bf77159739b), [system-req-validation-3se-06ac91123ba37b2b](https://www.3se.info/3se-onto/terms/system-req-validation-3se-06ac91123ba37b2b) |
+| Allocates | [system-functional-validation-case-3se-06a270455cbb7fa4](https://www.3se.info/3se-onto/terms/system-functional-validation-case-3se-06a270455cbb7fa4) |
 | Validates | [system-functional-req-3se-069be64e189d7ee9](https://www.3se.info/3se-onto/terms/system-functional-req-3se-069be64e189d7ee9) |
 
 **Classification**
@@ -19630,6 +19969,16 @@ graph TD
     N6 -->|subclass of| N4
 ```
 
+**Allocations**
+
+```mermaid
+graph TD
+    N1["System functional validation"]
+    N2["System functional validation case"]
+
+    N1 -.->|allocates| N2
+```
+
 *Created: 2026-06-08 · Modified: 2026-12-24 · Creator: @rcasteran*
 
 ---
@@ -19642,9 +19991,10 @@ graph TD
 
 | Relation | Terms |
 |---|---|
-| Related | [validation-3se-069b5a912a1a7945](https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945), [system-functional-validation-3se-06a27237d3977414](https://www.3se.info/3se-onto/terms/system-functional-validation-3se-06a27237d3977414) |
+| Related | [validation-3se-069b5a912a1a7945](https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945) |
 | Subclass of | [system-validation-case-3se-069b5b3d9ee67de5](https://www.3se.info/3se-onto/terms/system-validation-case-3se-069b5b3d9ee67de5), [functional-validation-case-3se-06a270455cae75d2](https://www.3se.info/3se-onto/terms/functional-validation-case-3se-06a270455cae75d2), [system-req-validation-case-3se-06ac90d4d3e17951](https://www.3se.info/3se-onto/terms/system-req-validation-case-3se-06ac90d4d3e17951) |
 | Evaluates | [system-functional-req-3se-069be64e189d7ee9](https://www.3se.info/3se-onto/terms/system-functional-req-3se-069be64e189d7ee9) |
+| Allocated by | [system-functional-validation-3se-06a27237d3977414](https://www.3se.info/3se-onto/terms/system-functional-validation-3se-06a27237d3977414) |
 
 **Classification**
 
@@ -19666,7 +20016,17 @@ graph TD
     N6 -->|subclass of| N5
 ```
 
-*Created: 2026-06-08 · Modified: 2026-11-08 · Creator: @rcasteran*
+**Allocations**
+
+```mermaid
+graph TD
+    N1["System functional validation case"]
+    N2["System functional validation"]
+
+    N2 -.->|allocates| N1
+```
+
+*Created: 2026-06-08 · Modified: 2026-12-24 · Creator: @rcasteran*
 
 ---
 
@@ -19915,14 +20275,14 @@ graph TD
     N11 -.->|can be| N10
     N10 -.->|exposes| N8
     N11 -.->|exposes| N6
-    N2 -.->|allocates| N4
-    N3 -.->|allocates| N4
-    N16 -.->|exposes| N1
-    N16 -.->|allocates| N5
-    N14 -.->|allocates| N13
     N7 -.->|allocates| N2
     N7 -.->|allocates| N4
+    N14 -.->|allocates| N13
+    N16 -.->|exposes| N1
+    N16 -.->|allocates| N5
+    N3 -.->|allocates| N4
     N15 -.->|allocates| N13
+    N2 -.->|allocates| N4
 ```
 
 *Created: 2026-04-01 · Modified: 2026-09-11 · Creator: @rcasteran*
@@ -20202,8 +20562,9 @@ graph TD
 
 | Relation | Terms |
 |---|---|
-| Related | [system-3se-069b85f238f3792d](https://www.3se.info/3se-onto/terms/system-3se-069b85f238f3792d), [system-non-functional-validation-case-3se-06a2708d05f376c4](https://www.3se.info/3se-onto/terms/system-non-functional-validation-case-3se-06a2708d05f376c4) |
+| Related | [system-3se-069b85f238f3792d](https://www.3se.info/3se-onto/terms/system-3se-069b85f238f3792d) |
 | Subclass of | [non-functional-validation-3se-06a27237d38c7197](https://www.3se.info/3se-onto/terms/non-functional-validation-3se-06a27237d38c7197), [system-validation-3se-069c3bf77159739b](https://www.3se.info/3se-onto/terms/system-validation-3se-069c3bf77159739b), [system-req-validation-3se-06ac91123ba37b2b](https://www.3se.info/3se-onto/terms/system-req-validation-3se-06ac91123ba37b2b) |
+| Allocates | [system-non-functional-validation-case-3se-06a2708d05f376c4](https://www.3se.info/3se-onto/terms/system-non-functional-validation-case-3se-06a2708d05f376c4) |
 | Validates | [system-non-functional-req-3se-069be64e18a67d6e](https://www.3se.info/3se-onto/terms/system-non-functional-req-3se-069be64e18a67d6e) |
 
 **Classification**
@@ -20226,6 +20587,16 @@ graph TD
     N6 -->|subclass of| N4
 ```
 
+**Allocations**
+
+```mermaid
+graph TD
+    N1["System non-functional validation"]
+    N2["System non-functional validation case"]
+
+    N1 -.->|allocates| N2
+```
+
 *Created: 2026-06-08 · Modified: 2026-12-24 · Creator: @rcasteran*
 
 ---
@@ -20238,9 +20609,10 @@ graph TD
 
 | Relation | Terms |
 |---|---|
-| Related | [validation-3se-069b5a912a1a7945](https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945), [system-non-functional-validation-3se-06a27237d3a07ad9](https://www.3se.info/3se-onto/terms/system-non-functional-validation-3se-06a27237d3a07ad9) |
+| Related | [validation-3se-069b5a912a1a7945](https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945) |
 | Subclass of | [system-validation-case-3se-069b5b3d9ee67de5](https://www.3se.info/3se-onto/terms/system-validation-case-3se-069b5b3d9ee67de5), [non-functional-validation-case-3se-06a2708d05e87078](https://www.3se.info/3se-onto/terms/non-functional-validation-case-3se-06a2708d05e87078), [system-req-validation-case-3se-06ac90d4d3e17951](https://www.3se.info/3se-onto/terms/system-req-validation-case-3se-06ac90d4d3e17951) |
 | Evaluates | [system-non-functional-req-3se-069be64e18a67d6e](https://www.3se.info/3se-onto/terms/system-non-functional-req-3se-069be64e18a67d6e) |
+| Allocated by | [system-non-functional-validation-3se-06a27237d3a07ad9](https://www.3se.info/3se-onto/terms/system-non-functional-validation-3se-06a27237d3a07ad9) |
 
 **Classification**
 
@@ -20262,7 +20634,17 @@ graph TD
     N6 -->|subclass of| N5
 ```
 
-*Created: 2026-06-08 · Modified: 2026-11-08 · Creator: @rcasteran*
+**Allocations**
+
+```mermaid
+graph TD
+    N1["System non-functional validation case"]
+    N2["System non-functional validation"]
+
+    N2 -.->|allocates| N1
+```
+
+*Created: 2026-06-08 · Modified: 2026-12-24 · Creator: @rcasteran*
 
 ---
 
@@ -20632,20 +21014,20 @@ graph TD
     N2 -->|subclass of| N35
     N23 -->|subclass of| N36
     N3 -->|subclass of| N36
+    N30 -.->|allocates| N20
+    N38 -.->|allocates| N2
+    N29 -.->|allocates| N21
+    N34 -.->|allocates| N2
+    N11 -.->|allocates| N4
+    N11 -.->|allocates| N2
+    N31 -.->|allocates| N24
+    N31 -.->|allocates| N37
+    N6 -.->|allocates| N37
+    N6 -.->|allocates| N2
+    N27 -.->|allocates| N18
     N10 -.->|exposes| N16
     N10 -.->|allocates| N28
     N10 -.->|allocates| N4
-    N38 -.->|allocates| N2
-    N29 -.->|allocates| N21
-    N11 -.->|allocates| N4
-    N11 -.->|allocates| N2
-    N27 -.->|allocates| N18
-    N31 -.->|allocates| N24
-    N31 -.->|allocates| N37
-    N30 -.->|allocates| N20
-    N34 -.->|allocates| N2
-    N6 -.->|allocates| N37
-    N6 -.->|allocates| N2
 ```
 
 *Created: 2026-04-26 · Modified: 2026-11-08 · Creator: @rcasteran*
@@ -20691,9 +21073,10 @@ graph TD
 
 | Relation | Terms |
 |---|---|
-| Related | [system-3se-069b85f238f3792d](https://www.3se.info/3se-onto/terms/system-3se-069b85f238f3792d), [system-req-validation-case-3se-06ac90d4d3e17951](https://www.3se.info/3se-onto/terms/system-req-validation-case-3se-06ac90d4d3e17951) |
+| Related | [system-3se-069b85f238f3792d](https://www.3se.info/3se-onto/terms/system-3se-069b85f238f3792d) |
 | Subclass of | [validation-3se-069b5a912a1a7945](https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945) |
 | Superclass of | [system-functional-validation-3se-06a27237d3977414](https://www.3se.info/3se-onto/terms/system-functional-validation-3se-06a27237d3977414), [system-non-functional-validation-3se-06a27237d3a07ad9](https://www.3se.info/3se-onto/terms/system-non-functional-validation-3se-06a27237d3a07ad9) |
+| Allocates | [system-req-validation-case-3se-06ac90d4d3e17951](https://www.3se.info/3se-onto/terms/system-req-validation-case-3se-06ac90d4d3e17951) |
 | Validates | [system-req-3se-069c3bf7714e7351](https://www.3se.info/3se-onto/terms/system-req-3se-069c3bf7714e7351) |
 
 **Classification**
@@ -20710,6 +21093,16 @@ graph TD
     N4 -->|subclass of| N1
 ```
 
+**Allocations**
+
+```mermaid
+graph TD
+    N1["System requirement validation"]
+    N2["System requirement validation case"]
+
+    N1 -.->|allocates| N2
+```
+
 *Created: 2026-10-09 · Modified: 2026-12-24 · Creator: @rcasteran*
 
 ---
@@ -20722,10 +21115,11 @@ graph TD
 
 | Relation | Terms |
 |---|---|
-| Related | [validation-3se-069b5a912a1a7945](https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945), [system-req-validation-3se-06ac91123ba37b2b](https://www.3se.info/3se-onto/terms/system-req-validation-3se-06ac91123ba37b2b) |
+| Related | [validation-3se-069b5a912a1a7945](https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945) |
 | Subclass of | [requirement-validation-case-3se-069b5b3d9ee67de5](https://www.3se.info/3se-onto/terms/requirement-validation-case-3se-069b5b3d9ee67de5) |
 | Superclass of | [system-functional-validation-case-3se-06a270455cbb7fa4](https://www.3se.info/3se-onto/terms/system-functional-validation-case-3se-06a270455cbb7fa4), [system-non-functional-validation-case-3se-06a2708d05f376c4](https://www.3se.info/3se-onto/terms/system-non-functional-validation-case-3se-06a2708d05f376c4) |
 | Evaluates | [system-req-3se-069c3bf7714e7351](https://www.3se.info/3se-onto/terms/system-req-3se-069c3bf7714e7351) |
+| Allocated by | [system-req-validation-3se-06ac91123ba37b2b](https://www.3se.info/3se-onto/terms/system-req-validation-3se-06ac91123ba37b2b) |
 
 **Classification**
 
@@ -20743,7 +21137,17 @@ graph TD
     N5 -->|subclass of| N1
 ```
 
-*Created: 2026-10-09 · Modified: 2026-11-21 · Creator: @rcasteran*
+**Allocations**
+
+```mermaid
+graph TD
+    N1["System requirement validation case"]
+    N2["System requirement validation"]
+
+    N2 -.->|allocates| N1
+```
+
+*Created: 2026-10-09 · Modified: 2026-12-24 · Creator: @rcasteran*
 
 ---
 
@@ -21244,12 +21648,12 @@ graph TD
     N2 -.->|allocates| N13
     N2 -.->|allocates| N16
     N2 -.->|can be| N1
-    N11 -.->|allocates| N13
+    N4 -.->|allocates| N8
     N15 -.->|allocates| N9
+    N11 -.->|allocates| N13
     N16 -.->|allocates| N11
     N16 -.->|allocates| N13
     N14 -.->|allocates| N10
-    N4 -.->|allocates| N8
 ```
 
 *Created: 2026-03-22 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -21389,9 +21793,10 @@ graph TD
 
 | Relation | Terms |
 |---|---|
-| Related | [system-3se-069b85f238f3792d](https://www.3se.info/3se-onto/terms/system-3se-069b85f238f3792d), [system-validation-case-3se-069b5b3d9ee67de5](https://www.3se.info/3se-onto/terms/system-validation-case-3se-069b5b3d9ee67de5), [constraint-validation-case-3se-06a270c85e5671eb](https://www.3se.info/3se-onto/terms/constraint-validation-case-3se-06a270c85e5671eb), [system-constraint-validation-case-3se-06a270c85e847647](https://www.3se.info/3se-onto/terms/system-constraint-validation-case-3se-06a270c85e847647) |
+| Related | [system-3se-069b85f238f3792d](https://www.3se.info/3se-onto/terms/system-3se-069b85f238f3792d), [constraint-validation-case-3se-06a270c85e5671eb](https://www.3se.info/3se-onto/terms/constraint-validation-case-3se-06a270c85e5671eb), [system-constraint-validation-case-3se-06a270c85e847647](https://www.3se.info/3se-onto/terms/system-constraint-validation-case-3se-06a270c85e847647) |
 | Subclass of | [validation-3se-069b5a912a1a7945](https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945) |
 | Superclass of | [system-constraint-validation-3se-06a2726ff02a7fbd](https://www.3se.info/3se-onto/terms/system-constraint-validation-3se-06a2726ff02a7fbd), [system-functional-validation-3se-06a27237d3977414](https://www.3se.info/3se-onto/terms/system-functional-validation-3se-06a27237d3977414), [system-non-functional-validation-3se-06a27237d3a07ad9](https://www.3se.info/3se-onto/terms/system-non-functional-validation-3se-06a27237d3a07ad9) |
+| Allocates | [system-validation-case-3se-069b5b3d9ee67de5](https://www.3se.info/3se-onto/terms/system-validation-case-3se-069b5b3d9ee67de5) |
 | Validates | [system-req-3se-069c3bf7714e7351](https://www.3se.info/3se-onto/terms/system-req-3se-069c3bf7714e7351), [system-constraint-3se-069be64e188b7d26](https://www.3se.info/3se-onto/terms/system-constraint-3se-069be64e188b7d26), [system-architecture-constraint-3se-069c957ec9bf7e49](https://www.3se.info/3se-onto/terms/system-architecture-constraint-3se-069c957ec9bf7e49) |
 
 **Classification**
@@ -21408,6 +21813,16 @@ graph TD
     N3 -->|subclass of| N1
     N4 -->|subclass of| N1
     N5 -->|subclass of| N1
+```
+
+**Allocations**
+
+```mermaid
+graph TD
+    N1["System validation"]
+    N2["System validation case"]
+
+    N1 -.->|allocates| N2
 ```
 
 *Created: 2026-03-25 · Modified: 2026-12-24 · Creator: @rcasteran*
@@ -21449,10 +21864,11 @@ graph TD
 
 | Relation | Terms |
 |---|---|
-| Related | [system-validation-3se-069c3bf77159739b](https://www.3se.info/3se-onto/terms/system-validation-3se-069c3bf77159739b), [validation-3se-069b5a912a1a7945](https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945), [system-validation-analysis-3se-069c957ec9f072de](https://www.3se.info/3se-onto/terms/system-validation-analysis-3se-069c957ec9f072de) |
+| Related | [validation-3se-069b5a912a1a7945](https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945), [system-validation-analysis-3se-069c957ec9f072de](https://www.3se.info/3se-onto/terms/system-validation-analysis-3se-069c957ec9f072de) |
 | Subclass of | [validation-case-3se-069b5b3d9ee67de5](https://www.3se.info/3se-onto/terms/validation-case-3se-069b5b3d9ee67de5) |
 | Superclass of | [system-constraint-validation-case-3se-06a270c85e847647](https://www.3se.info/3se-onto/terms/system-constraint-validation-case-3se-06a270c85e847647), [system-functional-validation-case-3se-06a270455cbb7fa4](https://www.3se.info/3se-onto/terms/system-functional-validation-case-3se-06a270455cbb7fa4), [system-non-functional-validation-case-3se-06a2708d05f376c4](https://www.3se.info/3se-onto/terms/system-non-functional-validation-case-3se-06a2708d05f376c4) |
 | Evaluates | [system-req-3se-069c3bf7714e7351](https://www.3se.info/3se-onto/terms/system-req-3se-069c3bf7714e7351), [system-constraint-3se-069be64e188b7d26](https://www.3se.info/3se-onto/terms/system-constraint-3se-069be64e188b7d26), [system-architecture-constraint-3se-069c957ec9bf7e49](https://www.3se.info/3se-onto/terms/system-architecture-constraint-3se-069c957ec9bf7e49) |
+| Allocated by | [system-validation-3se-069c3bf77159739b](https://www.3se.info/3se-onto/terms/system-validation-3se-069c3bf77159739b) |
 | Responsible role | [system-validation-engineer-3se-069c451bef3c7b63](https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63) |
 
 **Classification**
@@ -21471,7 +21887,17 @@ graph TD
     N5 -->|subclass of| N1
 ```
 
-*Created: 2026-03-29 · Modified: 2026-11-08 · Creator: @rcasteran*
+**Allocations**
+
+```mermaid
+graph TD
+    N1["System validation case"]
+    N2["System validation"]
+
+    N2 -.->|allocates| N1
+```
+
+*Created: 2026-03-29 · Modified: 2026-12-24 · Creator: @rcasteran*
 
 ---
 
@@ -21825,21 +22251,21 @@ graph TD
     N20 -.->|allocates| N23
     N24 -.->|represented by| N20
     N25 -.->|represented by| N20
-    N21 -.->|allocates| N4
-    N21 -.->|allocates| N6
+    N17 -.->|allocates| N21
+    N17 -.->|allocates| N22
     N2 -.->|allocates| N8
     N2 -.->|allocates| N10
     N2 -.->|allocates| N12
-    N22 -.->|allocates| N6
-    N17 -.->|allocates| N21
-    N17 -.->|allocates| N22
-    N15 -.->|allocates| N10
-    N25 -.->|allocates| N22
-    N25 -.->|allocates| N23
     N24 -.->|allocates| N22
     N24 -.->|allocates| N23
+    N15 -.->|allocates| N10
+    N22 -.->|allocates| N6
+    N25 -.->|allocates| N22
+    N25 -.->|allocates| N23
     N19 -.->|allocates| N10
     N19 -.->|allocates| N11
+    N21 -.->|allocates| N4
+    N21 -.->|allocates| N6
 ```
 
 *Created: 2026-08-21 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -22262,9 +22688,10 @@ Note: it does not determine if the entity satisfies the stakeholders’ goals
 
 | Relation | Terms |
 |---|---|
-| Related | [goal-3se-069b48ef5d2171ed](https://www.3se.info/3se-onto/terms/goal-3se-069b48ef5d2171ed), [stakeholder-3se-069bc40b97d97d03](https://www.3se.info/3se-onto/terms/stakeholder-3se-069bc40b97d97d03), [system-architecture-validation-case-3se-069b5b3d9ee67de5](https://www.3se.info/3se-onto/terms/system-architecture-validation-case-3se-069b5b3d9ee67de5), [system-element-validation-case-3se-069c957ec9e77311](https://www.3se.info/3se-onto/terms/system-element-validation-case-3se-069c957ec9e77311), [system-validation-case-3se-069b5b3d9ee67de5](https://www.3se.info/3se-onto/terms/system-validation-case-3se-069b5b3d9ee67de5), [validation-case-3se-069b5b3d9ee67de5](https://www.3se.info/3se-onto/terms/validation-case-3se-069b5b3d9ee67de5), [functional-validation-case-3se-06a270455cae75d2](https://www.3se.info/3se-onto/terms/functional-validation-case-3se-06a270455cae75d2), [system-functional-validation-case-3se-06a270455cbb7fa4](https://www.3se.info/3se-onto/terms/system-functional-validation-case-3se-06a270455cbb7fa4), [non-functional-validation-case-3se-06a2708d05e87078](https://www.3se.info/3se-onto/terms/non-functional-validation-case-3se-06a2708d05e87078), [system-non-functional-validation-case-3se-06a2708d05f376c4](https://www.3se.info/3se-onto/terms/system-non-functional-validation-case-3se-06a2708d05f376c4), [constraint-validation-case-3se-06a270c85e5671eb](https://www.3se.info/3se-onto/terms/constraint-validation-case-3se-06a270c85e5671eb), [system-constraint-validation-case-3se-06a270c85e847647](https://www.3se.info/3se-onto/terms/system-constraint-validation-case-3se-06a270c85e847647), [hardware-architecture-validation-case-3se-06ab19c1f0897528](https://www.3se.info/3se-onto/terms/hardware-architecture-validation-case-3se-06ab19c1f0897528), [software-architecture-validation-case-3se-06ab19c1f0a277bf](https://www.3se.info/3se-onto/terms/software-architecture-validation-case-3se-06ab19c1f0a277bf), [stakeholder-constraint-validation-case-3se-06ab8e375692780c](https://www.3se.info/3se-onto/terms/stakeholder-constraint-validation-case-3se-06ab8e375692780c), [stakeholder-req-validation-case-3se-06ab8e37569b7c91](https://www.3se.info/3se-onto/terms/stakeholder-req-validation-case-3se-06ab8e37569b7c91), [constraint-3se-069b8843802f7569](https://www.3se.info/3se-onto/terms/constraint-3se-069b8843802f7569), [requirement-validation-case-3se-069b5b3d9ee67de5](https://www.3se.info/3se-onto/terms/requirement-validation-case-3se-069b5b3d9ee67de5), [stakeholder-functional-validation-case-3se-06ac90d4d3b47a17](https://www.3se.info/3se-onto/terms/stakeholder-functional-validation-case-3se-06ac90d4d3b47a17), [stakeholder-non-functional-validation-case-3se-06ac90d4d3d973a8](https://www.3se.info/3se-onto/terms/stakeholder-non-functional-validation-case-3se-06ac90d4d3d973a8), [stakeholder-validation-case-3se-06ab8e37569b7c91](https://www.3se.info/3se-onto/terms/stakeholder-validation-case-3se-06ab8e37569b7c91), [system-req-validation-case-3se-06ac90d4d3e17951](https://www.3se.info/3se-onto/terms/system-req-validation-case-3se-06ac90d4d3e17951), [entity-3se-06ad9ee61f8977f7](https://www.3se.info/3se-onto/terms/entity-3se-06ad9ee61f8977f7) |
+| Related | [goal-3se-069b48ef5d2171ed](https://www.3se.info/3se-onto/terms/goal-3se-069b48ef5d2171ed), [stakeholder-3se-069bc40b97d97d03](https://www.3se.info/3se-onto/terms/stakeholder-3se-069bc40b97d97d03), [system-architecture-validation-case-3se-069b5b3d9ee67de5](https://www.3se.info/3se-onto/terms/system-architecture-validation-case-3se-069b5b3d9ee67de5), [system-element-validation-case-3se-069c957ec9e77311](https://www.3se.info/3se-onto/terms/system-element-validation-case-3se-069c957ec9e77311), [system-validation-case-3se-069b5b3d9ee67de5](https://www.3se.info/3se-onto/terms/system-validation-case-3se-069b5b3d9ee67de5), [functional-validation-case-3se-06a270455cae75d2](https://www.3se.info/3se-onto/terms/functional-validation-case-3se-06a270455cae75d2), [system-functional-validation-case-3se-06a270455cbb7fa4](https://www.3se.info/3se-onto/terms/system-functional-validation-case-3se-06a270455cbb7fa4), [non-functional-validation-case-3se-06a2708d05e87078](https://www.3se.info/3se-onto/terms/non-functional-validation-case-3se-06a2708d05e87078), [system-non-functional-validation-case-3se-06a2708d05f376c4](https://www.3se.info/3se-onto/terms/system-non-functional-validation-case-3se-06a2708d05f376c4), [constraint-validation-case-3se-06a270c85e5671eb](https://www.3se.info/3se-onto/terms/constraint-validation-case-3se-06a270c85e5671eb), [system-constraint-validation-case-3se-06a270c85e847647](https://www.3se.info/3se-onto/terms/system-constraint-validation-case-3se-06a270c85e847647), [hardware-architecture-validation-case-3se-06ab19c1f0897528](https://www.3se.info/3se-onto/terms/hardware-architecture-validation-case-3se-06ab19c1f0897528), [software-architecture-validation-case-3se-06ab19c1f0a277bf](https://www.3se.info/3se-onto/terms/software-architecture-validation-case-3se-06ab19c1f0a277bf), [stakeholder-constraint-validation-case-3se-06ab8e375692780c](https://www.3se.info/3se-onto/terms/stakeholder-constraint-validation-case-3se-06ab8e375692780c), [stakeholder-req-validation-case-3se-06ab8e37569b7c91](https://www.3se.info/3se-onto/terms/stakeholder-req-validation-case-3se-06ab8e37569b7c91), [constraint-3se-069b8843802f7569](https://www.3se.info/3se-onto/terms/constraint-3se-069b8843802f7569), [requirement-validation-case-3se-069b5b3d9ee67de5](https://www.3se.info/3se-onto/terms/requirement-validation-case-3se-069b5b3d9ee67de5), [stakeholder-functional-validation-case-3se-06ac90d4d3b47a17](https://www.3se.info/3se-onto/terms/stakeholder-functional-validation-case-3se-06ac90d4d3b47a17), [stakeholder-non-functional-validation-case-3se-06ac90d4d3d973a8](https://www.3se.info/3se-onto/terms/stakeholder-non-functional-validation-case-3se-06ac90d4d3d973a8), [stakeholder-validation-case-3se-06ab8e37569b7c91](https://www.3se.info/3se-onto/terms/stakeholder-validation-case-3se-06ab8e37569b7c91), [system-req-validation-case-3se-06ac90d4d3e17951](https://www.3se.info/3se-onto/terms/system-req-validation-case-3se-06ac90d4d3e17951), [entity-3se-06ad9ee61f8977f7](https://www.3se.info/3se-onto/terms/entity-3se-06ad9ee61f8977f7) |
 | Superclass of | [constraint-validation-3se-06a2726feffc7e13](https://www.3se.info/3se-onto/terms/constraint-validation-3se-06a2726feffc7e13), [hardware-validation-3se-069ee5005a6171ce](https://www.3se.info/3se-onto/terms/hardware-validation-3se-069ee5005a6171ce), [requirement-validation-3se-069b5a912a1a7945](https://www.3se.info/3se-onto/terms/requirement-validation-3se-069b5a912a1a7945), [software-component-validation-3se-069c3bf770f17c85](https://www.3se.info/3se-onto/terms/software-component-validation-3se-069c3bf770f17c85), [software-unit-validation-3se-069c3bf77114763f](https://www.3se.info/3se-onto/terms/software-unit-validation-3se-069c3bf77114763f), [software-validation-3se-069c3bf7711e71db](https://www.3se.info/3se-onto/terms/software-validation-3se-069c3bf7711e71db), [stakeholder-req-validation-3se-06ac91123b6d79dc](https://www.3se.info/3se-onto/terms/stakeholder-req-validation-3se-06ac91123b6d79dc), [stakeholder-validation-3se-06ab8e3756a37932](https://www.3se.info/3se-onto/terms/stakeholder-validation-3se-06ab8e3756a37932), [system-element-validation-3se-069c3bf771427f12](https://www.3se.info/3se-onto/terms/system-element-validation-3se-069c3bf771427f12), [system-req-validation-3se-06ac91123ba37b2b](https://www.3se.info/3se-onto/terms/system-req-validation-3se-06ac91123ba37b2b), [system-validation-3se-069c3bf77159739b](https://www.3se.info/3se-onto/terms/system-validation-3se-069c3bf77159739b) |
 | Close match | [validation-1012-2016-069ac9d90bb97a07](https://www.3se.info/3se-onto/terms/validation-1012-2016-069ac9d90bb97a07) |
+| Allocates | [validation-case-3se-069b5b3d9ee67de5](https://www.3se.info/3se-onto/terms/validation-case-3se-069b5b3d9ee67de5) |
 | Validates | [requirement-3se-069b48ef5d727ceb](https://www.3se.info/3se-onto/terms/requirement-3se-069b48ef5d727ceb) |
 
 **Classification**
@@ -22329,6 +22756,16 @@ graph TD
     N15 -->|subclass of| N23
 ```
 
+**Allocations**
+
+```mermaid
+graph TD
+    N1["Validation"]
+    N2["Validation case"]
+
+    N1 -.->|allocates| N2
+```
+
 *Created: 2026-03-14 · Modified: 2026-12-24 · Creator: @rcasteran*
 
 ---
@@ -22341,10 +22778,11 @@ graph TD
 
 | Relation | Terms |
 |---|---|
-| Related | [test-3se-069b5a912a117976](https://www.3se.info/3se-onto/terms/test-3se-069b5a912a117976), [demonstration-3se-069b5a9129d57eb1](https://www.3se.info/3se-onto/terms/demonstration-3se-069b5a9129d57eb1), [validation-run-3se-069b5b3d9eec7efa](https://www.3se.info/3se-onto/terms/validation-run-3se-069b5b3d9eec7efa), [validation-3se-069b5a912a1a7945](https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945) |
+| Related | [test-3se-069b5a912a117976](https://www.3se.info/3se-onto/terms/test-3se-069b5a912a117976), [demonstration-3se-069b5a9129d57eb1](https://www.3se.info/3se-onto/terms/demonstration-3se-069b5a9129d57eb1), [validation-run-3se-069b5b3d9eec7efa](https://www.3se.info/3se-onto/terms/validation-run-3se-069b5b3d9eec7efa) |
 | Superclass of | [constraint-validation-case-3se-06a270c85e5671eb](https://www.3se.info/3se-onto/terms/constraint-validation-case-3se-06a270c85e5671eb), [requirement-validation-case-3se-069b5b3d9ee67de5](https://www.3se.info/3se-onto/terms/requirement-validation-case-3se-069b5b3d9ee67de5), [stakeholder-validation-case-3se-06ab8e37569b7c91](https://www.3se.info/3se-onto/terms/stakeholder-validation-case-3se-06ab8e37569b7c91), [system-element-validation-case-3se-069c957ec9e77311](https://www.3se.info/3se-onto/terms/system-element-validation-case-3se-069c957ec9e77311), [system-validation-case-3se-069b5b3d9ee67de5](https://www.3se.info/3se-onto/terms/system-validation-case-3se-069b5b3d9ee67de5) |
 | Close match | [test-case-1012-2016-069b5b3d9ee07f30](https://www.3se.info/3se-onto/terms/test-case-1012-2016-069b5b3d9ee07f30) |
 | Evaluates | [requirement-3se-069b48ef5d727ceb](https://www.3se.info/3se-onto/terms/requirement-3se-069b48ef5d727ceb), [constraint-3se-069b8843802f7569](https://www.3se.info/3se-onto/terms/constraint-3se-069b8843802f7569) |
+| Allocated by | [validation-3se-069b5a912a1a7945](https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945) |
 
 **Classification**
 
@@ -22399,7 +22837,17 @@ graph TD
     N14 -->|subclass of| N19
 ```
 
-*Created: 2026-03-14 · Modified: 2026-11-21 · Creator: @rcasteran*
+**Allocations**
+
+```mermaid
+graph TD
+    N1["Validation case"]
+    N2["Validation"]
+
+    N2 -.->|allocates| N1
+```
+
+*Created: 2026-03-14 · Modified: 2026-12-24 · Creator: @rcasteran*
 
 ---
 
@@ -22727,31 +23175,31 @@ graph TD
     N41 -.->|allocates| N36
     N41 -.->|allocates| N43
     N41 -.->|allocates| N40
-    N23 -.->|allocates| N13
-    N23 -.->|allocates| N15
-    N30 -.->|allocates| N20
-    N30 -.->|allocates| N17
     N15 -.->|allocates| N8
     N15 -.->|allocates| N10
-    N43 -.->|allocates| N39
-    N43 -.->|allocates| N10
+    N8 -.->|allocates| N17
     N29 -.->|allocates| N20
     N29 -.->|allocates| N17
+    N39 -.->|allocates| N10
     N24 -.->|allocates| N15
     N24 -.->|allocates| N10
     N42 -.->|allocates| N31
     N42 -.->|allocates| N37
     N42 -.->|allocates| N39
-    N8 -.->|allocates| N17
-    N9 -.->|allocates| N17
-    N9 -.->|allocates| N18
     N20 -.->|allocates| N17
-    N39 -.->|allocates| N10
     N13 -.->|allocates| N17
     N13 -.->|allocates| N8
+    N30 -.->|allocates| N20
+    N30 -.->|allocates| N17
+    N43 -.->|allocates| N39
+    N43 -.->|allocates| N10
     N14 -.->|allocates| N17
     N14 -.->|allocates| N18
     N14 -.->|allocates| N9
+    N23 -.->|allocates| N13
+    N23 -.->|allocates| N15
+    N9 -.->|allocates| N17
+    N9 -.->|allocates| N18
 ```
 
 *Created: 2026-08-21 · Modified: 2026-11-21 · Creator: @rcasteran*
