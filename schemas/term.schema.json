@@ -241,6 +241,15 @@
       },
       "uniqueItems": true
     },
+    "validates": {
+      "description": "3se:validates — IRIs of requirements whose satisfaction by an entity a validation determines (validation relation).",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uri"
+      },
+      "uniqueItems": true
+    },
     "fires": {
       "description": "3se:fires — IRIs of transitions that a state can fire (fire relation).",
       "type": "array",

@@ -366,7 +366,7 @@ def main() -> int:
                 # or a role relation (isResponsibleFor / isAccountableFor /
                 # isSupporting) or an exposure relation (isExposedBy) or a production
                 # relation (produces) or a consumption relation (consumes) or a conveyance
-                # relation (conveys) or an evaluation relation (evaluates)
+                # relation (conveys) or an evaluation relation (evaluates) or a validation relation (validates)
                 # or a fire relation (fires) or a variability relation (isVariantOf)
                 # or a hosting relation (hosts) or a boundary relation (isBoundedBy)
                 # or an activation relation (activates) or a characterization relation (characterizes)
@@ -380,7 +380,7 @@ def main() -> int:
                 tgt_structural = set()
                 for field in ("isComposedOf", "isRepresentedBy", "allocates", "canBe",
                               "exposes", "isResponsibleFor", "isAccountableFor", "isSupporting",
-                              "produces", "consumes", "conveys", "evaluates", "fires", "hosts", "isVariantOf",
+                              "produces", "consumes", "conveys", "evaluates", "validates", "fires", "hosts", "isVariantOf",
                               "isBoundedBy", "activates", "characterizes", "elicits", "frames", "involves",
                               "shapes", "triggers", "denotes", "isInstantiatedBy", "elaborates",
                               "expresses"):

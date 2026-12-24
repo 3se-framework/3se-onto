@@ -138,6 +138,7 @@ FLOW_RELATION_LABELS: dict[str, str] = {
 # Human-readable labels for evaluation relation fields rendered on term pages.
 EVALUATION_RELATION_LABELS: dict[str, str] = {
     "evaluates": "Evaluates",
+    "validates": "Validates",
 }
 
 # Human-readable labels for state-transition relation fields rendered on term pages.
@@ -371,6 +372,23 @@ def build_evaluated_by_index(terms: list[dict]) -> dict[str, list[dict]]:
     index: dict[str, list[dict]] = {}
     for term in terms:
         val = term.get("evaluates")
+        if not val:
+            continue
+        uris = [val] if isinstance(val, str) else val
+        for uri in uris:
+            index.setdefault(uri, []).append(term)
+    return index
+
+
+def build_validated_by_index(terms: list[dict]) -> dict[str, list[dict]]:
+    """
+    Return a mapping of URI -> list of term entries that declare that URI
+    as a validates target. Used to compute the inverse 'validated by'
+    relation: if A validates B, then B is validated by A.
+    """
+    index: dict[str, list[dict]] = {}
+    for term in terms:
+        val = term.get("validates")
         if not val:
             continue
         uris = [val] if isinstance(val, str) else val
@@ -2662,7 +2680,8 @@ def render_term_page(term: dict, ref_index: dict, superclass_index: dict | None 
                      supporting_role_index: dict[str, list[dict]] | None = None,
                      elaborated_by_index: dict[str, list[dict]] | None = None,
                      expressed_by_index: dict[str, list[dict]] | None = None,
-                     shapes_data: dict | None = None) -> str:
+                     shapes_data: dict | None = None,
+                     validated_by_index: dict[str, list[dict]] | None = None) -> str:
     title = term.get("title", "*(untitled)*")
     status = term.get("status", "")
     deprecated = term.get("deprecated", False)
@@ -2981,6 +3000,18 @@ def render_term_page(term: dict, ref_index: dict, superclass_index: dict | None 
             evaluation_html += (
                 f'<tr>'
                 f'<td>Evaluated by</td>'
+                f'<td>{SEP.join(links)}</td>'
+                f'</tr>'
+            )
+
+    if validated_by_index:
+        term_id = term.get("@id", "")
+        validating_terms = validated_by_index.get(term_id, [])
+        if validating_terms:
+            links = [render_uri_link(t.get("@id", "")) for t in validating_terms]
+            evaluation_html += (
+                f'<tr>'
+                f'<td>Validated by</td>'
                 f'<td>{SEP.join(links)}</td>'
                 f'</tr>'
             )
@@ -3898,6 +3929,7 @@ def main() -> int:
     bounds_index = build_bounds_index(terms)
     component_of_index = build_component_of_index(terms)
     evaluated_by_index = build_evaluated_by_index(terms)
+    validated_by_index = build_validated_by_index(terms)
     fired_by_index = build_fired_by_index(terms)
     has_variant_index = build_has_variant_index(terms)
     shaped_by_index = build_shaped_by_index(terms)
@@ -4009,7 +4041,7 @@ def main() -> int:
                              accountable_role_index,
                              supporting_role_index,
                              elaborated_by_index,
-                             expressed_by_index, shapes_data), encoding="utf-8"
+                             expressed_by_index, shapes_data, validated_by_index=validated_by_index), encoding="utf-8"
         )
         (out_dir / "index.jsonld").write_text(
             json.dumps(clean_jsonld(term), indent=2, ensure_ascii=False) + "\n",

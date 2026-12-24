@@ -315,6 +315,23 @@ def build_evaluated_by_index(terms: list[dict]) -> dict[str, list[dict]]:
     return index
 
 
+def build_validated_by_index(terms: list[dict]) -> dict[str, list[dict]]:
+    """
+    Return a mapping of URI -> list of term entries that declare that URI
+    as a validates target. Used to compute the inverse 'validated by'
+    relation: if A validates B, then B is validated by A.
+    """
+    index: dict[str, list[dict]] = {}
+    for term in terms:
+        val = term.get("validates")
+        if not val:
+            continue
+        uris = [val] if isinstance(val, str) else val
+        for uri in uris:
+            index.setdefault(uri, []).append(term)
+    return index
+
+
 def build_fired_by_index(terms: list[dict]) -> dict[str, list[dict]]:
     """
     Return a mapping of URI -> list of term entries that declare that URI
@@ -1542,7 +1559,8 @@ def render_term(term: dict, ref_index: dict[str, dict],
                 accountable_role_index: dict[str, list[dict]] | None = None,
                 supporting_role_index: dict[str, list[dict]] | None = None,
                 elaborated_by_index: dict[str, list[dict]] | None = None,
-                expressed_by_index: dict[str, list[dict]] | None = None) -> list[str]:
+                expressed_by_index: dict[str, list[dict]] | None = None,
+                validated_by_index: dict[str, list[dict]] | None = None) -> list[str]:
     lines: list[str] = []
 
     title = term.get("title", "*(untitled)*")
@@ -1676,6 +1694,7 @@ def render_term(term: dict, ref_index: dict[str, dict],
         ("consumes", "Consumes"),
         ("conveys", "Conveys"),
         ("evaluates", "Evaluates"),
+        ("validates", "Validates"),
         ("fires", "Fires"),
         ("isVariantOf", "Variant of"),
         ("shapes", "Shapes"),
@@ -1752,6 +1771,17 @@ def render_term(term: dict, ref_index: dict[str, dict],
                 for t in evaluating_terms
             ]
             relation_rows.append(("Evaluated by", ", ".join(links)))
+
+    # Validated by (computed inverse of validates)
+    if validated_by_index:
+        term_id = term.get("@id", "")
+        validating_terms = validated_by_index.get(term_id, [])
+        if validating_terms:
+            links = [
+                f"[{uri_to_anchor(t.get('@id', ''))}]({t.get('@id', '')})"
+                for t in validating_terms
+            ]
+            relation_rows.append(("Validated by", ", ".join(links)))
 
     # Fired by (computed inverse of fires)
     if fired_by_index:
@@ -2297,6 +2327,7 @@ def main() -> int:
     bounds_index = build_bounds_index(terms)
     component_of_index = build_component_of_index(terms)
     evaluated_by_index = build_evaluated_by_index(terms)
+    validated_by_index = build_validated_by_index(terms)
     fired_by_index = build_fired_by_index(terms)
     has_variant_index = build_has_variant_index(terms)
     shaped_by_index = build_shaped_by_index(terms)
@@ -2416,7 +2447,7 @@ def main() -> int:
                                   accountable_role_index,
                                   supporting_role_index,
                                   elaborated_by_index,
-                                  expressed_by_index))
+                                  expressed_by_index, validated_by_index=validated_by_index))
             md.append("---")
             md.append("")
     else:
@@ -2451,7 +2482,7 @@ def main() -> int:
                                   accountable_role_index,
                                   supporting_role_index,
                                   elaborated_by_index,
-                                  expressed_by_index))
+                                  expressed_by_index, validated_by_index=validated_by_index))
             md.append("---")
             md.append("")
     else:

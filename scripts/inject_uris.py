@@ -10,7 +10,7 @@
 #   exactMatch, closeMatch, broadMatch,
 #   narrowMatch, relatedMatch,
 #   subClassOf, isComposedOf, isRepresentedBy, allocates, canBe
-#   produces, consumes, conveys, evaluates, fires, hosts,
+#   produces, consumes, conveys, evaluates, validates, fires, hosts,
 #   isVariantOf, isBoundedBy, "activates", "characterizes",
 #   elicits, frames, involves, shapes, triggers,
 #   isInstantiatedBy                              (array)
@@ -77,6 +77,7 @@ TERM_ARRAY_FIELDS: list[str] = [
     "exposes",
     "conveys",
     "evaluates",
+    "validates",
     "fires",
     "hosts",
     "isVariantOf",
