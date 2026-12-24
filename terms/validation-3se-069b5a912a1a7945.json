@@ -14,6 +14,9 @@
     "@type": "foaf:Person",
     "name": "@rcasteran"
   },
+  "allocates": [
+    "https://www.3se.info/3se-onto/terms/validation-case-3se-069b5b3d9ee67de5"
+  ],
   "validates": [
     "https://www.3se.info/3se-onto/terms/requirement-3se-069b48ef5d727ceb"
   ],
@@ -41,5 +44,27 @@
     "https://www.3se.info/3se-onto/terms/stakeholder-validation-case-3se-06ab8e37569b7c91",
     "https://www.3se.info/3se-onto/terms/system-req-validation-case-3se-06ac90d4d3e17951",
     "https://www.3se.info/3se-onto/terms/entity-3se-06ad9ee61f8977f7"
+  ],
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945#validation-case-allocation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/validation-case-3se-069b5b3d9ee67de5"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A validation allocates at least one validation case."
+    }
   ]
 }

@@ -11,6 +11,9 @@
     "https://www.3se.info/3se-onto/terms/requirement-validation-3se-069b5a912a1a7945"
   ],
   "@id": "https://www.3se.info/3se-onto/terms/functional-validation-3se-06a27237d360762c",
+  "allocates": [
+    "https://www.3se.info/3se-onto/terms/functional-validation-case-3se-06a270455cae75d2"
+  ],
   "validates": [
     "https://www.3se.info/3se-onto/terms/functional-req-3se-069b88438050789a"
   ],

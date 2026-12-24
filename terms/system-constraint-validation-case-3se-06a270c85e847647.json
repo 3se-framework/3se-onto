@@ -25,5 +25,29 @@
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
-  }
+  },
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-constraint-validation-case-3se-06a270c85e847647#system-constraint-validation-allocation",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-constraint-validation-case-3se-06a270c85e847647"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-constraint-validation-3se-06a2726ff02a7fbd"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system constraint validation case is allocated to a system constraint validation."
+    }
+  ]
 }
