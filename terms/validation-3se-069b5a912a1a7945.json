@@ -26,7 +26,6 @@
     "https://www.3se.info/3se-onto/terms/system-architecture-validation-case-3se-069b5b3d9ee67de5",
     "https://www.3se.info/3se-onto/terms/system-element-validation-case-3se-069c957ec9e77311",
     "https://www.3se.info/3se-onto/terms/system-validation-case-3se-069b5b3d9ee67de5",
-    "https://www.3se.info/3se-onto/terms/validation-case-3se-069b5b3d9ee67de5",
     "https://www.3se.info/3se-onto/terms/functional-validation-case-3se-06a270455cae75d2",
     "https://www.3se.info/3se-onto/terms/system-functional-validation-case-3se-06a270455cbb7fa4",
     "https://www.3se.info/3se-onto/terms/non-functional-validation-case-3se-06a2708d05e87078",
@@ -47,7 +46,7 @@
   ],
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945#validation-case-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945#validation-case-allocation-06b2d4862dbc7a14",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945"

@@ -12,19 +12,18 @@
     "https://www.3se.info/3se-onto/terms/system-architecture-constraint-3se-069c957ec9bf7e49"
   ],
   "related": [
-    "https://www.3se.info/3se-onto/terms/system-architecture-validation-3se-069c957ec9dd7473",
     "https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945",
     "https://www.3se.info/3se-onto/terms/system-validation-analysis-3se-069c957ec9f072de"
   ],
   "entryCreated": "2026-03-29",
-  "entryModified": "2026-10-09",
+  "entryModified": "2026-12-24",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/system-architecture-validation-case-3se-069b5b3d9ee67de5#system-architecture-validation-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/system-architecture-validation-case-3se-069b5b3d9ee67de5#system-architecture-validation-allocation-06b2d4862da5726a",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/system-architecture-validation-case-3se-069b5b3d9ee67de5"

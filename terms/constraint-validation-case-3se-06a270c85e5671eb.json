@@ -18,14 +18,14 @@
     "https://www.3se.info/3se-onto/terms/system-validation-3se-069c3bf77159739b"
   ],
   "entryCreated": "2026-06-08",
-  "entryModified": "2026-10-09",
+  "entryModified": "2026-12-24",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/constraint-validation-case-3se-06a270c85e5671eb#constraint-validation-allocation",
+      "@id": "https://www.3se.info/3se-onto/terms/constraint-validation-case-3se-06a270c85e5671eb#constraint-validation-allocation-06b2d4862d747798",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/constraint-validation-case-3se-06a270c85e5671eb"
