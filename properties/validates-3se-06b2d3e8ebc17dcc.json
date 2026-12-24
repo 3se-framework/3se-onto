@@ -5,5 +5,12 @@
   "description": "Relates a validation to a requirement, to indicate that the validation determines whether an entity satisfies that requirement.",
   "domain": "https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945",
   "range": "https://www.3se.info/3se-onto/terms/requirement-3se-069b48ef5d727ceb",
-  "status": "draft"
+  "status": "draft",
+  "@id": "https://www.3se.info/3se-onto/properties/validates-3se-06b2d3e8ebc17dcc",
+  "entryCreated": "2026-12-24",
+  "entryModified": "2026-12-24",
+  "entryCreator": {
+    "@type": "foaf:Person",
+    "name": "@rcasteran"
+  }
 }
