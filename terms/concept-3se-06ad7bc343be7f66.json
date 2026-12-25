@@ -11,7 +11,6 @@
   "related": [
     "https://www.3se.info/3se-onto/terms/conceptual-model-3se-069d3d5560bf7635",
     "https://www.3se.info/3se-onto/terms/knowledge-3se-06a495136cc37a0c",
-    "https://www.3se.info/3se-onto/terms/ontology-3se-06a494b0a17f7071",
     "https://www.3se.info/3se-onto/terms/taxonomy-3se-06ad652e5efb7d14",
     "https://www.3se.info/3se-onto/terms/thesaurus-3se-06ad652e5f2573f4",
     "https://www.3se.info/3se-onto/terms/view-3se-06a0993aed6d7ad2",
@@ -66,7 +65,7 @@
     }
   ],
   "entryCreated": "2026-10-20",
-  "entryModified": "2026-11-29",
+  "entryModified": "2026-12-25",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
