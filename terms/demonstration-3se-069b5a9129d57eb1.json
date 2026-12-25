@@ -2,14 +2,14 @@
   "@context": "https://www.3se.info/3se-onto/contexts/term.context.jsonld",
   "@type": "skos:Concept",
   "title": "Demonstration - 3SE",
-  "description": "Evaluation method of an attribute or feature of an entity under a set of validation case in its context of use.",
-  "status": "approved",
+  "description": "Evaluation method of an entity under a set of validation case in its context of use.",
+  "status": "draft",
   "relatedMatch": [
     "https://www.3se.info/3se-onto/terms/demonstration-24765-2017-069b5a9129cd7349"
   ],
   "@id": "https://www.3se.info/3se-onto/terms/demonstration-3se-069b5a9129d57eb1",
   "entryCreated": "2026-03-14",
-  "entryModified": "2026-10-22",
+  "entryModified": "2026-12-25",
   "entryCreator": {
     "@type": "foaf:Person",
     "name": "@rcasteran"
