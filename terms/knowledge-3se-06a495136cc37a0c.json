@@ -2,13 +2,13 @@
   "@context": "https://www.3se.info/3se-onto/contexts/term.context.jsonld",
   "@type": "skos:Concept",
   "title": "Knowledge - 3SE",
-  "description": "Set of information:\n(1) in which the relationships between the information are explained,\n(2) that is held to be true by domain experts, who define its conditions of application and subject it to their review,\n(3) whose relevance is justified using evaluation method specific to the domain.",
+  "description": "Set of ontologies:\n(1) in which the relationships between the concepts are explained,\n(2) that is held to be true by domain experts, who define its conditions of application and subject it to their review,\n(3) whose relevance is justified using an evaluation method specific to the domain.",
   "status": "reviewed",
   "broadMatch": [
     "https://www.3se.info/3se-onto/terms/knowledge-30401-2018-06a495136c807dfd"
   ],
   "isComposedOf": [
-    "https://www.3se.info/3se-onto/terms/information-3se-069bc4ea53337e0e"
+    "https://www.3se.info/3se-onto/terms/ontology-3se-06a494b0a17f7071"
   ],
   "@id": "https://www.3se.info/3se-onto/terms/knowledge-3se-06a495136cc37a0c",
   "related": [
@@ -27,7 +27,7 @@
   },
   "hasShape": [
     {
-      "@id": "https://www.3se.info/3se-onto/terms/knowledge-3se-06a495136cc37a0c#information-composition-06b27e6bf85872dc",
+      "@id": "https://www.3se.info/3se-onto/terms/knowledge-3se-06a495136cc37a0c#ontology-composition",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/knowledge-3se-06a495136cc37a0c"
@@ -39,12 +39,12 @@
         },
         "sh:qualifiedValueShape": {
           "sh:class": {
-            "@id": "https://www.3se.info/3se-onto/terms/information-3se-069bc4ea53337e0e"
+            "@id": "https://www.3se.info/3se-onto/terms/ontology-3se-06a494b0a17f7071"
           }
         },
         "sh:qualifiedMinCount": 1
       },
-      "sh:message": "A knowledge is composed of at least one information."
+      "sh:message": "A knowledge is composed of at least one ontology."
     }
   ]
 }

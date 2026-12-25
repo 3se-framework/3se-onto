@@ -2,10 +2,13 @@
   "@context": "https://www.3se.info/3se-onto/contexts/term.context.jsonld",
   "@type": "skos:Concept",
   "title": "Concept - 3SE",
-  "description": "Unit of knowledge created by a unique combination of characteristics, belonging to an ontology (intensional) and denoting exactly one entity represented in a conceptual model (extensional).",
+  "description": "Unit of knowledge created by a unique combination of information, belonging to an ontology (intensional) and denoting exactly one entity represented in a conceptual model (extensional).",
   "status": "reviewed",
   "closeMatch": [
     "https://www.3se.info/3se-onto/terms/concept-1087-2019-06ad7b97372770de"
+  ],
+  "isComposedOf": [
+    "https://www.3se.info/3se-onto/terms/information-3se-069bc4ea53337e0e"
   ],
   "@id": "https://www.3se.info/3se-onto/terms/concept-3se-06ad7bc343be7f66",
   "related": [
@@ -62,6 +65,26 @@
         "sh:qualifiedMinCount": 1
       },
       "sh:message": "An entity is denoted by at least one concept."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/concept-3se-06ad7bc343be7f66#information-composition",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/concept-3se-06ad7bc343be7f66"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/is-composed-of-3se-069c8410612d7439"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/information-3se-069bc4ea53337e0e"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A concept is composed of at least one information."
     }
   ],
   "entryCreated": "2026-10-20",
