@@ -67,7 +67,7 @@
       "sh:message": "An entity is denoted by at least one concept."
     },
     {
-      "@id": "https://www.3se.info/3se-onto/terms/concept-3se-06ad7bc343be7f66#information-composition",
+      "@id": "https://www.3se.info/3se-onto/terms/concept-3se-06ad7bc343be7f66#information-composition-06b2ed7cfdec72c9",
       "@type": "sh:NodeShape",
       "sh:targetClass": {
         "@id": "https://www.3se.info/3se-onto/terms/concept-3se-06ad7bc343be7f66"
