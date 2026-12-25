@@ -39,5 +39,7 @@
     "@type": "foaf:Person",
     "name": "@rcasteran"
   },
-  "related": []
+  "related": [
+    "https://www.3se.info/3se-onto/terms/concept-analysis-3se-06b2ee49a057790e"
+  ]
 }
