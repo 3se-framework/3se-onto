@@ -1,14 +1,15 @@
 # 3SE Glossary
 
-*Generated on 2026-12-25 20:57 UTC*
+*Generated on 2026-12-25 21:50 UTC*
 
-This glossary contains **8 3SE domain(s)**, **470 3SE term(s)**, **122 other term(s)**, **28 3SE property(ies)**, **12 other property(ies)**, and **35 reference(s)**.
+This glossary contains **9 3SE domain(s)**, **473 3SE term(s)**, **122 other term(s)**, **28 3SE property(ies)**, **12 other property(ies)**, and **35 reference(s)**.
 
 ## Contents
 
 - [Domains](#domains)
   - [Asset engineering - 3SE](#asset-engineering---3se)
   - [Business engineering - 3SE](#business-engineering---3se)
+  - [Knowledge engineering - 3SE](#knowledge-engineering---3se)
   - [Project engineering - 3SE](#project-engineering---3se)
   - [Requirements engineering - 3SE](#requirements-engineering---3se)
   - [Risk engineering - 3SE](#risk-engineering---3se)
@@ -37,6 +38,9 @@ This glossary contains **8 3SE domain(s)**, **470 3SE term(s)**, **122 other ter
   - [Change - 3SE](#change---3se)
   - [Computational model - 3SE](#computational-model---3se)
   - [Concept - 3SE](#concept---3se)
+  - [Concept analysis - 3SE](#concept-analysis---3se)
+  - [Concept breakdown structure - 3SE](#concept-breakdown-structure---3se)
+  - [Concept model - 3SE](#concept-model---3se)
   - [Conceptual model - 3SE](#conceptual-model---3se)
   - [Concrete model - 3SE](#concrete-model---3se)
   - [Constraint - 3SE](#constraint---3se)
@@ -692,7 +696,7 @@ This glossary contains **8 3SE domain(s)**, **470 3SE term(s)**, **122 other ter
 
 ## Domains
 
-*8 evaluation domain(s) defined by the 3SE framework.*
+*9 evaluation domain(s) defined by the 3SE framework.*
 
 ### Asset engineering - 3SE
 
@@ -715,6 +719,18 @@ This glossary contains **8 3SE domain(s)**, **470 3SE term(s)**, **122 other ter
 **Members:** [Goal analysis - 3SE](https://www.3se.info/3se-onto/terms/goal-analysis-3se-069b9d2c8da575a4), [Feature analysis - 3SE](https://www.3se.info/3se-onto/terms/feature-analysis-3se-069b9d2c8d747c84), [Interdependence analysis - 3SE](https://www.3se.info/3se-onto/terms/interdependence-analysis-3se-069c316c191c7780), [Value analysis - 3SE](https://www.3se.info/3se-onto/terms/value-analysis-3se-069d52ba2c597844)
 
 *Created: 2026-07-06 · Modified: 2026-09-11 · Creator: @rcasteran*
+
+---
+
+### Knowledge engineering - 3SE
+
+![draft](https://img.shields.io/badge/status-draft-lightgrey)
+
+> Domain covering the analysis of ontologies and their concepts, their breakdown and relationships, the entities they denote, and their representation in concept models.
+
+**Members:** [Concept analysis - 3SE](https://www.3se.info/3se-onto/terms/concept-analysis-3se-06b2ee49a057790e)
+
+*Created: 2026-12-25 · Modified: 2026-12-25 · Creator: @rcasteran*
 
 ---
 
@@ -792,7 +808,7 @@ This glossary contains **8 3SE domain(s)**, **470 3SE term(s)**, **122 other ter
 
 ## 3SE Terms
 
-*470 term(s) defined by the 3SE framework.*
+*473 term(s) defined by the 3SE framework.*
 
 ### Abstract model - 3SE
 
@@ -814,22 +830,23 @@ graph TD
     N2["Model"]
     N3["Computational model"]
     N4["Conceptual model"]
-    N5["Feature model"]
-    N6["Functional architecture model"]
-    N7["Goal model"]
-    N8["Operating model"]
-    N9["Physical architecture model"]
-    N10["Product architecture model"]
-    N11["Service architecture model"]
-    N12["Stakeholder requirement model"]
-    N13["System architecture model"]
-    N14["System attribute model"]
-    N15["System element requirement model"]
-    N16["System function model"]
-    N17["System requirement model"]
-    N18["System variability model"]
-    N19["Value model"]
-    N20["Mathematical model"]
+    N5["Concept model"]
+    N6["Feature model"]
+    N7["Functional architecture model"]
+    N8["Goal model"]
+    N9["Operating model"]
+    N10["Physical architecture model"]
+    N11["Product architecture model"]
+    N12["Service architecture model"]
+    N13["Stakeholder requirement model"]
+    N14["System architecture model"]
+    N15["System attribute model"]
+    N16["System element requirement model"]
+    N17["System function model"]
+    N18["System requirement model"]
+    N19["System variability model"]
+    N20["Value model"]
+    N21["Mathematical model"]
 
     N1 -->|subclass of| N2
     N3 -->|subclass of| N1
@@ -849,7 +866,8 @@ graph TD
     N17 -->|subclass of| N4
     N18 -->|subclass of| N4
     N19 -->|subclass of| N4
-    N20 -->|subclass of| N1
+    N20 -->|subclass of| N4
+    N21 -->|subclass of| N1
 ```
 
 *Created: 2026-04-06 · Modified: 2026-11-08 · Creator: @rcasteran*
@@ -1049,14 +1067,14 @@ graph TD
 
 ### Analysis - 3SE
 
-![approved](https://img.shields.io/badge/status-approved-green)
+![draft](https://img.shields.io/badge/status-draft-lightgrey)
 
-> Evaluation method of an attribute or feature of an entity using a set of model and calculation.
+> Evaluation method of an entity using a set of model and calculation.
 
 | Relation | Terms |
 |---|---|
-| Related | [attribute-3se-069b72bee1327dcf](https://www.3se.info/3se-onto/terms/attribute-3se-069b72bee1327dcf), [constraint-validation-case-3se-06a270c85e5671eb](https://www.3se.info/3se-onto/terms/constraint-validation-case-3se-06a270c85e5671eb), [system-constraint-validation-case-3se-06a270c85e847647](https://www.3se.info/3se-onto/terms/system-constraint-validation-case-3se-06a270c85e847647), [failure-and-effect-analysis-3se-06a42cbd0bd47657](https://www.3se.info/3se-onto/terms/failure-and-effect-analysis-3se-06a42cbd0bd47657), [weakness-and-effect-analysis-3se-06a42cbd0c0d70a2](https://www.3se.info/3se-onto/terms/weakness-and-effect-analysis-3se-06a42cbd0c0d70a2), [breakdown-structure-3se-069d166fa9037b67](https://www.3se.info/3se-onto/terms/breakdown-structure-3se-069d166fa9037b67), [model-3se-069d3d5560f07cc9](https://www.3se.info/3se-onto/terms/model-3se-069d3d5560f07cc9), [stakeholder-constraint-validation-case-3se-06ab8e375692780c](https://www.3se.info/3se-onto/terms/stakeholder-constraint-validation-case-3se-06ab8e375692780c), [entity-3se-06ad9ee61f8977f7](https://www.3se.info/3se-onto/terms/entity-3se-06ad9ee61f8977f7), [view-3se-06a0993aed6d7ad2](https://www.3se.info/3se-onto/terms/view-3se-06a0993aed6d7ad2) |
-| Superclass of | [acceptance-analysis-3se-069f3686ba967baf](https://www.3se.info/3se-onto/terms/acceptance-analysis-3se-069f3686ba967baf), [epic-analysis-3se-069b9d2c8d6c7640](https://www.3se.info/3se-onto/terms/epic-analysis-3se-069b9d2c8d6c7640), [feature-analysis-3se-069b9d2c8d747c84](https://www.3se.info/3se-onto/terms/feature-analysis-3se-069b9d2c8d747c84), [functional-architecture-3se-069b9d2c8d957426](https://www.3se.info/3se-onto/terms/functional-architecture-3se-069b9d2c8d957426), [goal-analysis-3se-069b9d2c8da575a4](https://www.3se.info/3se-onto/terms/goal-analysis-3se-069b9d2c8da575a4), [hardware-architecture-3se-069cfeb60f3b7516](https://www.3se.info/3se-onto/terms/hardware-architecture-3se-069cfeb60f3b7516), [interdependence-analysis-3se-069c316c191c7780](https://www.3se.info/3se-onto/terms/interdependence-analysis-3se-069c316c191c7780), [iteration-analysis-3se-069b9d2c8db57db4](https://www.3se.info/3se-onto/terms/iteration-analysis-3se-069b9d2c8db57db4), [operational-analysis-3se-069b9d2c8dbe721c](https://www.3se.info/3se-onto/terms/operational-analysis-3se-069b9d2c8dbe721c), [opportunity-analysis-3se-06ae7841100d7f9d](https://www.3se.info/3se-onto/terms/opportunity-analysis-3se-06ae7841100d7f9d), [physical-architecture-3se-069b9d2c8dc67374](https://www.3se.info/3se-onto/terms/physical-architecture-3se-069b9d2c8dc67374), [product-analysis-3se-069b9d2c8dd77a8d](https://www.3se.info/3se-onto/terms/product-analysis-3se-069b9d2c8dd77a8d), [product-architecture-3se-069d3f26ae3773b9](https://www.3se.info/3se-onto/terms/product-architecture-3se-069d3f26ae3773b9), [project-analysis-3se-069b9d2c8ddf7fa8](https://www.3se.info/3se-onto/terms/project-analysis-3se-069b9d2c8ddf7fa8), [release-analysis-3se-069b9d2c8de871b3](https://www.3se.info/3se-onto/terms/release-analysis-3se-069b9d2c8de871b3), [risk-analysis-3se-069bda7c99d17d32](https://www.3se.info/3se-onto/terms/risk-analysis-3se-069bda7c99d17d32), [service-analysis-3se-069c5aee69fd7eeb](https://www.3se.info/3se-onto/terms/service-analysis-3se-069c5aee69fd7eeb), [service-architecture-3se-069d3f26ae477c53](https://www.3se.info/3se-onto/terms/service-architecture-3se-069d3f26ae477c53), [software-architecture-3se-069cfeb60f46731b](https://www.3se.info/3se-onto/terms/software-architecture-3se-069cfeb60f46731b), [stakeholder-req-analysis-3se-069b9d2c8df07af5](https://www.3se.info/3se-onto/terms/stakeholder-req-analysis-3se-069b9d2c8df07af5), [stakeholder-validation-analysis-3se-06ab8e3756aa7996](https://www.3se.info/3se-onto/terms/stakeholder-validation-analysis-3se-06ab8e3756aa7996), [system-architecture-3se-069cfe7e566773ac](https://www.3se.info/3se-onto/terms/system-architecture-3se-069cfe7e566773ac), [system-attribute-analysis-3se-069dcf9368b37c5a](https://www.3se.info/3se-onto/terms/system-attribute-analysis-3se-069dcf9368b37c5a), [system-element-req-analysis-3se-06aac05ed9e9792f](https://www.3se.info/3se-onto/terms/system-element-req-analysis-3se-06aac05ed9e9792f), [system-functional-analysis-3se-069b9d2c8d85724b](https://www.3se.info/3se-onto/terms/system-functional-analysis-3se-069b9d2c8d85724b), [system-req-analysis-3se-069ee3cda5ec743c](https://www.3se.info/3se-onto/terms/system-req-analysis-3se-069ee3cda5ec743c), [system-validation-analysis-3se-069c957ec9f072de](https://www.3se.info/3se-onto/terms/system-validation-analysis-3se-069c957ec9f072de), [system-verification-analysis-3se-06a49189cc247891](https://www.3se.info/3se-onto/terms/system-verification-analysis-3se-06a49189cc247891), [task-analysis-3se-069b9d2c8df9750e](https://www.3se.info/3se-onto/terms/task-analysis-3se-069b9d2c8df9750e), [value-analysis-3se-069d52ba2c597844](https://www.3se.info/3se-onto/terms/value-analysis-3se-069d52ba2c597844), [variability-analysis-3se-06a888a0c0817f9b](https://www.3se.info/3se-onto/terms/variability-analysis-3se-06a888a0c0817f9b) |
+| Related | [constraint-validation-case-3se-06a270c85e5671eb](https://www.3se.info/3se-onto/terms/constraint-validation-case-3se-06a270c85e5671eb), [system-constraint-validation-case-3se-06a270c85e847647](https://www.3se.info/3se-onto/terms/system-constraint-validation-case-3se-06a270c85e847647), [failure-and-effect-analysis-3se-06a42cbd0bd47657](https://www.3se.info/3se-onto/terms/failure-and-effect-analysis-3se-06a42cbd0bd47657), [weakness-and-effect-analysis-3se-06a42cbd0c0d70a2](https://www.3se.info/3se-onto/terms/weakness-and-effect-analysis-3se-06a42cbd0c0d70a2), [breakdown-structure-3se-069d166fa9037b67](https://www.3se.info/3se-onto/terms/breakdown-structure-3se-069d166fa9037b67), [model-3se-069d3d5560f07cc9](https://www.3se.info/3se-onto/terms/model-3se-069d3d5560f07cc9), [stakeholder-constraint-validation-case-3se-06ab8e375692780c](https://www.3se.info/3se-onto/terms/stakeholder-constraint-validation-case-3se-06ab8e375692780c), [entity-3se-06ad9ee61f8977f7](https://www.3se.info/3se-onto/terms/entity-3se-06ad9ee61f8977f7), [view-3se-06a0993aed6d7ad2](https://www.3se.info/3se-onto/terms/view-3se-06a0993aed6d7ad2) |
+| Superclass of | [acceptance-analysis-3se-069f3686ba967baf](https://www.3se.info/3se-onto/terms/acceptance-analysis-3se-069f3686ba967baf), [concept-analysis-3se-06b2ee49a057790e](https://www.3se.info/3se-onto/terms/concept-analysis-3se-06b2ee49a057790e), [epic-analysis-3se-069b9d2c8d6c7640](https://www.3se.info/3se-onto/terms/epic-analysis-3se-069b9d2c8d6c7640), [feature-analysis-3se-069b9d2c8d747c84](https://www.3se.info/3se-onto/terms/feature-analysis-3se-069b9d2c8d747c84), [functional-architecture-3se-069b9d2c8d957426](https://www.3se.info/3se-onto/terms/functional-architecture-3se-069b9d2c8d957426), [goal-analysis-3se-069b9d2c8da575a4](https://www.3se.info/3se-onto/terms/goal-analysis-3se-069b9d2c8da575a4), [hardware-architecture-3se-069cfeb60f3b7516](https://www.3se.info/3se-onto/terms/hardware-architecture-3se-069cfeb60f3b7516), [interdependence-analysis-3se-069c316c191c7780](https://www.3se.info/3se-onto/terms/interdependence-analysis-3se-069c316c191c7780), [iteration-analysis-3se-069b9d2c8db57db4](https://www.3se.info/3se-onto/terms/iteration-analysis-3se-069b9d2c8db57db4), [operational-analysis-3se-069b9d2c8dbe721c](https://www.3se.info/3se-onto/terms/operational-analysis-3se-069b9d2c8dbe721c), [opportunity-analysis-3se-06ae7841100d7f9d](https://www.3se.info/3se-onto/terms/opportunity-analysis-3se-06ae7841100d7f9d), [physical-architecture-3se-069b9d2c8dc67374](https://www.3se.info/3se-onto/terms/physical-architecture-3se-069b9d2c8dc67374), [product-analysis-3se-069b9d2c8dd77a8d](https://www.3se.info/3se-onto/terms/product-analysis-3se-069b9d2c8dd77a8d), [product-architecture-3se-069d3f26ae3773b9](https://www.3se.info/3se-onto/terms/product-architecture-3se-069d3f26ae3773b9), [project-analysis-3se-069b9d2c8ddf7fa8](https://www.3se.info/3se-onto/terms/project-analysis-3se-069b9d2c8ddf7fa8), [release-analysis-3se-069b9d2c8de871b3](https://www.3se.info/3se-onto/terms/release-analysis-3se-069b9d2c8de871b3), [risk-analysis-3se-069bda7c99d17d32](https://www.3se.info/3se-onto/terms/risk-analysis-3se-069bda7c99d17d32), [service-analysis-3se-069c5aee69fd7eeb](https://www.3se.info/3se-onto/terms/service-analysis-3se-069c5aee69fd7eeb), [service-architecture-3se-069d3f26ae477c53](https://www.3se.info/3se-onto/terms/service-architecture-3se-069d3f26ae477c53), [software-architecture-3se-069cfeb60f46731b](https://www.3se.info/3se-onto/terms/software-architecture-3se-069cfeb60f46731b), [stakeholder-req-analysis-3se-069b9d2c8df07af5](https://www.3se.info/3se-onto/terms/stakeholder-req-analysis-3se-069b9d2c8df07af5), [stakeholder-validation-analysis-3se-06ab8e3756aa7996](https://www.3se.info/3se-onto/terms/stakeholder-validation-analysis-3se-06ab8e3756aa7996), [system-architecture-3se-069cfe7e566773ac](https://www.3se.info/3se-onto/terms/system-architecture-3se-069cfe7e566773ac), [system-attribute-analysis-3se-069dcf9368b37c5a](https://www.3se.info/3se-onto/terms/system-attribute-analysis-3se-069dcf9368b37c5a), [system-element-req-analysis-3se-06aac05ed9e9792f](https://www.3se.info/3se-onto/terms/system-element-req-analysis-3se-06aac05ed9e9792f), [system-functional-analysis-3se-069b9d2c8d85724b](https://www.3se.info/3se-onto/terms/system-functional-analysis-3se-069b9d2c8d85724b), [system-req-analysis-3se-069ee3cda5ec743c](https://www.3se.info/3se-onto/terms/system-req-analysis-3se-069ee3cda5ec743c), [system-validation-analysis-3se-069c957ec9f072de](https://www.3se.info/3se-onto/terms/system-validation-analysis-3se-069c957ec9f072de), [system-verification-analysis-3se-06a49189cc247891](https://www.3se.info/3se-onto/terms/system-verification-analysis-3se-06a49189cc247891), [task-analysis-3se-069b9d2c8df9750e](https://www.3se.info/3se-onto/terms/task-analysis-3se-069b9d2c8df9750e), [value-analysis-3se-069d52ba2c597844](https://www.3se.info/3se-onto/terms/value-analysis-3se-069d52ba2c597844), [variability-analysis-3se-06a888a0c0817f9b](https://www.3se.info/3se-onto/terms/variability-analysis-3se-06a888a0c0817f9b) |
 
 **Classification**
 
@@ -1064,40 +1082,41 @@ graph TD
 graph TD
     N1["Analysis"]
     N2["Acceptance analysis"]
-    N3["Epic analysis"]
-    N4["Feature analysis"]
-    N5["Functional architecture"]
-    N6["Goal analysis"]
-    N7["Hardware architecture"]
-    N8["Interdependence analysis"]
-    N9["Iteration analysis"]
-    N10["Operational analysis"]
-    N11["Opportunity analysis"]
-    N12["Physical architecture"]
-    N13["Product analysis"]
-    N14["Product architecture"]
-    N15["Project analysis"]
-    N16["Release analysis"]
-    N17["Risk analysis"]
-    N18["Failure and effect analysis"]
-    N19["Safety risk analysis"]
-    N20["Security risk analysis"]
-    N21["Weakness and effect analysis"]
-    N22["Service analysis"]
-    N23["Service architecture"]
-    N24["Software architecture"]
-    N25["Stakeholder requirement analysis"]
-    N26["Stakeholder validation analysis"]
-    N27["System architecture"]
-    N28["System attribute analysis"]
-    N29["System element requirement analysis"]
-    N30["System functional analysis"]
-    N31["System requirement analysis"]
-    N32["System validation analysis"]
-    N33["System verification analysis"]
-    N34["Task analysis"]
-    N35["Value analysis"]
-    N36["Variability analysis"]
+    N3["Concept analysis"]
+    N4["Epic analysis"]
+    N5["Feature analysis"]
+    N6["Functional architecture"]
+    N7["Goal analysis"]
+    N8["Hardware architecture"]
+    N9["Interdependence analysis"]
+    N10["Iteration analysis"]
+    N11["Operational analysis"]
+    N12["Opportunity analysis"]
+    N13["Physical architecture"]
+    N14["Product analysis"]
+    N15["Product architecture"]
+    N16["Project analysis"]
+    N17["Release analysis"]
+    N18["Risk analysis"]
+    N19["Failure and effect analysis"]
+    N20["Safety risk analysis"]
+    N21["Security risk analysis"]
+    N22["Weakness and effect analysis"]
+    N23["Service analysis"]
+    N24["Service architecture"]
+    N25["Software architecture"]
+    N26["Stakeholder requirement analysis"]
+    N27["Stakeholder validation analysis"]
+    N28["System architecture"]
+    N29["System attribute analysis"]
+    N30["System element requirement analysis"]
+    N31["System functional analysis"]
+    N32["System requirement analysis"]
+    N33["System validation analysis"]
+    N34["System verification analysis"]
+    N35["Task analysis"]
+    N36["Value analysis"]
+    N37["Variability analysis"]
 
     N2 -->|subclass of| N1
     N3 -->|subclass of| N1
@@ -1115,11 +1134,11 @@ graph TD
     N15 -->|subclass of| N1
     N16 -->|subclass of| N1
     N17 -->|subclass of| N1
-    N18 -->|subclass of| N17
-    N19 -->|subclass of| N17
-    N20 -->|subclass of| N17
-    N21 -->|subclass of| N17
-    N22 -->|subclass of| N1
+    N18 -->|subclass of| N1
+    N19 -->|subclass of| N18
+    N20 -->|subclass of| N18
+    N21 -->|subclass of| N18
+    N22 -->|subclass of| N18
     N23 -->|subclass of| N1
     N24 -->|subclass of| N1
     N25 -->|subclass of| N1
@@ -1134,6 +1153,7 @@ graph TD
     N34 -->|subclass of| N1
     N35 -->|subclass of| N1
     N36 -->|subclass of| N1
+    N37 -->|subclass of| N1
 ```
 
 **Analysis x Role responsibility matrix**
@@ -1141,6 +1161,7 @@ graph TD
 | Analysis | Business owner | Product owner | Project owner | Service owner | System architect | System configuration engineer | System engineer | System quality engineer | System risk engineer | System validation engineer |
 |---|---|---|---|---|---|---|---|---|---|---|
 | [Acceptance analysis](https://www.3se.info/3se-onto/terms/acceptance-analysis-3se-069f3686ba967baf) | - | - | - | - | - | - | - | - | - | - |
+| [Concept analysis](https://www.3se.info/3se-onto/terms/concept-analysis-3se-06b2ee49a057790e) | - | - | - | - | - | - | - | - | - | - |
 | [Epic analysis](https://www.3se.info/3se-onto/terms/epic-analysis-3se-069b9d2c8d6c7640) | - | - | A | - | S | S | S | S | - | S |
 | [Feature analysis](https://www.3se.info/3se-onto/terms/feature-analysis-3se-069b9d2c8d747c84) | S | A | - | A | - | S | - | - | - | - |
 | [Functional architecture](https://www.3se.info/3se-onto/terms/functional-architecture-3se-069b9d2c8d957426) | - | - | - | - | A | S | S | S | S | S |
@@ -1174,7 +1195,7 @@ graph TD
 
 *R: responsible · A: accountable · S: supporting · -: none*
 
-*Created: 2026-03-14 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-03-14 · Modified: 2026-12-25 · Creator: @rcasteran*
 
 ---
 
@@ -1273,7 +1294,7 @@ graph TD
 
 | Relation | Terms |
 |---|---|
-| Related | [analysis-3se-069b5a9129c37ebe](https://www.3se.info/3se-onto/terms/analysis-3se-069b5a9129c37ebe), [demonstration-3se-069b5a9129d57eb1](https://www.3se.info/3se-onto/terms/demonstration-3se-069b5a9129d57eb1), [non-functional-req-3se-069b88438059727d](https://www.3se.info/3se-onto/terms/non-functional-req-3se-069b88438059727d), [requirement-3se-069b48ef5d727ceb](https://www.3se.info/3se-onto/terms/requirement-3se-069b48ef5d727ceb), [test-3se-069b5a912a117976](https://www.3se.info/3se-onto/terms/test-3se-069b5a912a117976), [acceptance-3se-069b5a9129b27d3e](https://www.3se.info/3se-onto/terms/acceptance-3se-069b5a9129b27d3e), [conceptual-model-3se-069d3d5560bf7635](https://www.3se.info/3se-onto/terms/conceptual-model-3se-069d3d5560bf7635), [model-3se-069d3d5560f07cc9](https://www.3se.info/3se-onto/terms/model-3se-069d3d5560f07cc9), [stakeholder-req-analysis-3se-069b9d2c8df07af5](https://www.3se.info/3se-onto/terms/stakeholder-req-analysis-3se-069b9d2c8df07af5), [stakeholder-req-breakdown-structure-3se-069da425d0607787](https://www.3se.info/3se-onto/terms/stakeholder-req-breakdown-structure-3se-069da425d0607787), [goal-analysis-3se-069b9d2c8da575a4](https://www.3se.info/3se-onto/terms/goal-analysis-3se-069b9d2c8da575a4), [stakeholder-3se-069bc40b97d97d03](https://www.3se.info/3se-onto/terms/stakeholder-3se-069bc40b97d97d03), [asset-variant-3se-06a8873e3730732e](https://www.3se.info/3se-onto/terms/asset-variant-3se-06a8873e3730732e), [system-attribute-variant-3se-06a8873e38277bc3](https://www.3se.info/3se-onto/terms/system-attribute-variant-3se-06a8873e38277bc3), [service-level-agreement-3se-069c5aee6a2a7ae1](https://www.3se.info/3se-onto/terms/service-level-agreement-3se-069c5aee6a2a7ae1), [entity-3se-06ad9ee61f8977f7](https://www.3se.info/3se-onto/terms/entity-3se-06ad9ee61f8977f7), [stakeholder-validation-3se-06ab8e3756a37932](https://www.3se.info/3se-onto/terms/stakeholder-validation-3se-06ab8e3756a37932) |
+| Related | [non-functional-req-3se-069b88438059727d](https://www.3se.info/3se-onto/terms/non-functional-req-3se-069b88438059727d), [requirement-3se-069b48ef5d727ceb](https://www.3se.info/3se-onto/terms/requirement-3se-069b48ef5d727ceb), [acceptance-3se-069b5a9129b27d3e](https://www.3se.info/3se-onto/terms/acceptance-3se-069b5a9129b27d3e), [conceptual-model-3se-069d3d5560bf7635](https://www.3se.info/3se-onto/terms/conceptual-model-3se-069d3d5560bf7635), [model-3se-069d3d5560f07cc9](https://www.3se.info/3se-onto/terms/model-3se-069d3d5560f07cc9), [stakeholder-req-analysis-3se-069b9d2c8df07af5](https://www.3se.info/3se-onto/terms/stakeholder-req-analysis-3se-069b9d2c8df07af5), [stakeholder-req-breakdown-structure-3se-069da425d0607787](https://www.3se.info/3se-onto/terms/stakeholder-req-breakdown-structure-3se-069da425d0607787), [goal-analysis-3se-069b9d2c8da575a4](https://www.3se.info/3se-onto/terms/goal-analysis-3se-069b9d2c8da575a4), [stakeholder-3se-069bc40b97d97d03](https://www.3se.info/3se-onto/terms/stakeholder-3se-069bc40b97d97d03), [asset-variant-3se-06a8873e3730732e](https://www.3se.info/3se-onto/terms/asset-variant-3se-06a8873e3730732e), [system-attribute-variant-3se-06a8873e38277bc3](https://www.3se.info/3se-onto/terms/system-attribute-variant-3se-06a8873e38277bc3), [service-level-agreement-3se-069c5aee6a2a7ae1](https://www.3se.info/3se-onto/terms/service-level-agreement-3se-069c5aee6a2a7ae1), [entity-3se-06ad9ee61f8977f7](https://www.3se.info/3se-onto/terms/entity-3se-06ad9ee61f8977f7), [stakeholder-validation-3se-06ab8e3756a37932](https://www.3se.info/3se-onto/terms/stakeholder-validation-3se-06ab8e3756a37932) |
 | Subclass of | [quality-bfo-2-0-069f666ab53474a9](https://www.3se.info/3se-onto/terms/quality-bfo-2-0-069f666ab53474a9) |
 | Superclass of | [flow-attribute-3se-069dcf9369937bc7](https://www.3se.info/3se-onto/terms/flow-attribute-3se-069dcf9369937bc7), [functional-element-attribute-3se-069dcf93699c7864](https://www.3se.info/3se-onto/terms/functional-element-attribute-3se-069dcf93699c7864), [functional-interface-attribute-3se-069dcf9369a571e6](https://www.3se.info/3se-onto/terms/functional-interface-attribute-3se-069dcf9369a571e6), [hardware-attribute-3se-069dcf9369ad79dd](https://www.3se.info/3se-onto/terms/hardware-attribute-3se-069dcf9369ad79dd), [high-level-functional-element-attribute-3se-069ebabe8f57748e](https://www.3se.info/3se-onto/terms/high-level-functional-element-attribute-3se-069ebabe8f57748e), [high-level-physical-element-attribute-3se-069ebabe8f6076e4](https://www.3se.info/3se-onto/terms/high-level-physical-element-attribute-3se-069ebabe8f6076e4), [physical-element-attribute-3se-069e3c5af9167fb3](https://www.3se.info/3se-onto/terms/physical-element-attribute-3se-069e3c5af9167fb3), [physical-interface-attribute-3se-069ebbb4e6e37c25](https://www.3se.info/3se-onto/terms/physical-interface-attribute-3se-069ebbb4e6e37c25), [software-attribute-3se-069dcf9369bf7d0b](https://www.3se.info/3se-onto/terms/software-attribute-3se-069dcf9369bf7d0b), [system-attribute-3se-069dcf9369b672e3](https://www.3se.info/3se-onto/terms/system-attribute-3se-069dcf9369b672e3), [system-element-attribute-3se-069dd064716473a4](https://www.3se.info/3se-onto/terms/system-element-attribute-3se-069dd064716473a4), [system-element-function-attribute-3se-069ebabe8f72788b](https://www.3se.info/3se-onto/terms/system-element-function-attribute-3se-069ebabe8f72788b), [system-element-interface-attribute-3se-069ebbb4e70678ed](https://www.3se.info/3se-onto/terms/system-element-interface-attribute-3se-069ebbb4e70678ed), [system-element-state-attribute-3se-069ebabe8f7a7daf](https://www.3se.info/3se-onto/terms/system-element-state-attribute-3se-069ebabe8f7a7daf), [system-function-attribute-3se-069dcf9369c8775d](https://www.3se.info/3se-onto/terms/system-function-attribute-3se-069dcf9369c8775d), [system-interface-attribute-3se-069ebbb4e70f70e6](https://www.3se.info/3se-onto/terms/system-interface-attribute-3se-069ebbb4e70f70e6), [system-state-attribute-3se-069dcf9369d1703c](https://www.3se.info/3se-onto/terms/system-state-attribute-3se-069dcf9369d1703c) |
 | Narrow match | [attribute-24765-2017-069b72bee10a7f6c](https://www.3se.info/3se-onto/terms/attribute-24765-2017-069b72bee10a7f6c) |
@@ -1369,7 +1390,7 @@ graph TD
     N7 -.->|allocates| N14
 ```
 
-*Created: 2026-03-15 · Modified: 2026-12-20 · Creator: @rcasteran*
+*Created: 2026-03-15 · Modified: 2026-12-25 · Creator: @rcasteran*
 
 ---
 
@@ -1434,42 +1455,43 @@ graph TD
 | Relation | Terms |
 |---|---|
 | Related | [analysis-3se-069b5a9129c37ebe](https://www.3se.info/3se-onto/terms/analysis-3se-069b5a9129c37ebe) |
-| Superclass of | [feature-breakdown-structure-3se-069c96f861447442](https://www.3se.info/3se-onto/terms/feature-breakdown-structure-3se-069c96f861447442), [functional-element-attribute-breakdown-structure-3se-069ebabe8f347361](https://www.3se.info/3se-onto/terms/functional-element-attribute-breakdown-structure-3se-069ebabe8f347361), [functional-element-breakdown-structure-3se-069c03f8a40b7253](https://www.3se.info/3se-onto/terms/functional-element-breakdown-structure-3se-069c03f8a40b7253), [goal-breakdown-structure-3se-069c96f8615f7b6a](https://www.3se.info/3se-onto/terms/goal-breakdown-structure-3se-069c96f8615f7b6a), [hardware-block-breakdown-structure-3se-069dc0c117f07144](https://www.3se.info/3se-onto/terms/hardware-block-breakdown-structure-3se-069dc0c117f07144), [hardware-breakdown-structure-3se-069dc0c1181c7f71](https://www.3se.info/3se-onto/terms/hardware-breakdown-structure-3se-069dc0c1181c7f71), [hardware-interface-breakdown-structure-3se-069dc15cd1067235](https://www.3se.info/3se-onto/terms/hardware-interface-breakdown-structure-3se-069dc15cd1067235), [hardware-state-breakdown-structure-3se-069dc15cd10e7f98](https://www.3se.info/3se-onto/terms/hardware-state-breakdown-structure-3se-069dc15cd10e7f98), [physical-element-attribute-breakdown-structure-3se-069ebabe8f697368](https://www.3se.info/3se-onto/terms/physical-element-attribute-breakdown-structure-3se-069ebabe8f697368), [physical-element-breakdown-structure-3se-069c03464b5670d2](https://www.3se.info/3se-onto/terms/physical-element-breakdown-structure-3se-069c03464b5670d2), [product-breakdown-structure-3se-069c01ba91ef747d](https://www.3se.info/3se-onto/terms/product-breakdown-structure-3se-069c01ba91ef747d), [service-breakdown-structure-3se-069c5aee6a067e93](https://www.3se.info/3se-onto/terms/service-breakdown-structure-3se-069c5aee6a067e93), [software-breakdown-structure-3se-069dc076d3b77fa1](https://www.3se.info/3se-onto/terms/software-breakdown-structure-3se-069dc076d3b77fa1), [software-component-breakdown-structure-3se-069dc076d3dc7c81](https://www.3se.info/3se-onto/terms/software-component-breakdown-structure-3se-069dc076d3dc7c81), [software-interface-breakdown-structure-3se-069dc11873027025](https://www.3se.info/3se-onto/terms/software-interface-breakdown-structure-3se-069dc11873027025), [software-state-breakdown-structure-3se-069dc118730a787a](https://www.3se.info/3se-onto/terms/software-state-breakdown-structure-3se-069dc118730a787a), [stakeholder-req-breakdown-structure-3se-069da425d0607787](https://www.3se.info/3se-onto/terms/stakeholder-req-breakdown-structure-3se-069da425d0607787), [system-attribute-breakdown-structure-3se-069dcf9368c6750e](https://www.3se.info/3se-onto/terms/system-attribute-breakdown-structure-3se-069dcf9368c6750e), [system-breakdown-structure-3se-069bee1cdb507cf6](https://www.3se.info/3se-onto/terms/system-breakdown-structure-3se-069bee1cdb507cf6), [system-element-req-breakdown-structure-3se-06aac05ed9f178ce](https://www.3se.info/3se-onto/terms/system-element-req-breakdown-structure-3se-06aac05ed9f178ce), [system-function-attribute-breakdown-structure-3se-069ebabe8f837237](https://www.3se.info/3se-onto/terms/system-function-attribute-breakdown-structure-3se-069ebabe8f837237), [system-function-breakdown-structure-3se-069c03f8a3ee7e9d](https://www.3se.info/3se-onto/terms/system-function-breakdown-structure-3se-069c03f8a3ee7e9d), [system-interface-attribute-breakdown-structure-3se-069cd5b860b47815](https://www.3se.info/3se-onto/terms/system-interface-attribute-breakdown-structure-3se-069cd5b860b47815), [system-interface-breakdown-structure-3se-069cd5b860b47815](https://www.3se.info/3se-onto/terms/system-interface-breakdown-structure-3se-069cd5b860b47815), [system-req-breakdown-structure-3se-069ee3cda6097bec](https://www.3se.info/3se-onto/terms/system-req-breakdown-structure-3se-069ee3cda6097bec), [system-state-attribute-breakdown-structure-3se-069ebabe8f8b77c3](https://www.3se.info/3se-onto/terms/system-state-attribute-breakdown-structure-3se-069ebabe8f8b77c3), [system-state-breakdown-structure-3se-069c062b365f7e5d](https://www.3se.info/3se-onto/terms/system-state-breakdown-structure-3se-069c062b365f7e5d), [system-variant-breakdown-structure-3se-06a888a0c0777eae](https://www.3se.info/3se-onto/terms/system-variant-breakdown-structure-3se-06a888a0c0777eae), [value-breakdown-structure-3se-069d6aadc05c7722](https://www.3se.info/3se-onto/terms/value-breakdown-structure-3se-069d6aadc05c7722) |
+| Superclass of | [concept-breakdown-structure-3se-06b2ee49a08979b7](https://www.3se.info/3se-onto/terms/concept-breakdown-structure-3se-06b2ee49a08979b7), [feature-breakdown-structure-3se-069c96f861447442](https://www.3se.info/3se-onto/terms/feature-breakdown-structure-3se-069c96f861447442), [functional-element-attribute-breakdown-structure-3se-069ebabe8f347361](https://www.3se.info/3se-onto/terms/functional-element-attribute-breakdown-structure-3se-069ebabe8f347361), [functional-element-breakdown-structure-3se-069c03f8a40b7253](https://www.3se.info/3se-onto/terms/functional-element-breakdown-structure-3se-069c03f8a40b7253), [goal-breakdown-structure-3se-069c96f8615f7b6a](https://www.3se.info/3se-onto/terms/goal-breakdown-structure-3se-069c96f8615f7b6a), [hardware-block-breakdown-structure-3se-069dc0c117f07144](https://www.3se.info/3se-onto/terms/hardware-block-breakdown-structure-3se-069dc0c117f07144), [hardware-breakdown-structure-3se-069dc0c1181c7f71](https://www.3se.info/3se-onto/terms/hardware-breakdown-structure-3se-069dc0c1181c7f71), [hardware-interface-breakdown-structure-3se-069dc15cd1067235](https://www.3se.info/3se-onto/terms/hardware-interface-breakdown-structure-3se-069dc15cd1067235), [hardware-state-breakdown-structure-3se-069dc15cd10e7f98](https://www.3se.info/3se-onto/terms/hardware-state-breakdown-structure-3se-069dc15cd10e7f98), [physical-element-attribute-breakdown-structure-3se-069ebabe8f697368](https://www.3se.info/3se-onto/terms/physical-element-attribute-breakdown-structure-3se-069ebabe8f697368), [physical-element-breakdown-structure-3se-069c03464b5670d2](https://www.3se.info/3se-onto/terms/physical-element-breakdown-structure-3se-069c03464b5670d2), [product-breakdown-structure-3se-069c01ba91ef747d](https://www.3se.info/3se-onto/terms/product-breakdown-structure-3se-069c01ba91ef747d), [service-breakdown-structure-3se-069c5aee6a067e93](https://www.3se.info/3se-onto/terms/service-breakdown-structure-3se-069c5aee6a067e93), [software-breakdown-structure-3se-069dc076d3b77fa1](https://www.3se.info/3se-onto/terms/software-breakdown-structure-3se-069dc076d3b77fa1), [software-component-breakdown-structure-3se-069dc076d3dc7c81](https://www.3se.info/3se-onto/terms/software-component-breakdown-structure-3se-069dc076d3dc7c81), [software-interface-breakdown-structure-3se-069dc11873027025](https://www.3se.info/3se-onto/terms/software-interface-breakdown-structure-3se-069dc11873027025), [software-state-breakdown-structure-3se-069dc118730a787a](https://www.3se.info/3se-onto/terms/software-state-breakdown-structure-3se-069dc118730a787a), [stakeholder-req-breakdown-structure-3se-069da425d0607787](https://www.3se.info/3se-onto/terms/stakeholder-req-breakdown-structure-3se-069da425d0607787), [system-attribute-breakdown-structure-3se-069dcf9368c6750e](https://www.3se.info/3se-onto/terms/system-attribute-breakdown-structure-3se-069dcf9368c6750e), [system-breakdown-structure-3se-069bee1cdb507cf6](https://www.3se.info/3se-onto/terms/system-breakdown-structure-3se-069bee1cdb507cf6), [system-element-req-breakdown-structure-3se-06aac05ed9f178ce](https://www.3se.info/3se-onto/terms/system-element-req-breakdown-structure-3se-06aac05ed9f178ce), [system-function-attribute-breakdown-structure-3se-069ebabe8f837237](https://www.3se.info/3se-onto/terms/system-function-attribute-breakdown-structure-3se-069ebabe8f837237), [system-function-breakdown-structure-3se-069c03f8a3ee7e9d](https://www.3se.info/3se-onto/terms/system-function-breakdown-structure-3se-069c03f8a3ee7e9d), [system-interface-attribute-breakdown-structure-3se-069cd5b860b47815](https://www.3se.info/3se-onto/terms/system-interface-attribute-breakdown-structure-3se-069cd5b860b47815), [system-interface-breakdown-structure-3se-069cd5b860b47815](https://www.3se.info/3se-onto/terms/system-interface-breakdown-structure-3se-069cd5b860b47815), [system-req-breakdown-structure-3se-069ee3cda6097bec](https://www.3se.info/3se-onto/terms/system-req-breakdown-structure-3se-069ee3cda6097bec), [system-state-attribute-breakdown-structure-3se-069ebabe8f8b77c3](https://www.3se.info/3se-onto/terms/system-state-attribute-breakdown-structure-3se-069ebabe8f8b77c3), [system-state-breakdown-structure-3se-069c062b365f7e5d](https://www.3se.info/3se-onto/terms/system-state-breakdown-structure-3se-069c062b365f7e5d), [system-variant-breakdown-structure-3se-06a888a0c0777eae](https://www.3se.info/3se-onto/terms/system-variant-breakdown-structure-3se-06a888a0c0777eae), [value-breakdown-structure-3se-069d6aadc05c7722](https://www.3se.info/3se-onto/terms/value-breakdown-structure-3se-069d6aadc05c7722) |
 
 **Classification**
 
 ```mermaid
 graph TD
     N1["Breakdown structure"]
-    N2["Feature breakdown structure"]
-    N3["Functional element attribute breakdown structure"]
-    N4["Functional element breakdown structure"]
-    N5["Goal breakdown structure"]
-    N6["Hardware block breakdown structure"]
-    N7["Hardware breakdown structure"]
-    N8["Hardware interface breakdown structure"]
-    N9["Hardware state breakdown structure"]
-    N10["Physical element attribute breakdown structure"]
-    N11["Physical element breakdown structure"]
-    N12["Product breakdown structure"]
-    N13["Service breakdown structure"]
-    N14["Software breakdown structure"]
-    N15["Software component breakdown structure"]
-    N16["Software interface breakdown structure"]
-    N17["Software state breakdown structure"]
-    N18["Stakeholder requirement breakdown structure"]
-    N19["System attribute breakdown structure"]
-    N20["System breakdown structure"]
-    N21["System element requirement breakdown structure"]
-    N22["System function attribute breakdown structure"]
-    N23["System function breakdown structure"]
-    N24["System interface attribute breakdown structure"]
-    N25["System interface breakdown structure"]
-    N26["System requirement breakdown structure"]
-    N27["System state attribute breakdown structure"]
-    N28["System state breakdown structure"]
-    N29["System variant breakdown structure"]
-    N30["Value breakdown structure"]
+    N2["Concept breakdown structure"]
+    N3["Feature breakdown structure"]
+    N4["Functional element attribute breakdown structure"]
+    N5["Functional element breakdown structure"]
+    N6["Goal breakdown structure"]
+    N7["Hardware block breakdown structure"]
+    N8["Hardware breakdown structure"]
+    N9["Hardware interface breakdown structure"]
+    N10["Hardware state breakdown structure"]
+    N11["Physical element attribute breakdown structure"]
+    N12["Physical element breakdown structure"]
+    N13["Product breakdown structure"]
+    N14["Service breakdown structure"]
+    N15["Software breakdown structure"]
+    N16["Software component breakdown structure"]
+    N17["Software interface breakdown structure"]
+    N18["Software state breakdown structure"]
+    N19["Stakeholder requirement breakdown structure"]
+    N20["System attribute breakdown structure"]
+    N21["System breakdown structure"]
+    N22["System element requirement breakdown structure"]
+    N23["System function attribute breakdown structure"]
+    N24["System function breakdown structure"]
+    N25["System interface attribute breakdown structure"]
+    N26["System interface breakdown structure"]
+    N27["System requirement breakdown structure"]
+    N28["System state attribute breakdown structure"]
+    N29["System state breakdown structure"]
+    N30["System variant breakdown structure"]
+    N31["Value breakdown structure"]
 
     N2 -->|subclass of| N1
     N3 -->|subclass of| N1
@@ -1500,12 +1522,14 @@ graph TD
     N28 -->|subclass of| N1
     N29 -->|subclass of| N1
     N30 -->|subclass of| N1
+    N31 -->|subclass of| N1
 ```
 
 **Breakdown structure x Role responsibility matrix**
 
 | Breakdown structure | Business owner | Product owner | Project owner | Service owner | System architect | System configuration engineer | System engineer | System quality engineer | System risk engineer | System validation engineer |
 |---|---|---|---|---|---|---|---|---|---|---|
+| [Concept breakdown structure](https://www.3se.info/3se-onto/terms/concept-breakdown-structure-3se-06b2ee49a08979b7) | - | - | - | - | - | - | - | - | - | - |
 | [Feature breakdown structure](https://www.3se.info/3se-onto/terms/feature-breakdown-structure-3se-069c96f861447442) | S | A | - | A | - | S | - | - | - | - |
 | [Functional element attribute breakdown structure](https://www.3se.info/3se-onto/terms/functional-element-attribute-breakdown-structure-3se-069ebabe8f347361) | - | - | - | - | A | S | S | S | S | S |
 | [Functional element breakdown structure](https://www.3se.info/3se-onto/terms/functional-element-breakdown-structure-3se-069c03f8a40b7253) | - | - | - | - | A | S | S | S | S | S |
@@ -1631,7 +1655,7 @@ graph TD
 
 | Relation | Terms |
 |---|---|
-| Related | [conceptual-model-3se-069d3d5560bf7635](https://www.3se.info/3se-onto/terms/conceptual-model-3se-069d3d5560bf7635), [knowledge-3se-06a495136cc37a0c](https://www.3se.info/3se-onto/terms/knowledge-3se-06a495136cc37a0c), [taxonomy-3se-06ad652e5efb7d14](https://www.3se.info/3se-onto/terms/taxonomy-3se-06ad652e5efb7d14), [thesaurus-3se-06ad652e5f2573f4](https://www.3se.info/3se-onto/terms/thesaurus-3se-06ad652e5f2573f4), [view-3se-06a0993aed6d7ad2](https://www.3se.info/3se-onto/terms/view-3se-06a0993aed6d7ad2), [domain-ontology-3se-06af0c1736ae77c9](https://www.3se.info/3se-onto/terms/domain-ontology-3se-06af0c1736ae77c9), [mid-level-ontology-3se-06af0c1736f57ca0](https://www.3se.info/3se-onto/terms/mid-level-ontology-3se-06af0c1736f57ca0), [top-level-ontology-3se-06af0c17370c7695](https://www.3se.info/3se-onto/terms/top-level-ontology-3se-06af0c17370c7695) |
+| Related | [conceptual-model-3se-069d3d5560bf7635](https://www.3se.info/3se-onto/terms/conceptual-model-3se-069d3d5560bf7635), [knowledge-3se-06a495136cc37a0c](https://www.3se.info/3se-onto/terms/knowledge-3se-06a495136cc37a0c), [taxonomy-3se-06ad652e5efb7d14](https://www.3se.info/3se-onto/terms/taxonomy-3se-06ad652e5efb7d14), [thesaurus-3se-06ad652e5f2573f4](https://www.3se.info/3se-onto/terms/thesaurus-3se-06ad652e5f2573f4), [view-3se-06a0993aed6d7ad2](https://www.3se.info/3se-onto/terms/view-3se-06a0993aed6d7ad2), [domain-ontology-3se-06af0c1736ae77c9](https://www.3se.info/3se-onto/terms/domain-ontology-3se-06af0c1736ae77c9), [mid-level-ontology-3se-06af0c1736f57ca0](https://www.3se.info/3se-onto/terms/mid-level-ontology-3se-06af0c1736f57ca0), [top-level-ontology-3se-06af0c17370c7695](https://www.3se.info/3se-onto/terms/top-level-ontology-3se-06af0c17370c7695), [concept-analysis-3se-06b2ee49a057790e](https://www.3se.info/3se-onto/terms/concept-analysis-3se-06b2ee49a057790e), [concept-breakdown-structure-3se-06b2ee49a08979b7](https://www.3se.info/3se-onto/terms/concept-breakdown-structure-3se-06b2ee49a08979b7) |
 | Close match | [concept-1087-2019-06ad7b97372770de](https://www.3se.info/3se-onto/terms/concept-1087-2019-06ad7b97372770de) |
 | Composed of | [information-3se-069bc4ea53337e0e](https://www.3se.info/3se-onto/terms/information-3se-069bc4ea53337e0e) |
 | Denotes | [entity-3se-06ad9ee61f8977f7](https://www.3se.info/3se-onto/terms/entity-3se-06ad9ee61f8977f7) |
@@ -1639,6 +1663,95 @@ graph TD
 | Elaborated by | [understanding-3se-06b0b3c6d027736a](https://www.3se.info/3se-onto/terms/understanding-3se-06b0b3c6d027736a) |
 
 *Created: 2026-10-20 · Modified: 2026-12-25 · Creator: @rcasteran*
+
+---
+
+### Concept analysis - 3SE
+
+![draft](https://img.shields.io/badge/status-draft-lightgrey)
+
+> Analysis of the concepts of an ontology to determine their relationships and the entity that each of them denotes.
+
+| Relation | Terms |
+|---|---|
+| Related | [concept-3se-06ad7bc343be7f66](https://www.3se.info/3se-onto/terms/concept-3se-06ad7bc343be7f66), [concept-breakdown-structure-3se-06b2ee49a08979b7](https://www.3se.info/3se-onto/terms/concept-breakdown-structure-3se-06b2ee49a08979b7), [concept-model-3se-06b2ee49a09276b2](https://www.3se.info/3se-onto/terms/concept-model-3se-06b2ee49a09276b2), [entity-3se-06ad9ee61f8977f7](https://www.3se.info/3se-onto/terms/entity-3se-06ad9ee61f8977f7), [ontology-3se-06a494b0a17f7071](https://www.3se.info/3se-onto/terms/ontology-3se-06a494b0a17f7071) |
+| Subclass of | [analysis-3se-069b5a9129c37ebe](https://www.3se.info/3se-onto/terms/analysis-3se-069b5a9129c37ebe) |
+
+**Classification**
+
+```mermaid
+graph TD
+    N1["Concept analysis"]
+    N2["Analysis"]
+
+    N1 -->|subclass of| N2
+```
+
+*Created: 2026-12-25 · Modified: 2026-12-25 · Creator: @rcasteran*
+
+---
+
+### Concept breakdown structure - 3SE
+
+![draft](https://img.shields.io/badge/status-draft-lightgrey)
+
+> Breakdown structure of the concepts, showing how they are decomposed or specialized, that supports the concept analysis.
+
+| Relation | Terms |
+|---|---|
+| Related | [concept-3se-06ad7bc343be7f66](https://www.3se.info/3se-onto/terms/concept-3se-06ad7bc343be7f66), [concept-analysis-3se-06b2ee49a057790e](https://www.3se.info/3se-onto/terms/concept-analysis-3se-06b2ee49a057790e), [concept-model-3se-06b2ee49a09276b2](https://www.3se.info/3se-onto/terms/concept-model-3se-06b2ee49a09276b2) |
+| Subclass of | [breakdown-structure-3se-069d166fa9037b67](https://www.3se.info/3se-onto/terms/breakdown-structure-3se-069d166fa9037b67) |
+
+**Classification**
+
+```mermaid
+graph TD
+    N1["Concept breakdown structure"]
+    N2["Breakdown structure"]
+
+    N1 -->|subclass of| N2
+```
+
+**Structure**
+
+```mermaid
+graph TD
+    N1["Concept"]
+    N2["Information"]
+
+    N1 -->|composed of| N2
+```
+
+*Created: 2026-12-25 · Modified: 2026-12-25 · Creator: @rcasteran*
+
+---
+
+### Concept model - 3SE
+
+![draft](https://img.shields.io/badge/status-draft-lightgrey)
+
+> Conceptual model which represents the concept analysis based on the concept breakdown structure.
+
+| Relation | Terms |
+|---|---|
+| Related | [concept-analysis-3se-06b2ee49a057790e](https://www.3se.info/3se-onto/terms/concept-analysis-3se-06b2ee49a057790e), [concept-breakdown-structure-3se-06b2ee49a08979b7](https://www.3se.info/3se-onto/terms/concept-breakdown-structure-3se-06b2ee49a08979b7) |
+| Subclass of | [conceptual-model-3se-069d3d5560bf7635](https://www.3se.info/3se-onto/terms/conceptual-model-3se-069d3d5560bf7635) |
+
+**Classification**
+
+```mermaid
+graph TD
+    N1["Concept model"]
+    N2["Conceptual model"]
+    N3["Abstract model"]
+    N4["Model"]
+
+    N1 -->|subclass of| N2
+    N2 -->|subclass of| N3
+    N3 -->|subclass of| N4
+```
+
+*Created: 2026-12-25 · Modified: 2026-12-25 · Creator: @rcasteran*
 
 ---
 
@@ -1652,7 +1765,7 @@ graph TD
 |---|---|
 | Related | [attribute-3se-069b72bee1327dcf](https://www.3se.info/3se-onto/terms/attribute-3se-069b72bee1327dcf), [feature-3se-069b48ef5d0f7505](https://www.3se.info/3se-onto/terms/feature-3se-069b48ef5d0f7505), [model-3se-069d3d5560f07cc9](https://www.3se.info/3se-onto/terms/model-3se-069d3d5560f07cc9), [concept-3se-06ad7bc343be7f66](https://www.3se.info/3se-onto/terms/concept-3se-06ad7bc343be7f66), [entity-3se-06ad9ee61f8977f7](https://www.3se.info/3se-onto/terms/entity-3se-06ad9ee61f8977f7) |
 | Subclass of | [abstract-model-3se-069d3d55609a75e1](https://www.3se.info/3se-onto/terms/abstract-model-3se-069d3d55609a75e1) |
-| Superclass of | [feature-model-3se-069d3f26ae067509](https://www.3se.info/3se-onto/terms/feature-model-3se-069d3f26ae067509), [functional-architecture-model-3se-069d3f26ae167abc](https://www.3se.info/3se-onto/terms/functional-architecture-model-3se-069d3f26ae167abc), [goal-model-3se-069d3f26ae1e7e10](https://www.3se.info/3se-onto/terms/goal-model-3se-069d3f26ae1e7e10), [operating-model-3se-069d3f26ae27722b](https://www.3se.info/3se-onto/terms/operating-model-3se-069d3f26ae27722b), [physical-architecture-model-3se-069d3f26ae2f7408](https://www.3se.info/3se-onto/terms/physical-architecture-model-3se-069d3f26ae2f7408), [product-architecture-model-3se-069d3f26ae3f7580](https://www.3se.info/3se-onto/terms/product-architecture-model-3se-069d3f26ae3f7580), [service-architecture-model-3se-069d3f26ae4f7f1c](https://www.3se.info/3se-onto/terms/service-architecture-model-3se-069d3f26ae4f7f1c), [stakeholder-req-model-3se-069dce2d73c47476](https://www.3se.info/3se-onto/terms/stakeholder-req-model-3se-069dce2d73c47476), [system-architecture-model-3se-069d3f26ae587442](https://www.3se.info/3se-onto/terms/system-architecture-model-3se-069d3f26ae587442), [system-attribute-model-3se-069dcf9369887f72](https://www.3se.info/3se-onto/terms/system-attribute-model-3se-069dcf9369887f72), [system-element-req-model-3se-06aac13a4035725f](https://www.3se.info/3se-onto/terms/system-element-req-model-3se-06aac13a4035725f), [system-function-model-3se-069d3f26ae0e7b05](https://www.3se.info/3se-onto/terms/system-function-model-3se-069d3f26ae0e7b05), [system-req-model-3se-069dce2d73c47476](https://www.3se.info/3se-onto/terms/system-req-model-3se-069dce2d73c47476), [system-variability-model-3se-06a888a0c0497ff5](https://www.3se.info/3se-onto/terms/system-variability-model-3se-06a888a0c0497ff5), [value-model-3se-069d6aadc065744f](https://www.3se.info/3se-onto/terms/value-model-3se-069d6aadc065744f) |
+| Superclass of | [concept-model-3se-06b2ee49a09276b2](https://www.3se.info/3se-onto/terms/concept-model-3se-06b2ee49a09276b2), [feature-model-3se-069d3f26ae067509](https://www.3se.info/3se-onto/terms/feature-model-3se-069d3f26ae067509), [functional-architecture-model-3se-069d3f26ae167abc](https://www.3se.info/3se-onto/terms/functional-architecture-model-3se-069d3f26ae167abc), [goal-model-3se-069d3f26ae1e7e10](https://www.3se.info/3se-onto/terms/goal-model-3se-069d3f26ae1e7e10), [operating-model-3se-069d3f26ae27722b](https://www.3se.info/3se-onto/terms/operating-model-3se-069d3f26ae27722b), [physical-architecture-model-3se-069d3f26ae2f7408](https://www.3se.info/3se-onto/terms/physical-architecture-model-3se-069d3f26ae2f7408), [product-architecture-model-3se-069d3f26ae3f7580](https://www.3se.info/3se-onto/terms/product-architecture-model-3se-069d3f26ae3f7580), [service-architecture-model-3se-069d3f26ae4f7f1c](https://www.3se.info/3se-onto/terms/service-architecture-model-3se-069d3f26ae4f7f1c), [stakeholder-req-model-3se-069dce2d73c47476](https://www.3se.info/3se-onto/terms/stakeholder-req-model-3se-069dce2d73c47476), [system-architecture-model-3se-069d3f26ae587442](https://www.3se.info/3se-onto/terms/system-architecture-model-3se-069d3f26ae587442), [system-attribute-model-3se-069dcf9369887f72](https://www.3se.info/3se-onto/terms/system-attribute-model-3se-069dcf9369887f72), [system-element-req-model-3se-06aac13a4035725f](https://www.3se.info/3se-onto/terms/system-element-req-model-3se-06aac13a4035725f), [system-function-model-3se-069d3f26ae0e7b05](https://www.3se.info/3se-onto/terms/system-function-model-3se-069d3f26ae0e7b05), [system-req-model-3se-069dce2d73c47476](https://www.3se.info/3se-onto/terms/system-req-model-3se-069dce2d73c47476), [system-variability-model-3se-06a888a0c0497ff5](https://www.3se.info/3se-onto/terms/system-variability-model-3se-06a888a0c0497ff5), [value-model-3se-069d6aadc065744f](https://www.3se.info/3se-onto/terms/value-model-3se-069d6aadc065744f) |
 | Close match | [descriptive-model-24641-2023-069d3f26adfd7b2e](https://www.3se.info/3se-onto/terms/descriptive-model-24641-2023-069d3f26adfd7b2e) |
 | Instantiated by | [concrete-model-3se-069d3d5560c77d97](https://www.3se.info/3se-onto/terms/concrete-model-3se-069d3d5560c77d97) |
 | Denoted by | [domain-ontology-3se-06af0c1736ae77c9](https://www.3se.info/3se-onto/terms/domain-ontology-3se-06af0c1736ae77c9) |
@@ -1664,21 +1777,22 @@ graph TD
     N1["Conceptual model"]
     N2["Abstract model"]
     N3["Model"]
-    N4["Feature model"]
-    N5["Functional architecture model"]
-    N6["Goal model"]
-    N7["Operating model"]
-    N8["Physical architecture model"]
-    N9["Product architecture model"]
-    N10["Service architecture model"]
-    N11["Stakeholder requirement model"]
-    N12["System architecture model"]
-    N13["System attribute model"]
-    N14["System element requirement model"]
-    N15["System function model"]
-    N16["System requirement model"]
-    N17["System variability model"]
-    N18["Value model"]
+    N4["Concept model"]
+    N5["Feature model"]
+    N6["Functional architecture model"]
+    N7["Goal model"]
+    N8["Operating model"]
+    N9["Physical architecture model"]
+    N10["Product architecture model"]
+    N11["Service architecture model"]
+    N12["Stakeholder requirement model"]
+    N13["System architecture model"]
+    N14["System attribute model"]
+    N15["System element requirement model"]
+    N16["System function model"]
+    N17["System requirement model"]
+    N18["System variability model"]
+    N19["Value model"]
 
     N1 -->|subclass of| N2
     N2 -->|subclass of| N3
@@ -1697,12 +1811,14 @@ graph TD
     N16 -->|subclass of| N1
     N17 -->|subclass of| N1
     N18 -->|subclass of| N1
+    N19 -->|subclass of| N1
 ```
 
 **Model x Role responsibility matrix**
 
 | Model | Business owner | Product owner | Project owner | Service owner | System architect | System configuration engineer | System engineer | System quality engineer | System risk engineer | System validation engineer |
 |---|---|---|---|---|---|---|---|---|---|---|
+| [Concept model](https://www.3se.info/3se-onto/terms/concept-model-3se-06b2ee49a09276b2) | - | - | - | - | - | - | - | - | - | - |
 | [Feature model](https://www.3se.info/3se-onto/terms/feature-model-3se-069d3f26ae067509) | S | A | - | A | - | S | - | - | - | - |
 | [Functional architecture model](https://www.3se.info/3se-onto/terms/functional-architecture-model-3se-069d3f26ae167abc) | - | - | - | - | A | S | S | S | S | S |
 | [Goal model](https://www.3se.info/3se-onto/terms/goal-model-3se-069d3f26ae1e7e10) | A | S | - | S | S | - | - | - | - | - |
@@ -1962,16 +2078,16 @@ graph TD
 
 ### Demonstration - 3SE
 
-![approved](https://img.shields.io/badge/status-approved-green)
+![draft](https://img.shields.io/badge/status-draft-lightgrey)
 
-> Evaluation method of an attribute or feature of an entity under a set of validation case in its context of use.
+> Evaluation method of an entity under a set of validation case in its context of use.
 
 | Relation | Terms |
 |---|---|
-| Related | [attribute-3se-069b72bee1327dcf](https://www.3se.info/3se-onto/terms/attribute-3se-069b72bee1327dcf), [validation-case-3se-069b5b3d9ee67de5](https://www.3se.info/3se-onto/terms/validation-case-3se-069b5b3d9ee67de5), [context-3se-069c1b6f066d7c1e](https://www.3se.info/3se-onto/terms/context-3se-069c1b6f066d7c1e), [entity-3se-06ad9ee61f8977f7](https://www.3se.info/3se-onto/terms/entity-3se-06ad9ee61f8977f7) |
+| Related | [validation-case-3se-069b5b3d9ee67de5](https://www.3se.info/3se-onto/terms/validation-case-3se-069b5b3d9ee67de5), [context-3se-069c1b6f066d7c1e](https://www.3se.info/3se-onto/terms/context-3se-069c1b6f066d7c1e), [entity-3se-06ad9ee61f8977f7](https://www.3se.info/3se-onto/terms/entity-3se-06ad9ee61f8977f7) |
 | Related match | [demonstration-24765-2017-069b5a9129cd7349](https://www.3se.info/3se-onto/terms/demonstration-24765-2017-069b5a9129cd7349) |
 
-*Created: 2026-03-14 · Modified: 2026-10-22 · Creator: @rcasteran*
+*Created: 2026-03-14 · Modified: 2026-12-25 · Creator: @rcasteran*
 
 ---
 
@@ -2602,7 +2718,7 @@ graph TD
 
 | Relation | Terms |
 |---|---|
-| Related | [abstract-model-3se-069d3d55609a75e1](https://www.3se.info/3se-onto/terms/abstract-model-3se-069d3d55609a75e1), [acceptance-3se-069b5a9129b27d3e](https://www.3se.info/3se-onto/terms/acceptance-3se-069b5a9129b27d3e), [acceptance-case-3se-069f3686baba7c7e](https://www.3se.info/3se-onto/terms/acceptance-case-3se-069f3686baba7c7e), [analysis-3se-069b5a9129c37ebe](https://www.3se.info/3se-onto/terms/analysis-3se-069b5a9129c37ebe), [attribute-3se-069b72bee1327dcf](https://www.3se.info/3se-onto/terms/attribute-3se-069b72bee1327dcf), [attribute-variant-3se-06a8873e373c71af](https://www.3se.info/3se-onto/terms/attribute-variant-3se-06a8873e373c71af), [computational-model-3se-069d3d5560b67ed6](https://www.3se.info/3se-onto/terms/computational-model-3se-069d3d5560b67ed6), [conceptual-model-3se-069d3d5560bf7635](https://www.3se.info/3se-onto/terms/conceptual-model-3se-069d3d5560bf7635), [constraint-validation-3se-06a2726feffc7e13](https://www.3se.info/3se-onto/terms/constraint-validation-3se-06a2726feffc7e13), [demonstration-3se-069b5a9129d57eb1](https://www.3se.info/3se-onto/terms/demonstration-3se-069b5a9129d57eb1), [failure-3se-069bb0f6e7e675e8](https://www.3se.info/3se-onto/terms/failure-3se-069bb0f6e7e675e8), [feature-variant-3se-06a8873e37477117](https://www.3se.info/3se-onto/terms/feature-variant-3se-06a8873e37477117), [functional-validation-3se-06a27237d360762c](https://www.3se.info/3se-onto/terms/functional-validation-3se-06a27237d360762c), [inspection-3se-069b5a9129e67fcd](https://www.3se.info/3se-onto/terms/inspection-3se-069b5a9129e67fcd), [integration-3se-069b5a9129ef793b](https://www.3se.info/3se-onto/terms/integration-3se-069b5a9129ef793b), [mathematical-model-3se-069d3d5560d07a73](https://www.3se.info/3se-onto/terms/mathematical-model-3se-069d3d5560d07a73), [model-3se-069d3d5560f07cc9](https://www.3se.info/3se-onto/terms/model-3se-069d3d5560f07cc9), [non-functional-validation-3se-06a27237d38c7197](https://www.3se.info/3se-onto/terms/non-functional-validation-3se-06a27237d38c7197), [requirement-3se-069b48ef5d727ceb](https://www.3se.info/3se-onto/terms/requirement-3se-069b48ef5d727ceb), [requirement-validation-3se-069b5a912a1a7945](https://www.3se.info/3se-onto/terms/requirement-validation-3se-069b5a912a1a7945), [service-mean-3se-069c5aee6a337c05](https://www.3se.info/3se-onto/terms/service-mean-3se-069c5aee6a337c05), [stakeholder-3se-069bc40b97d97d03](https://www.3se.info/3se-onto/terms/stakeholder-3se-069bc40b97d97d03), [state-3se-069b48ef5d787fea](https://www.3se.info/3se-onto/terms/state-3se-069b48ef5d787fea), [taxonomy-3se-06ad652e5efb7d14](https://www.3se.info/3se-onto/terms/taxonomy-3se-06ad652e5efb7d14), [test-3se-069b5a912a117976](https://www.3se.info/3se-onto/terms/test-3se-069b5a912a117976), [thesaurus-3se-06ad652e5f2573f4](https://www.3se.info/3se-onto/terms/thesaurus-3se-06ad652e5f2573f4), [validation-3se-069b5a912a1a7945](https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945), [variant-3se-06a8873e39297fe5](https://www.3se.info/3se-onto/terms/variant-3se-06a8873e39297fe5), [weakness-3se-069c1a2fb90073ea](https://www.3se.info/3se-onto/terms/weakness-3se-069c1a2fb90073ea), [feature-3se-069b48ef5d0f7505](https://www.3se.info/3se-onto/terms/feature-3se-069b48ef5d0f7505), [feature-analysis-3se-069b9d2c8d747c84](https://www.3se.info/3se-onto/terms/feature-analysis-3se-069b9d2c8d747c84), [catalogue-3se-06ada0e7043e799c](https://www.3se.info/3se-onto/terms/catalogue-3se-06ada0e7043e799c), [product-3se-069b48ef5d4e7ef8](https://www.3se.info/3se-onto/terms/product-3se-069b48ef5d4e7ef8) |
+| Related | [abstract-model-3se-069d3d55609a75e1](https://www.3se.info/3se-onto/terms/abstract-model-3se-069d3d55609a75e1), [acceptance-3se-069b5a9129b27d3e](https://www.3se.info/3se-onto/terms/acceptance-3se-069b5a9129b27d3e), [acceptance-case-3se-069f3686baba7c7e](https://www.3se.info/3se-onto/terms/acceptance-case-3se-069f3686baba7c7e), [analysis-3se-069b5a9129c37ebe](https://www.3se.info/3se-onto/terms/analysis-3se-069b5a9129c37ebe), [attribute-3se-069b72bee1327dcf](https://www.3se.info/3se-onto/terms/attribute-3se-069b72bee1327dcf), [attribute-variant-3se-06a8873e373c71af](https://www.3se.info/3se-onto/terms/attribute-variant-3se-06a8873e373c71af), [computational-model-3se-069d3d5560b67ed6](https://www.3se.info/3se-onto/terms/computational-model-3se-069d3d5560b67ed6), [conceptual-model-3se-069d3d5560bf7635](https://www.3se.info/3se-onto/terms/conceptual-model-3se-069d3d5560bf7635), [constraint-validation-3se-06a2726feffc7e13](https://www.3se.info/3se-onto/terms/constraint-validation-3se-06a2726feffc7e13), [demonstration-3se-069b5a9129d57eb1](https://www.3se.info/3se-onto/terms/demonstration-3se-069b5a9129d57eb1), [failure-3se-069bb0f6e7e675e8](https://www.3se.info/3se-onto/terms/failure-3se-069bb0f6e7e675e8), [feature-variant-3se-06a8873e37477117](https://www.3se.info/3se-onto/terms/feature-variant-3se-06a8873e37477117), [functional-validation-3se-06a27237d360762c](https://www.3se.info/3se-onto/terms/functional-validation-3se-06a27237d360762c), [inspection-3se-069b5a9129e67fcd](https://www.3se.info/3se-onto/terms/inspection-3se-069b5a9129e67fcd), [integration-3se-069b5a9129ef793b](https://www.3se.info/3se-onto/terms/integration-3se-069b5a9129ef793b), [mathematical-model-3se-069d3d5560d07a73](https://www.3se.info/3se-onto/terms/mathematical-model-3se-069d3d5560d07a73), [model-3se-069d3d5560f07cc9](https://www.3se.info/3se-onto/terms/model-3se-069d3d5560f07cc9), [non-functional-validation-3se-06a27237d38c7197](https://www.3se.info/3se-onto/terms/non-functional-validation-3se-06a27237d38c7197), [requirement-3se-069b48ef5d727ceb](https://www.3se.info/3se-onto/terms/requirement-3se-069b48ef5d727ceb), [requirement-validation-3se-069b5a912a1a7945](https://www.3se.info/3se-onto/terms/requirement-validation-3se-069b5a912a1a7945), [service-mean-3se-069c5aee6a337c05](https://www.3se.info/3se-onto/terms/service-mean-3se-069c5aee6a337c05), [stakeholder-3se-069bc40b97d97d03](https://www.3se.info/3se-onto/terms/stakeholder-3se-069bc40b97d97d03), [state-3se-069b48ef5d787fea](https://www.3se.info/3se-onto/terms/state-3se-069b48ef5d787fea), [taxonomy-3se-06ad652e5efb7d14](https://www.3se.info/3se-onto/terms/taxonomy-3se-06ad652e5efb7d14), [test-3se-069b5a912a117976](https://www.3se.info/3se-onto/terms/test-3se-069b5a912a117976), [thesaurus-3se-06ad652e5f2573f4](https://www.3se.info/3se-onto/terms/thesaurus-3se-06ad652e5f2573f4), [validation-3se-069b5a912a1a7945](https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945), [variant-3se-06a8873e39297fe5](https://www.3se.info/3se-onto/terms/variant-3se-06a8873e39297fe5), [weakness-3se-069c1a2fb90073ea](https://www.3se.info/3se-onto/terms/weakness-3se-069c1a2fb90073ea), [feature-3se-069b48ef5d0f7505](https://www.3se.info/3se-onto/terms/feature-3se-069b48ef5d0f7505), [feature-analysis-3se-069b9d2c8d747c84](https://www.3se.info/3se-onto/terms/feature-analysis-3se-069b9d2c8d747c84), [catalogue-3se-06ada0e7043e799c](https://www.3se.info/3se-onto/terms/catalogue-3se-06ada0e7043e799c), [product-3se-069b48ef5d4e7ef8](https://www.3se.info/3se-onto/terms/product-3se-069b48ef5d4e7ef8), [concept-analysis-3se-06b2ee49a057790e](https://www.3se.info/3se-onto/terms/concept-analysis-3se-06b2ee49a057790e) |
 | Subclass of | [entity-bfo-2-0-06ad9ee61fc17fa6](https://www.3se.info/3se-onto/terms/entity-bfo-2-0-06ad9ee61fc17fa6) |
 | Instantiated by | [thing-3se-06ad9ee61fdb7a73](https://www.3se.info/3se-onto/terms/thing-3se-06ad9ee61fdb7a73) |
 | Denoted by | [concept-3se-06ad7bc343be7f66](https://www.3se.info/3se-onto/terms/concept-3se-06ad7bc343be7f66) |
@@ -2618,7 +2734,7 @@ graph TD
     N1 -->|subclass of| N2
 ```
 
-*Created: 2026-10-22 · Modified: 2026-12-20 · Creator: @rcasteran*
+*Created: 2026-10-22 · Modified: 2026-12-25 · Creator: @rcasteran*
 
 ---
 
@@ -3546,13 +3662,13 @@ graph TD
     N2 -.->|allocates| N16
     N2 -.->|allocates| N9
     N2 -.->|allocates| N17
-    N15 -.->|allocates| N12
-    N3 -.->|allocates| N17
     N8 -.->|allocates| N9
-    N16 -.->|allocates| N11
-    N13 -.->|allocates| N9
     N17 -.->|allocates| N13
     N17 -.->|allocates| N9
+    N13 -.->|allocates| N9
+    N3 -.->|allocates| N17
+    N16 -.->|allocates| N11
+    N15 -.->|allocates| N12
 ```
 
 **Architecture**
@@ -3859,8 +3975,8 @@ graph TD
     N5 -->|composed of| N2
     N5 -.->|allocates| N9
     N5 -.->|allocates| N3
-    N9 -.->|allocates| N3
     N6 -.->|allocates| N7
+    N9 -.->|allocates| N3
 ```
 
 *Created: 2026-04-24 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -4017,10 +4133,10 @@ graph TD
     N5 -->|composed of| N2
     N5 -.->|allocates| N12
     N5 -.->|allocates| N13
-    N3 -.->|allocates| N11
-    N6 -.->|allocates| N13
-    N7 -.->|allocates| N10
     N11 -.->|allocates| N10
+    N3 -.->|allocates| N11
+    N7 -.->|allocates| N10
+    N6 -.->|allocates| N13
 ```
 
 *Created: 2026-03-22 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -7916,25 +8032,26 @@ graph TD
     N2["Abstract model"]
     N3["Computational model"]
     N4["Conceptual model"]
-    N5["Feature model"]
-    N6["Functional architecture model"]
-    N7["Goal model"]
-    N8["Operating model"]
-    N9["Physical architecture model"]
-    N10["Product architecture model"]
-    N11["Service architecture model"]
-    N12["Stakeholder requirement model"]
-    N13["System architecture model"]
-    N14["System attribute model"]
-    N15["System element requirement model"]
-    N16["System function model"]
-    N17["System requirement model"]
-    N18["System variability model"]
-    N19["Value model"]
-    N20["Mathematical model"]
-    N21["Concrete model"]
-    N22["Meta-metamodel"]
-    N23["Metamodel"]
+    N5["Concept model"]
+    N6["Feature model"]
+    N7["Functional architecture model"]
+    N8["Goal model"]
+    N9["Operating model"]
+    N10["Physical architecture model"]
+    N11["Product architecture model"]
+    N12["Service architecture model"]
+    N13["Stakeholder requirement model"]
+    N14["System architecture model"]
+    N15["System attribute model"]
+    N16["System element requirement model"]
+    N17["System function model"]
+    N18["System requirement model"]
+    N19["System variability model"]
+    N20["Value model"]
+    N21["Mathematical model"]
+    N22["Concrete model"]
+    N23["Meta-metamodel"]
+    N24["Metamodel"]
 
     N2 -->|subclass of| N1
     N3 -->|subclass of| N2
@@ -7954,10 +8071,11 @@ graph TD
     N17 -->|subclass of| N4
     N18 -->|subclass of| N4
     N19 -->|subclass of| N4
-    N20 -->|subclass of| N2
-    N21 -->|subclass of| N1
+    N20 -->|subclass of| N4
+    N21 -->|subclass of| N2
     N22 -->|subclass of| N1
     N23 -->|subclass of| N1
+    N24 -->|subclass of| N1
 ```
 
 *Created: 2026-04-06 · Modified: 2026-12-08 · Creator: @rcasteran*
@@ -8113,6 +8231,7 @@ graph TD
 
 | Relation | Terms |
 |---|---|
+| Related | [concept-analysis-3se-06b2ee49a057790e](https://www.3se.info/3se-onto/terms/concept-analysis-3se-06b2ee49a057790e) |
 | Superclass of | [domain-ontology-3se-06af0c1736ae77c9](https://www.3se.info/3se-onto/terms/domain-ontology-3se-06af0c1736ae77c9), [mid-level-ontology-3se-06af0c1736f57ca0](https://www.3se.info/3se-onto/terms/mid-level-ontology-3se-06af0c1736f57ca0), [top-level-ontology-3se-06af0c17370c7695](https://www.3se.info/3se-onto/terms/top-level-ontology-3se-06af0c17370c7695) |
 | Close match | [ontology-24765-2017-06a494b0a1517439](https://www.3se.info/3se-onto/terms/ontology-24765-2017-06a494b0a1517439) |
 | Composed of | [concept-3se-06ad7bc343be7f66](https://www.3se.info/3se-onto/terms/concept-3se-06ad7bc343be7f66) |
@@ -8469,11 +8588,11 @@ graph TD
     N10 -.->|allocates| N7
     N10 -.->|allocates| N9
     N10 -.->|allocates| N6
-    N2 -.->|allocates| N9
-    N5 -.->|allocates| N3
     N8 -.->|allocates| N9
     N11 -.->|allocates| N8
     N11 -.->|allocates| N9
+    N5 -.->|allocates| N3
+    N2 -.->|allocates| N9
 ```
 
 **Architecture**
@@ -8933,8 +9052,8 @@ graph TD
     N3 -->|composed of| N5
     N3 -.->|allocates| N10
     N3 -.->|allocates| N11
-    N6 -.->|allocates| N9
     N4 -.->|allocates| N11
+    N6 -.->|allocates| N9
 ```
 
 *Created: 2026-03-22 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -10341,15 +10460,15 @@ graph TD
     N2 -.->|allocates| N9
     N2 -.->|allocates| N10
     N2 -.->|allocates| N11
+    N6 -.->|allocates| N2
+    N6 -.->|allocates| N3
     N5 -.->|allocates| N2
     N5 -.->|allocates| N3
-    N7 -.->|allocates| N2
-    N7 -.->|allocates| N3
     N3 -.->|allocates| N8
     N3 -.->|allocates| N10
     N3 -.->|allocates| N11
-    N6 -.->|allocates| N2
-    N6 -.->|allocates| N3
+    N7 -.->|allocates| N2
+    N7 -.->|allocates| N3
 ```
 
 *Created: 2026-03-17 · Modified: 2026-10-16 · Creator: @rcasteran*
@@ -10790,18 +10909,18 @@ graph TD
 
 **Role x Analysis / Breakdown structure / Model responsibility matrix**
 
-| Role | Acceptance analysis | Epic analysis | Feature analysis | Functional architecture | Goal analysis | Hardware architecture | Interdependence analysis | Iteration analysis | Operational analysis | Opportunity analysis | Physical architecture | Product analysis | Product architecture | Project analysis | Release analysis | Risk analysis | Service analysis | Service architecture | Software architecture | Stakeholder requirement analysis | Stakeholder validation analysis | System architecture | System attribute analysis | System element requirement analysis | System functional analysis | System requirement analysis | System validation analysis | System verification analysis | Task analysis | Value analysis | Variability analysis | Feature breakdown structure | Functional element attribute breakdown structure | Functional element breakdown structure | Goal breakdown structure | Hardware block breakdown structure | Hardware breakdown structure | Hardware interface breakdown structure | Hardware state breakdown structure | Physical element attribute breakdown structure | Physical element breakdown structure | Product breakdown structure | Service breakdown structure | Software breakdown structure | Software component breakdown structure | Software interface breakdown structure | Software state breakdown structure | Stakeholder requirement breakdown structure | System attribute breakdown structure | System breakdown structure | System element requirement breakdown structure | System function attribute breakdown structure | System function breakdown structure | System interface attribute breakdown structure | System interface breakdown structure | System requirement breakdown structure | System state attribute breakdown structure | System state breakdown structure | System variant breakdown structure | Value breakdown structure | Feature model | Functional architecture model | Goal model | Operating model | Physical architecture model | Product architecture model | Service architecture model | Stakeholder requirement model | System architecture model | System attribute model | System element requirement model | System function model | System requirement model | System variability model | Value model |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [Business owner](https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44) | - | - | S | - | A | - | - | - | - | S | - | - | - | - | - | S | - | - | - | S | - | - | - | - | - | - | - | - | - | A | - | S | - | - | A | - | - | - | - | - | - | - | - | - | - | - | - | S | - | - | - | - | - | - | - | - | - | - | - | A | S | - | A | - | - | - | - | S | - | - | - | - | - | - | A |
-| [Product owner](https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221) | - | - | A | - | S | - | S | - | S | S | - | A | S | - | A | S | - | - | - | - | - | - | - | - | - | - | - | - | - | S | S | A | - | - | S | - | - | - | - | - | - | S | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | S | S | A | - | S | S | - | S | - | - | - | - | - | - | - | S | S |
-| [Project owner](https://www.3se.info/3se-onto/terms/project-owner-3se-069c451bef0d7f06) | - | A | - | - | - | - | - | A | - | S | - | - | - | A | S | S | - | - | - | - | - | - | - | - | - | - | - | - | A | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
-| [Service owner](https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d) | - | - | A | - | S | - | S | - | S | S | - | - | - | - | A | S | A | S | - | - | - | - | - | - | - | - | - | - | - | S | S | A | - | - | S | - | - | - | - | - | - | - | S | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | S | S | A | - | S | S | - | - | S | - | - | - | - | - | - | S | S |
-| [System architect](https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68) | - | S | - | A | S | - | S | S | S | S | A | S | A | - | - | S | S | A | - | S | - | A | A | A | S | A | S | - | - | - | - | - | A | A | S | - | - | - | - | A | A | A | A | - | - | - | - | S | A | A | A | S | S | A | A | A | A | A | - | - | - | A | S | S | A | A | A | S | A | A | A | S | A | - | - |
-| [System configuration engineer](https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7) | - | S | S | S | - | - | - | S | S | S | S | S | S | S | S | S | S | S | - | S | - | S | S | S | S | S | S | - | S | - | A | S | S | S | - | - | - | - | - | S | S | S | S | - | - | - | - | S | S | S | S | S | S | S | S | S | S | S | A | - | S | S | - | S | S | S | S | S | S | S | S | S | S | A | - |
-| [System engineer](https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3) | - | S | - | S | - | - | A | S | A | S | S | - | S | - | - | S | - | S | - | A | - | S | S | S | A | S | S | - | - | - | - | - | S | S | - | - | - | - | - | S | S | S | S | - | - | - | - | A | S | S | S | A | A | S | S | S | S | S | - | - | - | S | - | A | S | S | S | A | S | S | S | A | S | - | - |
-| [System quality engineer](https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22) | - | S | - | S | - | - | - | - | S | S | S | - | S | S | S | S | - | S | - | S | - | S | S | S | S | S | - | A | - | - | - | - | S | S | - | - | - | - | - | S | S | S | S | - | - | - | - | S | S | S | S | S | S | S | S | S | S | S | - | - | - | S | - | S | S | S | S | S | S | S | S | S | S | - | - |
-| [System risk engineer](https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc) | - | - | - | S | - | - | S | - | S | A | S | - | S | - | - | A | - | S | - | S | - | S | S | S | S | S | S | - | - | - | - | - | S | S | - | - | - | - | - | S | S | S | S | - | - | - | - | S | S | S | S | S | S | S | S | S | S | S | - | - | - | S | - | S | S | S | S | S | S | S | S | S | S | - | - |
-| [System validation engineer](https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63) | - | S | - | S | - | - | S | - | S | S | S | - | S | - | - | S | - | S | - | S | A | S | S | S | S | S | A | - | - | - | - | - | S | S | - | - | - | - | - | S | S | S | S | - | - | - | - | S | S | S | S | S | S | S | S | S | S | S | - | - | - | S | - | S | S | S | S | S | S | S | S | S | S | - | - |
+| Role | Acceptance analysis | Concept analysis | Epic analysis | Feature analysis | Functional architecture | Goal analysis | Hardware architecture | Interdependence analysis | Iteration analysis | Operational analysis | Opportunity analysis | Physical architecture | Product analysis | Product architecture | Project analysis | Release analysis | Risk analysis | Service analysis | Service architecture | Software architecture | Stakeholder requirement analysis | Stakeholder validation analysis | System architecture | System attribute analysis | System element requirement analysis | System functional analysis | System requirement analysis | System validation analysis | System verification analysis | Task analysis | Value analysis | Variability analysis | Concept breakdown structure | Feature breakdown structure | Functional element attribute breakdown structure | Functional element breakdown structure | Goal breakdown structure | Hardware block breakdown structure | Hardware breakdown structure | Hardware interface breakdown structure | Hardware state breakdown structure | Physical element attribute breakdown structure | Physical element breakdown structure | Product breakdown structure | Service breakdown structure | Software breakdown structure | Software component breakdown structure | Software interface breakdown structure | Software state breakdown structure | Stakeholder requirement breakdown structure | System attribute breakdown structure | System breakdown structure | System element requirement breakdown structure | System function attribute breakdown structure | System function breakdown structure | System interface attribute breakdown structure | System interface breakdown structure | System requirement breakdown structure | System state attribute breakdown structure | System state breakdown structure | System variant breakdown structure | Value breakdown structure | Concept model | Feature model | Functional architecture model | Goal model | Operating model | Physical architecture model | Product architecture model | Service architecture model | Stakeholder requirement model | System architecture model | System attribute model | System element requirement model | System function model | System requirement model | System variability model | Value model |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| [Business owner](https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44) | - | - | - | S | - | A | - | - | - | - | S | - | - | - | - | - | S | - | - | - | S | - | - | - | - | - | - | - | - | - | A | - | - | S | - | - | A | - | - | - | - | - | - | - | - | - | - | - | - | S | - | - | - | - | - | - | - | - | - | - | - | A | - | S | - | A | - | - | - | - | S | - | - | - | - | - | - | A |
+| [Product owner](https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221) | - | - | - | A | - | S | - | S | - | S | S | - | A | S | - | A | S | - | - | - | - | - | - | - | - | - | - | - | - | - | S | S | - | A | - | - | S | - | - | - | - | - | - | S | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | S | S | - | A | - | S | S | - | S | - | - | - | - | - | - | - | S | S |
+| [Project owner](https://www.3se.info/3se-onto/terms/project-owner-3se-069c451bef0d7f06) | - | - | A | - | - | - | - | - | A | - | S | - | - | - | A | S | S | - | - | - | - | - | - | - | - | - | - | - | - | A | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| [Service owner](https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d) | - | - | - | A | - | S | - | S | - | S | S | - | - | - | - | A | S | A | S | - | - | - | - | - | - | - | - | - | - | - | S | S | - | A | - | - | S | - | - | - | - | - | - | - | S | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | S | S | - | A | - | S | S | - | - | S | - | - | - | - | - | - | S | S |
+| [System architect](https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68) | - | - | S | - | A | S | - | S | S | S | S | A | S | A | - | - | S | S | A | - | S | - | A | A | A | S | A | S | - | - | - | - | - | - | A | A | S | - | - | - | - | A | A | A | A | - | - | - | - | S | A | A | A | S | S | A | A | A | A | A | - | - | - | - | A | S | S | A | A | A | S | A | A | A | S | A | - | - |
+| [System configuration engineer](https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7) | - | - | S | S | S | - | - | - | S | S | S | S | S | S | S | S | S | S | S | - | S | - | S | S | S | S | S | S | - | S | - | A | - | S | S | S | - | - | - | - | - | S | S | S | S | - | - | - | - | S | S | S | S | S | S | S | S | S | S | S | A | - | - | S | S | - | S | S | S | S | S | S | S | S | S | S | A | - |
+| [System engineer](https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3) | - | - | S | - | S | - | - | A | S | A | S | S | - | S | - | - | S | - | S | - | A | - | S | S | S | A | S | S | - | - | - | - | - | - | S | S | - | - | - | - | - | S | S | S | S | - | - | - | - | A | S | S | S | A | A | S | S | S | S | S | - | - | - | - | S | - | A | S | S | S | A | S | S | S | A | S | - | - |
+| [System quality engineer](https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22) | - | - | S | - | S | - | - | - | - | S | S | S | - | S | S | S | S | - | S | - | S | - | S | S | S | S | S | - | A | - | - | - | - | - | S | S | - | - | - | - | - | S | S | S | S | - | - | - | - | S | S | S | S | S | S | S | S | S | S | S | - | - | - | - | S | - | S | S | S | S | S | S | S | S | S | S | - | - |
+| [System risk engineer](https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc) | - | - | - | - | S | - | - | S | - | S | A | S | - | S | - | - | A | - | S | - | S | - | S | S | S | S | S | S | - | - | - | - | - | - | S | S | - | - | - | - | - | S | S | S | S | - | - | - | - | S | S | S | S | S | S | S | S | S | S | S | - | - | - | - | S | - | S | S | S | S | S | S | S | S | S | S | - | - |
+| [System validation engineer](https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63) | - | - | S | - | S | - | - | S | - | S | S | S | - | S | - | - | S | - | S | - | S | A | S | S | S | S | S | A | - | - | - | - | - | - | S | S | - | - | - | - | - | S | S | S | S | - | - | - | - | S | S | S | S | S | S | S | S | S | S | S | - | - | - | - | S | - | S | S | S | S | S | S | S | S | S | S | - | - |
 
 *R: responsible · A: accountable · S: supporting · -: none*
 
@@ -16737,10 +16856,10 @@ graph TD
     N7 -.->|allocates| N13
     N7 -.->|allocates| N14
     N7 -.->|can be| N3
-    N6 -.->|allocates| N4
     N4 -.->|allocates| N11
-    N8 -.->|allocates| N13
     N5 -.->|allocates| N4
+    N6 -.->|allocates| N4
+    N8 -.->|allocates| N13
 ```
 
 *Created: 2026-03-21 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -18379,16 +18498,16 @@ graph TD
     N18 -.->|exposes| N36
     N28 -->|subclass of| N31
     N3 -->|subclass of| N31
-    N36 -.->|allocates| N24
-    N30 -->|subclass of| N32
-    N17 -.->|allocates| N12
-    N10 -.->|allocates| N5
-    N2 -->|subclass of| N32
-    N22 -.->|exposes| N35
-    N29 -.->|allocates| N30
-    N27 -.->|allocates| N24
     N34 -.->|allocates| N2
+    N30 -->|subclass of| N32
+    N22 -.->|exposes| N35
+    N2 -->|subclass of| N32
+    N36 -.->|allocates| N24
+    N29 -.->|allocates| N30
+    N10 -.->|allocates| N5
     N19 -.->|allocates| N25
+    N27 -.->|allocates| N24
+    N17 -.->|allocates| N12
 ```
 
 *Created: 2026-09-17 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -20278,14 +20397,14 @@ graph TD
     N11 -.->|can be| N10
     N10 -.->|exposes| N8
     N11 -.->|exposes| N6
-    N15 -.->|allocates| N13
+    N2 -.->|allocates| N4
     N7 -.->|allocates| N2
     N7 -.->|allocates| N4
-    N2 -.->|allocates| N4
+    N3 -.->|allocates| N4
     N14 -.->|allocates| N13
+    N15 -.->|allocates| N13
     N16 -.->|exposes| N1
     N16 -.->|allocates| N5
-    N3 -.->|allocates| N4
 ```
 
 *Created: 2026-04-01 · Modified: 2026-09-11 · Creator: @rcasteran*
@@ -21017,20 +21136,20 @@ graph TD
     N2 -->|subclass of| N35
     N23 -->|subclass of| N36
     N3 -->|subclass of| N36
-    N11 -.->|allocates| N4
-    N11 -.->|allocates| N2
-    N6 -.->|allocates| N37
-    N6 -.->|allocates| N2
-    N34 -.->|allocates| N2
     N31 -.->|allocates| N24
     N31 -.->|allocates| N37
+    N27 -.->|allocates| N18
+    N30 -.->|allocates| N20
     N38 -.->|allocates| N2
+    N6 -.->|allocates| N37
+    N6 -.->|allocates| N2
     N10 -.->|exposes| N16
     N10 -.->|allocates| N28
     N10 -.->|allocates| N4
-    N30 -.->|allocates| N20
-    N27 -.->|allocates| N18
+    N11 -.->|allocates| N4
+    N11 -.->|allocates| N2
     N29 -.->|allocates| N21
+    N34 -.->|allocates| N2
 ```
 
 *Created: 2026-04-26 · Modified: 2026-11-08 · Creator: @rcasteran*
@@ -21651,12 +21770,12 @@ graph TD
     N2 -.->|allocates| N13
     N2 -.->|allocates| N16
     N2 -.->|can be| N1
-    N14 -.->|allocates| N10
-    N15 -.->|allocates| N9
-    N11 -.->|allocates| N13
     N4 -.->|allocates| N8
     N16 -.->|allocates| N11
     N16 -.->|allocates| N13
+    N11 -.->|allocates| N13
+    N15 -.->|allocates| N9
+    N14 -.->|allocates| N10
 ```
 
 *Created: 2026-03-22 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -22254,21 +22373,21 @@ graph TD
     N20 -.->|allocates| N23
     N24 -.->|represented by| N20
     N25 -.->|represented by| N20
-    N22 -.->|allocates| N6
     N21 -.->|allocates| N4
     N21 -.->|allocates| N6
-    N19 -.->|allocates| N10
-    N19 -.->|allocates| N11
-    N24 -.->|allocates| N22
-    N24 -.->|allocates| N23
-    N15 -.->|allocates| N10
     N17 -.->|allocates| N21
     N17 -.->|allocates| N22
-    N25 -.->|allocates| N22
-    N25 -.->|allocates| N23
+    N15 -.->|allocates| N10
+    N22 -.->|allocates| N6
+    N24 -.->|allocates| N22
+    N24 -.->|allocates| N23
     N2 -.->|allocates| N8
     N2 -.->|allocates| N10
     N2 -.->|allocates| N12
+    N19 -.->|allocates| N10
+    N19 -.->|allocates| N11
+    N25 -.->|allocates| N22
+    N25 -.->|allocates| N23
 ```
 
 *Created: 2026-08-21 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -22550,16 +22669,16 @@ graph TD
 
 ### Test - 3SE
 
-![approved](https://img.shields.io/badge/status-approved-green)
+![draft](https://img.shields.io/badge/status-draft-lightgrey)
 
-> Evaluation method of an attribute or feature of an entity under a set of validation case in a testing environment.
+> Evaluation method of an entity under a set of validation case in a testing environment.
 
 | Relation | Terms |
 |---|---|
-| Related | [attribute-3se-069b72bee1327dcf](https://www.3se.info/3se-onto/terms/attribute-3se-069b72bee1327dcf), [validation-case-3se-069b5b3d9ee67de5](https://www.3se.info/3se-onto/terms/validation-case-3se-069b5b3d9ee67de5), [environment-3se-069c1b6f0688798a](https://www.3se.info/3se-onto/terms/environment-3se-069c1b6f0688798a), [entity-3se-06ad9ee61f8977f7](https://www.3se.info/3se-onto/terms/entity-3se-06ad9ee61f8977f7) |
+| Related | [validation-case-3se-069b5b3d9ee67de5](https://www.3se.info/3se-onto/terms/validation-case-3se-069b5b3d9ee67de5), [environment-3se-069c1b6f0688798a](https://www.3se.info/3se-onto/terms/environment-3se-069c1b6f0688798a), [entity-3se-06ad9ee61f8977f7](https://www.3se.info/3se-onto/terms/entity-3se-06ad9ee61f8977f7) |
 | Close match | [test-24765-2017-069b5a912a097284](https://www.3se.info/3se-onto/terms/test-24765-2017-069b5a912a097284) |
 
-*Created: 2026-03-14 · Modified: 2026-10-22 · Creator: @rcasteran*
+*Created: 2026-03-14 · Modified: 2026-12-25 · Creator: @rcasteran*
 
 ---
 
@@ -23178,31 +23297,31 @@ graph TD
     N41 -.->|allocates| N36
     N41 -.->|allocates| N43
     N41 -.->|allocates| N40
-    N24 -.->|allocates| N15
-    N24 -.->|allocates| N10
+    N43 -.->|allocates| N39
+    N43 -.->|allocates| N10
     N15 -.->|allocates| N8
     N15 -.->|allocates| N10
+    N13 -.->|allocates| N17
+    N13 -.->|allocates| N8
+    N29 -.->|allocates| N20
+    N29 -.->|allocates| N17
     N14 -.->|allocates| N17
     N14 -.->|allocates| N18
     N14 -.->|allocates| N9
-    N39 -.->|allocates| N10
-    N23 -.->|allocates| N13
-    N23 -.->|allocates| N15
-    N8 -.->|allocates| N17
-    N30 -.->|allocates| N20
-    N30 -.->|allocates| N17
-    N13 -.->|allocates| N17
-    N13 -.->|allocates| N8
     N42 -.->|allocates| N31
     N42 -.->|allocates| N37
     N42 -.->|allocates| N39
     N20 -.->|allocates| N17
-    N29 -.->|allocates| N20
-    N29 -.->|allocates| N17
-    N43 -.->|allocates| N39
-    N43 -.->|allocates| N10
+    N30 -.->|allocates| N20
+    N30 -.->|allocates| N17
+    N8 -.->|allocates| N17
+    N23 -.->|allocates| N13
+    N23 -.->|allocates| N15
     N9 -.->|allocates| N17
     N9 -.->|allocates| N18
+    N24 -.->|allocates| N15
+    N24 -.->|allocates| N10
+    N39 -.->|allocates| N10
 ```
 
 *Created: 2026-08-21 · Modified: 2026-11-21 · Creator: @rcasteran*
