@@ -1,6 +1,6 @@
 # 3SE Glossary
 
-*Generated on 2026-12-25 18:42 UTC*
+*Generated on 2026-12-25 20:57 UTC*
 
 This glossary contains **8 3SE domain(s)**, **470 3SE term(s)**, **122 other term(s)**, **28 3SE property(ies)**, **12 other property(ies)**, and **35 reference(s)**.
 
@@ -1627,12 +1627,13 @@ graph TD
 
 ![reviewed](https://img.shields.io/badge/status-reviewed-blue)
 
-> Unit of knowledge created by a unique combination of characteristics, belonging to an ontology (intensional) and denoting exactly one entity represented in a conceptual model (extensional).
+> Unit of knowledge created by a unique combination of information, belonging to an ontology (intensional) and denoting exactly one entity represented in a conceptual model (extensional).
 
 | Relation | Terms |
 |---|---|
 | Related | [conceptual-model-3se-069d3d5560bf7635](https://www.3se.info/3se-onto/terms/conceptual-model-3se-069d3d5560bf7635), [knowledge-3se-06a495136cc37a0c](https://www.3se.info/3se-onto/terms/knowledge-3se-06a495136cc37a0c), [taxonomy-3se-06ad652e5efb7d14](https://www.3se.info/3se-onto/terms/taxonomy-3se-06ad652e5efb7d14), [thesaurus-3se-06ad652e5f2573f4](https://www.3se.info/3se-onto/terms/thesaurus-3se-06ad652e5f2573f4), [view-3se-06a0993aed6d7ad2](https://www.3se.info/3se-onto/terms/view-3se-06a0993aed6d7ad2), [domain-ontology-3se-06af0c1736ae77c9](https://www.3se.info/3se-onto/terms/domain-ontology-3se-06af0c1736ae77c9), [mid-level-ontology-3se-06af0c1736f57ca0](https://www.3se.info/3se-onto/terms/mid-level-ontology-3se-06af0c1736f57ca0), [top-level-ontology-3se-06af0c17370c7695](https://www.3se.info/3se-onto/terms/top-level-ontology-3se-06af0c17370c7695) |
 | Close match | [concept-1087-2019-06ad7b97372770de](https://www.3se.info/3se-onto/terms/concept-1087-2019-06ad7b97372770de) |
+| Composed of | [information-3se-069bc4ea53337e0e](https://www.3se.info/3se-onto/terms/information-3se-069bc4ea53337e0e) |
 | Denotes | [entity-3se-06ad9ee61f8977f7](https://www.3se.info/3se-onto/terms/entity-3se-06ad9ee61f8977f7) |
 | Component of | [ontology-3se-06a494b0a17f7071](https://www.3se.info/3se-onto/terms/ontology-3se-06a494b0a17f7071) |
 | Elaborated by | [understanding-3se-06b0b3c6d027736a](https://www.3se.info/3se-onto/terms/understanding-3se-06b0b3c6d027736a) |
@@ -3546,12 +3547,12 @@ graph TD
     N2 -.->|allocates| N9
     N2 -.->|allocates| N17
     N15 -.->|allocates| N12
-    N17 -.->|allocates| N13
-    N17 -.->|allocates| N9
-    N16 -.->|allocates| N11
     N3 -.->|allocates| N17
     N8 -.->|allocates| N9
+    N16 -.->|allocates| N11
     N13 -.->|allocates| N9
+    N17 -.->|allocates| N13
+    N17 -.->|allocates| N9
 ```
 
 **Architecture**
@@ -4016,10 +4017,10 @@ graph TD
     N5 -->|composed of| N2
     N5 -.->|allocates| N12
     N5 -.->|allocates| N13
-    N11 -.->|allocates| N10
     N3 -.->|allocates| N11
-    N7 -.->|allocates| N10
     N6 -.->|allocates| N13
+    N7 -.->|allocates| N10
+    N11 -.->|allocates| N10
 ```
 
 *Created: 2026-03-22 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -7020,7 +7021,7 @@ graph TD
 | Subclass of | [exchange-3se-069bc4ea5316749f](https://www.3se.info/3se-onto/terms/exchange-3se-069bc4ea5316749f) |
 | Superclass of | [work-product-3se-06a35018276471ea](https://www.3se.info/3se-onto/terms/work-product-3se-06a35018276471ea) |
 | Composed of | [data-3se-069bc4ea52e671c7](https://www.3se.info/3se-onto/terms/data-3se-069bc4ea52e671c7) |
-| Component of | [knowledge-3se-06a495136cc37a0c](https://www.3se.info/3se-onto/terms/knowledge-3se-06a495136cc37a0c) |
+| Component of | [concept-3se-06ad7bc343be7f66](https://www.3se.info/3se-onto/terms/concept-3se-06ad7bc343be7f66) |
 
 **Classification**
 
@@ -7699,18 +7700,18 @@ graph TD
 
 ![reviewed](https://img.shields.io/badge/status-reviewed-blue)
 
-> Set of information:
-(1) in which the relationships between the information are explained,
+> Set of ontologies:
+(1) in which the relationships between the concepts are explained,
 (2) that is held to be true by domain experts, who define its conditions of application and subject it to their review,
-(3) whose relevance is justified using evaluation method specific to the domain.
+(3) whose relevance is justified using an evaluation method specific to the domain.
 
 | Relation | Terms |
 |---|---|
-| Related | [ontology-3se-06a494b0a17f7071](https://www.3se.info/3se-onto/terms/ontology-3se-06a494b0a17f7071), [thesaurus-3se-06ad652e5f2573f4](https://www.3se.info/3se-onto/terms/thesaurus-3se-06ad652e5f2573f4), [concept-3se-06ad7bc343be7f66](https://www.3se.info/3se-onto/terms/concept-3se-06ad7bc343be7f66), [domain-ontology-3se-06af0c1736ae77c9](https://www.3se.info/3se-onto/terms/domain-ontology-3se-06af0c1736ae77c9), [mid-level-ontology-3se-06af0c1736f57ca0](https://www.3se.info/3se-onto/terms/mid-level-ontology-3se-06af0c1736f57ca0), [top-level-ontology-3se-06af0c17370c7695](https://www.3se.info/3se-onto/terms/top-level-ontology-3se-06af0c17370c7695) |
+| Related | [thesaurus-3se-06ad652e5f2573f4](https://www.3se.info/3se-onto/terms/thesaurus-3se-06ad652e5f2573f4), [concept-3se-06ad7bc343be7f66](https://www.3se.info/3se-onto/terms/concept-3se-06ad7bc343be7f66), [domain-ontology-3se-06af0c1736ae77c9](https://www.3se.info/3se-onto/terms/domain-ontology-3se-06af0c1736ae77c9), [mid-level-ontology-3se-06af0c1736f57ca0](https://www.3se.info/3se-onto/terms/mid-level-ontology-3se-06af0c1736f57ca0), [top-level-ontology-3se-06af0c17370c7695](https://www.3se.info/3se-onto/terms/top-level-ontology-3se-06af0c17370c7695) |
 | Broad match | [knowledge-30401-2018-06a495136c807dfd](https://www.3se.info/3se-onto/terms/knowledge-30401-2018-06a495136c807dfd) |
-| Composed of | [information-3se-069bc4ea53337e0e](https://www.3se.info/3se-onto/terms/information-3se-069bc4ea53337e0e) |
+| Composed of | [ontology-3se-06a494b0a17f7071](https://www.3se.info/3se-onto/terms/ontology-3se-06a494b0a17f7071) |
 
-*Created: 2026-07-04 · Modified: 2026-12-20 · Creator: @rcasteran*
+*Created: 2026-07-04 · Modified: 2026-12-25 · Creator: @rcasteran*
 
 ---
 
@@ -8112,10 +8113,10 @@ graph TD
 
 | Relation | Terms |
 |---|---|
-| Related | [knowledge-3se-06a495136cc37a0c](https://www.3se.info/3se-onto/terms/knowledge-3se-06a495136cc37a0c) |
 | Superclass of | [domain-ontology-3se-06af0c1736ae77c9](https://www.3se.info/3se-onto/terms/domain-ontology-3se-06af0c1736ae77c9), [mid-level-ontology-3se-06af0c1736f57ca0](https://www.3se.info/3se-onto/terms/mid-level-ontology-3se-06af0c1736f57ca0), [top-level-ontology-3se-06af0c17370c7695](https://www.3se.info/3se-onto/terms/top-level-ontology-3se-06af0c17370c7695) |
 | Close match | [ontology-24765-2017-06a494b0a1517439](https://www.3se.info/3se-onto/terms/ontology-24765-2017-06a494b0a1517439) |
 | Composed of | [concept-3se-06ad7bc343be7f66](https://www.3se.info/3se-onto/terms/concept-3se-06ad7bc343be7f66) |
+| Component of | [knowledge-3se-06a495136cc37a0c](https://www.3se.info/3se-onto/terms/knowledge-3se-06a495136cc37a0c) |
 
 **Classification**
 
@@ -8468,11 +8469,11 @@ graph TD
     N10 -.->|allocates| N7
     N10 -.->|allocates| N9
     N10 -.->|allocates| N6
+    N2 -.->|allocates| N9
     N5 -.->|allocates| N3
+    N8 -.->|allocates| N9
     N11 -.->|allocates| N8
     N11 -.->|allocates| N9
-    N8 -.->|allocates| N9
-    N2 -.->|allocates| N9
 ```
 
 **Architecture**
@@ -10342,13 +10343,13 @@ graph TD
     N2 -.->|allocates| N11
     N5 -.->|allocates| N2
     N5 -.->|allocates| N3
+    N7 -.->|allocates| N2
+    N7 -.->|allocates| N3
     N3 -.->|allocates| N8
     N3 -.->|allocates| N10
     N3 -.->|allocates| N11
     N6 -.->|allocates| N2
     N6 -.->|allocates| N3
-    N7 -.->|allocates| N2
-    N7 -.->|allocates| N3
 ```
 
 *Created: 2026-03-17 · Modified: 2026-10-16 · Creator: @rcasteran*
@@ -16736,10 +16737,10 @@ graph TD
     N7 -.->|allocates| N13
     N7 -.->|allocates| N14
     N7 -.->|can be| N3
-    N4 -.->|allocates| N11
-    N5 -.->|allocates| N4
-    N8 -.->|allocates| N13
     N6 -.->|allocates| N4
+    N4 -.->|allocates| N11
+    N8 -.->|allocates| N13
+    N5 -.->|allocates| N4
 ```
 
 *Created: 2026-03-21 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -18378,16 +18379,16 @@ graph TD
     N18 -.->|exposes| N36
     N28 -->|subclass of| N31
     N3 -->|subclass of| N31
-    N17 -.->|allocates| N12
-    N34 -.->|allocates| N2
-    N30 -->|subclass of| N32
-    N2 -->|subclass of| N32
-    N10 -.->|allocates| N5
     N36 -.->|allocates| N24
+    N30 -->|subclass of| N32
+    N17 -.->|allocates| N12
+    N10 -.->|allocates| N5
+    N2 -->|subclass of| N32
     N22 -.->|exposes| N35
-    N19 -.->|allocates| N25
-    N27 -.->|allocates| N24
     N29 -.->|allocates| N30
+    N27 -.->|allocates| N24
+    N34 -.->|allocates| N2
+    N19 -.->|allocates| N25
 ```
 
 *Created: 2026-09-17 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -20277,14 +20278,14 @@ graph TD
     N11 -.->|can be| N10
     N10 -.->|exposes| N8
     N11 -.->|exposes| N6
-    N14 -.->|allocates| N13
-    N16 -.->|exposes| N1
-    N16 -.->|allocates| N5
-    N2 -.->|allocates| N4
-    N3 -.->|allocates| N4
     N15 -.->|allocates| N13
     N7 -.->|allocates| N2
     N7 -.->|allocates| N4
+    N2 -.->|allocates| N4
+    N14 -.->|allocates| N13
+    N16 -.->|exposes| N1
+    N16 -.->|allocates| N5
+    N3 -.->|allocates| N4
 ```
 
 *Created: 2026-04-01 · Modified: 2026-09-11 · Creator: @rcasteran*
@@ -21016,20 +21017,20 @@ graph TD
     N2 -->|subclass of| N35
     N23 -->|subclass of| N36
     N3 -->|subclass of| N36
-    N27 -.->|allocates| N18
-    N38 -.->|allocates| N2
-    N31 -.->|allocates| N24
-    N31 -.->|allocates| N37
-    N29 -.->|allocates| N21
+    N11 -.->|allocates| N4
+    N11 -.->|allocates| N2
     N6 -.->|allocates| N37
     N6 -.->|allocates| N2
     N34 -.->|allocates| N2
-    N30 -.->|allocates| N20
+    N31 -.->|allocates| N24
+    N31 -.->|allocates| N37
+    N38 -.->|allocates| N2
     N10 -.->|exposes| N16
     N10 -.->|allocates| N28
     N10 -.->|allocates| N4
-    N11 -.->|allocates| N4
-    N11 -.->|allocates| N2
+    N30 -.->|allocates| N20
+    N27 -.->|allocates| N18
+    N29 -.->|allocates| N21
 ```
 
 *Created: 2026-04-26 · Modified: 2026-11-08 · Creator: @rcasteran*
@@ -21651,11 +21652,11 @@ graph TD
     N2 -.->|allocates| N16
     N2 -.->|can be| N1
     N14 -.->|allocates| N10
-    N16 -.->|allocates| N11
-    N16 -.->|allocates| N13
-    N4 -.->|allocates| N8
     N15 -.->|allocates| N9
     N11 -.->|allocates| N13
+    N4 -.->|allocates| N8
+    N16 -.->|allocates| N11
+    N16 -.->|allocates| N13
 ```
 
 *Created: 2026-03-22 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -22253,18 +22254,18 @@ graph TD
     N20 -.->|allocates| N23
     N24 -.->|represented by| N20
     N25 -.->|represented by| N20
-    N17 -.->|allocates| N21
-    N17 -.->|allocates| N22
     N22 -.->|allocates| N6
-    N19 -.->|allocates| N10
-    N19 -.->|allocates| N11
-    N15 -.->|allocates| N10
-    N25 -.->|allocates| N22
-    N25 -.->|allocates| N23
     N21 -.->|allocates| N4
     N21 -.->|allocates| N6
+    N19 -.->|allocates| N10
+    N19 -.->|allocates| N11
     N24 -.->|allocates| N22
     N24 -.->|allocates| N23
+    N15 -.->|allocates| N10
+    N17 -.->|allocates| N21
+    N17 -.->|allocates| N22
+    N25 -.->|allocates| N22
+    N25 -.->|allocates| N23
     N2 -.->|allocates| N8
     N2 -.->|allocates| N10
     N2 -.->|allocates| N12
@@ -23177,31 +23178,31 @@ graph TD
     N41 -.->|allocates| N36
     N41 -.->|allocates| N43
     N41 -.->|allocates| N40
-    N9 -.->|allocates| N17
-    N9 -.->|allocates| N18
-    N43 -.->|allocates| N39
-    N43 -.->|allocates| N10
-    N13 -.->|allocates| N17
-    N13 -.->|allocates| N8
+    N24 -.->|allocates| N15
+    N24 -.->|allocates| N10
     N15 -.->|allocates| N8
     N15 -.->|allocates| N10
-    N30 -.->|allocates| N20
-    N30 -.->|allocates| N17
-    N39 -.->|allocates| N10
-    N8 -.->|allocates| N17
-    N29 -.->|allocates| N20
-    N29 -.->|allocates| N17
-    N20 -.->|allocates| N17
     N14 -.->|allocates| N17
     N14 -.->|allocates| N18
     N14 -.->|allocates| N9
+    N39 -.->|allocates| N10
     N23 -.->|allocates| N13
     N23 -.->|allocates| N15
-    N24 -.->|allocates| N15
-    N24 -.->|allocates| N10
+    N8 -.->|allocates| N17
+    N30 -.->|allocates| N20
+    N30 -.->|allocates| N17
+    N13 -.->|allocates| N17
+    N13 -.->|allocates| N8
     N42 -.->|allocates| N31
     N42 -.->|allocates| N37
     N42 -.->|allocates| N39
+    N20 -.->|allocates| N17
+    N29 -.->|allocates| N20
+    N29 -.->|allocates| N17
+    N43 -.->|allocates| N39
+    N43 -.->|allocates| N10
+    N9 -.->|allocates| N17
+    N9 -.->|allocates| N18
 ```
 
 *Created: 2026-08-21 · Modified: 2026-11-21 · Creator: @rcasteran*
