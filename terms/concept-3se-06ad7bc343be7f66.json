@@ -2,7 +2,7 @@
   "@context": "https://www.3se.info/3se-onto/contexts/term.context.jsonld",
   "@type": "skos:Concept",
   "title": "Concept - 3SE",
-  "description": "Unit of knowledge created by a unique combination of characteristics, belonging to the 3SE ontology (intensional) and denoting exactly one entity represented in a conceptual model (extensional).",
+  "description": "Unit of knowledge created by a unique combination of characteristics, belonging to an ontology (intensional) and denoting exactly one entity represented in a conceptual model (extensional).",
   "status": "reviewed",
   "closeMatch": [
     "https://www.3se.info/3se-onto/terms/concept-1087-2019-06ad7b97372770de"
@@ -60,10 +60,9 @@
             "@id": "https://www.3se.info/3se-onto/terms/concept-3se-06ad7bc343be7f66"
           }
         },
-        "sh:qualifiedMinCount": 1,
-        "sh:qualifiedMaxCount": 1
+        "sh:qualifiedMinCount": 1
       },
-      "sh:message": "An entity is denoted by exactly one concept."
+      "sh:message": "An entity is denoted by at least one concept."
     }
   ],
   "entryCreated": "2026-10-20",

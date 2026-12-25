@@ -484,7 +484,7 @@ def build_denoted_by_index(terms: list[dict]) -> dict[str, list[dict]]:
     """
     Return a mapping of URI -> list of term entries that declare that URI
     as their denotes target. Inverse: if A denotes B, then B is denoted by A.
-    Note: denotes is a scalar string (bijective), not an array.
+    Note: denotes is a scalar string (functional), not an array.
     """
     index: dict[str, list[dict]] = {}
     for term in terms:

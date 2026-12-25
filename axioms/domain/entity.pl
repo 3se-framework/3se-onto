@@ -14,7 +14,7 @@ violation(entity_instantiated_by_non_thing(E, T)) :-
     is_instantiated_by(E, T),
     \+ is_a(T, 'thing-3se').
 
-% An entity is denoted by a concept (denotes is bijective, see domain/concept.pl).
+% An entity is denoted by a concept (see domain/concept.pl).
 
 violation(entity_without_concept(E)) :-
     is_a(E, 'entity-3se'),

@@ -163,7 +163,7 @@ CONTEXT_CAUSAL_RELATION_LABELS: dict[str, str] = {
 }
 
 # Human-readable labels for denotation/instantiation/elaboration relation fields rendered on term pages.
-# denotes is a scalar string (bijective); isInstantiatedBy is an array (many-to-many);
+# denotes is a scalar string (functional); isInstantiatedBy is an array (many-to-many);
 # elaborates is a scalar string (the term Concept); expresses is a scalar string
 # (the term Understanding).
 DENOTATION_RELATION_LABELS: dict[str, str] = {
@@ -549,7 +549,7 @@ def build_denoted_by_index(terms: list[dict]) -> dict[str, list[dict]]:
     """
     Return a mapping of URI -> list of term entries that declare that URI
     as their denotes target. Inverse: if A denotes B, then B is denoted by A.
-    Note: denotes is a scalar string (bijective), not an array.
+    Note: denotes is a scalar string (functional), not an array.
     """
     index: dict[str, list[dict]] = {}
     for term in terms:

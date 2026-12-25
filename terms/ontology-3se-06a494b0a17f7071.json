@@ -7,6 +7,31 @@
   "closeMatch": [
     "https://www.3se.info/3se-onto/terms/ontology-24765-2017-06a494b0a1517439"
   ],
+  "isComposedOf": [
+    "https://www.3se.info/3se-onto/terms/concept-3se-06ad7bc343be7f66"
+  ],
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/ontology-3se-06a494b0a17f7071#concept-composition",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/ontology-3se-06a494b0a17f7071"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/is-composed-of-3se-069c8410612d7439"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/concept-3se-06ad7bc343be7f66"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "An ontology is composed of at least one concept."
+    }
+  ],
   "@id": "https://www.3se.info/3se-onto/terms/ontology-3se-06a494b0a17f7071",
   "entryCreated": "2026-07-04",
   "entryModified": "2026-11-21",
