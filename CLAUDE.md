@@ -1,11 +1,11 @@
 # 3SE Ontology
 
-Data-only repo: the 3SE ontology as JSON-LD entries (SKOS), plus Python scripts that validate, enrich and publish them. See `README.md` for the concepts (SKOS match relations, BFO/RO alignment, domains, status lifecycle, releases).
+Data-only repo: the 3SE ontology as JSON-LD entries (SKOS), plus Python scripts that verify, enrich and publish them. See `README.md` for the concepts (SKOS match relations, BFO/RO alignment, domains, status lifecycle, releases).
 
 ## Layout
 
 ```
-.github/workflows/  — CI: validate (+ inject), generate glossary, deploy site, release site
+.github/workflows/  — CI: verify (+ inject), generate glossary, deploy site, release site
 axioms/             — SWI-Prolog axioms (entry point: load.pl, then ?- check.)
   facts.pl            generated from terms/, not committed
   report.pl           violation/1, warning/1 (multifile) and check/0
@@ -16,12 +16,12 @@ contexts/           — JSON-LD context per entry type (term, property, referenc
 domains/            — one file per engineering domain (skos:Collection)
 properties/         — one file per typed relation (allocates, produces, isResponsibleFor, ...)
 references/         — one file per bibliographic reference
-schemas/            — JSON Schema per entry type; validate_glossary.py applies them plus extra checks
-scripts/            — validation, injection, generation and status scripts (see Commands)
+schemas/            — JSON Schema per entry type; verify_glossary.py applies them plus extra checks
+scripts/            — verification, injection, generation and status scripts (see Commands)
 terms/              — one file per term, 3SE and external (standards, BFO, ...)
                       roles, analyses, breakdown structures and conceptual models are all terms
 glossary.md         — generated, do not edit by hand
-_site/              — generated site build, gitignored; _site/shapes/ holds the SHACL files 3se-mcp validates models against
+_site/              — generated site build, gitignored; _site/shapes/ holds the SHACL files 3se-mcp verifies models against
 graph_out.json      — untracked scratch output, ignore it
 requirements.txt    — Python dependencies for the scripts
 README.md           — concepts, domains, releases, status lifecycle
@@ -41,7 +41,7 @@ README.md           — concepts, domains, releases, status lifecycle
 
 **Always ask the user before editing any of these fields or running the scripts that inject them.** Describe what you intend to change and wait for confirmation.
 
-`entryCreated`, `entryModified`, `entryCreator`, `entryContributor` (from git history), `@id`, and many link fields are injected by the `Validate glossary entries` workflow on every push to `terms|references|properties|domains`, which commits back as `main: inject missing ids, dates and contributors [skip ci]`. In particular:
+`entryCreated`, `entryModified`, `entryCreator`, `entryContributor` (from git history), `@id`, and many link fields are injected by the `Verify glossary entries` workflow on every push to `terms|references|properties|domains`, which commits back as `main: inject missing ids, dates and contributors [skip ci]`. In particular:
 
 - `inject_3se_links.py` adds/prunes `related` between 3SE terms based on whether a term's title appears in another's description. Mentioning a concept by its exact name in a description creates a link; removing the mention removes it.
 - `inject_analysis_roles.py` copies a role's `isResponsibleFor` / `isAccountableFor` / `isSupporting` from an analysis to that analysis's breakdown structures and conceptual models (taken from the analysis's `related`).
@@ -57,7 +57,7 @@ So to change role responsibilities, edit the role's `isAccountableFor`/`isSuppor
 Run from the repo root (scripts use relative `terms/` paths). `pip install -r requirements.txt` first.
 
 ```bash
-python scripts/validate_glossary.py          # must pass; CI blocks on it
+python scripts/verify_glossary.py          # must pass; CI blocks on it
 python scripts/inject_analysis_roles.py && python scripts/inject_responsible_roles.py
 python scripts/generate_glossary.py          # glossary.md (CI: workflow_dispatch "Generate glossary")
 python scripts/generate_site.py              # _site/ (published via GitHub Pages), incl. _site/shapes/
@@ -67,9 +67,9 @@ python scripts/generate_prolog.py            # axioms/facts.pl (CI regenerates i
 swipl -q -g check -t halt axioms/load.pl   # lists violations and warnings; exit 1 on a violation (CI step)
 ```
 
-On Windows set `PYTHONIOENCODING=utf-8` for `validate_glossary.py`, or it crashes on its ✓/─ characters.
+On Windows set `PYTHONIOENCODING=utf-8` for `verify_glossary.py`, or it crashes on its ✓/─ characters.
 
-CI order is validate → inject_uuids → inject_ids → inject_shape_ids → inject_uris → inject_3se_links → inject_analysis_roles → inject_responsible_roles → inject_dates → inject_contributors → commit → generate_prolog → swipl check (fails on a violation). There are no tests beyond validation.
+CI order is verify → inject_uuids → inject_ids → inject_shape_ids → inject_uris → inject_3se_links → inject_analysis_roles → inject_responsible_roles → inject_dates → inject_contributors → commit → generate_prolog → swipl check (fails on a violation). There are no tests beyond validation.
 
 ## Releases
 

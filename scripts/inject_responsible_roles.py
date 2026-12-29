@@ -26,7 +26,7 @@
 # same result. Only role files that actually change are written back to disk.
 #
 # Run this script after inject_analysis_roles.py and before
-# validate_glossary.py.
+# verify_glossary.py.
 
 import json
 import sys

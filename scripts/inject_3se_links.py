@@ -19,7 +19,7 @@
 #     concept name does not appear in the target's description.
 #   - Links on non-3SE terms are never touched.
 #
-# Run this script after inject_uris.py and before validate_glossary.py.
+# Run this script after inject_uris.py and before verify_glossary.py.
 # Requires: inflect, nltk (with punkt_tab and averaged_perceptron_tagger_eng data)
 
 import json

@@ -1,4 +1,4 @@
-name: Validate glossary entries
+name: Verify glossary entries
 
 on:
   workflow_dispatch:
@@ -12,8 +12,8 @@ on:
       - "scripts/generate_prolog.py"
 
 jobs:
-  validate:
-    name: Validate glossary elements, inject attributes & commit
+  verify:
+    name: Verify glossary elements, inject attributes & commit
     runs-on: ubuntu-latest
 
     permissions:
@@ -42,12 +42,12 @@ jobs:
           pip install --upgrade pip
           pip install -r requirements.txt
 
-      # ── Validation (runs first, blocks everything if it fails) ──
+      # ── Verification (runs first, blocks everything if it fails) ──
 
-      - name: Validate all entries
-        run: python scripts/validate_glossary.py
+      - name: Verify all entries
+        run: python scripts/verify_glossary.py
 
-      # ── Injection (runs only if validation passed) ──
+      # ── Injection (runs only if verification passed) ──
 
       - name: Inject UUIDs and rename files
         run: python scripts/inject_uuids.py

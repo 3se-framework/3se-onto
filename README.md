@@ -99,7 +99,7 @@ scripts/        — CI/CD pipeline scripts
 .github/        — GitHub Actions workflows
 ```
 
-Each entry is a JSON-LD file conforming to the `skos:Concept` type, identified by a time-ordered UUIDv7-suffixed slug URI under `https://www.3se.info/3se-onto/`. Fields are validated automatically on every push.
+Each entry is a JSON-LD file conforming to the `skos:Concept` type, identified by a time-ordered UUIDv7-suffixed slug URI under `https://www.3se.info/3se-onto/`. Fields are verified automatically on every push.
 
 ## Releases
 
@@ -107,7 +107,7 @@ The ontology is published continuously at [www.3se.info/3se-onto/](https://www.3
 
 All shapes are displayed as an interactive graph at [www.3se.info/3se-onto/shapes/](https://www.3se.info/3se-onto/shapes/): classes are the nodes, the constrained relations the edges (solid when at least one value is required), plus the `subClassOf` links (hollow arrow) along which shapes are inherited, with a search, a filter by relation and a panel listing the shapes of the selected class. Each term page opens with a "Shapes" section showing the same graph limited to the shapes that involve that term.
 
-The SHACL files that models built with the ontology are validated against (e.g. by `3se-mcp`) are generated from the `hasShape` field of the terms and published with the site, in Turtle: `https://www.3se.info/3se-onto/shapes/3se-shapes.ttl` (the shapes) and `https://www.3se.info/3se-onto/shapes/3se-vocabulary.ttl` (the terms as classes and the typed properties, each labelled with its title, with the class hierarchy, so that a shape targeting a class also applies to the instances of its subclasses; give it to the validator with the shapes, e.g. `pyshacl -s 3se-shapes.ttl -e 3se-vocabulary.ttl model.ttl`; its labels give the IRI of each term and property, to type the elements of a model and name its relations). Each release snapshot carries its own copy under `<major>-<minor>/shapes/`.
+The SHACL files that models built with the ontology are verified against (e.g. by `3se-mcp`) are generated from the `hasShape` field of the terms and published with the site, in Turtle: `https://www.3se.info/3se-onto/shapes/3se-shapes.ttl` (the shapes) and `https://www.3se.info/3se-onto/shapes/3se-vocabulary.ttl` (the terms as classes and the typed properties, each labelled with its title, with the class hierarchy, so that a shape targeting a class also applies to the instances of its subclasses; give it to the validator with the shapes, e.g. `pyshacl -s 3se-shapes.ttl -e 3se-vocabulary.ttl model.ttl`; its labels give the IRI of each term and property, to type the elements of a model and name its relations). Each release snapshot carries its own copy under `<major>-<minor>/shapes/`.
 
 Each release additionally gets a permanent, frozen snapshot at `https://www.3se.info/3se-onto/<major>-<minor>/` — e.g. [www.3se.info/3se-onto/1-0/](https://www.3se.info/3se-onto/1-0/) for release `1.0`. A snapshot never changes once published: it captures the ontology exactly as it stood at that release's tag. Every page includes a version switcher for moving between the latest site and any past release.
 

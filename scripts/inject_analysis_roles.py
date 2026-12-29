@@ -18,7 +18,7 @@
 # Both rules are idempotent: running this script multiple times produces the
 # same result. Only role files that actually change are written back to disk.
 #
-# Run this script after inject_uris.py and before validate_glossary.py.
+# Run this script after inject_uris.py and before verify_glossary.py.
 
 import json
 import sys

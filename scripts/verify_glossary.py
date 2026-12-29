@@ -94,7 +94,7 @@ def _words_match(title_words: list[str], stem_words: list[str]) -> bool:
     )
 
 
-def validate_title_vs_stem(data: dict, stem: str) -> list[str]:
+def verify_title_vs_stem(data: dict, stem: str) -> list[str]:
     """
     Check that the concept name in the title is consistent with the concept
     name derived from the file stem. Only applies to 3SE terms (title ending
@@ -166,7 +166,7 @@ def _camel_to_kebab(name: str) -> str:
     return s.lower()
 
 
-def validate_property_title_vs_stem(data: dict, stem: str) -> list[str]:
+def verify_property_title_vs_stem(data: dict, stem: str) -> list[str]:
     """
     Check that the concept name in a property title is consistent with the
     concept name derived from the file stem.  Only applies to 3SE properties
@@ -213,14 +213,14 @@ def validate_property_title_vs_stem(data: dict, stem: str) -> list[str]:
     return errors
 
 
-def validate_is_referenced_by(
+def verify_is_referenced_by(
         data: dict,
         file_name: str,
         known_reference_uris: set[str],
 ) -> list[str]:
     """
     Check that every URI in isReferencedBy resolves to a known reference entry.
-    Returns a list of error messages (empty if all are valid).
+    Returns a list of error messages (empty if all are verified).
     """
     errors: list[str] = []
     is_referenced_by = data.get("isReferencedBy")
@@ -235,7 +235,7 @@ def validate_is_referenced_by(
     return errors
 
 
-def validate_id_base_iri(
+def verify_id_base_iri(
         data: dict,
         file_name: str,
         type_name: str,
@@ -279,7 +279,7 @@ SKOS_RELATION_FIELDS = [
 BREAKDOWN_STEM_RE = re.compile(r"-breakdown-structure-3se(?:-[0-9a-f]{16})?$")
 
 
-def validate_breakdown_structure(
+def verify_breakdown_structure(
         data: dict,
         file_name: str,
         terms_index: dict[str, dict],
@@ -328,7 +328,7 @@ def validate_breakdown_structure(
 ANALYSIS_BASE_URI = "https://www.3se.info/3se-onto/terms/analysis-3se-069b5a9129c37ebe"
 
 
-def validate_breakdown_analysis_link(
+def verify_breakdown_analysis_link(
         data: dict,
         file_name: str,
         terms_index: dict[str, dict],
@@ -362,7 +362,7 @@ def validate_breakdown_analysis_link(
         if isinstance(subclass_of, str):
             subclass_of = [subclass_of]
         if ANALYSIS_BASE_URI in subclass_of:
-            return errors  # found at least one — valid
+            return errors  # found at least one — verified
 
     errors.append(
         "breakdown structure has no related analysis — "
@@ -441,7 +441,7 @@ def is_analysis_or_subclass(
     return any(is_analysis_or_subclass(p, terms_index, seen) for p in parents)
 
 
-def validate_domain_members(
+def verify_domain_members(
         data: dict,
         file_name: str,
         terms_index: dict[str, dict],
@@ -454,7 +454,7 @@ def validate_domain_members(
 
     A domain with no members at all is allowed (some evaluation domains have
     no accountable analysis yet in 3se-onto) — this only prints a warning,
-    it does not fail validation.
+    it does not fail verification.
     """
     errors: list[str] = []
     members = data.get("members", [])
@@ -491,8 +491,7 @@ def collect_domain_member_uris(
     does (bare slug or full IRI, with or without a UUID suffix).
 
     Unresolvable member values are silently skipped here — they are already
-    reported by validate_domain_members when the domains directory itself is
-    validated.
+    reported by verify_domain_members when the domains directory itself is verified.
     """
     uris: set[str] = set()
     if not domains_dir.exists():
@@ -511,7 +510,7 @@ def collect_domain_member_uris(
     return uris
 
 
-def validate_analysis_domain_link(
+def verify_analysis_domain_link(
         data: dict,
         file_name: str,
         domain_member_uris: set[str],
@@ -520,11 +519,11 @@ def validate_analysis_domain_link(
     """
     For 3SE analysis terms (analysis-3se itself and any transitive subclass
     of it): warn if the term is not claimed as a 'members' entry by any
-    domain in domains/. This is the mirror of validate_domain_members — every
+    domain in domains/. This is the mirror of verify_domain_members — every
     domain member must be an analysis, and every analysis should ideally be
     claimed by a domain.
 
-    This only prints a warning; it never fails validation.
+    This only prints a warning; it never fails verification.
     """
     term_id = data.get("@id", file_name)
     stem = term_id.rstrip("/").rsplit("/", 1)[-1]
@@ -595,11 +594,11 @@ def collect_unrelated_non_se3_terms(terms_dir: Path) -> list[tuple[str, str]]:
 def main() -> int:
     total_errors = 0
 
-    # Collect all known reference URIs upfront so term validation can use them
+    # Collect all known reference URIs upfront so term verification can use them
     reference_dir = Path(DIRS["references"]["dir"])
     known_reference_uris = collect_reference_uris(reference_dir)
 
-    # Build a URI -> data index for all terms (needed for breakdown validation).
+    # Build a URI -> data index for all terms (needed for breakdown verification).
     # Terms are indexed by @id if present, and also by the URI derived from
     # the filename stem — so new terms that have not yet been through
     # inject_uuids.py (no @id) can still be resolved by their stem URI.
@@ -622,7 +621,7 @@ def main() -> int:
     terms_slug_index = build_terms_slug_index(terms_index)
 
     # Collect every analysis URI already claimed by a domain, so term
-    # validation can warn about analyses that no domain has picked up yet.
+    # verification can warn about analyses that no domain has picked up yet.
     domains_data_dir = Path(DIRS["domains"]["dir"])
     domain_member_uris = collect_domain_member_uris(domains_data_dir, terms_index, terms_slug_index)
 
@@ -655,7 +654,7 @@ def main() -> int:
             continue
 
         files = sorted(data_dir.glob("*.json"))
-        print(f"\n── Validating {type_name} ({len(files)} files) ──")
+        print(f"\n── Verifying {type_name} ({len(files)} files) ──")
 
         for file_path in files:
             data = load_json(file_path)
@@ -671,42 +670,42 @@ def main() -> int:
                 path = ".".join(str(p) for p in err.absolute_path) or "root"
                 file_errors.append(f"{path}: {err.message}")
 
-            # @id base IRI validation (all folder types)
+            # @id base IRI verification (all folder types)
             file_errors.extend(
-                validate_id_base_iri(data, file_path.name, type_name)
+                verify_id_base_iri(data, file_path.name, type_name)
             )
 
-            # Cross-reference and naming validations (terms only)
+            # Cross-reference and naming verifications (terms only)
             if type_name == "terms":
                 file_errors.extend(
-                    validate_is_referenced_by(data, file_path.name, known_reference_uris)
+                    verify_is_referenced_by(data, file_path.name, known_reference_uris)
                 )
                 file_errors.extend(
-                    validate_title_vs_stem(data, file_path.stem)
+                    verify_title_vs_stem(data, file_path.stem)
                 )
                 file_errors.extend(
-                    validate_breakdown_structure(data, file_path.name, terms_index)
+                    verify_breakdown_structure(data, file_path.name, terms_index)
                 )
                 file_errors.extend(
-                    validate_breakdown_analysis_link(data, file_path.name, terms_index)
+                    verify_breakdown_analysis_link(data, file_path.name, terms_index)
                 )
                 file_errors.extend(
-                    validate_analysis_domain_link(data, file_path.name, domain_member_uris, terms_index)
+                    verify_analysis_domain_link(data, file_path.name, domain_member_uris, terms_index)
                 )
 
-            # Naming validation (properties only)
+            # Naming verification (properties only)
             if type_name == "properties":
                 file_errors.extend(
-                    validate_property_title_vs_stem(data, file_path.stem)
+                    verify_property_title_vs_stem(data, file_path.stem)
                 )
 
-            # Naming and members validation (domains only)
+            # Naming and members verification (domains only)
             if type_name == "domains":
                 file_errors.extend(
-                    validate_title_vs_stem(data, file_path.stem)
+                    verify_title_vs_stem(data, file_path.stem)
                 )
                 file_errors.extend(
-                    validate_domain_members(data, file_path.name, terms_index, terms_slug_index)
+                    verify_domain_members(data, file_path.name, terms_index, terms_slug_index)
                 )
 
             if file_errors:
@@ -743,10 +742,10 @@ def main() -> int:
 
     print(f"\n{'─' * 40}")
     if total_errors > 0:
-        print(f"\n❌ Validation failed with {total_errors} error(s).")
+        print(f"\n❌ Verification failed with {total_errors} error(s).")
         return 1
 
-    print("\n✅ All files are valid.")
+    print("\n✅ All files are verified.")
     return 0
 
 
