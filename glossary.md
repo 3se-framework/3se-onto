@@ -1,6 +1,6 @@
 # 3SE Glossary
 
-*Generated on 2026-12-31 16:50 UTC*
+*Generated on 2026-12-31 17:09 UTC*
 
 This glossary contains **9 3SE domain(s)**, **473 3SE term(s)**, **122 other term(s)**, **28 3SE property(ies)**, **12 other property(ies)**, and **35 reference(s)**.
 
@@ -3662,13 +3662,13 @@ graph TD
     N2 -.->|allocates| N16
     N2 -.->|allocates| N9
     N2 -.->|allocates| N17
+    N3 -.->|allocates| N17
+    N13 -.->|allocates| N9
+    N8 -.->|allocates| N9
     N17 -.->|allocates| N13
     N17 -.->|allocates| N9
-    N8 -.->|allocates| N9
     N16 -.->|allocates| N11
     N15 -.->|allocates| N12
-    N13 -.->|allocates| N9
-    N3 -.->|allocates| N17
 ```
 
 **Architecture**
@@ -3975,8 +3975,8 @@ graph TD
     N5 -->|composed of| N2
     N5 -.->|allocates| N9
     N5 -.->|allocates| N3
-    N9 -.->|allocates| N3
     N6 -.->|allocates| N7
+    N9 -.->|allocates| N3
 ```
 
 *Created: 2026-04-24 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -4133,9 +4133,9 @@ graph TD
     N5 -->|composed of| N2
     N5 -.->|allocates| N12
     N5 -.->|allocates| N13
-    N11 -.->|allocates| N10
-    N6 -.->|allocates| N13
     N3 -.->|allocates| N11
+    N6 -.->|allocates| N13
+    N11 -.->|allocates| N10
     N7 -.->|allocates| N10
 ```
 
@@ -8588,11 +8588,11 @@ graph TD
     N10 -.->|allocates| N7
     N10 -.->|allocates| N9
     N10 -.->|allocates| N6
-    N8 -.->|allocates| N9
-    N5 -.->|allocates| N3
     N2 -.->|allocates| N9
+    N5 -.->|allocates| N3
     N11 -.->|allocates| N8
     N11 -.->|allocates| N9
+    N8 -.->|allocates| N9
 ```
 
 **Architecture**
@@ -9052,8 +9052,8 @@ graph TD
     N3 -->|composed of| N5
     N3 -.->|allocates| N10
     N3 -.->|allocates| N11
-    N4 -.->|allocates| N11
     N6 -.->|allocates| N9
+    N4 -.->|allocates| N11
 ```
 
 *Created: 2026-03-22 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -16712,8 +16712,8 @@ graph TD
     N4 -.->|can be| N3
     N3 -->|composed of| N4
     N3 -.->|allocates| N7
-    N7 -.->|allocates| N6
     N5 -.->|allocates| N6
+    N7 -.->|allocates| N6
 ```
 
 *Created: 2026-04-13 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -16857,9 +16857,9 @@ graph TD
     N7 -.->|allocates| N14
     N7 -.->|can be| N3
     N6 -.->|allocates| N4
-    N8 -.->|allocates| N13
-    N5 -.->|allocates| N4
     N4 -.->|allocates| N11
+    N5 -.->|allocates| N4
+    N8 -.->|allocates| N13
 ```
 
 *Created: 2026-03-21 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -18498,16 +18498,16 @@ graph TD
     N18 -.->|exposes| N36
     N28 -->|subclass of| N31
     N3 -->|subclass of| N31
+    N19 -.->|allocates| N25
     N34 -.->|allocates| N2
     N36 -.->|allocates| N24
-    N17 -.->|allocates| N12
-    N22 -.->|exposes| N35
     N29 -.->|allocates| N30
-    N10 -.->|allocates| N5
-    N19 -.->|allocates| N25
-    N27 -.->|allocates| N24
     N2 -->|subclass of| N32
     N30 -->|subclass of| N32
+    N10 -.->|allocates| N5
+    N27 -.->|allocates| N24
+    N22 -.->|exposes| N35
+    N17 -.->|allocates| N12
 ```
 
 *Created: 2026-09-17 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -20398,13 +20398,13 @@ graph TD
     N10 -.->|exposes| N8
     N11 -.->|exposes| N6
     N15 -.->|allocates| N13
-    N7 -.->|allocates| N2
-    N7 -.->|allocates| N4
+    N3 -.->|allocates| N4
+    N2 -.->|allocates| N4
     N16 -.->|exposes| N1
     N16 -.->|allocates| N5
-    N2 -.->|allocates| N4
     N14 -.->|allocates| N13
-    N3 -.->|allocates| N4
+    N7 -.->|allocates| N2
+    N7 -.->|allocates| N4
 ```
 
 *Created: 2026-04-01 · Modified: 2026-09-11 · Creator: @rcasteran*
@@ -21136,20 +21136,20 @@ graph TD
     N2 -->|subclass of| N35
     N23 -->|subclass of| N36
     N3 -->|subclass of| N36
-    N10 -.->|exposes| N16
-    N10 -.->|allocates| N28
-    N10 -.->|allocates| N4
+    N38 -.->|allocates| N2
     N11 -.->|allocates| N4
     N11 -.->|allocates| N2
     N31 -.->|allocates| N24
     N31 -.->|allocates| N37
+    N29 -.->|allocates| N21
+    N27 -.->|allocates| N18
     N30 -.->|allocates| N20
+    N10 -.->|exposes| N16
+    N10 -.->|allocates| N28
+    N10 -.->|allocates| N4
     N34 -.->|allocates| N2
     N6 -.->|allocates| N37
     N6 -.->|allocates| N2
-    N27 -.->|allocates| N18
-    N38 -.->|allocates| N2
-    N29 -.->|allocates| N21
 ```
 
 *Created: 2026-04-26 · Modified: 2026-11-08 · Creator: @rcasteran*
@@ -21770,12 +21770,12 @@ graph TD
     N2 -.->|allocates| N13
     N2 -.->|allocates| N16
     N2 -.->|can be| N1
+    N11 -.->|allocates| N13
     N16 -.->|allocates| N11
     N16 -.->|allocates| N13
-    N4 -.->|allocates| N8
     N15 -.->|allocates| N9
     N14 -.->|allocates| N10
-    N11 -.->|allocates| N13
+    N4 -.->|allocates| N8
 ```
 
 *Created: 2026-03-22 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -22025,10 +22025,10 @@ graph TD
 
 ### System validation engineer - 3SE
 
-![approved](https://img.shields.io/badge/status-approved-green)
+![draft](https://img.shields.io/badge/status-draft-lightgrey)
 
 > Role that is accountable for the stakeholder validation analysis and the system validation analysis.
-It contributes to the operational analysis, the system functional analysis, the functional architecture, the physical architecture, the system architecture, the product architecture, the service architecture, the system requirement analysis, the system element requirement analysis, the system attribute analysis, the risk analysis, the opportunity analysis, the epic analysis and the stakeholder requirement analysis.
+It contributes to the operational analysis, the interdependence analysis, the system functional analysis, the functional architecture, the physical architecture, the system architecture, the product architecture, the service architecture, the system requirement analysis, the system element requirement analysis, the system attribute analysis, the risk analysis, the opportunity analysis, the epic analysis and the stakeholder requirement analysis.
 
 | Relation | Terms |
 |---|---|
@@ -22044,7 +22044,7 @@ graph TD
     N1 -->|subclass of| N2
 ```
 
-*Created: 2026-03-25 · Modified: 2026-12-20 · Creator: @rcasteran*
+*Created: 2026-03-25 · Modified: 2026-12-31 · Creator: @rcasteran*
 
 ---
 
@@ -22373,19 +22373,19 @@ graph TD
     N20 -.->|allocates| N23
     N24 -.->|represented by| N20
     N25 -.->|represented by| N20
-    N15 -.->|allocates| N10
-    N25 -.->|allocates| N22
-    N25 -.->|allocates| N23
-    N17 -.->|allocates| N21
-    N17 -.->|allocates| N22
-    N22 -.->|allocates| N6
     N2 -.->|allocates| N8
     N2 -.->|allocates| N10
     N2 -.->|allocates| N12
+    N15 -.->|allocates| N10
     N21 -.->|allocates| N4
     N21 -.->|allocates| N6
+    N17 -.->|allocates| N21
+    N17 -.->|allocates| N22
     N24 -.->|allocates| N22
     N24 -.->|allocates| N23
+    N22 -.->|allocates| N6
+    N25 -.->|allocates| N22
+    N25 -.->|allocates| N23
     N19 -.->|allocates| N10
     N19 -.->|allocates| N11
 ```
@@ -23297,31 +23297,31 @@ graph TD
     N41 -.->|allocates| N36
     N41 -.->|allocates| N43
     N41 -.->|allocates| N40
-    N9 -.->|allocates| N17
-    N9 -.->|allocates| N18
-    N43 -.->|allocates| N39
-    N43 -.->|allocates| N10
-    N23 -.->|allocates| N13
-    N23 -.->|allocates| N15
     N24 -.->|allocates| N15
     N24 -.->|allocates| N10
-    N29 -.->|allocates| N20
-    N29 -.->|allocates| N17
-    N14 -.->|allocates| N17
-    N14 -.->|allocates| N18
-    N14 -.->|allocates| N9
     N8 -.->|allocates| N17
-    N20 -.->|allocates| N17
-    N39 -.->|allocates| N10
+    N43 -.->|allocates| N39
+    N43 -.->|allocates| N10
+    N30 -.->|allocates| N20
+    N30 -.->|allocates| N17
     N42 -.->|allocates| N31
     N42 -.->|allocates| N37
     N42 -.->|allocates| N39
     N13 -.->|allocates| N17
     N13 -.->|allocates| N8
-    N30 -.->|allocates| N20
-    N30 -.->|allocates| N17
+    N9 -.->|allocates| N17
+    N9 -.->|allocates| N18
+    N23 -.->|allocates| N13
+    N23 -.->|allocates| N15
+    N39 -.->|allocates| N10
     N15 -.->|allocates| N8
     N15 -.->|allocates| N10
+    N29 -.->|allocates| N20
+    N29 -.->|allocates| N17
+    N20 -.->|allocates| N17
+    N14 -.->|allocates| N17
+    N14 -.->|allocates| N18
+    N14 -.->|allocates| N9
 ```
 
 *Created: 2026-08-21 · Modified: 2026-11-21 · Creator: @rcasteran*
