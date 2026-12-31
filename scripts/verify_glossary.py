@@ -441,6 +441,48 @@ def is_analysis_or_subclass(
     return any(is_analysis_or_subclass(p, terms_index, seen) for p in parents)
 
 
+ROLE_DESCRIPTION_CLAUSES = {
+    "isAccountableFor": "accountable for",
+    "isSupporting": "contributes to",
+}
+
+
+def verify_role_description(
+        data: dict,
+        terms_index: dict[str, dict],
+) -> list[str]:
+    """
+    For roles: verify that every analysis in isAccountableFor / isSupporting is
+    named in the matching sentence of the description ("accountable for ..." /
+    "contributes to ...").
+
+    Breakdown structures and conceptual models are not analyses, so they are
+    ignored: they follow from the analyses (see inject_analysis_roles.py).
+    Returns a list of error messages.
+    """
+    errors: list[str] = []
+    description = data.get("description", "")
+
+    for field, lead in ROLE_DESCRIPTION_CLAUSES.items():
+        uris = data.get(field, [])
+        if isinstance(uris, str):
+            uris = [uris]
+        match = re.search(rf"\b{lead}\b([^.]*)", description, re.IGNORECASE)
+        clause = match.group(1) if match else ""
+
+        for uri in uris:
+            if not is_analysis_or_subclass(uri, terms_index):
+                continue
+            name = terms_index[uri].get("title", "").split(" - ", 1)[0]
+            if not re.search(rf"\b{re.escape(name)}\b", clause, re.IGNORECASE):
+                errors.append(
+                    f'description: "{name.lower()}" is in {field} but not listed '
+                    f'after "{lead}"'
+                )
+
+    return errors
+
+
 def verify_domain_members(
         data: dict,
         file_name: str,
@@ -691,6 +733,9 @@ def main() -> int:
                 )
                 file_errors.extend(
                     verify_analysis_domain_link(data, file_path.name, domain_member_uris, terms_index)
+                )
+                file_errors.extend(
+                    verify_role_description(data, terms_index)
                 )
 
             # Naming verification (properties only)
