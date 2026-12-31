@@ -1,6 +1,6 @@
 # 3SE Glossary
 
-*Generated on 2026-12-25 21:50 UTC*
+*Generated on 2026-12-31 16:50 UTC*
 
 This glossary contains **9 3SE domain(s)**, **473 3SE term(s)**, **122 other term(s)**, **28 3SE property(ies)**, **12 other property(ies)**, and **35 reference(s)**.
 
@@ -3662,13 +3662,13 @@ graph TD
     N2 -.->|allocates| N16
     N2 -.->|allocates| N9
     N2 -.->|allocates| N17
-    N8 -.->|allocates| N9
     N17 -.->|allocates| N13
     N17 -.->|allocates| N9
-    N13 -.->|allocates| N9
-    N3 -.->|allocates| N17
+    N8 -.->|allocates| N9
     N16 -.->|allocates| N11
     N15 -.->|allocates| N12
+    N13 -.->|allocates| N9
+    N3 -.->|allocates| N17
 ```
 
 **Architecture**
@@ -3975,8 +3975,8 @@ graph TD
     N5 -->|composed of| N2
     N5 -.->|allocates| N9
     N5 -.->|allocates| N3
-    N6 -.->|allocates| N7
     N9 -.->|allocates| N3
+    N6 -.->|allocates| N7
 ```
 
 *Created: 2026-04-24 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -4134,9 +4134,9 @@ graph TD
     N5 -.->|allocates| N12
     N5 -.->|allocates| N13
     N11 -.->|allocates| N10
+    N6 -.->|allocates| N13
     N3 -.->|allocates| N11
     N7 -.->|allocates| N10
-    N6 -.->|allocates| N13
 ```
 
 *Created: 2026-03-22 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -8589,10 +8589,10 @@ graph TD
     N10 -.->|allocates| N9
     N10 -.->|allocates| N6
     N8 -.->|allocates| N9
-    N11 -.->|allocates| N8
-    N11 -.->|allocates| N9
     N5 -.->|allocates| N3
     N2 -.->|allocates| N9
+    N11 -.->|allocates| N8
+    N11 -.->|allocates| N9
 ```
 
 **Architecture**
@@ -9983,10 +9983,10 @@ graph TD
 
 ### Product owner - 3SE
 
-![approved](https://img.shields.io/badge/status-approved-green)
+![draft](https://img.shields.io/badge/status-draft-lightgrey)
 
 > Role that is accountable for the feature analysis, the product analysis and the release analysis.
-It contributes to the value analysis, the goal analysis, the operational analysis, the interdependence analysis, the variability analysis, the risk analysis and the opportunity analysis.
+It contributes to the value analysis, the goal analysis, the operational analysis, the interdependence analysis, the variability analysis, the product architecture, the risk analysis and the opportunity analysis.
 Note: when the product is an asset, the product owner is also called asset owner
 
 | Relation | Terms |
@@ -10004,7 +10004,7 @@ graph TD
     N1 -->|subclass of| N2
 ```
 
-*Created: 2026-03-25 · Modified: 2026-12-20 · Creator: @rcasteran*
+*Created: 2026-03-25 · Modified: 2026-12-31 · Creator: @rcasteran*
 
 ---
 
@@ -10460,15 +10460,15 @@ graph TD
     N2 -.->|allocates| N9
     N2 -.->|allocates| N10
     N2 -.->|allocates| N11
-    N6 -.->|allocates| N2
-    N6 -.->|allocates| N3
     N5 -.->|allocates| N2
     N5 -.->|allocates| N3
+    N7 -.->|allocates| N2
+    N7 -.->|allocates| N3
     N3 -.->|allocates| N8
     N3 -.->|allocates| N10
     N3 -.->|allocates| N11
-    N7 -.->|allocates| N2
-    N7 -.->|allocates| N3
+    N6 -.->|allocates| N2
+    N6 -.->|allocates| N3
 ```
 
 *Created: 2026-03-17 · Modified: 2026-10-16 · Creator: @rcasteran*
@@ -13308,10 +13308,10 @@ graph TD
 
 ### Service owner - 3SE
 
-![approved](https://img.shields.io/badge/status-approved-green)
+![draft](https://img.shields.io/badge/status-draft-lightgrey)
 
 > Role that is accountable for the feature analysis, the service analysis and the release analysis.
-It contributes to the value analysis, the goal analysis, the operational analysis, the interdependence analysis, the variability analysis, the risk analysis and the opportunity analysis.
+It contributes to the value analysis, the goal analysis, the operational analysis, the interdependence analysis, the variability analysis, the service architecture, the risk analysis and the opportunity analysis.
 Note: when the service is an asset, the service owner is also called asset owner
 
 | Relation | Terms |
@@ -13329,7 +13329,7 @@ graph TD
     N1 -->|subclass of| N2
 ```
 
-*Created: 2026-03-25 · Modified: 2026-12-20 · Creator: @rcasteran*
+*Created: 2026-03-25 · Modified: 2026-12-31 · Creator: @rcasteran*
 
 ---
 
@@ -16712,8 +16712,8 @@ graph TD
     N4 -.->|can be| N3
     N3 -->|composed of| N4
     N3 -.->|allocates| N7
-    N5 -.->|allocates| N6
     N7 -.->|allocates| N6
+    N5 -.->|allocates| N6
 ```
 
 *Created: 2026-04-13 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -16856,10 +16856,10 @@ graph TD
     N7 -.->|allocates| N13
     N7 -.->|allocates| N14
     N7 -.->|can be| N3
-    N4 -.->|allocates| N11
-    N5 -.->|allocates| N4
     N6 -.->|allocates| N4
     N8 -.->|allocates| N13
+    N5 -.->|allocates| N4
+    N4 -.->|allocates| N11
 ```
 
 *Created: 2026-03-21 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -18499,15 +18499,15 @@ graph TD
     N28 -->|subclass of| N31
     N3 -->|subclass of| N31
     N34 -.->|allocates| N2
-    N30 -->|subclass of| N32
-    N22 -.->|exposes| N35
-    N2 -->|subclass of| N32
     N36 -.->|allocates| N24
+    N17 -.->|allocates| N12
+    N22 -.->|exposes| N35
     N29 -.->|allocates| N30
     N10 -.->|allocates| N5
     N19 -.->|allocates| N25
     N27 -.->|allocates| N24
-    N17 -.->|allocates| N12
+    N2 -->|subclass of| N32
+    N30 -->|subclass of| N32
 ```
 
 *Created: 2026-09-17 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -20397,14 +20397,14 @@ graph TD
     N11 -.->|can be| N10
     N10 -.->|exposes| N8
     N11 -.->|exposes| N6
-    N2 -.->|allocates| N4
+    N15 -.->|allocates| N13
     N7 -.->|allocates| N2
     N7 -.->|allocates| N4
-    N3 -.->|allocates| N4
-    N14 -.->|allocates| N13
-    N15 -.->|allocates| N13
     N16 -.->|exposes| N1
     N16 -.->|allocates| N5
+    N2 -.->|allocates| N4
+    N14 -.->|allocates| N13
+    N3 -.->|allocates| N4
 ```
 
 *Created: 2026-04-01 · Modified: 2026-09-11 · Creator: @rcasteran*
@@ -21136,20 +21136,20 @@ graph TD
     N2 -->|subclass of| N35
     N23 -->|subclass of| N36
     N3 -->|subclass of| N36
-    N31 -.->|allocates| N24
-    N31 -.->|allocates| N37
-    N27 -.->|allocates| N18
-    N30 -.->|allocates| N20
-    N38 -.->|allocates| N2
-    N6 -.->|allocates| N37
-    N6 -.->|allocates| N2
     N10 -.->|exposes| N16
     N10 -.->|allocates| N28
     N10 -.->|allocates| N4
     N11 -.->|allocates| N4
     N11 -.->|allocates| N2
-    N29 -.->|allocates| N21
+    N31 -.->|allocates| N24
+    N31 -.->|allocates| N37
+    N30 -.->|allocates| N20
     N34 -.->|allocates| N2
+    N6 -.->|allocates| N37
+    N6 -.->|allocates| N2
+    N27 -.->|allocates| N18
+    N38 -.->|allocates| N2
+    N29 -.->|allocates| N21
 ```
 
 *Created: 2026-04-26 · Modified: 2026-11-08 · Creator: @rcasteran*
@@ -21770,12 +21770,12 @@ graph TD
     N2 -.->|allocates| N13
     N2 -.->|allocates| N16
     N2 -.->|can be| N1
-    N4 -.->|allocates| N8
     N16 -.->|allocates| N11
     N16 -.->|allocates| N13
-    N11 -.->|allocates| N13
+    N4 -.->|allocates| N8
     N15 -.->|allocates| N9
     N14 -.->|allocates| N10
+    N11 -.->|allocates| N13
 ```
 
 *Created: 2026-03-22 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -22373,21 +22373,21 @@ graph TD
     N20 -.->|allocates| N23
     N24 -.->|represented by| N20
     N25 -.->|represented by| N20
-    N21 -.->|allocates| N4
-    N21 -.->|allocates| N6
+    N15 -.->|allocates| N10
+    N25 -.->|allocates| N22
+    N25 -.->|allocates| N23
     N17 -.->|allocates| N21
     N17 -.->|allocates| N22
-    N15 -.->|allocates| N10
     N22 -.->|allocates| N6
-    N24 -.->|allocates| N22
-    N24 -.->|allocates| N23
     N2 -.->|allocates| N8
     N2 -.->|allocates| N10
     N2 -.->|allocates| N12
+    N21 -.->|allocates| N4
+    N21 -.->|allocates| N6
+    N24 -.->|allocates| N22
+    N24 -.->|allocates| N23
     N19 -.->|allocates| N10
     N19 -.->|allocates| N11
-    N25 -.->|allocates| N22
-    N25 -.->|allocates| N23
 ```
 
 *Created: 2026-08-21 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -23297,31 +23297,31 @@ graph TD
     N41 -.->|allocates| N36
     N41 -.->|allocates| N43
     N41 -.->|allocates| N40
+    N9 -.->|allocates| N17
+    N9 -.->|allocates| N18
     N43 -.->|allocates| N39
     N43 -.->|allocates| N10
-    N15 -.->|allocates| N8
-    N15 -.->|allocates| N10
-    N13 -.->|allocates| N17
-    N13 -.->|allocates| N8
+    N23 -.->|allocates| N13
+    N23 -.->|allocates| N15
+    N24 -.->|allocates| N15
+    N24 -.->|allocates| N10
     N29 -.->|allocates| N20
     N29 -.->|allocates| N17
     N14 -.->|allocates| N17
     N14 -.->|allocates| N18
     N14 -.->|allocates| N9
+    N8 -.->|allocates| N17
+    N20 -.->|allocates| N17
+    N39 -.->|allocates| N10
     N42 -.->|allocates| N31
     N42 -.->|allocates| N37
     N42 -.->|allocates| N39
-    N20 -.->|allocates| N17
+    N13 -.->|allocates| N17
+    N13 -.->|allocates| N8
     N30 -.->|allocates| N20
     N30 -.->|allocates| N17
-    N8 -.->|allocates| N17
-    N23 -.->|allocates| N13
-    N23 -.->|allocates| N15
-    N9 -.->|allocates| N17
-    N9 -.->|allocates| N18
-    N24 -.->|allocates| N15
-    N24 -.->|allocates| N10
-    N39 -.->|allocates| N10
+    N15 -.->|allocates| N8
+    N15 -.->|allocates| N10
 ```
 
 *Created: 2026-08-21 · Modified: 2026-11-21 · Creator: @rcasteran*
