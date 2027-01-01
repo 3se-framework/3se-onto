@@ -1,6 +1,6 @@
 # 3SE Glossary
 
-*Generated on 2026-12-31 17:09 UTC*
+*Generated on 2027-01-01 14:22 UTC*
 
 This glossary contains **9 3SE domain(s)**, **473 3SE term(s)**, **122 other term(s)**, **28 3SE property(ies)**, **12 other property(ies)**, and **35 reference(s)**.
 
@@ -1067,7 +1067,7 @@ graph TD
 
 ### Analysis - 3SE
 
-![draft](https://img.shields.io/badge/status-draft-lightgrey)
+![reviewed](https://img.shields.io/badge/status-reviewed-blue)
 
 > Evaluation method of an entity using a set of model and calculation.
 
@@ -1195,7 +1195,7 @@ graph TD
 
 *R: responsible · A: accountable · S: supporting · -: none*
 
-*Created: 2026-03-14 · Modified: 2026-12-25 · Creator: @rcasteran*
+*Created: 2026-03-14 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -1593,7 +1593,7 @@ graph TD
 
 ### Catalogue - 3SE
 
-![reviewed](https://img.shields.io/badge/status-reviewed-blue)
+![approved](https://img.shields.io/badge/status-approved-green)
 
 > A structured collection of things which instantiate an entity, that is organized into categories and identified for the purpose of selection, reference or traceability.
 
@@ -1601,7 +1601,7 @@ graph TD
 |---|---|
 | Related | [entity-3se-06ad9ee61f8977f7](https://www.3se.info/3se-onto/terms/entity-3se-06ad9ee61f8977f7), [thing-3se-06ad9ee61fdb7a73](https://www.3se.info/3se-onto/terms/thing-3se-06ad9ee61fdb7a73) |
 
-*Created: 2026-10-22 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-10-22 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -2078,7 +2078,7 @@ graph TD
 
 ### Demonstration - 3SE
 
-![draft](https://img.shields.io/badge/status-draft-lightgrey)
+![reviewed](https://img.shields.io/badge/status-reviewed-blue)
 
 > Evaluation method of an entity under a set of validation case in its context of use.
 
@@ -2087,13 +2087,13 @@ graph TD
 | Related | [validation-case-3se-069b5b3d9ee67de5](https://www.3se.info/3se-onto/terms/validation-case-3se-069b5b3d9ee67de5), [context-3se-069c1b6f066d7c1e](https://www.3se.info/3se-onto/terms/context-3se-069c1b6f066d7c1e), [entity-3se-06ad9ee61f8977f7](https://www.3se.info/3se-onto/terms/entity-3se-06ad9ee61f8977f7) |
 | Related match | [demonstration-24765-2017-069b5a9129cd7349](https://www.3se.info/3se-onto/terms/demonstration-24765-2017-069b5a9129cd7349) |
 
-*Created: 2026-03-14 · Modified: 2026-12-25 · Creator: @rcasteran*
+*Created: 2026-03-14 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
 ### Diagram - 3SE
 
-![draft](https://img.shields.io/badge/status-draft-lightgrey)
+![reviewed](https://img.shields.io/badge/status-reviewed-blue)
 
 > Logically coherent visual representation of a view, using selected graphical icons and conventions from an associated design language, to be used for visualizing the elements of the view, their relations and their properties.
 
@@ -2102,13 +2102,13 @@ graph TD
 | Related | [view-3se-06a0993aed6d7ad2](https://www.3se.info/3se-onto/terms/view-3se-06a0993aed6d7ad2) |
 | Close match | [diagram-24765-2017-06af8d4a7eed7693](https://www.3se.info/3se-onto/terms/diagram-24765-2017-06af8d4a7eed7693) |
 
-*Created: 2026-11-14 · Modified: 2026-11-14 · Creator: @rcasteran*
+*Created: 2026-11-14 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
 ### Domain ontology - 3SE
 
-![reviewed](https://img.shields.io/badge/status-reviewed-blue)
+![approved](https://img.shields.io/badge/status-approved-green)
 
 > Definition of a set of concepts within a domain of knowledge and the relationships that hold between them.
 
@@ -2129,13 +2129,13 @@ graph TD
     N1 -->|subclass of| N2
 ```
 
-*Created: 2026-07-04 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-07-04 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
 ### Emergent system activity - 3SE
 
-![draft](https://img.shields.io/badge/status-draft-lightgrey)
+![reviewed](https://img.shields.io/badge/status-reviewed-blue)
 
 > Set of cohesive system functions arising from the interplay of system activities with interdependent activities or interdependent system activities, performed by none of them on its own, which transforms incoming exchanges into outgoing exchanges.
 
@@ -2172,13 +2172,13 @@ graph TD
     N1 -.->|allocates| N2
 ```
 
-*Created: 2026-11-12 · Modified: 2026-12-20 · Creator: @rcasteran*
+*Created: 2026-11-12 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
 ### Emergent system attribute - 3SE
 
-![draft](https://img.shields.io/badge/status-draft-lightgrey)
+![reviewed](https://img.shields.io/badge/status-reviewed-blue)
 
 > A system attribute that the system of interest exhibits only through the interplay of its system activities with interdependent activities or interdependent system activities, and that none of them has on its own.
 
@@ -2202,13 +2202,13 @@ graph TD
     N3 -->|subclass of| N4
 ```
 
-*Created: 2026-11-12 · Modified: 2026-11-12 · Creator: @rcasteran*
+*Created: 2026-11-12 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
 ### Emergent system feature - 3SE
 
-![draft](https://img.shields.io/badge/status-draft-lightgrey)
+![reviewed](https://img.shields.io/badge/status-reviewed-blue)
 
 > A system feature that the system of interest delivers only through the interplay of its system activities with interdependent activities or interdependent system activities, and that none of them delivers on its own.
 
@@ -2243,7 +2243,7 @@ graph TD
     N2 -.->|allocates| N1
 ```
 
-*Created: 2026-11-12 · Modified: 2026-11-12 · Creator: @rcasteran*
+*Created: 2026-11-12 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -2662,7 +2662,7 @@ graph TD
 
 ### Engineering opportunity - 3SE
 
-![reviewed](https://img.shields.io/badge/status-reviewed-blue)
+![approved](https://img.shields.io/badge/status-approved-green)
 
 > Opportunity related to a favorable technical outcome (feasibility, scope...) about a release.
 
@@ -2681,7 +2681,7 @@ graph TD
     N1 -->|subclass of| N2
 ```
 
-*Created: 2026-11-01 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-11-01 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -2904,7 +2904,7 @@ graph TD
 
 ### Exchange - 3SE
 
-![reviewed](https://img.shields.io/badge/status-reviewed-blue)
+![approved](https://img.shields.io/badge/status-approved-green)
 
 > Output made of one or more flows that is produced by an activity and consumed by another activity.
 
@@ -2942,7 +2942,7 @@ graph TD
     N2 -.->|allocates| N1
 ```
 
-*Created: 2026-03-19 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-03-19 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -3074,7 +3074,7 @@ graph TD
 
 ### Feature - 3SE
 
-![draft](https://img.shields.io/badge/status-draft-lightgrey)
+![reviewed](https://img.shields.io/badge/status-reviewed-blue)
 
 > A Feature represents a set of cohesive functions of an entity that delivers value by achieving a goal, is evaluated against some acceptance criteria, and is delivered in a release.
 
@@ -3163,7 +3163,7 @@ graph TD
     N8 -.->|allocates| N15
 ```
 
-*Created: 2026-03-13 · Modified: 2026-11-25 · Creator: @rcasteran*
+*Created: 2026-03-13 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -3429,7 +3429,7 @@ graph TD
 
 ### Flow attribute - 3SE
 
-![draft](https://img.shields.io/badge/status-draft-lightgrey)
+![reviewed](https://img.shields.io/badge/status-reviewed-blue)
 
 > Attribute of a flow.
 
@@ -3467,7 +3467,7 @@ graph TD
     N4 -.->|allocates| N1
 ```
 
-*Created: 2026-04-13 · Modified: 2026-11-22 · Creator: @rcasteran*
+*Created: 2026-04-13 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -3600,7 +3600,7 @@ graph TD
 
 ### Functional architecture - 3SE
 
-![draft](https://img.shields.io/badge/status-draft-lightgrey)
+![reviewed](https://img.shields.io/badge/status-reviewed-blue)
 
 > Analysis of the system element function to determine:
 (1) what system element states of a functional element are activating it.
@@ -3662,13 +3662,13 @@ graph TD
     N2 -.->|allocates| N16
     N2 -.->|allocates| N9
     N2 -.->|allocates| N17
-    N3 -.->|allocates| N17
     N13 -.->|allocates| N9
-    N8 -.->|allocates| N9
-    N17 -.->|allocates| N13
-    N17 -.->|allocates| N9
     N16 -.->|allocates| N11
     N15 -.->|allocates| N12
+    N17 -.->|allocates| N13
+    N17 -.->|allocates| N9
+    N8 -.->|allocates| N9
+    N3 -.->|allocates| N17
 ```
 
 **Architecture**
@@ -3712,7 +3712,7 @@ graph TD
     N5 -.->|allocates| N17
 ```
 
-*Created: 2026-03-17 · Modified: 2026-12-22 · Creator: @rcasteran*
+*Created: 2026-03-17 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -3922,7 +3922,7 @@ graph TD
 
 ### Functional element attribute breakdown structure - 3SE
 
-![reviewed](https://img.shields.io/badge/status-reviewed-blue)
+![approved](https://img.shields.io/badge/status-approved-green)
 
 > Breakdown structure of the functional element attribute that supports the functional architecture by following the principles below:
 (1) A high level functional element attribute is composed of at least one functional element attribute.
@@ -3975,11 +3975,11 @@ graph TD
     N5 -->|composed of| N2
     N5 -.->|allocates| N9
     N5 -.->|allocates| N3
-    N6 -.->|allocates| N7
     N9 -.->|allocates| N3
+    N6 -.->|allocates| N7
 ```
 
-*Created: 2026-04-24 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-04-24 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -4074,7 +4074,7 @@ graph TD
 
 ### Functional element breakdown structure - 3SE
 
-![reviewed](https://img.shields.io/badge/status-reviewed-blue)
+![approved](https://img.shields.io/badge/status-approved-green)
 
 > Breakdown structure of the functional element that supports the functional architecture by following the principles below:
 (1) A high level functional element is composed of at least one functional element.
@@ -4133,13 +4133,13 @@ graph TD
     N5 -->|composed of| N2
     N5 -.->|allocates| N12
     N5 -.->|allocates| N13
-    N3 -.->|allocates| N11
     N6 -.->|allocates| N13
     N11 -.->|allocates| N10
+    N3 -.->|allocates| N11
     N7 -.->|allocates| N10
 ```
 
-*Created: 2026-03-22 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-03-22 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -4364,7 +4364,7 @@ graph TD
 
 ### Functional interface - 3SE
 
-![draft](https://img.shields.io/badge/status-draft-lightgrey)
+![reviewed](https://img.shields.io/badge/status-reviewed-blue)
 
 > Part of a system element interface responsible for conveying some of the flows exchanged across the system element interface.
 
@@ -4400,7 +4400,7 @@ graph TD
     N6 -.->|allocates| N7
 ```
 
-*Created: 2026-03-19 · Modified: 2026-12-22 · Creator: @rcasteran*
+*Created: 2026-03-19 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -4533,7 +4533,7 @@ graph TD
 
 ### Functional interface variant - 3SE
 
-![draft](https://img.shields.io/badge/status-draft-lightgrey)
+![reviewed](https://img.shields.io/badge/status-reviewed-blue)
 
 > Variant of a functional interface.
 
@@ -4592,7 +4592,7 @@ graph TD
     N1 -.->|allocates| N6
 ```
 
-*Created: 2026-08-21 · Modified: 2026-12-22 · Creator: @rcasteran*
+*Created: 2026-08-21 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -5279,7 +5279,7 @@ graph TD
 
 ### Hardware block breakdown structure - 3SE
 
-![reviewed](https://img.shields.io/badge/status-reviewed-blue)
+![approved](https://img.shields.io/badge/status-approved-green)
 
 > Breakdown structure of the hardware block that supports the hardware architecture by following the principles below:
 (1) A hardware block is composed of at least one hardware component.
@@ -5314,7 +5314,7 @@ graph TD
     N2 -.->|allocates| N4
 ```
 
-*Created: 2026-04-12 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-04-12 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -5438,7 +5438,7 @@ graph TD
 
 ### Hardware breakdown structure - 3SE
 
-![draft](https://img.shields.io/badge/status-draft-lightgrey)
+![reviewed](https://img.shields.io/badge/status-reviewed-blue)
 
 > Breakdown structure of the hardware that supports the hardware architecture by following the principles below:
 (1) A hardware is composed of at least one hardware block.
@@ -5481,7 +5481,7 @@ graph TD
     N3 -.->|allocates| N7
 ```
 
-*Created: 2026-04-12 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-04-12 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -6091,7 +6091,7 @@ graph TD
 
 ### Hardware state breakdown structure - 3SE
 
-![reviewed](https://img.shields.io/badge/status-reviewed-blue)
+![approved](https://img.shields.io/badge/status-approved-green)
 
 > Breakdown structure of the hardware state that supports the hardware architecture by following the principles below:
 (1) A hardware state is composed of at least one hardware block state.
@@ -6132,7 +6132,7 @@ graph TD
     N6 -.->|allocates| N4
 ```
 
-*Created: 2026-04-12 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-04-12 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -6222,7 +6222,7 @@ graph TD
 
 ### Hazardous situation - 3SE
 
-![draft](https://img.shields.io/badge/status-draft-lightgrey)
+![reviewed](https://img.shields.io/badge/status-reviewed-blue)
 
 > Situation in which the system of interest generates a hazard.
 
@@ -6244,7 +6244,7 @@ graph TD
     N1 -->|subclass of| N2
 ```
 
-*Created: 2026-03-23 · Modified: 2026-12-20 · Creator: @rcasteran*
+*Created: 2026-03-23 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -6650,7 +6650,7 @@ graph TD
 
 ### High level goal - 3SE
 
-![draft](https://img.shields.io/badge/status-draft-lightgrey)
+![reviewed](https://img.shields.io/badge/status-reviewed-blue)
 
 > Combination of interacting goals.
 
@@ -6671,7 +6671,7 @@ graph TD
     N1 -.->|allocates| N2
 ```
 
-*Created: 2026-03-29 · Modified: 2026-11-22 · Creator: @rcasteran*
+*Created: 2026-03-29 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -7113,7 +7113,7 @@ graph TD
 
 ### Holism - 3SE
 
-![reviewed](https://img.shields.io/badge/status-reviewed-blue)
+![approved](https://img.shields.io/badge/status-approved-green)
 
 > A system possesses emergent system attributes or emergent system features that cannot be explained solely by its system elements and their interactions
 
@@ -7122,7 +7122,7 @@ graph TD
 | Related | [system-3se-069b85f238f3792d](https://www.3se.info/3se-onto/terms/system-3se-069b85f238f3792d), [systems-principles-3se-069b85f2390b7e20](https://www.3se.info/3se-onto/terms/systems-principles-3se-069b85f2390b7e20), [system-element-3se-069b85f238fb79eb](https://www.3se.info/3se-onto/terms/system-element-3se-069b85f238fb79eb), [emergent-system-attribute-3se-06af62da8e7c7115](https://www.3se.info/3se-onto/terms/emergent-system-attribute-3se-06af62da8e7c7115), [emergent-system-feature-3se-06af62da8e88712d](https://www.3se.info/3se-onto/terms/emergent-system-feature-3se-06af62da8e88712d) |
 | Narrow match | [holism-general-system-theory-revised-1973-069c316c1913736d](https://www.3se.info/3se-onto/terms/holism-general-system-theory-revised-1973-069c316c1913736d) |
 
-*Created: 2026-03-24 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-03-24 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -7204,7 +7204,7 @@ graph TD
 
 ### Interdependence analysis - 3SE
 
-![reviewed](https://img.shields.io/badge/status-reviewed-blue)
+![approved](https://img.shields.io/badge/status-approved-green)
 
 > Analysis of the milieu of the system of interest to identify the interdependent activities and the interdependent system activities, characterize their dependence with the system activities, evaluate the emergent system attributes, the emergent system activities and the emergent system features of the system of interest as well as the resulting opportunities and risks for the system of interest, and determine the appropriate response strategies.
 
@@ -7247,7 +7247,7 @@ graph TD
     N6 -->|subclass of| N4
 ```
 
-*Created: 2026-03-24 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-03-24 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -7917,7 +7917,7 @@ graph TD
 
 ### Meta-metamodel - 3SE
 
-![reviewed](https://img.shields.io/badge/status-reviewed-blue)
+![approved](https://img.shields.io/badge/status-approved-green)
 
 > Model that specifies the rules that govern a metamodel.
 
@@ -7937,7 +7937,7 @@ graph TD
     N1 -->|subclass of| N2
 ```
 
-*Created: 2026-11-08 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-11-08 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -7970,7 +7970,7 @@ graph TD
 
 ### Mid-level ontology - 3SE
 
-![reviewed](https://img.shields.io/badge/status-reviewed-blue)
+![approved](https://img.shields.io/badge/status-approved-green)
 
 > Definition of a set of concepts that are shared across several domains of knowledge and that specialize the concepts of at least one top-level ontology, and the relationships that hold between them.
 
@@ -7990,7 +7990,7 @@ graph TD
     N1 -->|subclass of| N2
 ```
 
-*Created: 2026-11-08 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-11-08 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -8013,7 +8013,7 @@ graph TD
 
 ### Model - 3SE
 
-![draft](https://img.shields.io/badge/status-draft-lightgrey)
+![reviewed](https://img.shields.io/badge/status-reviewed-blue)
 
 > Representation of an entity or collection of entities that provides the ability to portray, understand or predict the attributes or features of the entity or collection under situations of interest.
 
@@ -8078,7 +8078,7 @@ graph TD
     N24 -->|subclass of| N1
 ```
 
-*Created: 2026-04-06 · Modified: 2026-12-08 · Creator: @rcasteran*
+*Created: 2026-04-06 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -8330,7 +8330,7 @@ graph TD
 
 ### Opportunity - 3SE
 
-![reviewed](https://img.shields.io/badge/status-reviewed-blue)
+![approved](https://img.shields.io/badge/status-approved-green)
 
 > The combination of the likelihood of occurrence and the benefit of consequences of a favorable event under a given situation:
 (1) Likelihood of occurrence: Rare, Unlikely, Possible, Likely, Almost certain.
@@ -8360,13 +8360,13 @@ graph TD
     N5 -->|subclass of| N1
 ```
 
-*Created: 2026-11-01 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-11-01 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
 ### Opportunity analysis - 3SE
 
-![reviewed](https://img.shields.io/badge/status-reviewed-blue)
+![approved](https://img.shields.io/badge/status-approved-green)
 
 > Analysis of the context of the system of interest to determine what opportunities it can encounter, how to exploit them, and what is the residual opportunity after treatment.
 It includes the following steps:
@@ -8417,13 +8417,13 @@ graph TD
     N2 -.->|allocates| N6
 ```
 
-*Created: 2026-11-01 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-11-01 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
 ### Organization opportunity - 3SE
 
-![reviewed](https://img.shields.io/badge/status-reviewed-blue)
+![approved](https://img.shields.io/badge/status-approved-green)
 
 > Opportunity related to a favorable evolution of the organization governance and mission (funding, legal...).
 
@@ -8441,7 +8441,7 @@ graph TD
     N1 -->|subclass of| N2
 ```
 
-*Created: 2026-11-01 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-11-01 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -8588,11 +8588,11 @@ graph TD
     N10 -.->|allocates| N7
     N10 -.->|allocates| N9
     N10 -.->|allocates| N6
-    N2 -.->|allocates| N9
     N5 -.->|allocates| N3
+    N8 -.->|allocates| N9
+    N2 -.->|allocates| N9
     N11 -.->|allocates| N8
     N11 -.->|allocates| N9
-    N8 -.->|allocates| N9
 ```
 
 **Architecture**
@@ -8838,7 +8838,7 @@ graph TD
 
 ### Physical element attribute breakdown structure - 3SE
 
-![reviewed](https://img.shields.io/badge/status-reviewed-blue)
+![approved](https://img.shields.io/badge/status-approved-green)
 
 > Breakdown structure of the physical element attribute that supports the physical architecture by following the principles below:
 (1) A high level physical element attribute is composed of at least one physical element attribute.
@@ -8890,7 +8890,7 @@ graph TD
     N5 -.->|allocates| N3
 ```
 
-*Created: 2026-04-24 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-04-24 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -8997,7 +8997,7 @@ graph TD
 
 ### Physical element breakdown structure - 3SE
 
-![reviewed](https://img.shields.io/badge/status-reviewed-blue)
+![approved](https://img.shields.io/badge/status-approved-green)
 
 > Breakdown structure of the physical element that supports the physical architecture by following the principles below:
 (1) A high level physical element is composed of at least one physical element.
@@ -9056,7 +9056,7 @@ graph TD
     N4 -.->|allocates| N11
 ```
 
-*Created: 2026-03-22 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-03-22 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -9322,7 +9322,7 @@ graph TD
 
 ### Physical interface - 3SE
 
-![draft](https://img.shields.io/badge/status-draft-lightgrey)
+![reviewed](https://img.shields.io/badge/status-reviewed-blue)
 
 > Part of a system element interface responsible for defining the resources to carry out the functional interfaces of the system element.
 
@@ -9383,13 +9383,13 @@ graph TD
     N8 -.->|allocates| N1
 ```
 
-*Created: 2026-03-20 · Modified: 2026-12-20 · Creator: @rcasteran*
+*Created: 2026-03-20 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
 ### Physical interface attribute - 3SE
 
-![draft](https://img.shields.io/badge/status-draft-lightgrey)
+![reviewed](https://img.shields.io/badge/status-reviewed-blue)
 
 > Attribute of a physical interface.
 
@@ -9443,13 +9443,13 @@ graph TD
     N6 -.->|allocates| N9
 ```
 
-*Created: 2026-04-24 · Modified: 2026-12-20 · Creator: @rcasteran*
+*Created: 2026-04-24 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
 ### Physical interface attribute variant - 3SE
 
-![draft](https://img.shields.io/badge/status-draft-lightgrey)
+![reviewed](https://img.shields.io/badge/status-reviewed-blue)
 
 > Variant of a physical interface attribute.
 
@@ -9510,13 +9510,13 @@ graph TD
     N1 -.->|allocates| N6
 ```
 
-*Created: 2026-08-21 · Modified: 2026-12-20 · Creator: @rcasteran*
+*Created: 2026-08-21 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
 ### Physical interface variant - 3SE
 
-![draft](https://img.shields.io/badge/status-draft-lightgrey)
+![reviewed](https://img.shields.io/badge/status-reviewed-blue)
 
 > Variant of a physical interface
 
@@ -9611,7 +9611,7 @@ graph TD
     N1 -.->|allocates| N8
 ```
 
-*Created: 2026-08-21 · Modified: 2026-12-22 · Creator: @rcasteran*
+*Created: 2026-08-21 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -9657,7 +9657,7 @@ graph TD
 
 ### Product - 3SE
 
-![draft](https://img.shields.io/badge/status-draft-lightgrey)
+![reviewed](https://img.shields.io/badge/status-reviewed-blue)
 
 > Implementation of an entity that is based on a release, produced in a quantifiable manner and delivered to a stakeholder as either an end product in itself or a component of an end product.
 
@@ -9732,7 +9732,7 @@ graph TD
     N10 -.->|allocates| N13
 ```
 
-*Created: 2026-03-13 · Modified: 2026-12-20 · Creator: @rcasteran*
+*Created: 2026-03-13 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -9874,7 +9874,7 @@ graph TD
 
 ### Product breakdown structure - 3SE
 
-![draft](https://img.shields.io/badge/status-draft-lightgrey)
+![reviewed](https://img.shields.io/badge/status-reviewed-blue)
 
 > Breakdown structure of the product that supports the product architecture by following the principles below:
 (1) A product is composed of at least one product element.
@@ -9932,7 +9932,7 @@ graph TD
     N4 -.->|allocates| N10
 ```
 
-*Created: 2026-03-22 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-03-22 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -9983,7 +9983,7 @@ graph TD
 
 ### Product owner - 3SE
 
-![draft](https://img.shields.io/badge/status-draft-lightgrey)
+![reviewed](https://img.shields.io/badge/status-reviewed-blue)
 
 > Role that is accountable for the feature analysis, the product analysis and the release analysis.
 It contributes to the value analysis, the goal analysis, the operational analysis, the interdependence analysis, the variability analysis, the product architecture, the risk analysis and the opportunity analysis.
@@ -10004,13 +10004,13 @@ graph TD
     N1 -->|subclass of| N2
 ```
 
-*Created: 2026-03-25 · Modified: 2026-12-31 · Creator: @rcasteran*
+*Created: 2026-03-25 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
 ### Product variant - 3SE
 
-![draft](https://img.shields.io/badge/status-draft-lightgrey)
+![reviewed](https://img.shields.io/badge/status-reviewed-blue)
 
 > Variant of a product.
 
@@ -10097,7 +10097,7 @@ graph TD
     N1 -.->|allocates| N11
 ```
 
-*Created: 2026-08-21 · Modified: 2026-12-20 · Creator: @rcasteran*
+*Created: 2026-08-21 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -10220,7 +10220,7 @@ graph TD
 
 ### Project opportunity - 3SE
 
-![reviewed](https://img.shields.io/badge/status-reviewed-blue)
+![approved](https://img.shields.io/badge/status-approved-green)
 
 > Opportunity related to favorable project circumstances (customer satisfaction, project quality, project cost, project schedule, project resources, project expertise...) about a maturity gate or an assessment gate.
 
@@ -10240,7 +10240,7 @@ graph TD
     N1 -->|subclass of| N2
 ```
 
-*Created: 2026-11-01 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-11-01 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -10460,15 +10460,15 @@ graph TD
     N2 -.->|allocates| N9
     N2 -.->|allocates| N10
     N2 -.->|allocates| N11
-    N5 -.->|allocates| N2
-    N5 -.->|allocates| N3
+    N6 -.->|allocates| N2
+    N6 -.->|allocates| N3
     N7 -.->|allocates| N2
     N7 -.->|allocates| N3
+    N5 -.->|allocates| N2
+    N5 -.->|allocates| N3
     N3 -.->|allocates| N8
     N3 -.->|allocates| N10
     N3 -.->|allocates| N11
-    N6 -.->|allocates| N2
-    N6 -.->|allocates| N3
 ```
 
 *Created: 2026-03-17 · Modified: 2026-10-16 · Creator: @rcasteran*
@@ -10727,7 +10727,7 @@ graph TD
 
 ### Residual opportunity - 3SE
 
-![reviewed](https://img.shields.io/badge/status-reviewed-blue)
+![approved](https://img.shields.io/badge/status-approved-green)
 
 > Opportunity remaining after opportunity treatment.
 
@@ -10747,7 +10747,7 @@ graph TD
     N1 -->|subclass of| N2
 ```
 
-*Created: 2026-11-01 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-11-01 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -10821,7 +10821,7 @@ graph TD
 
 ### Risk analysis - 3SE
 
-![draft](https://img.shields.io/badge/status-draft-lightgrey)
+![reviewed](https://img.shields.io/badge/status-reviewed-blue)
 
 > Analysis of a system of interest to determine what risk it can encounter, how to treat it, and what is the residual risk after treatment.
 
@@ -10864,7 +10864,7 @@ graph TD
     N1 -.->|allocates| N3
 ```
 
-*Created: 2026-03-20 · Modified: 2026-12-20 · Creator: @rcasteran*
+*Created: 2026-03-20 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -12341,7 +12341,7 @@ graph TD
 
 ### Security risk analysis - 3SE
 
-![draft](https://img.shields.io/badge/status-draft-lightgrey)
+![reviewed](https://img.shields.io/badge/status-reviewed-blue)
 
 > Risk analysis which is relevant for security engineering.
 It includes the following steps:
@@ -12375,7 +12375,7 @@ graph TD
     N2 -->|subclass of| N3
 ```
 
-*Created: 2026-03-23 · Modified: 2026-12-08 · Creator: @rcasteran*
+*Created: 2026-03-23 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -13110,7 +13110,7 @@ graph TD
 
 ### Service breakdown structure - 3SE
 
-![draft](https://img.shields.io/badge/status-draft-lightgrey)
+![reviewed](https://img.shields.io/badge/status-reviewed-blue)
 
 > Breakdown structure of the service that supports the service architecture by following the principles below:
 (1) A service is composed of one or more service means, a service contract and a service level agreement.
@@ -13169,7 +13169,7 @@ graph TD
     N6 -.->|allocates| N11
 ```
 
-*Created: 2026-03-26 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-03-26 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -13308,7 +13308,7 @@ graph TD
 
 ### Service owner - 3SE
 
-![draft](https://img.shields.io/badge/status-draft-lightgrey)
+![reviewed](https://img.shields.io/badge/status-reviewed-blue)
 
 > Role that is accountable for the feature analysis, the service analysis and the release analysis.
 It contributes to the value analysis, the goal analysis, the operational analysis, the interdependence analysis, the variability analysis, the service architecture, the risk analysis and the opportunity analysis.
@@ -13329,13 +13329,13 @@ graph TD
     N1 -->|subclass of| N2
 ```
 
-*Created: 2026-03-25 · Modified: 2026-12-31 · Creator: @rcasteran*
+*Created: 2026-03-25 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
 ### Service variant - 3SE
 
-![draft](https://img.shields.io/badge/status-draft-lightgrey)
+![reviewed](https://img.shields.io/badge/status-reviewed-blue)
 
 > Set of service mean or service mean variant which is provided by a contract variant between the service provider and the service consumer, is based on a release, and adds value for the service user by helping him to achieve its goal under a service level agreement variant.
 
@@ -13422,7 +13422,7 @@ graph TD
     N1 -.->|allocates| N11
 ```
 
-*Created: 2026-08-21 · Modified: 2026-12-20 · Creator: @rcasteran*
+*Created: 2026-08-21 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -13789,7 +13789,7 @@ graph TD
 
 ### Software breakdown structure - 3SE
 
-![draft](https://img.shields.io/badge/status-draft-lightgrey)
+![reviewed](https://img.shields.io/badge/status-reviewed-blue)
 
 > Breakdown structure of the software that supports the software architecture by following the principles below:
 (1) A software is composed of at least one software component.
@@ -13832,7 +13832,7 @@ graph TD
     N3 -.->|allocates| N7
 ```
 
-*Created: 2026-04-12 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-04-12 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -14616,7 +14616,7 @@ graph TD
 
 ### Software state breakdown structure - 3SE
 
-![reviewed](https://img.shields.io/badge/status-reviewed-blue)
+![approved](https://img.shields.io/badge/status-approved-green)
 
 > Breakdown structure of the software state that supports the software architecture by following the principles below:
 (1) A software state is composed of at least one software component state.
@@ -14657,7 +14657,7 @@ graph TD
     N6 -.->|allocates| N4
 ```
 
-*Created: 2026-04-12 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-04-12 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -16059,7 +16059,7 @@ graph TD
 
 ### System architect - 3SE
 
-![draft](https://img.shields.io/badge/status-draft-lightgrey)
+![reviewed](https://img.shields.io/badge/status-reviewed-blue)
 
 > Role that is accountable for the functional architecture, the physical architecture, the system architecture, the system requirement analysis, the system element requirement analysis, the system attribute analysis, the product architecture and the service architecture.
 It contributes to the goal analysis, the stakeholder requirement analysis, the operational analysis, the interdependence analysis, the system functional analysis, the system validation analysis, the risk analysis, the opportunity analysis, the iteration analysis, the epic analysis, the product analysis, and the service analysis.
@@ -16078,7 +16078,7 @@ graph TD
     N1 -->|subclass of| N2
 ```
 
-*Created: 2026-03-25 · Modified: 2026-12-20 · Creator: @rcasteran*
+*Created: 2026-03-25 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -16665,7 +16665,7 @@ graph TD
 
 ### System attribute breakdown structure - 3SE
 
-![reviewed](https://img.shields.io/badge/status-reviewed-blue)
+![approved](https://img.shields.io/badge/status-approved-green)
 
 > Breakdown structure of the system attribute that supports the system attribute analysis by following the principles below:
 (1) A system attribute is composed of at least one system element attribute.
@@ -16712,11 +16712,11 @@ graph TD
     N4 -.->|can be| N3
     N3 -->|composed of| N4
     N3 -.->|allocates| N7
-    N5 -.->|allocates| N6
     N7 -.->|allocates| N6
+    N5 -.->|allocates| N6
 ```
 
-*Created: 2026-04-13 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-04-13 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -16794,7 +16794,7 @@ graph TD
 
 ### System breakdown structure - 3SE
 
-![reviewed](https://img.shields.io/badge/status-reviewed-blue)
+![approved](https://img.shields.io/badge/status-approved-green)
 
 > Breakdown structure of the system that supports the system architecture by following the principles below:
 (1) A system is composed of at least one system element.
@@ -16856,13 +16856,13 @@ graph TD
     N7 -.->|allocates| N13
     N7 -.->|allocates| N14
     N7 -.->|can be| N3
+    N8 -.->|allocates| N13
     N6 -.->|allocates| N4
     N4 -.->|allocates| N11
     N5 -.->|allocates| N4
-    N8 -.->|allocates| N13
 ```
 
-*Created: 2026-03-21 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-03-21 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -17079,7 +17079,7 @@ graph TD
 
 ### System element - 3SE
 
-![draft](https://img.shields.io/badge/status-draft-lightgrey)
+![reviewed](https://img.shields.io/badge/status-reviewed-blue)
 
 > Discrete part of a system that can be implemented to fulfil specified requirements.
 
@@ -17165,7 +17165,7 @@ graph TD
     N1 -.->|allocates| N22
 ```
 
-*Created: 2026-03-16 · Modified: 2026-12-20 · Creator: @rcasteran*
+*Created: 2026-03-16 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -17476,7 +17476,7 @@ graph TD
 
 ### System element function - 3SE
 
-![draft](https://img.shields.io/badge/status-draft-lightgrey)
+![reviewed](https://img.shields.io/badge/status-reviewed-blue)
 
 > Function of a system element.
 
@@ -17549,7 +17549,7 @@ graph TD
     N15 -.->|allocates| N16
 ```
 
-*Created: 2026-03-29 · Modified: 2026-12-20 · Creator: @rcasteran*
+*Created: 2026-03-29 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -18498,16 +18498,16 @@ graph TD
     N18 -.->|exposes| N36
     N28 -->|subclass of| N31
     N3 -->|subclass of| N31
-    N19 -.->|allocates| N25
-    N34 -.->|allocates| N2
-    N36 -.->|allocates| N24
     N29 -.->|allocates| N30
-    N2 -->|subclass of| N32
-    N30 -->|subclass of| N32
-    N10 -.->|allocates| N5
-    N27 -.->|allocates| N24
-    N22 -.->|exposes| N35
+    N19 -.->|allocates| N25
     N17 -.->|allocates| N12
+    N34 -.->|allocates| N2
+    N27 -.->|allocates| N24
+    N36 -.->|allocates| N24
+    N10 -.->|allocates| N5
+    N2 -->|subclass of| N32
+    N22 -.->|exposes| N35
+    N30 -->|subclass of| N32
 ```
 
 *Created: 2026-09-17 · Modified: 2026-11-21 · Creator: @rcasteran*
@@ -19605,7 +19605,7 @@ graph TD
 
 ### System function attribute breakdown structure - 3SE
 
-![reviewed](https://img.shields.io/badge/status-reviewed-blue)
+![approved](https://img.shields.io/badge/status-approved-green)
 
 > Breakdown structure of the system function attribute that supports the system functional analysis by following the principles below:
 (1) A system function attribute is composed of at least one system element function attribute.
@@ -19643,7 +19643,7 @@ graph TD
     N3 -.->|allocates| N4
 ```
 
-*Created: 2026-04-24 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-04-24 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -19714,7 +19714,7 @@ graph TD
 
 ### System function breakdown structure - 3SE
 
-![reviewed](https://img.shields.io/badge/status-reviewed-blue)
+![approved](https://img.shields.io/badge/status-approved-green)
 
 > Breakdown structure of the system function that supports the system functional analysis by following the principles below:
 (1) A system function is composed of at least one system element function.
@@ -19769,7 +19769,7 @@ graph TD
     N9 -.->|allocates| N11
 ```
 
-*Created: 2026-03-22 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-03-22 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -20154,7 +20154,7 @@ graph TD
 
 ### System interface - 3SE
 
-![draft](https://img.shields.io/badge/status-draft-lightgrey)
+![reviewed](https://img.shields.io/badge/status-reviewed-blue)
 
 > Boundary across which two systems and/or enabling systems and/or actors and/or interdependent systems and/or interdependent actors meet and exchange flows.
 
@@ -20189,7 +20189,7 @@ graph TD
     N1 -.->|allocates| N2
 ```
 
-*Created: 2026-03-20 · Modified: 2026-12-20 · Creator: @rcasteran*
+*Created: 2026-03-20 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -20397,12 +20397,12 @@ graph TD
     N11 -.->|can be| N10
     N10 -.->|exposes| N8
     N11 -.->|exposes| N6
-    N15 -.->|allocates| N13
-    N3 -.->|allocates| N4
+    N14 -.->|allocates| N13
     N2 -.->|allocates| N4
+    N3 -.->|allocates| N4
     N16 -.->|exposes| N1
     N16 -.->|allocates| N5
-    N14 -.->|allocates| N13
+    N15 -.->|allocates| N13
     N7 -.->|allocates| N2
     N7 -.->|allocates| N4
 ```
@@ -21136,18 +21136,18 @@ graph TD
     N2 -->|subclass of| N35
     N23 -->|subclass of| N36
     N3 -->|subclass of| N36
-    N38 -.->|allocates| N2
-    N11 -.->|allocates| N4
-    N11 -.->|allocates| N2
-    N31 -.->|allocates| N24
-    N31 -.->|allocates| N37
     N29 -.->|allocates| N21
-    N27 -.->|allocates| N18
-    N30 -.->|allocates| N20
+    N38 -.->|allocates| N2
     N10 -.->|exposes| N16
     N10 -.->|allocates| N28
     N10 -.->|allocates| N4
+    N31 -.->|allocates| N24
+    N31 -.->|allocates| N37
+    N11 -.->|allocates| N4
+    N11 -.->|allocates| N2
+    N30 -.->|allocates| N20
     N34 -.->|allocates| N2
+    N27 -.->|allocates| N18
     N6 -.->|allocates| N37
     N6 -.->|allocates| N2
 ```
@@ -21596,7 +21596,7 @@ graph TD
 
 ### System state attribute breakdown structure - 3SE
 
-![reviewed](https://img.shields.io/badge/status-reviewed-blue)
+![approved](https://img.shields.io/badge/status-approved-green)
 
 > Breakdown structure of the system state attribute that supports the functional architecture by following the principles below:
 (1) A system state attribute is composed of at least one system element state attribute.
@@ -21647,7 +21647,7 @@ graph TD
     N6 -.->|allocates| N7
 ```
 
-*Created: 2026-04-24 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-04-24 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -21704,7 +21704,7 @@ graph TD
 
 ### System state breakdown structure - 3SE
 
-![reviewed](https://img.shields.io/badge/status-reviewed-blue)
+![approved](https://img.shields.io/badge/status-approved-green)
 
 > Breakdown structure of the system state that supports the functional architecture by following the principles below:
 (1) A system state is composed of at least one system element state.
@@ -21771,14 +21771,14 @@ graph TD
     N2 -.->|allocates| N16
     N2 -.->|can be| N1
     N11 -.->|allocates| N13
-    N16 -.->|allocates| N11
-    N16 -.->|allocates| N13
     N15 -.->|allocates| N9
     N14 -.->|allocates| N10
+    N16 -.->|allocates| N11
+    N16 -.->|allocates| N13
     N4 -.->|allocates| N8
 ```
 
-*Created: 2026-03-22 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-03-22 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -22025,7 +22025,7 @@ graph TD
 
 ### System validation engineer - 3SE
 
-![draft](https://img.shields.io/badge/status-draft-lightgrey)
+![reviewed](https://img.shields.io/badge/status-reviewed-blue)
 
 > Role that is accountable for the stakeholder validation analysis and the system validation analysis.
 It contributes to the operational analysis, the interdependence analysis, the system functional analysis, the functional architecture, the physical architecture, the system architecture, the product architecture, the service architecture, the system requirement analysis, the system element requirement analysis, the system attribute analysis, the risk analysis, the opportunity analysis, the epic analysis and the stakeholder requirement analysis.
@@ -22044,7 +22044,7 @@ graph TD
     N1 -->|subclass of| N2
 ```
 
-*Created: 2026-03-25 · Modified: 2026-12-31 · Creator: @rcasteran*
+*Created: 2026-03-25 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -22287,7 +22287,7 @@ graph TD
 
 ### System variant breakdown structure - 3SE
 
-![reviewed](https://img.shields.io/badge/status-reviewed-blue)
+![approved](https://img.shields.io/badge/status-approved-green)
 
 > Breakdown structure of the system variant that supports the variability analysis by following the principles below:
 (1) A system variant is composed of at least one system element or system element variant.
@@ -22373,24 +22373,24 @@ graph TD
     N20 -.->|allocates| N23
     N24 -.->|represented by| N20
     N25 -.->|represented by| N20
+    N15 -.->|allocates| N10
     N2 -.->|allocates| N8
     N2 -.->|allocates| N10
     N2 -.->|allocates| N12
-    N15 -.->|allocates| N10
-    N21 -.->|allocates| N4
-    N21 -.->|allocates| N6
-    N17 -.->|allocates| N21
-    N17 -.->|allocates| N22
-    N24 -.->|allocates| N22
-    N24 -.->|allocates| N23
-    N22 -.->|allocates| N6
     N25 -.->|allocates| N22
     N25 -.->|allocates| N23
+    N24 -.->|allocates| N22
+    N24 -.->|allocates| N23
+    N21 -.->|allocates| N4
+    N21 -.->|allocates| N6
+    N22 -.->|allocates| N6
     N19 -.->|allocates| N10
     N19 -.->|allocates| N11
+    N17 -.->|allocates| N21
+    N17 -.->|allocates| N22
 ```
 
-*Created: 2026-08-21 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-08-21 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -22639,7 +22639,7 @@ graph TD
 
 ### Taxonomy - 3SE
 
-![reviewed](https://img.shields.io/badge/status-reviewed-blue)
+![approved](https://img.shields.io/badge/status-approved-green)
 
 > Scheme of categories that classifies the entity denoted by a concept according to one criterion, such that the categories do not overlap.
 
@@ -22648,7 +22648,7 @@ graph TD
 | Related | [concept-3se-06ad7bc343be7f66](https://www.3se.info/3se-onto/terms/concept-3se-06ad7bc343be7f66), [entity-3se-06ad9ee61f8977f7](https://www.3se.info/3se-onto/terms/entity-3se-06ad9ee61f8977f7) |
 | Broad match | [taxonomy-25964-2-2013-06ad6497ed9972a7](https://www.3se.info/3se-onto/terms/taxonomy-25964-2-2013-06ad6497ed9972a7) |
 
-*Created: 2026-10-19 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-10-19 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -22669,7 +22669,7 @@ graph TD
 
 ### Test - 3SE
 
-![draft](https://img.shields.io/badge/status-draft-lightgrey)
+![reviewed](https://img.shields.io/badge/status-reviewed-blue)
 
 > Evaluation method of an entity under a set of validation case in a testing environment.
 
@@ -22678,13 +22678,13 @@ graph TD
 | Related | [validation-case-3se-069b5b3d9ee67de5](https://www.3se.info/3se-onto/terms/validation-case-3se-069b5b3d9ee67de5), [environment-3se-069c1b6f0688798a](https://www.3se.info/3se-onto/terms/environment-3se-069c1b6f0688798a), [entity-3se-06ad9ee61f8977f7](https://www.3se.info/3se-onto/terms/entity-3se-06ad9ee61f8977f7) |
 | Close match | [test-24765-2017-069b5a912a097284](https://www.3se.info/3se-onto/terms/test-24765-2017-069b5a912a097284) |
 
-*Created: 2026-03-14 · Modified: 2026-12-25 · Creator: @rcasteran*
+*Created: 2026-03-14 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
 ### Thesaurus - 3SE
 
-![reviewed](https://img.shields.io/badge/status-reviewed-blue)
+![approved](https://img.shields.io/badge/status-approved-green)
 
 > Controlled vocabulary of a domain of knowledge in which terms stand for concepts, terms of close but different meaning may label one concept, and concepts are related by broader, narrower and associative relations that express their meaning, not the classification of the entities they denote.
 
@@ -22693,7 +22693,7 @@ graph TD
 | Related | [knowledge-3se-06a495136cc37a0c](https://www.3se.info/3se-onto/terms/knowledge-3se-06a495136cc37a0c), [concept-3se-06ad7bc343be7f66](https://www.3se.info/3se-onto/terms/concept-3se-06ad7bc343be7f66), [entity-3se-06ad9ee61f8977f7](https://www.3se.info/3se-onto/terms/entity-3se-06ad9ee61f8977f7) |
 | Broad match | [thesaurus-25964-1-2011-06ad6497edeb7452](https://www.3se.info/3se-onto/terms/thesaurus-25964-1-2011-06ad6497edeb7452) |
 
-*Created: 2026-10-19 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-10-19 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -22743,7 +22743,7 @@ graph TD
 
 ### Top-level ontology - 3SE
 
-![reviewed](https://img.shields.io/badge/status-reviewed-blue)
+![approved](https://img.shields.io/badge/status-approved-green)
 
 > Definition of a set of concepts that are shared across a maximally broad range of domains of knowledge and the relationships that hold between them.
 
@@ -22764,7 +22764,7 @@ graph TD
     N1 -->|subclass of| N2
 ```
 
-*Created: 2026-11-08 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-11-08 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -23091,7 +23091,7 @@ graph TD
 
 ### Value breakdown structure - 3SE
 
-![draft](https://img.shields.io/badge/status-draft-lightgrey)
+![reviewed](https://img.shields.io/badge/status-reviewed-blue)
 
 > Breakdown structure of the value that supports the value analysis by following the principles below:
 (1) A high level value is composed of at least two values.
@@ -23133,7 +23133,7 @@ graph TD
     N3 -.->|allocates| N4
 ```
 
-*Created: 2026-04-08 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-04-08 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -23170,7 +23170,7 @@ graph TD
 
 ### Variability analysis - 3SE
 
-![draft](https://img.shields.io/badge/status-draft-lightgrey)
+![reviewed](https://img.shields.io/badge/status-reviewed-blue)
 
 > Analysis of a system of interest to determine what system variants can be derived from it, considering system feature variants, system attribute variants, system activity variants, system activity attribute variants, system function variants, system function attribute variants, system state variants, system state attribute variants, functional element variants, functional element attribute variants, functional interface variants, functional interface attribute variants, physical element variants, physical element attribute variants, physical interface variants and physical interface attribute variants.
 
@@ -23297,34 +23297,34 @@ graph TD
     N41 -.->|allocates| N36
     N41 -.->|allocates| N43
     N41 -.->|allocates| N40
-    N24 -.->|allocates| N15
-    N24 -.->|allocates| N10
-    N8 -.->|allocates| N17
-    N43 -.->|allocates| N39
-    N43 -.->|allocates| N10
-    N30 -.->|allocates| N20
-    N30 -.->|allocates| N17
-    N42 -.->|allocates| N31
-    N42 -.->|allocates| N37
-    N42 -.->|allocates| N39
-    N13 -.->|allocates| N17
-    N13 -.->|allocates| N8
-    N9 -.->|allocates| N17
-    N9 -.->|allocates| N18
-    N23 -.->|allocates| N13
-    N23 -.->|allocates| N15
-    N39 -.->|allocates| N10
-    N15 -.->|allocates| N8
-    N15 -.->|allocates| N10
-    N29 -.->|allocates| N20
-    N29 -.->|allocates| N17
-    N20 -.->|allocates| N17
     N14 -.->|allocates| N17
     N14 -.->|allocates| N18
     N14 -.->|allocates| N9
+    N42 -.->|allocates| N31
+    N42 -.->|allocates| N37
+    N42 -.->|allocates| N39
+    N23 -.->|allocates| N13
+    N23 -.->|allocates| N15
+    N24 -.->|allocates| N15
+    N24 -.->|allocates| N10
+    N9 -.->|allocates| N17
+    N9 -.->|allocates| N18
+    N13 -.->|allocates| N17
+    N13 -.->|allocates| N8
+    N20 -.->|allocates| N17
+    N43 -.->|allocates| N39
+    N43 -.->|allocates| N10
+    N39 -.->|allocates| N10
+    N8 -.->|allocates| N17
+    N29 -.->|allocates| N20
+    N29 -.->|allocates| N17
+    N15 -.->|allocates| N8
+    N15 -.->|allocates| N10
+    N30 -.->|allocates| N20
+    N30 -.->|allocates| N17
 ```
 
-*Created: 2026-08-21 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-08-21 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -23372,7 +23372,7 @@ graph TD
 
 ### View - 3SE
 
-![reviewed](https://img.shields.io/badge/status-reviewed-blue)
+![approved](https://img.shields.io/badge/status-approved-green)
 
 > A filtered projection over a set of concepts created for a given analysis.
 
@@ -23381,7 +23381,7 @@ graph TD
 | Related | [concept-3se-06ad7bc343be7f66](https://www.3se.info/3se-onto/terms/concept-3se-06ad7bc343be7f66), [analysis-3se-069b5a9129c37ebe](https://www.3se.info/3se-onto/terms/analysis-3se-069b5a9129c37ebe), [diagram-3se-06af8d4a7f22708c](https://www.3se.info/3se-onto/terms/diagram-3se-06af8d4a7f22708c) |
 | Broad match | [view-24765-2017-06a0993aed0d7f96](https://www.3se.info/3se-onto/terms/view-24765-2017-06a0993aed0d7f96) |
 
-*Created: 2026-05-17 · Modified: 2026-11-14 · Creator: @rcasteran*
+*Created: 2026-05-17 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -26570,7 +26570,7 @@ This relation expresses a potential, contingent relationship between two concept
 
 ### denotes - 3SE
 
-![reviewed](https://img.shields.io/badge/status-reviewed-blue)
+![approved](https://img.shields.io/badge/status-approved-green)
 
 > Semantic relation from an intensional element to its extensional counterpart.
 
@@ -26579,7 +26579,7 @@ This relation expresses a potential, contingent relationship between two concept
 | Domain | `skos:Concept` |
 | Range | `skos:Concept` |
 
-*Created: 2026-10-20 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-10-20 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
@@ -26771,7 +26771,7 @@ A transition is fireable if and only if the immediately preceding state is activ
 
 ### isInstantiatedBy - 3SE
 
-![reviewed](https://img.shields.io/badge/status-reviewed-blue)
+![approved](https://img.shields.io/badge/status-approved-green)
 
 > Semantic relation from an extensional element to a concrete element such that the concrete element satisfies all the constraints of the extensional element.
 
@@ -26780,7 +26780,7 @@ A transition is fireable if and only if the immediately preceding state is activ
 | Domain | `skos:Concept` |
 | Range | `skos:Concept` |
 
-*Created: 2026-10-21 · Modified: 2026-11-21 · Creator: @rcasteran*
+*Created: 2026-10-21 · Modified: 2027-01-01 · Creator: @rcasteran*
 
 ---
 
