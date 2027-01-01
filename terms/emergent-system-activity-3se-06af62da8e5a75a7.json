@@ -3,7 +3,7 @@
   "@type": "skos:Concept",
   "title": "Emergent system activity - 3SE",
   "description": "Set of cohesive system functions arising from the interplay of system activities with interdependent activities or interdependent system activities, performed by none of them on its own, which transforms incoming exchanges into outgoing exchanges.",
-  "status": "draft",
+  "status": "reviewed",
   "subClassOf": [
     "https://www.3se.info/3se-onto/terms/system-activity-3se-069b48ef5cd47253"
   ],
