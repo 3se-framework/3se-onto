@@ -1,0 +1,130 @@
+{
+  "@context": "https://www.3se.info/3se-onto/contexts/term.context.jsonld",
+  "@type": "skos:Concept",
+  "title": "Functional element attribute - 3SE",
+  "description": "Attribute of a functional element.",
+  "status": "approved",
+  "subClassOf": [
+    "https://www.3se.info/3se-onto/terms/attribute-3se-069b72bee1327dcf"
+  ],
+  "allocates": [
+    "https://www.3se.info/3se-onto/terms/system-element-state-attribute-3se-069ebabe8f7a7daf",
+    "https://www.3se.info/3se-onto/terms/system-non-functional-req-3se-069be64e18a67d6e"
+  ],
+  "canBe": [
+    "https://www.3se.info/3se-onto/terms/high-level-functional-element-attribute-3se-069ebabe8f57748e"
+  ],
+  "@id": "https://www.3se.info/3se-onto/terms/functional-element-attribute-3se-069dcf93699c7864",
+  "related": [
+    "https://www.3se.info/3se-onto/terms/functional-element-attribute-breakdown-structure-3se-069ebabe8f347361",
+    "https://www.3se.info/3se-onto/terms/physical-element-attribute-breakdown-structure-3se-069ebabe8f697368",
+    "https://www.3se.info/3se-onto/terms/system-req-breakdown-structure-3se-069ee3cda6097bec"
+  ],
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/functional-element-attribute-3se-069dcf93699c7864#system-element-state-attribute-allocation-06b01cd6413d712d",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/functional-element-attribute-3se-069dcf93699c7864"
+      },
+      "sh:or": {
+        "@list": [
+          {
+            "@type": "sh:NodeShape",
+            "sh:class": {
+              "@id": "https://www.3se.info/3se-onto/terms/high-level-functional-element-attribute-3se-069ebabe8f57748e"
+            }
+          },
+          {
+            "@type": "sh:NodeShape",
+            "sh:property": {
+              "@type": "sh:PropertyShape",
+              "sh:path": {
+                "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+              },
+              "sh:qualifiedValueShape": {
+                "sh:class": {
+                  "@id": "https://www.3se.info/3se-onto/terms/system-element-state-attribute-3se-069ebabe8f7a7daf"
+                }
+              },
+              "sh:qualifiedMinCount": 1
+            }
+          }
+        ]
+      },
+      "sh:message": "A leaf functional element attribute allocates at least one system element state attribute."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/functional-element-attribute-3se-069dcf93699c7864#high-level-functional-element-attribute-can-be-06b01cd6413d7249",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/high-level-functional-element-attribute-3se-069ebabe8f57748e"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/can-be-3se-069c8410611d7975"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/functional-element-attribute-3se-069dcf93699c7864"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A high level functional element attribute may be an instance of a functional element attribute."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/functional-element-attribute-3se-069dcf93699c7864#system-non-functional-req-allocation-06b022eb48b273fe",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-non-functional-req-3se-069be64e18a67d6e"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/functional-element-attribute-3se-069dcf93699c7864"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system non-functional requirement is allocated to a functional element attribute."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/functional-element-attribute-3se-069dcf93699c7864#system-element-state-attribute-allocation-06b27e6bf84074e7",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-element-state-attribute-3se-069ebabe8f7a7daf"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/functional-element-attribute-3se-069dcf93699c7864"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system element state attribute is allocated to a functional element attribute."
+    }
+  ],
+  "entryCreated": "2026-04-13",
+  "entryModified": "2026-12-20",
+  "entryCreator": {
+    "@type": "foaf:Person",
+    "name": "@rcasteran"
+  }
+}

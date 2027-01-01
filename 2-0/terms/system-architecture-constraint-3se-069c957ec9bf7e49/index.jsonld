@@ -1,0 +1,135 @@
+{
+  "@context": "https://www.3se.info/3se-onto/contexts/term.context.jsonld",
+  "@type": "skos:Concept",
+  "title": "System architecture constraint - 3SE",
+  "description": "Constraint about a functional interface, a physical interface, system element interface, a system element interface attribute, a system element function, a system element function attribute, a system element state or a system element state attribute, that specifies or restricts the system architecture.",
+  "status": "approved",
+  "subClassOf": [
+    "https://www.3se.info/3se-onto/terms/constraint-3se-069b8843802f7569"
+  ],
+  "@id": "https://www.3se.info/3se-onto/terms/system-architecture-constraint-3se-069c957ec9bf7e49",
+  "isComposedOf": [
+    "https://www.3se.info/3se-onto/terms/system-element-architecture-constraint-3se-06aac05ed9c4742e"
+  ],
+  "related": [
+    "https://www.3se.info/3se-onto/terms/system-architecture-3se-069cfe7e566773ac",
+    "https://www.3se.info/3se-onto/terms/system-req-breakdown-structure-3se-069ee3cda6097bec",
+    "https://www.3se.info/3se-onto/terms/system-validation-analysis-3se-069c957ec9f072de"
+  ],
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-architecture-constraint-3se-069c957ec9bf7e49#system-element-architecture-constraint-composition-06b01e0fa040700a",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-architecture-constraint-3se-069c957ec9bf7e49"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/is-composed-of-3se-069c8410612d7439"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-element-architecture-constraint-3se-06aac05ed9c4742e"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A system architecture constraint is composed of at least one system element architecture constraint."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-architecture-constraint-3se-069c957ec9bf7e49#system-architecture-validation-case-evaluation-06b27e6bf8817712",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-architecture-constraint-3se-069c957ec9bf7e49"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/evaluates-3se-069f38ad07327be8"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-architecture-validation-case-3se-069b5b3d9ee67de5"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system architecture constraint is evaluated by a system architecture validation case."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-architecture-constraint-3se-069c957ec9bf7e49#system-validation-case-evaluation-06b27e6bf8817794",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-architecture-constraint-3se-069c957ec9bf7e49"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/evaluates-3se-069f38ad07327be8"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-case-3se-069b5b3d9ee67de5"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system architecture constraint is evaluated by a system validation case."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-architecture-constraint-3se-069c957ec9bf7e49#system-architecture-validation-validation-06b2d43f34957a11",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-architecture-constraint-3se-069c957ec9bf7e49"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/validates-3se-06b2d3e8ebc17dcc"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-architecture-validation-3se-069c957ec9dd7473"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system architecture constraint is validated by a system architecture validation."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-architecture-constraint-3se-069c957ec9bf7e49#system-validation-validation-06b2d43f34957b33",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-architecture-constraint-3se-069c957ec9bf7e49"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/validates-3se-06b2d3e8ebc17dcc"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-validation-3se-069c3bf77159739b"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system architecture constraint is validated by a system validation."
+    }
+  ],
+  "entryCreated": "2026-03-29",
+  "entryModified": "2026-12-24",
+  "entryCreator": {
+    "@type": "foaf:Person",
+    "name": "@rcasteran"
+  }
+}

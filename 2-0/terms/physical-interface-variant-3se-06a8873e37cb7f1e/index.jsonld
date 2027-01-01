@@ -1,0 +1,193 @@
+{
+  "@context": "https://www.3se.info/3se-onto/contexts/term.context.jsonld",
+  "@type": "skos:Concept",
+  "title": "Physical interface variant - 3SE",
+  "description": "Variant of a physical interface",
+  "status": "reviewed",
+  "isVariantOf": [
+    "https://www.3se.info/3se-onto/terms/physical-interface-3se-069bd66fb639714a"
+  ],
+  "allocates": [
+    "https://www.3se.info/3se-onto/terms/physical-interface-attribute-3se-069ebbb4e6e37c25",
+    "https://www.3se.info/3se-onto/terms/physical-interface-attribute-variant-3se-06a8873e37c17ca8",
+    "https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b",
+    "https://www.3se.info/3se-onto/terms/functional-interface-variant-3se-06a8873e37797c71",
+    "https://www.3se.info/3se-onto/terms/system-architecture-constraint-3se-069c957ec9bf7e49",
+    "https://www.3se.info/3se-onto/terms/system-architecture-constraint-variant-3se-06a8873e381d7cb6"
+  ],
+  "conveys": [
+    "https://www.3se.info/3se-onto/terms/exchange-3se-069bc4ea5316749f"
+  ],
+  "@id": "https://www.3se.info/3se-onto/terms/physical-interface-variant-3se-06a8873e37cb7f1e",
+  "related": [
+    "https://www.3se.info/3se-onto/terms/variant-3se-06a8873e39297fe5",
+    "https://www.3se.info/3se-onto/terms/variability-analysis-3se-06a888a0c0817f9b"
+  ],
+  "entryCreated": "2026-08-21",
+  "entryModified": "2027-01-01",
+  "entryCreator": {
+    "@type": "foaf:Person",
+    "name": "@rcasteran"
+  },
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/physical-interface-variant-3se-06a8873e37cb7f1e#allocation-06b28056db8c71ca",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/physical-interface-variant-3se-06a8873e37cb7f1e"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:or": {
+            "@list": [
+              {
+                "sh:class": {
+                  "@id": "https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b"
+                }
+              },
+              {
+                "sh:class": {
+                  "@id": "https://www.3se.info/3se-onto/terms/functional-interface-variant-3se-06a8873e37797c71"
+                }
+              }
+            ]
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A physical interface variant allocates at least one functional interface or functional interface variant."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/physical-interface-variant-3se-06a8873e37cb7f1e#physical-interface-attribute-allocation-06b27e6bf8607d7f",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/physical-interface-attribute-3se-069ebbb4e6e37c25"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/physical-interface-variant-3se-06a8873e37cb7f1e"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A physical interface attribute is allocated to a physical interface variant."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/physical-interface-variant-3se-06a8873e37cb7f1e#physical-interface-attribute-variant-allocation-06b27e6bf8607dc8",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/physical-interface-attribute-variant-3se-06a8873e37c17ca8"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/physical-interface-variant-3se-06a8873e37cb7f1e"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A physical interface attribute variant is allocated to a physical interface variant."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/physical-interface-variant-3se-06a8873e37cb7f1e#system-architecture-constraint-allocation-06b27e6bf8607e7d",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-architecture-constraint-3se-069c957ec9bf7e49"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/physical-interface-variant-3se-06a8873e37cb7f1e"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system architecture constraint is allocated to a physical interface variant."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/physical-interface-variant-3se-06a8873e37cb7f1e#system-architecture-constraint-variant-allocation-06b27e6bf8607eb6",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-architecture-constraint-variant-3se-06a8873e381d7cb6"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/physical-interface-variant-3se-06a8873e37cb7f1e"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system architecture constraint variant is allocated to a physical interface variant."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/physical-interface-variant-3se-06a8873e37cb7f1e#exchange-conveyance-06b27e6bf8607ef1",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/physical-interface-variant-3se-06a8873e37cb7f1e"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/conveys-3se-069f245679787ae9"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/exchange-3se-069bc4ea5316749f"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A physical interface variant conveys at least one exchange."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/physical-interface-variant-3se-06a8873e37cb7f1e#physical-interface-variant-of-06b27e9f57947823",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/physical-interface-variant-3se-06a8873e37cb7f1e"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/is-variant-of-3se-06a8842c30427ccf"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/physical-interface-3se-069bd66fb639714a"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A physical interface variant is a variant of at least one physical interface."
+    }
+  ]
+}

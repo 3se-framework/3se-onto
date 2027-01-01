@@ -1,0 +1,66 @@
+{
+  "@context": "https://www.3se.info/3se-onto/contexts/term.context.jsonld",
+  "@type": "skos:Concept",
+  "title": "Physical interdependent actor - 3SE",
+  "description": "Part of an interdependent actor responsible for defining the resources to carry out the functional interdependent actor, whose resources mutually and durably shape the physical elements of the system over time.",
+  "status": "reviewed",
+  "allocates": [
+    "https://www.3se.info/3se-onto/terms/functional-interdependent-actor-3se-06a29c4e40187a09"
+  ],
+  "exposes": [
+    "https://www.3se.info/3se-onto/terms/physical-interface-3se-069bd66fb639714a"
+  ],
+  "@id": "https://www.3se.info/3se-onto/terms/physical-interdependent-actor-3se-06adcffc84fd7cb3",
+  "related": [
+    "https://www.3se.info/3se-onto/terms/physical-element-3se-069b9d2c8dce7f9b",
+    "https://www.3se.info/3se-onto/terms/system-3se-069b85f238f3792d"
+  ],
+  "entryCreated": "2026-10-24",
+  "entryModified": "2026-12-20",
+  "entryCreator": {
+    "@type": "foaf:Person",
+    "name": "@rcasteran"
+  },
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/physical-interdependent-actor-3se-06adcffc84fd7cb3#functional-interdependent-actor-allocation-06b27e6bf85e7b6a",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/physical-interdependent-actor-3se-06adcffc84fd7cb3"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/functional-interdependent-actor-3se-06a29c4e40187a09"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A physical interdependent actor allocates at least one functional interdependent actor."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/physical-interdependent-actor-3se-06adcffc84fd7cb3#physical-interface-exposure-06b27e6bf85e7c55",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/physical-interdependent-actor-3se-06adcffc84fd7cb3"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/exposes-3se-069cd94b8959766f"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/physical-interface-3se-069bd66fb639714a"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A physical interdependent actor exposes at least one physical interface."
+    }
+  ]
+}

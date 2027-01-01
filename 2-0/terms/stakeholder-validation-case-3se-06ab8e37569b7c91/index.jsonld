@@ -1,0 +1,48 @@
+{
+  "@id": "https://www.3se.info/3se-onto/terms/stakeholder-validation-case-3se-06ab8e37569b7c91",
+  "@context": "https://www.3se.info/3se-onto/contexts/term.context.jsonld",
+  "@type": "skos:Concept",
+  "title": "Stakeholder validation case - 3SE",
+  "description": "A set of preconditions, inputs, steps, expected results and post-conditions, developed based on a validation objective and according to an evaluation method, to validate a stakeholder requirement or a stakeholder constraint.",
+  "status": "approved",
+  "subClassOf": [
+    "https://www.3se.info/3se-onto/terms/validation-case-3se-069b5b3d9ee67de5"
+  ],
+  "evaluates": [
+    "https://www.3se.info/3se-onto/terms/stakeholder-req-3se-069da425d07f73e2",
+    "https://www.3se.info/3se-onto/terms/stakeholder-constraint-3se-069bdc8805087d03"
+  ],
+  "related": [
+    "https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945"
+  ],
+  "entryCreated": "2026-10-09",
+  "entryModified": "2026-12-24",
+  "entryCreator": {
+    "@type": "foaf:Person",
+    "name": "@rcasteran"
+  },
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/stakeholder-validation-case-3se-06ab8e37569b7c91#stakeholder-validation-allocation-06b2d4862da074f3",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/stakeholder-validation-case-3se-06ab8e37569b7c91"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/stakeholder-validation-3se-06ab8e3756a37932"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A stakeholder validation case is allocated to a stakeholder validation."
+    }
+  ]
+}

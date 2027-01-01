@@ -1,0 +1,377 @@
+{
+  "@context": "https://www.3se.info/3se-onto/contexts/term.context.jsonld",
+  "@type": "skos:Concept",
+  "title": "Safety hardware function - 3SE",
+  "description": "Function of a hardware to control hardware failures or software failures in order to achieve or maintain a safe system state.",
+  "status": "approved",
+  "relatedMatch": [
+    "https://www.3se.info/3se-onto/terms/safety-mechanism-26262-1-2018-069ab4000b1a78eb"
+  ],
+  "subClassOf": [
+    "https://www.3se.info/3se-onto/terms/safety-function-3se-06a8df23e04a79c0"
+  ],
+  "@id": "https://www.3se.info/3se-onto/terms/safety-hardware-function-3se-069bdc8804d574d2",
+  "produces": [
+    "https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933",
+    "https://www.3se.info/3se-onto/terms/parameter-flow-3se-06a8df23e0387c43",
+    "https://www.3se.info/3se-onto/terms/safety-flow-3se-06a8df23e0427a54",
+    "https://www.3se.info/3se-onto/terms/safety-parameter-flow-3se-06a8df23e0597d30",
+    "https://www.3se.info/3se-onto/terms/hardware-weakness-3se-069f11b2ff977ed6"
+  ],
+  "consumes": [
+    "https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933",
+    "https://www.3se.info/3se-onto/terms/safety-flow-3se-06a8df23e0427a54",
+    "https://www.3se.info/3se-onto/terms/security-flow-3se-06a8f2fcfcbf72b4",
+    "https://www.3se.info/3se-onto/terms/parameter-flow-3se-06a8df23e0387c43",
+    "https://www.3se.info/3se-onto/terms/safety-parameter-flow-3se-06a8df23e0597d30",
+    "https://www.3se.info/3se-onto/terms/security-parameter-flow-3se-06a8f2fcffd37dd0",
+    "https://www.3se.info/3se-onto/terms/software-failure-3se-069f11b2ffa17964",
+    "https://www.3se.info/3se-onto/terms/hardware-failure-3se-069f11b2ff6b7e63",
+    "https://www.3se.info/3se-onto/terms/software-weakness-3se-069f11b2ffb2798c",
+    "https://www.3se.info/3se-onto/terms/hardware-weakness-3se-069f11b2ff977ed6"
+  ],
+  "related": [
+    "https://www.3se.info/3se-onto/terms/safety-hardware-3se-069d96aa1e8a705d",
+    "https://www.3se.info/3se-onto/terms/hardware-3se-069bb0a752d57cb1",
+    "https://www.3se.info/3se-onto/terms/system-state-3se-069c98e0564a72af",
+    "https://www.3se.info/3se-onto/terms/function-3se-069b48ef5d187435"
+  ],
+  "entryCreated": "2026-03-20",
+  "entryModified": "2026-12-20",
+  "entryCreator": {
+    "@type": "foaf:Person",
+    "name": "@rcasteran"
+  },
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/safety-hardware-function-3se-069bdc8804d574d2#flow-production-06b27e9f57a5744d",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/produces-3se-069efa20ebe573ff"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/safety-hardware-function-3se-069bdc8804d574d2"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A flow is produced by a safety hardware function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/safety-hardware-function-3se-069bdc8804d574d2#parameter-flow-production-06b27e9f57a574df",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/parameter-flow-3se-06a8df23e0387c43"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/produces-3se-069efa20ebe573ff"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/safety-hardware-function-3se-069bdc8804d574d2"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A parameter flow is produced by a safety hardware function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/safety-hardware-function-3se-069bdc8804d574d2#safety-flow-production-06b27e9f57a5752e",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/safety-flow-3se-06a8df23e0427a54"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/produces-3se-069efa20ebe573ff"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/safety-hardware-function-3se-069bdc8804d574d2"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A safety flow is produced by a safety hardware function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/safety-hardware-function-3se-069bdc8804d574d2#safety-parameter-flow-production-06b27e9f57a57571",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/safety-parameter-flow-3se-06a8df23e0597d30"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/produces-3se-069efa20ebe573ff"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/safety-hardware-function-3se-069bdc8804d574d2"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A safety parameter flow is produced by a safety hardware function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/safety-hardware-function-3se-069bdc8804d574d2#hardware-weakness-production-06b27e9f57a575ac",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/hardware-weakness-3se-069f11b2ff977ed6"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/produces-3se-069efa20ebe573ff"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/safety-hardware-function-3se-069bdc8804d574d2"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A hardware weakness is produced by a safety hardware function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/safety-hardware-function-3se-069bdc8804d574d2#flow-consumption-06b27e9f57a575e7",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/consumes-3se-069efa20ebc17ef1"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/safety-hardware-function-3se-069bdc8804d574d2"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A flow is consumed by a safety hardware function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/safety-hardware-function-3se-069bdc8804d574d2#safety-flow-consumption-06b27e9f57a5761f",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/safety-flow-3se-06a8df23e0427a54"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/consumes-3se-069efa20ebc17ef1"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/safety-hardware-function-3se-069bdc8804d574d2"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A safety flow is consumed by a safety hardware function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/safety-hardware-function-3se-069bdc8804d574d2#security-flow-consumption-06b27e9f57a57658",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/security-flow-3se-06a8f2fcfcbf72b4"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/consumes-3se-069efa20ebc17ef1"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/safety-hardware-function-3se-069bdc8804d574d2"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A security flow is consumed by a safety hardware function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/safety-hardware-function-3se-069bdc8804d574d2#parameter-flow-consumption-06b27e9f57a5768f",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/parameter-flow-3se-06a8df23e0387c43"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/consumes-3se-069efa20ebc17ef1"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/safety-hardware-function-3se-069bdc8804d574d2"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A parameter flow is consumed by a safety hardware function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/safety-hardware-function-3se-069bdc8804d574d2#safety-parameter-flow-consumption-06b27e9f57a576c7",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/safety-parameter-flow-3se-06a8df23e0597d30"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/consumes-3se-069efa20ebc17ef1"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/safety-hardware-function-3se-069bdc8804d574d2"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A safety parameter flow is consumed by a safety hardware function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/safety-hardware-function-3se-069bdc8804d574d2#security-parameter-flow-consumption-06b27e9f57a57701",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/security-parameter-flow-3se-06a8f2fcffd37dd0"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/consumes-3se-069efa20ebc17ef1"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/safety-hardware-function-3se-069bdc8804d574d2"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A security parameter flow is consumed by a safety hardware function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/safety-hardware-function-3se-069bdc8804d574d2#software-failure-consumption-06b27e9f57a5773b",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/software-failure-3se-069f11b2ffa17964"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/consumes-3se-069efa20ebc17ef1"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/safety-hardware-function-3se-069bdc8804d574d2"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A software failure is consumed by a safety hardware function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/safety-hardware-function-3se-069bdc8804d574d2#hardware-failure-consumption-06b27e9f57a57772",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/hardware-failure-3se-069f11b2ff6b7e63"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/consumes-3se-069efa20ebc17ef1"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/safety-hardware-function-3se-069bdc8804d574d2"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A hardware failure is consumed by a safety hardware function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/safety-hardware-function-3se-069bdc8804d574d2#software-weakness-consumption-06b27e9f57a577ac",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/software-weakness-3se-069f11b2ffb2798c"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/consumes-3se-069efa20ebc17ef1"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/safety-hardware-function-3se-069bdc8804d574d2"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A software weakness is consumed by a safety hardware function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/safety-hardware-function-3se-069bdc8804d574d2#hardware-weakness-consumption-06b27e9f57a577e3",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/hardware-weakness-3se-069f11b2ff977ed6"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/consumes-3se-069efa20ebc17ef1"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/safety-hardware-function-3se-069bdc8804d574d2"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A hardware weakness is consumed by a safety hardware function."
+    }
+  ]
+}

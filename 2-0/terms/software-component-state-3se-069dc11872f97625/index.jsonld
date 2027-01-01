@@ -1,0 +1,72 @@
+{
+  "@context": "https://www.3se.info/3se-onto/contexts/term.context.jsonld",
+  "@type": "skos:Concept",
+  "title": "Software component state - 3SE",
+  "description": "State of a software component.",
+  "status": "approved",
+  "subClassOf": [
+    "https://www.3se.info/3se-onto/terms/state-3se-069b48ef5d787fea"
+  ],
+  "allocates": [
+    "https://www.3se.info/3se-onto/terms/software-component-function-3se-069dc076d3e579da"
+  ],
+  "fires": [
+    "https://www.3se.info/3se-onto/terms/transition-3se-06a087faa8137596"
+  ],
+  "@id": "https://www.3se.info/3se-onto/terms/software-component-state-3se-069dc11872f97625",
+  "related": [
+    "https://www.3se.info/3se-onto/terms/software-state-breakdown-structure-3se-069dc118730a787a",
+    "https://www.3se.info/3se-onto/terms/software-architecture-constraint-3se-06aabef1fcf57c81",
+    "https://www.3se.info/3se-onto/terms/software-breakdown-structure-3se-069dc076d3b77fa1"
+  ],
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/software-component-state-3se-069dc11872f97625#software-component-function-allocation-06b01e0fa02a7f98",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/software-component-state-3se-069dc11872f97625"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/software-component-function-3se-069dc076d3e579da"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A software component state allocates at least one software component function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/software-component-state-3se-069dc11872f97625#transition-firing-06b27e6bf8787223",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/transition-3se-06a087faa8137596"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/fires-3se-06a087faa821765f"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/software-component-state-3se-069dc11872f97625"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A transition is fired by a software component state."
+    }
+  ],
+  "entryCreated": "2026-04-12",
+  "entryModified": "2026-12-20",
+  "entryCreator": {
+    "@type": "foaf:Person",
+    "name": "@rcasteran"
+  }
+}

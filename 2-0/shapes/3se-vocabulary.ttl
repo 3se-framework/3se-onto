@@ -1,0 +1,2283 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://www.3se.info/3se-onto/properties/abstraction-uml-spec-2-5-1-069c841061057b63> a owl:ObjectProperty ;
+    rdfs:label "abstraction - UML 2.5.1" .
+
+<https://www.3se.info/3se-onto/properties/activates-3se-06aad5b3725e781c> a owl:ObjectProperty ;
+    rdfs:label "activates - 3SE" .
+
+<https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32> a owl:ObjectProperty ;
+    rdfs:label "allocates - 3SE" .
+
+<https://www.3se.info/3se-onto/properties/allocation-definition-sysml-spec-2-0-part-1-069c841061157919> a owl:ObjectProperty ;
+    rdfs:label "allocation definition - SysML 2.0" .
+
+<https://www.3se.info/3se-onto/properties/can-be-3se-069c8410611d7975> a owl:ObjectProperty ;
+    rdfs:label "canBe - 3SE" .
+
+<https://www.3se.info/3se-onto/properties/causally-upstream-of-ro-2025-12-06aad5b372647ff0> a owl:ObjectProperty ;
+    rdfs:label "causally upstream of - RO" .
+
+<https://www.3se.info/3se-onto/properties/characterizes-3se-06aad5b3726c701d> a owl:ObjectProperty ;
+    rdfs:label "characterizes - 3SE" .
+
+<https://www.3se.info/3se-onto/properties/composite-aggregation-uml-spec-2-5-1-069c841061257798> a owl:ObjectProperty ;
+    rdfs:label "composite aggregation - UML 2.5.1" .
+
+<https://www.3se.info/3se-onto/properties/consumes-3se-069efa20ebc17ef1> a owl:ObjectProperty ;
+    rdfs:label "consumes - 3SE" .
+
+<https://www.3se.info/3se-onto/properties/conveyed-uml-spec-2-5-1-069f2456795272b9> a owl:ObjectProperty ;
+    rdfs:label "conveyed - UML 2.5.1" .
+
+<https://www.3se.info/3se-onto/properties/conveys-3se-069f245679787ae9> a owl:ObjectProperty ;
+    rdfs:label "conveys - 3SE" .
+
+<https://www.3se.info/3se-onto/properties/denotes-3se-06ad7acb7e067d7d> a owl:ObjectProperty ;
+    rdfs:label "denotes - 3SE" .
+
+<https://www.3se.info/3se-onto/properties/elaborates-3se-06b0b3d83a807343> a owl:ObjectProperty ;
+    rdfs:label "elaborates - 3SE" .
+
+<https://www.3se.info/3se-onto/properties/elicits-3se-06aad5b372727a4b> a owl:ObjectProperty ;
+    rdfs:label "elicits - 3SE" .
+
+<https://www.3se.info/3se-onto/properties/evaluates-3se-069f38ad07327be8> a owl:ObjectProperty ;
+    rdfs:label "evaluates - 3SE" .
+
+<https://www.3se.info/3se-onto/properties/exposes-3se-069cd94b8959766f> a owl:ObjectProperty ;
+    rdfs:label "exposes - 3SE" .
+
+<https://www.3se.info/3se-onto/properties/expresses-3se-06b1860ca48c7b9b> a owl:ObjectProperty ;
+    rdfs:label "expresses - 3SE" .
+
+<https://www.3se.info/3se-onto/properties/fires-3se-06a087faa821765f> a owl:ObjectProperty ;
+    rdfs:label "fires - 3SE" .
+
+<https://www.3se.info/3se-onto/properties/frames-3se-06aad5b3727f78ce> a owl:ObjectProperty ;
+    rdfs:label "frames - 3SE" .
+
+<https://www.3se.info/3se-onto/properties/hosts-3se-06a95e48e58874cb> a owl:ObjectProperty ;
+    rdfs:label "hosts - 3SE" .
+
+<https://www.3se.info/3se-onto/properties/involves-3se-06aad5b372857f08> a owl:ObjectProperty ;
+    rdfs:label "involves - 3SE" .
+
+<https://www.3se.info/3se-onto/properties/is-accountable-for-3se-069c50dd4d47724a> a owl:ObjectProperty ;
+    rdfs:label "isAccountableFor - 3SE" .
+
+<https://www.3se.info/3se-onto/properties/is-bounded-by-3se-06a96d7034977cfb> a owl:ObjectProperty ;
+    rdfs:label "isBoundedBy - 3SE" .
+
+<https://www.3se.info/3se-onto/properties/is-composed-of-3se-069c8410612d7439> a owl:ObjectProperty ;
+    rdfs:label "isComposedOf - 3SE" .
+
+<https://www.3se.info/3se-onto/properties/is-instantiated-by-3se-06ad90113d057360> a owl:ObjectProperty ;
+    rdfs:label "isInstantiatedBy - 3SE" .
+
+<https://www.3se.info/3se-onto/properties/is-represented-by-3se-069c84106135779a> a owl:ObjectProperty ;
+    rdfs:label "isRepresentedBy - 3SE" .
+
+<https://www.3se.info/3se-onto/properties/is-responsible-for-3se-069c50dd4d64710e> a owl:ObjectProperty ;
+    rdfs:label "isResponsibleFor - 3SE" .
+
+<https://www.3se.info/3se-onto/properties/is-supporting-3se-069c50dd4d6c7daf> a owl:ObjectProperty ;
+    rdfs:label "isSupporting - 3SE" .
+
+<https://www.3se.info/3se-onto/properties/is-variant-of-3se-06a8842c30427ccf> a owl:ObjectProperty ;
+    rdfs:label "isVariantOf - 3SE" .
+
+<https://www.3se.info/3se-onto/properties/is-variant-of-schema-org-30-0-06a8842c304a7b2b> a owl:ObjectProperty ;
+    rdfs:label "isVariantOf - Schema.org" .
+
+<https://www.3se.info/3se-onto/properties/location-of-ro-2025-12-06a95e385f237106> a owl:ObjectProperty ;
+    rdfs:label "location of - RO" .
+
+<https://www.3se.info/3se-onto/properties/produces-3se-069efa20ebe573ff> a owl:ObjectProperty ;
+    rdfs:label "produces - 3SE" .
+
+<https://www.3se.info/3se-onto/properties/provided-uml-spec-2-5-1-069cd94b89777912> a owl:ObjectProperty ;
+    rdfs:label "provided - UML 2.5.1" .
+
+<https://www.3se.info/3se-onto/properties/required-uml-spec-2-5-1-069cd94b898170f1> a owl:ObjectProperty ;
+    rdfs:label "required - UML 2.5.1" .
+
+<https://www.3se.info/3se-onto/properties/shapes-3se-06aad5b3728c780c> a owl:ObjectProperty ;
+    rdfs:label "shapes - 3SE" .
+
+<https://www.3se.info/3se-onto/properties/triggers-3se-06aad5b372927d6b> a owl:ObjectProperty ;
+    rdfs:label "triggers - 3SE" .
+
+<https://www.3se.info/3se-onto/properties/used-w3c-prov-2013-069efa20ebee7bd9> a owl:ObjectProperty ;
+    rdfs:label "used - W3C" .
+
+<https://www.3se.info/3se-onto/properties/validates-3se-06b2d3e8ebc17dcc> a owl:ObjectProperty ;
+    rdfs:label "validates - 3SE" .
+
+<https://www.3se.info/3se-onto/properties/was-associated-with-w3c-prov-2013-069c527ae0af7f13> a owl:ObjectProperty ;
+    rdfs:label "wasAssociatedWith - W3C" .
+
+<https://www.3se.info/3se-onto/properties/was-generated-by-w3c-prov-2013-069efa20ebf77849> a owl:ObjectProperty ;
+    rdfs:label "wasGeneratedBy - W3C" .
+
+<https://www.3se.info/3se-onto/terms/acceptance-1012-2016-069ac9d90baa7544> a owl:Class ;
+    rdfs:label "Acceptance - IEEE 1012" .
+
+<https://www.3se.info/3se-onto/terms/acceptance-3se-069b5a9129b27d3e> a owl:Class ;
+    rdfs:label "Acceptance - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/acceptance-analysis-3se-069f3686ba967baf> a owl:Class ;
+    rdfs:label "Acceptance analysis - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/analysis-3se-069b5a9129c37ebe> .
+
+<https://www.3se.info/3se-onto/terms/acceptance-case-3se-069f3686baba7c7e> a owl:Class ;
+    rdfs:label "Acceptance case - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/acceptance-run-3se-069f3686bac377a9> a owl:Class ;
+    rdfs:label "Acceptance run - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/activity-24765-2017-069ab4000ad177a9> a owl:Class ;
+    rdfs:label "Activity - ISO/IEC/IEEE 24765" .
+
+<https://www.3se.info/3se-onto/terms/activity-variant-3se-06a8873e36fd7bd6> a owl:Class ;
+    rdfs:label "Activity variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/actor-3se-069c1a2fb8cb746f> a owl:Class ;
+    rdfs:label "Actor - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/analytical-model-24641-2023-069d3f26adf376a4> a owl:Class ;
+    rdfs:label "Analytical Model - ISO/IEC/IEEE 24641" .
+
+<https://www.3se.info/3se-onto/terms/architecture-26262-1-2018-069cff8d0aa87a16> a owl:Class ;
+    rdfs:label "Architecture - ISO 26262-1" .
+
+<https://www.3se.info/3se-onto/terms/architecture-42010-2022-069cff8d0ac17a44> a owl:Class ;
+    rdfs:label "Architecture - ISO/IEC/IEEE 42010" .
+
+<https://www.3se.info/3se-onto/terms/assessment-gate-3se-069b48ef5cf37878> a owl:Class ;
+    rdfs:label "Assessment gate - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/asset-21434-2021-069c16c95aa67c53> a owl:Class ;
+    rdfs:label "Asset - ISO/SAE 21434" .
+
+<https://www.3se.info/3se-onto/terms/asset-24765-2017-069c5aee69ca7d63> a owl:Class ;
+    rdfs:label "Asset - ISO/IEC/IEEE 24765" .
+
+<https://www.3se.info/3se-onto/terms/asset-3se-069c16c95ac27b16> a owl:Class ;
+    rdfs:label "Asset - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/asset-variant-3se-06a8873e3730732e> a owl:Class ;
+    rdfs:label "Asset variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/attack-3se-069bb0a752ae71a6> a owl:Class ;
+    rdfs:label "Attack - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/event-3se-06aad5b3725471a1> .
+
+<https://www.3se.info/3se-onto/terms/attack-path-21434-2021-069ab4192b34725a> a owl:Class ;
+    rdfs:label "Attack path - ISO/SAE 21434" .
+
+<https://www.3se.info/3se-onto/terms/attribute-24765-2017-069b72bee10a7f6c> a owl:Class ;
+    rdfs:label "Attribute - ISO/IEC/IEEE 24765" .
+
+<https://www.3se.info/3se-onto/terms/attribute-variant-3se-06a8873e373c71af> a owl:Class ;
+    rdfs:label "Attribute variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/behavioral-component-arcadia-2023-069b9d2c8d277fda> a owl:Class ;
+    rdfs:label "Behavioral component - ARCADIA" .
+
+<https://www.3se.info/3se-onto/terms/behavioral-port-arcadia-2023-069bc53af24b724a> a owl:Class ;
+    rdfs:label "Behavioral port - ARCADIA" .
+
+<https://www.3se.info/3se-onto/terms/business-owner-3se-069c451beeec7a44> a owl:Class ;
+    rdfs:label "Business owner - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773> .
+
+<https://www.3se.info/3se-onto/terms/catalogue-3se-06ada0e7043e799c> a owl:Class ;
+    rdfs:label "Catalogue - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/change-24765-2017-069b5b3d9ea27656> a owl:Class ;
+    rdfs:label "Change - ISO/IEC/IEEE 24765" .
+
+<https://www.3se.info/3se-onto/terms/change-3se-069b5b3d9ec17ed7> a owl:Class ;
+    rdfs:label "Change - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/computational-model-3se-069d3d5560b67ed6> a owl:Class ;
+    rdfs:label "Computational model - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/abstract-model-3se-069d3d55609a75e1> .
+
+<https://www.3se.info/3se-onto/terms/computer-program-24765-2017-069a99c8f70a783f> a owl:Class ;
+    rdfs:label "Computer program - ISO/IEC/IEEE 24765" .
+
+<https://www.3se.info/3se-onto/terms/concept-1087-2019-06ad7b97372770de> a owl:Class ;
+    rdfs:label "Concept - ISO 1087" .
+
+<https://www.3se.info/3se-onto/terms/concept-3se-06ad7bc343be7f66> a owl:Class ;
+    rdfs:label "Concept - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/concept-analysis-3se-06b2ee49a057790e> a owl:Class ;
+    rdfs:label "Concept analysis - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/analysis-3se-069b5a9129c37ebe> .
+
+<https://www.3se.info/3se-onto/terms/concept-breakdown-structure-3se-06b2ee49a08979b7> a owl:Class ;
+    rdfs:label "Concept breakdown structure - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/breakdown-structure-3se-069d166fa9037b67> .
+
+<https://www.3se.info/3se-onto/terms/concept-model-3se-06b2ee49a09276b2> a owl:Class ;
+    rdfs:label "Concept model - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/conceptual-model-3se-069d3d5560bf7635> .
+
+<https://www.3se.info/3se-onto/terms/concrete-model-3se-069d3d5560c77d97> a owl:Class ;
+    rdfs:label "Concrete model - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/model-3se-069d3d5560f07cc9> .
+
+<https://www.3se.info/3se-onto/terms/constraint-cpre-069a9faf2c897700> a owl:Class ;
+    rdfs:label "Constraint - IREB CPRE" .
+
+<https://www.3se.info/3se-onto/terms/context-3se-069c1b6f066d7c1e> a owl:Class ;
+    rdfs:label "Context - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/cybersecurity-control-21434-2021-069ab4000ae67939> a owl:Class ;
+    rdfs:label "Cybersecurity control - ISO/SAE 21434" .
+
+<https://www.3se.info/3se-onto/terms/cybersecurity-goal-21434-2021-069bdc311ff97c0b> a owl:Class ;
+    rdfs:label "Cybersecurity goal - ISO/SAE 21434" .
+
+<https://www.3se.info/3se-onto/terms/data-3se-069bc4ea52e671c7> a owl:Class ;
+    rdfs:label "Data - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933> .
+
+<https://www.3se.info/3se-onto/terms/decision-gate-24765-2017-069b48ef5ce978eb> a owl:Class ;
+    rdfs:label "Decision gate - ISO/IEC/IEEE 24765" .
+
+<https://www.3se.info/3se-onto/terms/demonstration-24765-2017-069b5a9129cd7349> a owl:Class ;
+    rdfs:label "Demonstration - ISO/IEC/IEEE 24765" .
+
+<https://www.3se.info/3se-onto/terms/demonstration-3se-069b5a9129d57eb1> a owl:Class ;
+    rdfs:label "Demonstration - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/descriptive-model-24641-2023-069d3f26adfd7b2e> a owl:Class ;
+    rdfs:label "Descriptive Model - ISO/IEC/IEEE 24641" .
+
+<https://www.3se.info/3se-onto/terms/diagram-24765-2017-06af8d4a7eed7693> a owl:Class ;
+    rdfs:label "Diagram - ISO/IEC/IEEE 24765" .
+
+<https://www.3se.info/3se-onto/terms/diagram-3se-06af8d4a7f22708c> a owl:Class ;
+    rdfs:label "Diagram - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/domain-ontology-3se-06af0c1736ae77c9> a owl:Class ;
+    rdfs:label "Domain ontology - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/ontology-3se-06a494b0a17f7071> .
+
+<https://www.3se.info/3se-onto/terms/emergent-system-activity-3se-06af62da8e5a75a7> a owl:Class ;
+    rdfs:label "Emergent system activity - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/system-activity-3se-069b48ef5cd47253> .
+
+<https://www.3se.info/3se-onto/terms/emergent-system-attribute-3se-06af62da8e7c7115> a owl:Class ;
+    rdfs:label "Emergent system attribute - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/system-attribute-3se-069dcf9369b672e3> .
+
+<https://www.3se.info/3se-onto/terms/emergent-system-feature-3se-06af62da8e88712d> a owl:Class ;
+    rdfs:label "Emergent system feature - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/system-feature-3se-069da52308aa7bcf> .
+
+<https://www.3se.info/3se-onto/terms/enabling-activity-3se-06a049901cae7607> a owl:Class ;
+    rdfs:label "Enabling activity - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/activity-3se-069fdd89b39575e6> .
+
+<https://www.3se.info/3se-onto/terms/enabling-function-3se-06a29c01c0237ea6> a owl:Class ;
+    rdfs:label "Enabling function - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/function-3se-069b48ef5d187435> .
+
+<https://www.3se.info/3se-onto/terms/enabling-state-3se-06a29c01c05f7e5a> a owl:Class ;
+    rdfs:label "Enabling state - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/state-3se-069b48ef5d787fea> .
+
+<https://www.3se.info/3se-onto/terms/enabling-system-15288-2023-069b9d2c8d5b7b0b> a owl:Class ;
+    rdfs:label "Enabling system - ISO/IEC/IEEE 15288" .
+
+<https://www.3se.info/3se-onto/terms/enabling-system-3se-069b9d2c8d64720e> a owl:Class ;
+    rdfs:label "Enabling system - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/system-3se-069b85f238f3792d> .
+
+<https://www.3se.info/3se-onto/terms/enabling-system-activity-3se-069fdd89b3bd7ac6> a owl:Class ;
+    rdfs:label "Enabling system activity - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/activity-3se-069fdd89b39575e6> .
+
+<https://www.3se.info/3se-onto/terms/enabling-system-function-3se-069c06710282799a> a owl:Class ;
+    rdfs:label "Enabling system function - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/function-3se-069b48ef5d187435> .
+
+<https://www.3se.info/3se-onto/terms/enabling-system-functional-element-3se-069b9d2c8d4a7d97> a owl:Class ;
+    rdfs:label "Enabling system functional element - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/enabling-system-physical-element-3se-069b9d2c8d5375f6> a owl:Class ;
+    rdfs:label "Enabling system physical element - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/enabling-system-state-3se-069e1512f37a7612> a owl:Class ;
+    rdfs:label "Enabling system state - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/state-3se-069b48ef5d787fea> .
+
+<https://www.3se.info/3se-onto/terms/engineering-opportunity-3se-06ae78410faf714d> a owl:Class ;
+    rdfs:label "Engineering opportunity - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/opportunity-3se-06ae784110037f2e> .
+
+<https://www.3se.info/3se-onto/terms/engineering-risk-3se-069bda7c99867fd5> a owl:Class ;
+    rdfs:label "Engineering risk - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/risk-3se-069b5b3d9eda7fcf> .
+
+<https://www.3se.info/3se-onto/terms/entity-3se-06ad9ee61f8977f7> a owl:Class ;
+    rdfs:label "Entity - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/entity-bfo-2-0-06ad9ee61fc17fa6> .
+
+<https://www.3se.info/3se-onto/terms/environment-3se-069c1b6f0688798a> a owl:Class ;
+    rdfs:label "Environment - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/epic-3se-069b48ef5cfd71ab> a owl:Class ;
+    rdfs:label "Epic - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/epic-analysis-3se-069b9d2c8d6c7640> a owl:Class ;
+    rdfs:label "Epic analysis - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/analysis-3se-069b5a9129c37ebe> .
+
+<https://www.3se.info/3se-onto/terms/epic-safe-6-0-069b48ef5d067458> a owl:Class ;
+    rdfs:label "Epic - SAFe 6.0" .
+
+<https://www.3se.info/3se-onto/terms/event-24765-2017-06aad5b3723277ba> a owl:Class ;
+    rdfs:label "Event - ISO/IEC/IEEE 24765" .
+
+<https://www.3se.info/3se-onto/terms/failure-26262-1-2018-069bb0f6e7d079d7> a owl:Class ;
+    rdfs:label "Failure - ISO 26262-1" .
+
+<https://www.3se.info/3se-onto/terms/failure-and-effect-analysis-3se-06a42cbd0bd47657> a owl:Class ;
+    rdfs:label "Failure and effect analysis - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/risk-analysis-3se-069bda7c99d17d32> .
+
+<https://www.3se.info/3se-onto/terms/failure-mode-and-effect-analysis-24765-2017-06a42cbd0c017d88> a owl:Class ;
+    rdfs:label "Failure mode and effect analysis (FMEA) - ISO/IEC/IEEE 24765" .
+
+<https://www.3se.info/3se-onto/terms/fault-26262-1-2018-069bb0f6e7ef785b> a owl:Class ;
+    rdfs:label "Fault - ISO 26262-1" .
+
+<https://www.3se.info/3se-onto/terms/favorable-event-3se-06ae78410ff870c3> a owl:Class ;
+    rdfs:label "Favorable event - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/event-3se-06aad5b3725471a1> .
+
+<https://www.3se.info/3se-onto/terms/feature-analysis-3se-069b9d2c8d747c84> a owl:Class ;
+    rdfs:label "Feature analysis - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/analysis-3se-069b5a9129c37ebe> .
+
+<https://www.3se.info/3se-onto/terms/feature-breakdown-structure-3se-069c96f861447442> a owl:Class ;
+    rdfs:label "Feature breakdown structure - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/breakdown-structure-3se-069d166fa9037b67> .
+
+<https://www.3se.info/3se-onto/terms/feature-model-3se-069d3f26ae067509> a owl:Class ;
+    rdfs:label "Feature model - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/conceptual-model-3se-069d3d5560bf7635> .
+
+<https://www.3se.info/3se-onto/terms/feature-safe-6-0-069a9f3e92177c2b> a owl:Class ;
+    rdfs:label "Feature - SAFe 6.0" .
+
+<https://www.3se.info/3se-onto/terms/feature-variant-3se-06a8873e37477117> a owl:Class ;
+    rdfs:label "Feature variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/flow-attribute-3se-069dcf9369937bc7> a owl:Class ;
+    rdfs:label "Flow attribute - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/attribute-3se-069b72bee1327dcf> .
+
+<https://www.3se.info/3se-onto/terms/function-24765-2017-069ab4000af473aa> a owl:Class ;
+    rdfs:label "Function - ISO/IEC/IEEE 24765" .
+
+<https://www.3se.info/3se-onto/terms/function-variant-3se-06a8873e375174a4> a owl:Class ;
+    rdfs:label "Function variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/functional-actor-3se-06a29c01c06975a6> a owl:Class ;
+    rdfs:label "Functional actor - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/functional-analysis-24765-2017-069b9d2c8d7d712f> a owl:Class ;
+    rdfs:label "Functional analysis - ISO/IEC/IEEE 24765" .
+
+<https://www.3se.info/3se-onto/terms/functional-architecture-24765-2017-069b9d2c8d8d723e> a owl:Class ;
+    rdfs:label "Functional architecture - ISO/IEC/IEEE 24765" .
+
+<https://www.3se.info/3se-onto/terms/functional-architecture-3se-069b9d2c8d957426> a owl:Class ;
+    rdfs:label "Functional architecture - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/analysis-3se-069b5a9129c37ebe> .
+
+<https://www.3se.info/3se-onto/terms/functional-architecture-model-3se-069d3f26ae167abc> a owl:Class ;
+    rdfs:label "Functional architecture model - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/conceptual-model-3se-069d3d5560bf7635> .
+
+<https://www.3se.info/3se-onto/terms/functional-element-attribute-3se-069dcf93699c7864> a owl:Class ;
+    rdfs:label "Functional element attribute - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/attribute-3se-069b72bee1327dcf> .
+
+<https://www.3se.info/3se-onto/terms/functional-element-attribute-breakdown-structure-3se-069ebabe8f347361> a owl:Class ;
+    rdfs:label "Functional element attribute breakdown structure - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/breakdown-structure-3se-069d166fa9037b67> .
+
+<https://www.3se.info/3se-onto/terms/functional-element-attribute-variant-3se-06a8873e375b75b0> a owl:Class ;
+    rdfs:label "Functional element attribute variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/functional-element-breakdown-structure-3se-069c03f8a40b7253> a owl:Class ;
+    rdfs:label "Functional element breakdown structure - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/breakdown-structure-3se-069d166fa9037b67> .
+
+<https://www.3se.info/3se-onto/terms/functional-element-variant-3se-06a8873e37657804> a owl:Class ;
+    rdfs:label "Functional element variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/functional-exchange-arcadia-2023-069bc4ea532a72d7> a owl:Class ;
+    rdfs:label "Functional exchange - ARCADIA" .
+
+<https://www.3se.info/3se-onto/terms/functional-interdependent-actor-3se-06a29c4e40187a09> a owl:Class ;
+    rdfs:label "Functional interdependent actor - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/functional-interface-3se-069bc53af258726b> a owl:Class ;
+    rdfs:label "Functional interface - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/functional-interface-attribute-3se-069dcf9369a571e6> a owl:Class ;
+    rdfs:label "Functional interface attribute - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/attribute-3se-069b72bee1327dcf> .
+
+<https://www.3se.info/3se-onto/terms/functional-interface-attribute-variant-3se-06a8873e376f7950> a owl:Class ;
+    rdfs:label "Functional interface attribute variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/functional-interface-variant-3se-06a8873e37797c71> a owl:Class ;
+    rdfs:label "Functional interface variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/functional-req-cpre-069a9faf2c977232> a owl:Class ;
+    rdfs:label "Functional Requirement - IREB CPRE" .
+
+<https://www.3se.info/3se-onto/terms/functional-safety-requirement-26262-1-2018-069bdc3120907798> a owl:Class ;
+    rdfs:label "Functional safety requirement - ISO 26262-1" .
+
+<https://www.3se.info/3se-onto/terms/functional-testing-istqb-06a270455c6e746e> a owl:Class ;
+    rdfs:label "Functional testing - ISTQB" .
+
+<https://www.3se.info/3se-onto/terms/goal-analysis-3se-069b9d2c8da575a4> a owl:Class ;
+    rdfs:label "Goal analysis - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/analysis-3se-069b5a9129c37ebe> .
+
+<https://www.3se.info/3se-onto/terms/goal-breakdown-structure-3se-069c96f8615f7b6a> a owl:Class ;
+    rdfs:label "Goal breakdown structure - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/breakdown-structure-3se-069d166fa9037b67> .
+
+<https://www.3se.info/3se-onto/terms/goal-model-3se-069d3f26ae1e7e10> a owl:Class ;
+    rdfs:label "Goal model - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/conceptual-model-3se-069d3d5560bf7635> .
+
+<https://www.3se.info/3se-onto/terms/goal-req-eng-fundamentals-2nd-ed-069a9faf2ca170d4> a owl:Class ;
+    rdfs:label "Goal - Requirements Engineering Fundamentals 2nd Edition" .
+
+<https://www.3se.info/3se-onto/terms/hardware-24765-2017-069a9bc4a30f7367> a owl:Class ;
+    rdfs:label "Hardware - ISO/IEC/IEEE 24765" .
+
+<https://www.3se.info/3se-onto/terms/hardware-architecture-3se-069cfeb60f3b7516> a owl:Class ;
+    rdfs:label "Hardware architecture - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/analysis-3se-069b5a9129c37ebe> .
+
+<https://www.3se.info/3se-onto/terms/hardware-architecture-constraint-3se-06aabef1fcbb721b> a owl:Class ;
+    rdfs:label "Hardware architecture constraint - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/constraint-3se-069b8843802f7569> .
+
+<https://www.3se.info/3se-onto/terms/hardware-architecture-validation-3se-06ab19c1f04f70c0> a owl:Class ;
+    rdfs:label "Hardware architecture validation - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/constraint-validation-3se-06a2726feffc7e13>,
+        <https://www.3se.info/3se-onto/terms/integration-3se-069b5a9129ef793b> .
+
+<https://www.3se.info/3se-onto/terms/hardware-architecture-validation-case-3se-06ab19c1f0897528> a owl:Class ;
+    rdfs:label "Hardware architecture validation case - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/constraint-validation-case-3se-06a270c85e5671eb> .
+
+<https://www.3se.info/3se-onto/terms/hardware-attribute-3se-069dcf9369ad79dd> a owl:Class ;
+    rdfs:label "Hardware attribute - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/attribute-3se-069b72bee1327dcf> .
+
+<https://www.3se.info/3se-onto/terms/hardware-block-3se-069a9bc4a33c79b5> a owl:Class ;
+    rdfs:label "Hardware block - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/hardware-block-breakdown-structure-3se-069dc0c117f07144> a owl:Class ;
+    rdfs:label "Hardware block breakdown structure - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/breakdown-structure-3se-069d166fa9037b67> .
+
+<https://www.3se.info/3se-onto/terms/hardware-block-function-3se-069dc0c1181373be> a owl:Class ;
+    rdfs:label "Hardware block function - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/function-3se-069b48ef5d187435> .
+
+<https://www.3se.info/3se-onto/terms/hardware-block-interface-3se-069dc15cd0dc7340> a owl:Class ;
+    rdfs:label "Hardware block interface - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/physical-interface-3se-069bd66fb639714a> .
+
+<https://www.3se.info/3se-onto/terms/hardware-block-state-3se-069dc15cd0fc7d86> a owl:Class ;
+    rdfs:label "Hardware block state - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/state-3se-069b48ef5d787fea> .
+
+<https://www.3se.info/3se-onto/terms/hardware-breakdown-structure-3se-069dc0c1181c7f71> a owl:Class ;
+    rdfs:label "Hardware breakdown structure - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/breakdown-structure-3se-069d166fa9037b67> .
+
+<https://www.3se.info/3se-onto/terms/hardware-component-3se-069a9bc4a34678c2> a owl:Class ;
+    rdfs:label "Hardware component - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/hardware-component-function-3se-069dc0c118257eea> a owl:Class ;
+    rdfs:label "Hardware component function - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/function-3se-069b48ef5d187435> .
+
+<https://www.3se.info/3se-onto/terms/hardware-failure-3se-069f11b2ff6b7e63> a owl:Class ;
+    rdfs:label "Hardware failure - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/failure-3se-069bb0f6e7e675e8>,
+        <https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933> .
+
+<https://www.3se.info/3se-onto/terms/hardware-fault-3se-069f11b2ff8f72c6> a owl:Class ;
+    rdfs:label "Hardware fault - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/fault-3se-069bb0f6e7f77cb3> .
+
+<https://www.3se.info/3se-onto/terms/hardware-function-3se-069be64e184f7488> a owl:Class ;
+    rdfs:label "Hardware function - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/function-3se-069b48ef5d187435> .
+
+<https://www.3se.info/3se-onto/terms/hardware-interface-3se-069bd66fb6017920> a owl:Class ;
+    rdfs:label "Hardware interface - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/physical-interface-3se-069bd66fb639714a> .
+
+<https://www.3se.info/3se-onto/terms/hardware-interface-breakdown-structure-3se-069dc15cd1067235> a owl:Class ;
+    rdfs:label "Hardware interface breakdown structure - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/breakdown-structure-3se-069d166fa9037b67> .
+
+<https://www.3se.info/3se-onto/terms/hardware-state-3se-069c98e055d57d9c> a owl:Class ;
+    rdfs:label "Hardware state - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/state-3se-069b48ef5d787fea> .
+
+<https://www.3se.info/3se-onto/terms/hardware-state-breakdown-structure-3se-069dc15cd10e7f98> a owl:Class ;
+    rdfs:label "Hardware state breakdown structure - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/breakdown-structure-3se-069d166fa9037b67> .
+
+<https://www.3se.info/3se-onto/terms/hardware-validation-3se-069ee5005a6171ce> a owl:Class ;
+    rdfs:label "Hardware validation - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945> .
+
+<https://www.3se.info/3se-onto/terms/hardware-weakness-3se-069f11b2ff977ed6> a owl:Class ;
+    rdfs:label "Hardware weakness - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933>,
+        <https://www.3se.info/3se-onto/terms/weakness-3se-069c1a2fb90073ea> .
+
+<https://www.3se.info/3se-onto/terms/hazard-26262-1-2018-069ab4192b747d7d> a owl:Class ;
+    rdfs:label "Hazard - ISO 26262-1" .
+
+<https://www.3se.info/3se-onto/terms/hazard-3se-069bb0a752de7917> a owl:Class ;
+    rdfs:label "Hazard - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/event-3se-06aad5b3725471a1> .
+
+<https://www.3se.info/3se-onto/terms/hazard-analysis-and-risk-assessment-26262-1-2018-069c1ab34b617437> a owl:Class ;
+    rdfs:label "Hazard analysis and risk assessment - ISO 26262-1" .
+
+<https://www.3se.info/3se-onto/terms/hazardous-event-26262-1-2018-069c1b6f069670f5> a owl:Class ;
+    rdfs:label "Hazardous event - ISO 26262-1" .
+
+<https://www.3se.info/3se-onto/terms/hazardous-situation-3se-069c1b6f069e7ff8> a owl:Class ;
+    rdfs:label "Hazardous situation - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/situation-3se-069c1b6f06b27ce9> .
+
+<https://www.3se.info/3se-onto/terms/high-level-feature-3se-069c96f861687327> a owl:Class ;
+    rdfs:label "High level feature - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/high-level-functional-element-3se-069c03f8a41e7206> a owl:Class ;
+    rdfs:label "High level functional element - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/high-level-functional-element-attribute-3se-069ebabe8f57748e> a owl:Class ;
+    rdfs:label "High level functional element attribute - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/attribute-3se-069b72bee1327dcf> .
+
+<https://www.3se.info/3se-onto/terms/high-level-functional-element-attribute-variant-3se-06a8873e37847bdc> a owl:Class ;
+    rdfs:label "High level functional element attribute variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/high-level-functional-element-variant-3se-06a8873e378f742b> a owl:Class ;
+    rdfs:label "High level functional element variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/high-level-goal-3se-069c96f8617073e0> a owl:Class ;
+    rdfs:label "High level goal - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/high-level-physical-element-3se-069c03464ae07399> a owl:Class ;
+    rdfs:label "High level physical element - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/high-level-physical-element-attribute-3se-069ebabe8f6076e4> a owl:Class ;
+    rdfs:label "High level physical element attribute - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/attribute-3se-069b72bee1327dcf> .
+
+<https://www.3se.info/3se-onto/terms/high-level-physical-element-attribute-variant-3se-06a8873e379978a4> a owl:Class ;
+    rdfs:label "High level physical element attribute variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/high-level-physical-element-variant-3se-06a8873e37a378a2> a owl:Class ;
+    rdfs:label "High level physical element variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/high-level-value-3se-069d6aadc03d7608> a owl:Class ;
+    rdfs:label "High level value - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/holism-3se-069c316c19067fbe> a owl:Class ;
+    rdfs:label "Holism - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/holism-general-system-theory-revised-1973-069c316c1913736d> a owl:Class ;
+    rdfs:label "Holism - General System Theory: Foundations, Development, Applications Revised Edition 1973" .
+
+<https://www.3se.info/3se-onto/terms/hosting-physical-component-arcadia-2023-069b9d2c8dad7934> a owl:Class ;
+    rdfs:label "Hosting physical component - ARCADIA" .
+
+<https://www.3se.info/3se-onto/terms/individual-owl-2-06ad9ee61fce7656> a owl:Class ;
+    rdfs:label "Individual - OWL 2" .
+
+<https://www.3se.info/3se-onto/terms/inspection-24765-2017-069b5a9129de776f> a owl:Class ;
+    rdfs:label "Inspection - ISO/IEC/IEEE 24765" .
+
+<https://www.3se.info/3se-onto/terms/inspection-3se-069b5a9129e67fcd> a owl:Class ;
+    rdfs:label "Inspection - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/integration-istqb-069b5a9129f872b2> a owl:Class ;
+    rdfs:label "Integration testing - ISTQB" .
+
+<https://www.3se.info/3se-onto/terms/interdependence-analysis-3se-069c316c191c7780> a owl:Class ;
+    rdfs:label "Interdependence analysis - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/analysis-3se-069b5a9129c37ebe> .
+
+<https://www.3se.info/3se-onto/terms/interdependent-activity-3se-06a049901cd07043> a owl:Class ;
+    rdfs:label "Interdependent activity - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/activity-3se-069fdd89b39575e6> .
+
+<https://www.3se.info/3se-onto/terms/interdependent-actor-3se-069c2e3021be796f> a owl:Class ;
+    rdfs:label "Interdependent actor - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/interdependent-function-3se-06a29c4e40437f05> a owl:Class ;
+    rdfs:label "Interdependent function - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/function-3se-069b48ef5d187435> .
+
+<https://www.3se.info/3se-onto/terms/interdependent-state-3se-06a29c4e404d78ed> a owl:Class ;
+    rdfs:label "Interdependent state - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/state-3se-069b48ef5d787fea> .
+
+<https://www.3se.info/3se-onto/terms/interdependent-system-3se-069c2e3021d47617> a owl:Class ;
+    rdfs:label "Interdependent system - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/system-3se-069b85f238f3792d> .
+
+<https://www.3se.info/3se-onto/terms/interdependent-system-activity-3se-069fdd89b3c87477> a owl:Class ;
+    rdfs:label "Interdependent system activity - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/activity-3se-069fdd89b39575e6> .
+
+<https://www.3se.info/3se-onto/terms/interdependent-system-function-3se-069fdd89b3d17bf5> a owl:Class ;
+    rdfs:label "Interdependent system function - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/function-3se-069b48ef5d187435> .
+
+<https://www.3se.info/3se-onto/terms/interdependent-system-functional-element-3se-069fde073fce78a5> a owl:Class ;
+    rdfs:label "Interdependent system functional element - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/interdependent-system-physical-element-3se-069fde073ff3729e> a owl:Class ;
+    rdfs:label "Interdependent system physical element - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/interdependent-system-state-3se-069fde073ffb7cc5> a owl:Class ;
+    rdfs:label "Interdependent system state - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/state-3se-069b48ef5d787fea> .
+
+<https://www.3se.info/3se-onto/terms/interface-24765-2017-069bd66fb62f7f5f> a owl:Class ;
+    rdfs:label "Interface - ISO/IEC/IEEE 24765" .
+
+<https://www.3se.info/3se-onto/terms/iteration-24765-2017-069b48ef5d2a723b> a owl:Class ;
+    rdfs:label "Iteration - ISO/IEC/IEEE 24765" .
+
+<https://www.3se.info/3se-onto/terms/iteration-3se-069b48ef5d347061> a owl:Class ;
+    rdfs:label "Iteration - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/iteration-analysis-3se-069b9d2c8db57db4> a owl:Class ;
+    rdfs:label "Iteration analysis - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/analysis-3se-069b5a9129c37ebe> .
+
+<https://www.3se.info/3se-onto/terms/knowledge-30401-2018-06a495136c807dfd> a owl:Class ;
+    rdfs:label "Knowledge - ISO 30401" .
+
+<https://www.3se.info/3se-onto/terms/knowledge-3se-06a495136cc37a0c> a owl:Class ;
+    rdfs:label "Knowledge - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/material-entity-3se-06a95e75a9827211> a owl:Class ;
+    rdfs:label "Material entity - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/material-entity-bfo-2-0-06a95dbad588717a> .
+
+<https://www.3se.info/3se-onto/terms/mathematical-model-3se-069d3d5560d07a73> a owl:Class ;
+    rdfs:label "Mathematical model - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/abstract-model-3se-069d3d55609a75e1> .
+
+<https://www.3se.info/3se-onto/terms/maturity-gate-3se-069b48ef5d3d71e1> a owl:Class ;
+    rdfs:label "Maturity gate - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/mechanism-3se-069c316c1925769b> a owl:Class ;
+    rdfs:label "Mechanism - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/mechanism-how-does-it-work-2004-069c316c192e7512> a owl:Class ;
+    rdfs:label "Mechanism - How does it work ? 2004" .
+
+<https://www.3se.info/3se-onto/terms/meta-metamodel-3se-06af0c1736e97d4a> a owl:Class ;
+    rdfs:label "Meta-metamodel - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/model-3se-069d3d5560f07cc9> .
+
+<https://www.3se.info/3se-onto/terms/metamodel-24641-2023-069d3d5560d87b30> a owl:Class ;
+    rdfs:label "Metamodel - ISO/IEC/IEEE 24641" .
+
+<https://www.3se.info/3se-onto/terms/metamodel-3se-069d3d5560e07840> a owl:Class ;
+    rdfs:label "Metamodel - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/model-3se-069d3d5560f07cc9> .
+
+<https://www.3se.info/3se-onto/terms/mid-level-ontology-3se-06af0c1736f57ca0> a owl:Class ;
+    rdfs:label "Mid-level ontology - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/ontology-3se-06a494b0a17f7071> .
+
+<https://www.3se.info/3se-onto/terms/milieu-3se-069c1b6f06a77b34> a owl:Class ;
+    rdfs:label "Milieu - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/model-24641-2023-069d3d5560e87cde> a owl:Class ;
+    rdfs:label "Model - ISO/IEC/IEEE 24641" .
+
+<https://www.3se.info/3se-onto/terms/non-functional-req-cpre-069a9faf2ca97723> a owl:Class ;
+    rdfs:label "Non-functional Requirement - IREB CPRE" .
+
+<https://www.3se.info/3se-onto/terms/non-functional-testing-istqb-06a2708d05be712d> a owl:Class ;
+    rdfs:label "Non-functional testing - ISTQB" .
+
+<https://www.3se.info/3se-onto/terms/ontology-24765-2017-06a494b0a1517439> a owl:Class ;
+    rdfs:label "Ontology - ISO/IEC/IEEE 24765" .
+
+<https://www.3se.info/3se-onto/terms/operating-model-3se-069d3f26ae27722b> a owl:Class ;
+    rdfs:label "Operating model - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/conceptual-model-3se-069d3d5560bf7635> .
+
+<https://www.3se.info/3se-onto/terms/operational-analysis-3se-069b9d2c8dbe721c> a owl:Class ;
+    rdfs:label "Operational analysis - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/analysis-3se-069b5a9129c37ebe> .
+
+<https://www.3se.info/3se-onto/terms/operational-interaction-arcadia-2023-069bc4ea533d7044> a owl:Class ;
+    rdfs:label "Operational interaction - ARCADIA" .
+
+<https://www.3se.info/3se-onto/terms/operational-mode-sys-opportunities-and-req-2012-069ab5fbcfa67677> a owl:Class ;
+    rdfs:label "Operational mode - Systems Opportunities and Requirements" .
+
+<https://www.3se.info/3se-onto/terms/opportunity-analysis-3se-06ae7841100d7f9d> a owl:Class ;
+    rdfs:label "Opportunity analysis - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/analysis-3se-069b5a9129c37ebe> .
+
+<https://www.3se.info/3se-onto/terms/opportunity-pmi-lexicon-4-0-2024-06ae7841101870f4> a owl:Class ;
+    rdfs:label "Opportunity - PMI Lexicon" .
+
+<https://www.3se.info/3se-onto/terms/organization-opportunity-3se-06ae784110217db3> a owl:Class ;
+    rdfs:label "Organization opportunity - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/opportunity-3se-06ae784110037f2e> .
+
+<https://www.3se.info/3se-onto/terms/organization-risk-3se-069bda7c99af78ee> a owl:Class ;
+    rdfs:label "Organization risk - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/risk-3se-069b5b3d9eda7fcf> .
+
+<https://www.3se.info/3se-onto/terms/phase-gate-24765-2017-069b48ef5d46720a> a owl:Class ;
+    rdfs:label "Phase gate - ISO/IEC/IEEE 24765" .
+
+<https://www.3se.info/3se-onto/terms/physical-actor-3se-06adcffc84b57223> a owl:Class ;
+    rdfs:label "Physical actor - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/physical-architecture-3se-069b9d2c8dc67374> a owl:Class ;
+    rdfs:label "Physical architecture - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/analysis-3se-069b5a9129c37ebe> .
+
+<https://www.3se.info/3se-onto/terms/physical-architecture-model-3se-069d3f26ae2f7408> a owl:Class ;
+    rdfs:label "Physical architecture model - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/conceptual-model-3se-069d3d5560bf7635> .
+
+<https://www.3se.info/3se-onto/terms/physical-element-attribute-3se-069e3c5af9167fb3> a owl:Class ;
+    rdfs:label "Physical element attribute - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/attribute-3se-069b72bee1327dcf> .
+
+<https://www.3se.info/3se-onto/terms/physical-element-attribute-breakdown-structure-3se-069ebabe8f697368> a owl:Class ;
+    rdfs:label "Physical element attribute breakdown structure - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/breakdown-structure-3se-069d166fa9037b67> .
+
+<https://www.3se.info/3se-onto/terms/physical-element-attribute-variant-3se-06a8873e37ae7244> a owl:Class ;
+    rdfs:label "Physical element attribute variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/physical-element-breakdown-structure-3se-069c03464b5670d2> a owl:Class ;
+    rdfs:label "Physical element breakdown structure - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/breakdown-structure-3se-069d166fa9037b67> .
+
+<https://www.3se.info/3se-onto/terms/physical-element-variant-3se-06a8873e37b8700e> a owl:Class ;
+    rdfs:label "Physical element variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/physical-interdependent-actor-3se-06adcffc84fd7cb3> a owl:Class ;
+    rdfs:label "Physical interdependent actor - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/physical-interface-attribute-3se-069ebbb4e6e37c25> a owl:Class ;
+    rdfs:label "Physical interface attribute - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/attribute-3se-069b72bee1327dcf> .
+
+<https://www.3se.info/3se-onto/terms/physical-interface-attribute-variant-3se-06a8873e37c17ca8> a owl:Class ;
+    rdfs:label "Physical interface attribute variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/physical-interface-variant-3se-06a8873e37cb7f1e> a owl:Class ;
+    rdfs:label "Physical interface variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/physical-port-arcadia-2023-069bd66fb642700a> a owl:Class ;
+    rdfs:label "Physical port - ARCADIA" .
+
+<https://www.3se.info/3se-onto/terms/problem-24765-2017-069b5b3d9ec87ba9> a owl:Class ;
+    rdfs:label "Problem - ISO/IEC/IEEE 24765" .
+
+<https://www.3se.info/3se-onto/terms/problem-3se-069b5b3d9ece7ec8> a owl:Class ;
+    rdfs:label "Problem - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/process-req-3se-06a35018274e733d> a owl:Class ;
+    rdfs:label "Process Requirement - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/requirement-3se-069b48ef5d727ceb> .
+
+<https://www.3se.info/3se-onto/terms/product-24765-2017-069ad94e896d75d2> a owl:Class ;
+    rdfs:label "Product - ISO/IEC/IEEE 24765" .
+
+<https://www.3se.info/3se-onto/terms/product-analysis-24765-2017-069b5a912a007ad2> a owl:Class ;
+    rdfs:label "Product analysis - ISO/IEC/IEEE 24765" .
+
+<https://www.3se.info/3se-onto/terms/product-analysis-3se-069b9d2c8dd77a8d> a owl:Class ;
+    rdfs:label "Product analysis - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/analysis-3se-069b5a9129c37ebe> .
+
+<https://www.3se.info/3se-onto/terms/product-architecture-3se-069d3f26ae3773b9> a owl:Class ;
+    rdfs:label "Product architecture - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/analysis-3se-069b5a9129c37ebe> .
+
+<https://www.3se.info/3se-onto/terms/product-architecture-model-3se-069d3f26ae3f7580> a owl:Class ;
+    rdfs:label "Product architecture model - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/conceptual-model-3se-069d3d5560bf7635> .
+
+<https://www.3se.info/3se-onto/terms/product-breakdown-structure-24765-2017-069c01ba91c37ce8> a owl:Class ;
+    rdfs:label "Product breakdown structure - ISO/IEC/IEEE 24765" .
+
+<https://www.3se.info/3se-onto/terms/product-breakdown-structure-3se-069c01ba91ef747d> a owl:Class ;
+    rdfs:label "Product breakdown structure - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/breakdown-structure-3se-069d166fa9037b67> .
+
+<https://www.3se.info/3se-onto/terms/product-element-3se-069c01ba91f77631> a owl:Class ;
+    rdfs:label "Product element - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/product-element-variant-3se-06a8873e37d6705b> a owl:Class ;
+    rdfs:label "Product element variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/product-owner-3se-069c451bef057221> a owl:Class ;
+    rdfs:label "Product owner - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773> .
+
+<https://www.3se.info/3se-onto/terms/product-variant-3se-06a8873e37e070c6> a owl:Class ;
+    rdfs:label "Product variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/project-24765-2017-069ad94e897e7a8f> a owl:Class ;
+    rdfs:label "Project - ISO/IEC/IEEE 24765" .
+
+<https://www.3se.info/3se-onto/terms/project-3se-069b48ef5d5877bf> a owl:Class ;
+    rdfs:label "Project - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/project-analysis-3se-069b9d2c8ddf7fa8> a owl:Class ;
+    rdfs:label "Project analysis - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/analysis-3se-069b5a9129c37ebe> .
+
+<https://www.3se.info/3se-onto/terms/project-opportunity-3se-06ae7841102c7494> a owl:Class ;
+    rdfs:label "Project opportunity - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/opportunity-3se-06ae784110037f2e> .
+
+<https://www.3se.info/3se-onto/terms/project-owner-3se-069c451bef0d7f06> a owl:Class ;
+    rdfs:label "Project owner - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773> .
+
+<https://www.3se.info/3se-onto/terms/project-risk-24765-2017-069bda7c99b971fb> a owl:Class ;
+    rdfs:label "Project risk - ISO/IEC/IEEE 24765" .
+
+<https://www.3se.info/3se-onto/terms/project-risk-3se-069bda7c99c176e4> a owl:Class ;
+    rdfs:label "Project risk - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/risk-3se-069b5b3d9eda7fcf> .
+
+<https://www.3se.info/3se-onto/terms/promising-situation-3se-06ae78411036741e> a owl:Class ;
+    rdfs:label "Promising situation - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/situation-3se-069c1b6f06b27ce9> .
+
+<https://www.3se.info/3se-onto/terms/quality-req-cpre-069a9faf2cb177af> a owl:Class ;
+    rdfs:label "Quality Requirement - IREB CPRE" .
+
+<https://www.3se.info/3se-onto/terms/reductionism-3se-069c316c193771cc> a owl:Class ;
+    rdfs:label "Reductionism - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/reductionism-perspective-systems-science-1974-069c316c1940757e> a owl:Class ;
+    rdfs:label "Reductionism - A perspective on systems science and systems philosophy 1974" .
+
+<https://www.3se.info/3se-onto/terms/release-24765-2017-069b48ef5d6173d8> a owl:Class ;
+    rdfs:label "Release - ISO/IEC/IEEE 24765" .
+
+<https://www.3se.info/3se-onto/terms/release-3se-069b48ef5d6a7595> a owl:Class ;
+    rdfs:label "Release - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/release-analysis-3se-069b9d2c8de871b3> a owl:Class ;
+    rdfs:label "Release analysis - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/analysis-3se-069b5a9129c37ebe> .
+
+<https://www.3se.info/3se-onto/terms/requirement-cpre-069a95b4863072f6> a owl:Class ;
+    rdfs:label "Requirement - IREB CPRE" .
+
+<https://www.3se.info/3se-onto/terms/residual-opportunity-3se-06ae7841104077b7> a owl:Class ;
+    rdfs:label "Residual opportunity - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/opportunity-3se-06ae784110037f2e> .
+
+<https://www.3se.info/3se-onto/terms/residual-risk-24765-2017-069c1469f43474c4> a owl:Class ;
+    rdfs:label "Residual risk - ISO/IEC/IEEE 24765" .
+
+<https://www.3se.info/3se-onto/terms/residual-risk-3se-069c1469f45f7770> a owl:Class ;
+    rdfs:label "Residual risk - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/risk-3se-069b5b3d9eda7fcf> .
+
+<https://www.3se.info/3se-onto/terms/risk-1012-2016-069b5b3d9ed57036> a owl:Class ;
+    rdfs:label "Risk - IEEE 1012" .
+
+<https://www.3se.info/3se-onto/terms/risk-analysis-24765-2017-069bda7c99c97bad> a owl:Class ;
+    rdfs:label "Risk analysis - ISO/IEC/IEEE 24765" .
+
+<https://www.3se.info/3se-onto/terms/role-w3c-vocab-org-2014-069c451bef1c79f0> a owl:Class ;
+    rdfs:label "Role - W3C Organization Ontology" .
+
+<https://www.3se.info/3se-onto/terms/safety-flow-3se-06a8df23e0427a54> a owl:Class ;
+    rdfs:label "Safety flow - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933> .
+
+<https://www.3se.info/3se-onto/terms/safety-function-variant-3se-06a8df23e05272de> a owl:Class ;
+    rdfs:label "Safety function variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/safety-functional-element-3se-069d95f51fa47c45> a owl:Class ;
+    rdfs:label "Safety functional element - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/functional-element-3se-069b9d2c8d9d7504> .
+
+<https://www.3se.info/3se-onto/terms/safety-goal-26262-1-2018-069bdc31209a70e3> a owl:Class ;
+    rdfs:label "Safety goal - ISO 26262-1" .
+
+<https://www.3se.info/3se-onto/terms/safety-goal-3se-069bdc3120a277c9> a owl:Class ;
+    rdfs:label "Safety goal - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/goal-3se-069b48ef5d2171ed> .
+
+<https://www.3se.info/3se-onto/terms/safety-hardware-3se-069d96aa1e8a705d> a owl:Class ;
+    rdfs:label "Safety hardware - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/hardware-3se-069bb0a752d57cb1> .
+
+<https://www.3se.info/3se-onto/terms/safety-hardware-constraint-3se-069bdc3120aa7eff> a owl:Class ;
+    rdfs:label "Safety hardware constraint - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/hardware-constraint-3se-069be64e18377cf1> .
+
+<https://www.3se.info/3se-onto/terms/safety-hardware-feature-3se-069c058ef4e6774e> a owl:Class ;
+    rdfs:label "Safety hardware feature - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/hardware-feature-3se-069c058ef4b77346> .
+
+<https://www.3se.info/3se-onto/terms/safety-hardware-function-3se-069bdc8804d574d2> a owl:Class ;
+    rdfs:label "Safety hardware function - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/safety-function-3se-06a8df23e04a79c0> .
+
+<https://www.3se.info/3se-onto/terms/safety-hardware-functional-req-3se-069bdc3120b37468> a owl:Class ;
+    rdfs:label "Safety hardware functional requirement - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/hardware-functional-req-3se-069be64e18587020> .
+
+<https://www.3se.info/3se-onto/terms/safety-hardware-non-functional-req-3se-069bdc3120bb78da> a owl:Class ;
+    rdfs:label "Safety hardware non-functional requirement - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/hardware-non-functional-req-3se-069be64e186075ed> .
+
+<https://www.3se.info/3se-onto/terms/safety-hardware-product-3se-069c058ef4ec7f65> a owl:Class ;
+    rdfs:label "Safety hardware product - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/hardware-product-3se-069c058ef4de7a0a> .
+
+<https://www.3se.info/3se-onto/terms/safety-mechanism-26262-1-2018-069ab4000b1a78eb> a owl:Class ;
+    rdfs:label "Safety mechanism - ISO 26262-1" .
+
+<https://www.3se.info/3se-onto/terms/safety-parameter-flow-3se-06a8df23e0597d30> a owl:Class ;
+    rdfs:label "Safety parameter flow - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/parameter-flow-3se-06a8df23e0387c43> .
+
+<https://www.3se.info/3se-onto/terms/safety-risk-3se-069bdd80b5e478a0> a owl:Class ;
+    rdfs:label "Safety risk - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/risk-3se-069b5b3d9eda7fcf> .
+
+<https://www.3se.info/3se-onto/terms/safety-risk-analysis-3se-069c1ab34ba5783e> a owl:Class ;
+    rdfs:label "Safety risk analysis - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/risk-analysis-3se-069bda7c99d17d32> .
+
+<https://www.3se.info/3se-onto/terms/safety-service-3se-069da08be5747c58> a owl:Class ;
+    rdfs:label "Safety service - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/service-3se-069c5aee69f47c9d> .
+
+<https://www.3se.info/3se-onto/terms/safety-software-3se-069d96aa1ea97bd9> a owl:Class ;
+    rdfs:label "Safety software - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/software-3se-069bb0a752e7712e> .
+
+<https://www.3se.info/3se-onto/terms/safety-software-constraint-3se-069bdc3120c37bc8> a owl:Class ;
+    rdfs:label "Safety software constraint - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/software-constraint-3se-069be64e18697419> .
+
+<https://www.3se.info/3se-onto/terms/safety-software-feature-3se-069c058ef4f372bc> a owl:Class ;
+    rdfs:label "Safety software feature - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/software-feature-3se-069c058ef5187d78> .
+
+<https://www.3se.info/3se-onto/terms/safety-software-function-3se-069bdc8804ed70bf> a owl:Class ;
+    rdfs:label "Safety software function - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/safety-function-3se-06a8df23e04a79c0> .
+
+<https://www.3se.info/3se-onto/terms/safety-software-functional-req-3se-069bdc3120cb7dbe> a owl:Class ;
+    rdfs:label "Safety software functional requirement - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/software-functional-req-3se-069be64e18797e1b> .
+
+<https://www.3se.info/3se-onto/terms/safety-software-non-functional-req-3se-069bdc3120d47249> a owl:Class ;
+    rdfs:label "Safety software non-functional requirement - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/software-non-functional-req-3se-069be64e18827c2c> .
+
+<https://www.3se.info/3se-onto/terms/safety-software-product-3se-069c058ef4f97b55> a owl:Class ;
+    rdfs:label "Safety software product - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/software-product-3se-069c058ef51e7f93> .
+
+<https://www.3se.info/3se-onto/terms/safety-system-activity-3se-069ab4192b7d7c00> a owl:Class ;
+    rdfs:label "Safety system activity - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/system-activity-3se-069b48ef5cd47253> .
+
+<https://www.3se.info/3se-onto/terms/safety-system-architecture-constraint-3se-06aad7c082f67b61> a owl:Class ;
+    rdfs:label "Safety system architecture constraint - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/system-architecture-constraint-3se-069c957ec9bf7e49> .
+
+<https://www.3se.info/3se-onto/terms/safety-system-constraint-3se-069bdc3120dd749a> a owl:Class ;
+    rdfs:label "Safety system constraint - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/system-constraint-3se-069be64e188b7d26> .
+
+<https://www.3se.info/3se-onto/terms/safety-system-element-architecture-constraint-3se-06aac05ed9c4742e> a owl:Class ;
+    rdfs:label "Safety System element architecture constraint - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/system-element-architecture-constraint-3se-06aac05ed9c4742e> .
+
+<https://www.3se.info/3se-onto/terms/safety-system-feature-3se-069ab4192b867336> a owl:Class ;
+    rdfs:label "Safety system feature - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/system-feature-3se-069da52308aa7bcf> .
+
+<https://www.3se.info/3se-onto/terms/safety-system-function-3se-069b85f238b97282> a owl:Class ;
+    rdfs:label "Safety system function - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/safety-function-3se-06a8df23e04a79c0> .
+
+<https://www.3se.info/3se-onto/terms/safety-system-functional-req-3se-069bdc3120e57dc8> a owl:Class ;
+    rdfs:label "Safety system functional requirement - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/system-functional-req-3se-069be64e189d7ee9> .
+
+<https://www.3se.info/3se-onto/terms/safety-system-non-functional-req-3se-069bdc3120ee7a1c> a owl:Class ;
+    rdfs:label "Safety system non-functional requirement - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/system-non-functional-req-3se-069be64e18a67d6e> .
+
+<https://www.3se.info/3se-onto/terms/security-flow-3se-06a8f2fcfcbf72b4> a owl:Class ;
+    rdfs:label "Security flow - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933> .
+
+<https://www.3se.info/3se-onto/terms/security-function-variant-3se-06a8f3349cd6768e> a owl:Class ;
+    rdfs:label "Security function variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/security-functional-element-3se-069d95f51fc374c7> a owl:Class ;
+    rdfs:label "Security functional element - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/functional-element-3se-069b9d2c8d9d7504> .
+
+<https://www.3se.info/3se-onto/terms/security-goal-3se-069bdc3120f77833> a owl:Class ;
+    rdfs:label "Security goal - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/goal-3se-069b48ef5d2171ed> .
+
+<https://www.3se.info/3se-onto/terms/security-hardware-3se-069d96aa1eb3758d> a owl:Class ;
+    rdfs:label "Security hardware - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/hardware-3se-069bb0a752d57cb1> .
+
+<https://www.3se.info/3se-onto/terms/security-hardware-constraint-3se-069bdc3121007939> a owl:Class ;
+    rdfs:label "Security hardware constraint - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/hardware-constraint-3se-069be64e18377cf1> .
+
+<https://www.3se.info/3se-onto/terms/security-hardware-feature-3se-069c058ef5007083> a owl:Class ;
+    rdfs:label "Security hardware feature - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/hardware-feature-3se-069c058ef4b77346> .
+
+<https://www.3se.info/3se-onto/terms/security-hardware-function-3se-069bdc8804f67cf8> a owl:Class ;
+    rdfs:label "Security hardware function - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/security-function-3se-06a8f2fcfdeb7848> .
+
+<https://www.3se.info/3se-onto/terms/security-hardware-functional-req-3se-069bdc312109712d> a owl:Class ;
+    rdfs:label "Security hardware functional requirement - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/hardware-functional-req-3se-069be64e18587020> .
+
+<https://www.3se.info/3se-onto/terms/security-hardware-non-functional-req-3se-069bdc3121117d6c> a owl:Class ;
+    rdfs:label "Security hardware non-functional requirement - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/hardware-non-functional-req-3se-069be64e186075ed> .
+
+<https://www.3se.info/3se-onto/terms/security-hardware-product-3se-069c058ef506753d> a owl:Class ;
+    rdfs:label "Security hardware product - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/hardware-product-3se-069c058ef4de7a0a> .
+
+<https://www.3se.info/3se-onto/terms/security-parameter-flow-3se-06a8f2fcffd37dd0> a owl:Class ;
+    rdfs:label "Security parameter flow - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/parameter-flow-3se-06a8df23e0387c43> .
+
+<https://www.3se.info/3se-onto/terms/security-risk-3se-069bdd80b61570ed> a owl:Class ;
+    rdfs:label "Security risk - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/risk-3se-069b5b3d9eda7fcf> .
+
+<https://www.3se.info/3se-onto/terms/security-risk-analysis-3se-069c1ab34bae7b50> a owl:Class ;
+    rdfs:label "Security risk analysis - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/risk-analysis-3se-069bda7c99d17d32> .
+
+<https://www.3se.info/3se-onto/terms/security-service-3se-069da08be5957ee2> a owl:Class ;
+    rdfs:label "Security service - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/service-3se-069c5aee69f47c9d> .
+
+<https://www.3se.info/3se-onto/terms/security-software-3se-069d96aa1ebb7e7b> a owl:Class ;
+    rdfs:label "Security software - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/software-3se-069bb0a752e7712e> .
+
+<https://www.3se.info/3se-onto/terms/security-software-constraint-3se-069bdc31211a740f> a owl:Class ;
+    rdfs:label "Security software constraint - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/software-constraint-3se-069be64e18697419> .
+
+<https://www.3se.info/3se-onto/terms/security-software-feature-3se-069c058ef50c77bb> a owl:Class ;
+    rdfs:label "Security software feature - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/software-feature-3se-069c058ef5187d78> .
+
+<https://www.3se.info/3se-onto/terms/security-software-function-3se-069bdc8804ff7f51> a owl:Class ;
+    rdfs:label "Security software function - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/security-function-3se-06a8f2fcfdeb7848> .
+
+<https://www.3se.info/3se-onto/terms/security-software-functional-req-3se-069bdc3121227d90> a owl:Class ;
+    rdfs:label "Security software functional requirement - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/software-functional-req-3se-069be64e18797e1b> .
+
+<https://www.3se.info/3se-onto/terms/security-software-non-functional-req-3se-069bdc31212b77bd> a owl:Class ;
+    rdfs:label "Security software non-functional requirement - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/software-non-functional-req-3se-069be64e18827c2c> .
+
+<https://www.3se.info/3se-onto/terms/security-software-product-3se-069c058ef5127ddb> a owl:Class ;
+    rdfs:label "Security software product - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/software-product-3se-069c058ef51e7f93> .
+
+<https://www.3se.info/3se-onto/terms/security-system-activity-3se-069ab4192b8e7951> a owl:Class ;
+    rdfs:label "Security system activity - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/system-activity-3se-069b48ef5cd47253> .
+
+<https://www.3se.info/3se-onto/terms/security-system-architecture-constraint-3se-06aad7c08322727b> a owl:Class ;
+    rdfs:label "Security system architecture constraint - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/system-architecture-constraint-3se-069c957ec9bf7e49> .
+
+<https://www.3se.info/3se-onto/terms/security-system-constraint-3se-069bdc3121337fbd> a owl:Class ;
+    rdfs:label "Security system constraint - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/system-constraint-3se-069be64e188b7d26> .
+
+<https://www.3se.info/3se-onto/terms/security-system-element-architecture-constraint-3se-06aad7c0832a7d15> a owl:Class ;
+    rdfs:label "Security system element architecture constraint - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/system-element-architecture-constraint-3se-06aac05ed9c4742e> .
+
+<https://www.3se.info/3se-onto/terms/security-system-feature-3se-069ab4192b977269> a owl:Class ;
+    rdfs:label "Security system feature - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/system-feature-3se-069da52308aa7bcf> .
+
+<https://www.3se.info/3se-onto/terms/security-system-function-3se-069b85f238da748f> a owl:Class ;
+    rdfs:label "Security system function - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/security-function-3se-06a8f2fcfdeb7848> .
+
+<https://www.3se.info/3se-onto/terms/security-system-functional-req-3se-069bdc31213c7b04> a owl:Class ;
+    rdfs:label "Security system functional requirement - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/system-functional-req-3se-069be64e189d7ee9> .
+
+<https://www.3se.info/3se-onto/terms/security-system-non-functional-req-3se-069bdc31214573e2> a owl:Class ;
+    rdfs:label "Security system non-functional requirement - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/system-non-functional-req-3se-069be64e18a67d6e> .
+
+<https://www.3se.info/3se-onto/terms/service-24765-2017-069c5aee69ea7f49> a owl:Class ;
+    rdfs:label "Service - ISO/IEC/IEEE 24765" .
+
+<https://www.3se.info/3se-onto/terms/service-analysis-3se-069c5aee69fd7eeb> a owl:Class ;
+    rdfs:label "Service analysis - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/analysis-3se-069b5a9129c37ebe> .
+
+<https://www.3se.info/3se-onto/terms/service-architecture-3se-069d3f26ae477c53> a owl:Class ;
+    rdfs:label "Service architecture - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/analysis-3se-069b5a9129c37ebe> .
+
+<https://www.3se.info/3se-onto/terms/service-architecture-model-3se-069d3f26ae4f7f1c> a owl:Class ;
+    rdfs:label "Service architecture model - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/conceptual-model-3se-069d3d5560bf7635> .
+
+<https://www.3se.info/3se-onto/terms/service-breakdown-structure-3se-069c5aee6a067e93> a owl:Class ;
+    rdfs:label "Service breakdown structure - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/breakdown-structure-3se-069d166fa9037b67> .
+
+<https://www.3se.info/3se-onto/terms/service-contract-3se-069c5aee6a10702a> a owl:Class ;
+    rdfs:label "Service contract - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/service-contract-soa-ontology-2-0-069c5aee6a187dc8> a owl:Class ;
+    rdfs:label "Service contract - Service-Oriented Architecture Ontology 2.0" .
+
+<https://www.3se.info/3se-onto/terms/service-contract-variant-3se-06a8873e37ea78aa> a owl:Class ;
+    rdfs:label "Service contract variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/service-level-agreement-24765-2017-069c5aee6a217e60> a owl:Class ;
+    rdfs:label "Service level agreement - ISO/IEC/IEEE 24765" .
+
+<https://www.3se.info/3se-onto/terms/service-level-agreement-3se-069c5aee6a2a7ae1> a owl:Class ;
+    rdfs:label "Service level agreement - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/service-level-agreement-variant-3se-06a8873e37f47df4> a owl:Class ;
+    rdfs:label "Service level agreement variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/service-mean-3se-069c5aee6a337c05> a owl:Class ;
+    rdfs:label "Service mean - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/service-mean-variant-3se-06a8873e37ff788c> a owl:Class ;
+    rdfs:label "Service mean variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/service-owner-3se-069c5aee6a3d714d> a owl:Class ;
+    rdfs:label "Service owner - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773> .
+
+<https://www.3se.info/3se-onto/terms/service-variant-3se-06a8873e380978f4> a owl:Class ;
+    rdfs:label "Service variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/site-3se-06a95e75a9b67094> a owl:Class ;
+    rdfs:label "Site - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/site-bfo-2-0-06a95dbad5b07e7a> .
+
+<https://www.3se.info/3se-onto/terms/software-architecture-3se-069cfeb60f46731b> a owl:Class ;
+    rdfs:label "Software architecture - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/analysis-3se-069b5a9129c37ebe> .
+
+<https://www.3se.info/3se-onto/terms/software-architecture-constraint-3se-06aabef1fcf57c81> a owl:Class ;
+    rdfs:label "Software architecture constraint - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/constraint-3se-069b8843802f7569> .
+
+<https://www.3se.info/3se-onto/terms/software-architecture-validation-3se-06ab19c1f097799b> a owl:Class ;
+    rdfs:label "Software architecture validation - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/constraint-validation-3se-06a2726feffc7e13>,
+        <https://www.3se.info/3se-onto/terms/integration-3se-069b5a9129ef793b> .
+
+<https://www.3se.info/3se-onto/terms/software-architecture-validation-case-3se-06ab19c1f0a277bf> a owl:Class ;
+    rdfs:label "Software architecture validation case - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/constraint-validation-case-3se-06a270c85e5671eb> .
+
+<https://www.3se.info/3se-onto/terms/software-attribute-3se-069dcf9369bf7d0b> a owl:Class ;
+    rdfs:label "Software attribute - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/attribute-3se-069b72bee1327dcf> .
+
+<https://www.3se.info/3se-onto/terms/software-breakdown-structure-3se-069dc076d3b77fa1> a owl:Class ;
+    rdfs:label "Software breakdown structure - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/breakdown-structure-3se-069d166fa9037b67> .
+
+<https://www.3se.info/3se-onto/terms/software-component-24765-2017-069a99c8f72b7271> a owl:Class ;
+    rdfs:label "Software component - ISO/IEC/IEEE 24765" .
+
+<https://www.3se.info/3se-onto/terms/software-component-3se-069b85f238e370c5> a owl:Class ;
+    rdfs:label "Software component - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/software-component-breakdown-structure-3se-069dc076d3dc7c81> a owl:Class ;
+    rdfs:label "Software component breakdown structure - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/breakdown-structure-3se-069d166fa9037b67> .
+
+<https://www.3se.info/3se-onto/terms/software-component-function-3se-069dc076d3e579da> a owl:Class ;
+    rdfs:label "Software component function - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/function-3se-069b48ef5d187435> .
+
+<https://www.3se.info/3se-onto/terms/software-component-interface-3se-069dc11872d97b8a> a owl:Class ;
+    rdfs:label "Software component interface - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/physical-interface-3se-069bd66fb639714a> .
+
+<https://www.3se.info/3se-onto/terms/software-component-req-3se-069c3bf770d271d6> a owl:Class ;
+    rdfs:label "Software component requirement - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/requirement-3se-069b48ef5d727ceb> .
+
+<https://www.3se.info/3se-onto/terms/software-component-state-3se-069dc11872f97625> a owl:Class ;
+    rdfs:label "Software component state - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/state-3se-069b48ef5d787fea> .
+
+<https://www.3se.info/3se-onto/terms/software-component-validation-3se-069c3bf770f17c85> a owl:Class ;
+    rdfs:label "Software component validation - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945> .
+
+<https://www.3se.info/3se-onto/terms/software-failure-3se-069f11b2ffa17964> a owl:Class ;
+    rdfs:label "Software failure - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/failure-3se-069bb0f6e7e675e8>,
+        <https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933> .
+
+<https://www.3se.info/3se-onto/terms/software-fault-3se-069f11b2ffaa700f> a owl:Class ;
+    rdfs:label "Software fault - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/fault-3se-069bb0f6e7f77cb3> .
+
+<https://www.3se.info/3se-onto/terms/software-function-3se-069be64e18717acd> a owl:Class ;
+    rdfs:label "Software function - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/function-3se-069b48ef5d187435> .
+
+<https://www.3se.info/3se-onto/terms/software-interface-3se-069bd66fb64b7c7c> a owl:Class ;
+    rdfs:label "Software interface - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/physical-interface-3se-069bd66fb639714a> .
+
+<https://www.3se.info/3se-onto/terms/software-interface-breakdown-structure-3se-069dc11873027025> a owl:Class ;
+    rdfs:label "Software interface breakdown structure - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/breakdown-structure-3se-069d166fa9037b67> .
+
+<https://www.3se.info/3se-onto/terms/software-product-24765-2017-069c062b36567951> a owl:Class ;
+    rdfs:label "Software product - ISO/IEC/IEEE 24765" .
+
+<https://www.3se.info/3se-onto/terms/software-state-3se-069c98e056107597> a owl:Class ;
+    rdfs:label "Software state - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/state-3se-069b48ef5d787fea> .
+
+<https://www.3se.info/3se-onto/terms/software-state-breakdown-structure-3se-069dc118730a787a> a owl:Class ;
+    rdfs:label "Software state breakdown structure - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/breakdown-structure-3se-069d166fa9037b67> .
+
+<https://www.3se.info/3se-onto/terms/software-unit-24765-2017-069a99c8f73472f6> a owl:Class ;
+    rdfs:label "Software unit - ISO/IEC/IEEE 24765" .
+
+<https://www.3se.info/3se-onto/terms/software-unit-3se-069b85f238eb7572> a owl:Class ;
+    rdfs:label "Software unit - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/software-unit-function-3se-069dc076d3ee71b8> a owl:Class ;
+    rdfs:label "Software unit function - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/function-3se-069b48ef5d187435> .
+
+<https://www.3se.info/3se-onto/terms/software-unit-req-3se-069c3bf7710a78a9> a owl:Class ;
+    rdfs:label "Software unit requirement - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/requirement-3se-069b48ef5d727ceb> .
+
+<https://www.3se.info/3se-onto/terms/software-unit-validation-3se-069c3bf77114763f> a owl:Class ;
+    rdfs:label "Software unit validation - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945> .
+
+<https://www.3se.info/3se-onto/terms/software-validation-3se-069c3bf7711e71db> a owl:Class ;
+    rdfs:label "Software validation - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945> .
+
+<https://www.3se.info/3se-onto/terms/software-weakness-3se-069f11b2ffb2798c> a owl:Class ;
+    rdfs:label "Software weakness - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933>,
+        <https://www.3se.info/3se-onto/terms/weakness-3se-069c1a2fb90073ea> .
+
+<https://www.3se.info/3se-onto/terms/solution-24765-2017-069bc40b97a0730b> a owl:Class ;
+    rdfs:label "Solution - ISO/IEC/IEEE 24765" .
+
+<https://www.3se.info/3se-onto/terms/solution-3se-069bc40b97cf7f18> a owl:Class ;
+    rdfs:label "Solution - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/stakeholder-3se-069bc40b97d97d03> a owl:Class ;
+    rdfs:label "Stakeholder - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/role-bfo-2-0-069f666ab53d7732> .
+
+<https://www.3se.info/3se-onto/terms/stakeholder-constraint-3se-069bdc8805087d03> a owl:Class ;
+    rdfs:label "Stakeholder constraint - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/constraint-3se-069b8843802f7569> .
+
+<https://www.3se.info/3se-onto/terms/stakeholder-constraint-validation-3se-06abfeeeb9a17d5f> a owl:Class ;
+    rdfs:label "Stakeholder constraint validation - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/constraint-validation-3se-06a2726feffc7e13>,
+        <https://www.3se.info/3se-onto/terms/stakeholder-validation-3se-06ab8e3756a37932> .
+
+<https://www.3se.info/3se-onto/terms/stakeholder-constraint-validation-case-3se-06ab8e375692780c> a owl:Class ;
+    rdfs:label "Stakeholder constraint validation case - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/constraint-validation-case-3se-06a270c85e5671eb> .
+
+<https://www.3se.info/3se-onto/terms/stakeholder-cpre-069bc40b97e27a5f> a owl:Class ;
+    rdfs:label "Stakeholder - IREB CPRE" .
+
+<https://www.3se.info/3se-onto/terms/stakeholder-functional-req-3se-069bdc88051177e5> a owl:Class ;
+    rdfs:label "Stakeholder functional requirement - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/functional-req-3se-069b88438050789a>,
+        <https://www.3se.info/3se-onto/terms/stakeholder-req-3se-069da425d07f73e2> .
+
+<https://www.3se.info/3se-onto/terms/stakeholder-functional-validation-3se-06abfeeeb9d9753d> a owl:Class ;
+    rdfs:label "Stakeholder functional validation - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/functional-validation-3se-06a27237d360762c>,
+        <https://www.3se.info/3se-onto/terms/stakeholder-req-validation-3se-06ac91123b6d79dc>,
+        <https://www.3se.info/3se-onto/terms/stakeholder-validation-3se-06ab8e3756a37932> .
+
+<https://www.3se.info/3se-onto/terms/stakeholder-functional-validation-case-3se-06ac90d4d3b47a17> a owl:Class ;
+    rdfs:label "Stakeholder functional validation case - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/functional-validation-case-3se-06a270455cae75d2>,
+        <https://www.3se.info/3se-onto/terms/stakeholder-req-validation-case-3se-06ab8e37569b7c91>,
+        <https://www.3se.info/3se-onto/terms/stakeholder-validation-case-3se-06ab8e37569b7c91> .
+
+<https://www.3se.info/3se-onto/terms/stakeholder-non-functional-req-3se-069bdc88051a751e> a owl:Class ;
+    rdfs:label "Stakeholder non-functional requirement - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/non-functional-req-3se-069b88438059727d>,
+        <https://www.3se.info/3se-onto/terms/stakeholder-req-3se-069da425d07f73e2> .
+
+<https://www.3se.info/3se-onto/terms/stakeholder-non-functional-validation-3se-06abfeeeb9ea7517> a owl:Class ;
+    rdfs:label "Stakeholder non-functional validation - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/non-functional-validation-3se-06a27237d38c7197>,
+        <https://www.3se.info/3se-onto/terms/stakeholder-req-validation-3se-06ac91123b6d79dc>,
+        <https://www.3se.info/3se-onto/terms/stakeholder-validation-3se-06ab8e3756a37932> .
+
+<https://www.3se.info/3se-onto/terms/stakeholder-non-functional-validation-case-3se-06ac90d4d3d973a8> a owl:Class ;
+    rdfs:label "Stakeholder non-functional validation case - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/non-functional-validation-case-3se-06a2708d05e87078>,
+        <https://www.3se.info/3se-onto/terms/stakeholder-req-validation-case-3se-06ab8e37569b7c91>,
+        <https://www.3se.info/3se-onto/terms/stakeholder-validation-case-3se-06ab8e37569b7c91> .
+
+<https://www.3se.info/3se-onto/terms/stakeholder-req-analysis-3se-069b9d2c8df07af5> a owl:Class ;
+    rdfs:label "Stakeholder requirement analysis - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/analysis-3se-069b5a9129c37ebe> .
+
+<https://www.3se.info/3se-onto/terms/stakeholder-req-breakdown-structure-3se-069da425d0607787> a owl:Class ;
+    rdfs:label "Stakeholder requirement breakdown structure - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/breakdown-structure-3se-069d166fa9037b67> .
+
+<https://www.3se.info/3se-onto/terms/stakeholder-req-model-3se-069dce2d73c47476> a owl:Class ;
+    rdfs:label "Stakeholder requirement model - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/conceptual-model-3se-069d3d5560bf7635> .
+
+<https://www.3se.info/3se-onto/terms/stakeholder-validation-analysis-3se-06ab8e3756aa7996> a owl:Class ;
+    rdfs:label "Stakeholder validation analysis - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/analysis-3se-069b5a9129c37ebe> .
+
+<https://www.3se.info/3se-onto/terms/system-15288-2015-069a98bf0f617409> a owl:Class ;
+    rdfs:label "System - ISO/IEC/IEEE 15288" .
+
+<https://www.3se.info/3se-onto/terms/system-activity-variant-3se-06a8873e38137fb6> a owl:Class ;
+    rdfs:label "System activity variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/system-actor-arcadia-2023-069c1a2fb8e277c9> a owl:Class ;
+    rdfs:label "System actor - ARCADIA" .
+
+<https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68> a owl:Class ;
+    rdfs:label "System architect - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773> .
+
+<https://www.3se.info/3se-onto/terms/system-architecture-15288-2023-069cfe7e564b70ef> a owl:Class ;
+    rdfs:label "Architecture - ISO/IEC/IEEE 15288" .
+
+<https://www.3se.info/3se-onto/terms/system-architecture-3se-069cfe7e566773ac> a owl:Class ;
+    rdfs:label "System architecture - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/analysis-3se-069b5a9129c37ebe> .
+
+<https://www.3se.info/3se-onto/terms/system-architecture-constraint-variant-3se-06a8873e381d7cb6> a owl:Class ;
+    rdfs:label "System architecture constraint variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/system-architecture-model-3se-069d3f26ae587442> a owl:Class ;
+    rdfs:label "System architecture model - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/conceptual-model-3se-069d3d5560bf7635> .
+
+<https://www.3se.info/3se-onto/terms/system-architecture-validation-3se-069c957ec9dd7473> a owl:Class ;
+    rdfs:label "System architecture validation - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/constraint-validation-3se-06a2726feffc7e13>,
+        <https://www.3se.info/3se-onto/terms/integration-3se-069b5a9129ef793b> .
+
+<https://www.3se.info/3se-onto/terms/system-architecture-validation-case-3se-069b5b3d9ee67de5> a owl:Class ;
+    rdfs:label "System architecture validation case - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/constraint-validation-case-3se-06a270c85e5671eb> .
+
+<https://www.3se.info/3se-onto/terms/system-attribute-analysis-3se-069dcf9368b37c5a> a owl:Class ;
+    rdfs:label "System attribute analysis - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/analysis-3se-069b5a9129c37ebe> .
+
+<https://www.3se.info/3se-onto/terms/system-attribute-breakdown-structure-3se-069dcf9368c6750e> a owl:Class ;
+    rdfs:label "System attribute breakdown structure - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/breakdown-structure-3se-069d166fa9037b67> .
+
+<https://www.3se.info/3se-onto/terms/system-attribute-model-3se-069dcf9369887f72> a owl:Class ;
+    rdfs:label "System attribute model - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/conceptual-model-3se-069d3d5560bf7635> .
+
+<https://www.3se.info/3se-onto/terms/system-attribute-variant-3se-06a8873e38277bc3> a owl:Class ;
+    rdfs:label "System attribute variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/system-breakdown-structure-24765-2017-069bee1cdb487189> a owl:Class ;
+    rdfs:label "System breakdown structure - ISO/IEC/IEEE 24765" .
+
+<https://www.3se.info/3se-onto/terms/system-breakdown-structure-3se-069bee1cdb507cf6> a owl:Class ;
+    rdfs:label "System breakdown structure - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/breakdown-structure-3se-069d166fa9037b67> .
+
+<https://www.3se.info/3se-onto/terms/system-configuration-engineer-3se-069c451bef2e74e7> a owl:Class ;
+    rdfs:label "System configuration engineer - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773> .
+
+<https://www.3se.info/3se-onto/terms/system-constraint-validation-3se-06a2726ff02a7fbd> a owl:Class ;
+    rdfs:label "System constraint validation - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/constraint-validation-3se-06a2726feffc7e13>,
+        <https://www.3se.info/3se-onto/terms/system-validation-3se-069c3bf77159739b> .
+
+<https://www.3se.info/3se-onto/terms/system-constraint-validation-case-3se-06a270c85e847647> a owl:Class ;
+    rdfs:label "System constraint validation case - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/constraint-validation-case-3se-06a270c85e5671eb>,
+        <https://www.3se.info/3se-onto/terms/system-validation-case-3se-069b5b3d9ee67de5> .
+
+<https://www.3se.info/3se-onto/terms/system-constraint-variant-3se-06a8873e38317887> a owl:Class ;
+    rdfs:label "System constraint variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/system-element-15288-2023-069a98bf0f7e7b8e> a owl:Class ;
+    rdfs:label "System element - ISO/IEC/IEEE 15288" .
+
+<https://www.3se.info/3se-onto/terms/system-element-3se-069b85f238fb79eb> a owl:Class ;
+    rdfs:label "System element - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/role-bfo-2-0-069f666ab53d7732> .
+
+<https://www.3se.info/3se-onto/terms/system-element-attribute-3se-069dd064716473a4> a owl:Class ;
+    rdfs:label "System element attribute - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/attribute-3se-069b72bee1327dcf> .
+
+<https://www.3se.info/3se-onto/terms/system-element-attribute-variant-3se-06a8873e383b73bf> a owl:Class ;
+    rdfs:label "System element attribute variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/system-element-constraint-3se-069ee425eb8a748f> a owl:Class ;
+    rdfs:label "System element constraint - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/constraint-3se-069b8843802f7569> .
+
+<https://www.3se.info/3se-onto/terms/system-element-constraint-variant-3se-06a8873e38467013> a owl:Class ;
+    rdfs:label "System element constraint variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/system-element-function-3se-069c995b151972b2> a owl:Class ;
+    rdfs:label "System element function - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/function-3se-069b48ef5d187435> .
+
+<https://www.3se.info/3se-onto/terms/system-element-function-attribute-3se-069ebabe8f72788b> a owl:Class ;
+    rdfs:label "System element function attribute - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/attribute-3se-069b72bee1327dcf> .
+
+<https://www.3se.info/3se-onto/terms/system-element-function-attribute-variant-3se-06a8873e385079f2> a owl:Class ;
+    rdfs:label "System element function attribute variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/system-element-function-variant-3se-06a8873e385a7ed5> a owl:Class ;
+    rdfs:label "System element function variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/system-element-functional-req-3se-069ee425ebb17241> a owl:Class ;
+    rdfs:label "System element functional requirement - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/functional-req-3se-069b88438050789a>,
+        <https://www.3se.info/3se-onto/terms/system-element-req-3se-069c3bf771277d2d> .
+
+<https://www.3se.info/3se-onto/terms/system-element-functional-req-variant-3se-06a8873e3865735a> a owl:Class ;
+    rdfs:label "System element functional requirement variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/system-element-interface-3se-069cd5b860d1741a> a owl:Class ;
+    rdfs:label "System element interface - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/role-bfo-2-0-069f666ab53d7732> .
+
+<https://www.3se.info/3se-onto/terms/system-element-interface-attribute-3se-069ebbb4e70678ed> a owl:Class ;
+    rdfs:label "System element interface attribute - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/attribute-3se-069b72bee1327dcf> .
+
+<https://www.3se.info/3se-onto/terms/system-element-interface-attribute-variant-3se-06a8873e386f7e0c> a owl:Class ;
+    rdfs:label "System element interface attribute variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/system-element-interface-variant-3se-06a8873e387a7790> a owl:Class ;
+    rdfs:label "System element interface variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/system-element-non-functional-req-3se-069ee425ebbb7edc> a owl:Class ;
+    rdfs:label "System element non-functional requirement - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/non-functional-req-3se-069b88438059727d>,
+        <https://www.3se.info/3se-onto/terms/system-element-req-3se-069c3bf771277d2d> .
+
+<https://www.3se.info/3se-onto/terms/system-element-non-functional-req-variant-3se-06a8873e3885733f> a owl:Class ;
+    rdfs:label "System element non-functional requirement variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/system-element-req-analysis-3se-06aac05ed9e9792f> a owl:Class ;
+    rdfs:label "System element requirement analysis - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/analysis-3se-069b5a9129c37ebe> .
+
+<https://www.3se.info/3se-onto/terms/system-element-req-breakdown-structure-3se-06aac05ed9f178ce> a owl:Class ;
+    rdfs:label "System element requirement breakdown structure - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/breakdown-structure-3se-069d166fa9037b67> .
+
+<https://www.3se.info/3se-onto/terms/system-element-req-model-3se-06aac13a4035725f> a owl:Class ;
+    rdfs:label "System element requirement model - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/conceptual-model-3se-069d3d5560bf7635> .
+
+<https://www.3se.info/3se-onto/terms/system-element-state-3se-069c995b153b7534> a owl:Class ;
+    rdfs:label "System element state - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/state-3se-069b48ef5d787fea> .
+
+<https://www.3se.info/3se-onto/terms/system-element-state-attribute-3se-069ebabe8f7a7daf> a owl:Class ;
+    rdfs:label "System element state attribute - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/attribute-3se-069b72bee1327dcf> .
+
+<https://www.3se.info/3se-onto/terms/system-element-state-attribute-variant-3se-06a8873e389070ca> a owl:Class ;
+    rdfs:label "System element state attribute variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/system-element-state-variant-3se-06a8873e389b7193> a owl:Class ;
+    rdfs:label "System element state variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/system-element-validation-3se-069c3bf771427f12> a owl:Class ;
+    rdfs:label "System element validation - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945> .
+
+<https://www.3se.info/3se-onto/terms/system-element-validation-case-3se-069c957ec9e77311> a owl:Class ;
+    rdfs:label "System element validation case - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/validation-case-3se-069b5b3d9ee67de5> .
+
+<https://www.3se.info/3se-onto/terms/system-element-variant-3se-06a8873e38a57dcd> a owl:Class ;
+    rdfs:label "System element variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/system-engineer-3se-069c451bef3578a3> a owl:Class ;
+    rdfs:label "System engineer - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773> .
+
+<https://www.3se.info/3se-onto/terms/system-failure-3se-069efaf702f27778> a owl:Class ;
+    rdfs:label "System failure - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/failure-3se-069bb0f6e7e675e8>,
+        <https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933> .
+
+<https://www.3se.info/3se-onto/terms/system-feature-variant-3se-06a8873e38b07bb8> a owl:Class ;
+    rdfs:label "System feature variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/system-function-3se-069be64e18947ea8> a owl:Class ;
+    rdfs:label "System function - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/function-3se-069b48ef5d187435> .
+
+<https://www.3se.info/3se-onto/terms/system-function-attribute-3se-069dcf9369c8775d> a owl:Class ;
+    rdfs:label "System function attribute - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/attribute-3se-069b72bee1327dcf> .
+
+<https://www.3se.info/3se-onto/terms/system-function-attribute-breakdown-structure-3se-069ebabe8f837237> a owl:Class ;
+    rdfs:label "System function attribute breakdown structure - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/breakdown-structure-3se-069d166fa9037b67> .
+
+<https://www.3se.info/3se-onto/terms/system-function-attribute-variant-3se-06a8873e38bb7ad7> a owl:Class ;
+    rdfs:label "System function attribute variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/system-function-breakdown-structure-3se-069c03f8a3ee7e9d> a owl:Class ;
+    rdfs:label "System function breakdown structure - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/breakdown-structure-3se-069d166fa9037b67> .
+
+<https://www.3se.info/3se-onto/terms/system-function-model-3se-069d3f26ae0e7b05> a owl:Class ;
+    rdfs:label "System function model - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/conceptual-model-3se-069d3d5560bf7635> .
+
+<https://www.3se.info/3se-onto/terms/system-function-variant-3se-06a8873e38c67db1> a owl:Class ;
+    rdfs:label "System function variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/system-functional-analysis-3se-069b9d2c8d85724b> a owl:Class ;
+    rdfs:label "System functional analysis - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/analysis-3se-069b5a9129c37ebe> .
+
+<https://www.3se.info/3se-onto/terms/system-functional-req-variant-3se-06a8873e38d17f2f> a owl:Class ;
+    rdfs:label "System functional requirement variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/system-functional-validation-3se-06a27237d3977414> a owl:Class ;
+    rdfs:label "System functional validation - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/functional-validation-3se-06a27237d360762c>,
+        <https://www.3se.info/3se-onto/terms/system-req-validation-3se-06ac91123ba37b2b>,
+        <https://www.3se.info/3se-onto/terms/system-validation-3se-069c3bf77159739b> .
+
+<https://www.3se.info/3se-onto/terms/system-functional-validation-case-3se-06a270455cbb7fa4> a owl:Class ;
+    rdfs:label "System functional validation case - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/functional-validation-case-3se-06a270455cae75d2>,
+        <https://www.3se.info/3se-onto/terms/system-req-validation-case-3se-06ac90d4d3e17951>,
+        <https://www.3se.info/3se-onto/terms/system-validation-case-3se-069b5b3d9ee67de5> .
+
+<https://www.3se.info/3se-onto/terms/system-interface-3se-069bd66fb6547971> a owl:Class ;
+    rdfs:label "System interface - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/role-bfo-2-0-069f666ab53d7732> .
+
+<https://www.3se.info/3se-onto/terms/system-interface-attribute-3se-069ebbb4e70f70e6> a owl:Class ;
+    rdfs:label "System interface attribute - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/attribute-3se-069b72bee1327dcf> .
+
+<https://www.3se.info/3se-onto/terms/system-interface-attribute-breakdown-structure-3se-069cd5b860b47815> a owl:Class ;
+    rdfs:label "System interface attribute breakdown structure - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/breakdown-structure-3se-069d166fa9037b67> .
+
+<https://www.3se.info/3se-onto/terms/system-interface-attribute-variant-3se-06a8873e38dd7a3d> a owl:Class ;
+    rdfs:label "System interface attribute variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/system-interface-breakdown-structure-3se-069cd5b860b47815> a owl:Class ;
+    rdfs:label "System interface breakdown structure - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/breakdown-structure-3se-069d166fa9037b67> .
+
+<https://www.3se.info/3se-onto/terms/system-interface-variant-3se-06a8873e38e87c2b> a owl:Class ;
+    rdfs:label "System interface variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/system-non-functional-req-variant-3se-06a8873e38f37e58> a owl:Class ;
+    rdfs:label "System non-functional requirement variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/system-non-functional-validation-3se-06a27237d3a07ad9> a owl:Class ;
+    rdfs:label "System non-functional validation - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/non-functional-validation-3se-06a27237d38c7197>,
+        <https://www.3se.info/3se-onto/terms/system-req-validation-3se-06ac91123ba37b2b>,
+        <https://www.3se.info/3se-onto/terms/system-validation-3se-069c3bf77159739b> .
+
+<https://www.3se.info/3se-onto/terms/system-non-functional-validation-case-3se-06a2708d05f376c4> a owl:Class ;
+    rdfs:label "System non-functional validation case - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/non-functional-validation-case-3se-06a2708d05e87078>,
+        <https://www.3se.info/3se-onto/terms/system-req-validation-case-3se-06ac90d4d3e17951>,
+        <https://www.3se.info/3se-onto/terms/system-validation-case-3se-069b5b3d9ee67de5> .
+
+<https://www.3se.info/3se-onto/terms/system-product-3se-06b01eaa48737a7f> a owl:Class ;
+    rdfs:label "System product - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/product-3se-069b48ef5d4e7ef8> .
+
+<https://www.3se.info/3se-onto/terms/system-product-variant-3se-06b01f9fb98170e3> a owl:Class ;
+    rdfs:label "System product variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/system-quality-engineer-3se-06a49189cbed7a22> a owl:Class ;
+    rdfs:label "System quality engineer - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773> .
+
+<https://www.3se.info/3se-onto/terms/system-req-analysis-3se-069ee3cda5ec743c> a owl:Class ;
+    rdfs:label "System requirement analysis - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/analysis-3se-069b5a9129c37ebe> .
+
+<https://www.3se.info/3se-onto/terms/system-req-breakdown-structure-3se-069ee3cda6097bec> a owl:Class ;
+    rdfs:label "System requirement breakdown structure - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/breakdown-structure-3se-069d166fa9037b67> .
+
+<https://www.3se.info/3se-onto/terms/system-req-model-3se-069dce2d73c47476> a owl:Class ;
+    rdfs:label "System requirement model - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/conceptual-model-3se-069d3d5560bf7635> .
+
+<https://www.3se.info/3se-onto/terms/system-risk-engineer-3se-069cd88d518b7cdc> a owl:Class ;
+    rdfs:label "System risk engineer - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773> .
+
+<https://www.3se.info/3se-onto/terms/system-service-3se-06b01fe81b647ea2> a owl:Class ;
+    rdfs:label "System service - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/service-3se-069c5aee69f47c9d> .
+
+<https://www.3se.info/3se-onto/terms/system-service-variant-3se-06b0228412517a39> a owl:Class ;
+    rdfs:label "System service variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/system-state-3se-069c98e0564a72af> a owl:Class ;
+    rdfs:label "System state - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/state-3se-069b48ef5d787fea> .
+
+<https://www.3se.info/3se-onto/terms/system-state-attribute-3se-069dcf9369d1703c> a owl:Class ;
+    rdfs:label "System state attribute - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/attribute-3se-069b72bee1327dcf> .
+
+<https://www.3se.info/3se-onto/terms/system-state-attribute-breakdown-structure-3se-069ebabe8f8b77c3> a owl:Class ;
+    rdfs:label "System state attribute breakdown structure - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/breakdown-structure-3se-069d166fa9037b67> .
+
+<https://www.3se.info/3se-onto/terms/system-state-attribute-variant-3se-06a8873e38fe7bff> a owl:Class ;
+    rdfs:label "System state attribute variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/system-state-breakdown-structure-3se-069c062b365f7e5d> a owl:Class ;
+    rdfs:label "System state breakdown structure - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/breakdown-structure-3se-069d166fa9037b67> .
+
+<https://www.3se.info/3se-onto/terms/system-state-variant-3se-06a8873e39097723> a owl:Class ;
+    rdfs:label "System state variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/system-validation-analysis-3se-069c957ec9f072de> a owl:Class ;
+    rdfs:label "System validation analysis - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/analysis-3se-069b5a9129c37ebe> .
+
+<https://www.3se.info/3se-onto/terms/system-validation-engineer-3se-069c451bef3c7b63> a owl:Class ;
+    rdfs:label "System validation engineer - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773> .
+
+<https://www.3se.info/3se-onto/terms/system-variability-model-3se-06a888a0c0497ff5> a owl:Class ;
+    rdfs:label "System variability model - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/conceptual-model-3se-069d3d5560bf7635> .
+
+<https://www.3se.info/3se-onto/terms/system-variant-3se-06a8873e391474dc> a owl:Class ;
+    rdfs:label "System variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/system-variant-breakdown-structure-3se-06a888a0c0777eae> a owl:Class ;
+    rdfs:label "System variant breakdown structure - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/breakdown-structure-3se-069d166fa9037b67> .
+
+<https://www.3se.info/3se-onto/terms/system-verification-3se-06a49189cc197f2a> a owl:Class ;
+    rdfs:label "System verification - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/verification-3se-069b5a912a2372d7> .
+
+<https://www.3se.info/3se-onto/terms/system-verification-analysis-3se-06a49189cc247891> a owl:Class ;
+    rdfs:label "System verification analysis - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/analysis-3se-069b5a9129c37ebe> .
+
+<https://www.3se.info/3se-onto/terms/system-weakness-3se-069efaf7031577c5> a owl:Class ;
+    rdfs:label "System weakness - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933>,
+        <https://www.3se.info/3se-onto/terms/weakness-3se-069c1a2fb90073ea> .
+
+<https://www.3se.info/3se-onto/terms/systems-engineering-15288-2023-069a75d7674878ce> a owl:Class ;
+    rdfs:label "Systems engineering - ISO/IEC/IEEE 15288" .
+
+<https://www.3se.info/3se-onto/terms/systems-engineering-3se-069b85f239037c11> a owl:Class ;
+    rdfs:label "Systems engineering - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/systems-principles-3se-069b85f2390b7e20> a owl:Class ;
+    rdfs:label "Systems principles - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/task-24765-2017-069b48ef5d7f72ee> a owl:Class ;
+    rdfs:label "Task - ISO/IEC/IEEE 24765" .
+
+<https://www.3se.info/3se-onto/terms/task-3se-069b48ef5d8579f8> a owl:Class ;
+    rdfs:label "Task - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/task-analysis-3se-069b9d2c8df9750e> a owl:Class ;
+    rdfs:label "Task analysis - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/analysis-3se-069b5a9129c37ebe> .
+
+<https://www.3se.info/3se-onto/terms/taxonomy-25964-2-2013-06ad6497ed9972a7> a owl:Class ;
+    rdfs:label "Taxonomy - ISO 25964" .
+
+<https://www.3se.info/3se-onto/terms/taxonomy-3se-06ad652e5efb7d14> a owl:Class ;
+    rdfs:label "Taxonomy - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/technical-safety-requirement-26262-1-2018-069bdc31214e72c2> a owl:Class ;
+    rdfs:label "Technical safety requirement - ISO 26262-1" .
+
+<https://www.3se.info/3se-onto/terms/teleological-behavior-behavior-purpose-teleology-1943-069c316c19497df9> a owl:Class ;
+    rdfs:label "Teleological behavior - Behavior, Purpose and Teleology 1943" .
+
+<https://www.3se.info/3se-onto/terms/teleology-3se-069c316c19527b40> a owl:Class ;
+    rdfs:label "Teleology - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/test-24765-2017-069b5a912a097284> a owl:Class ;
+    rdfs:label "Test - ISO/IEC/IEEE 24765" .
+
+<https://www.3se.info/3se-onto/terms/test-3se-069b5a912a117976> a owl:Class ;
+    rdfs:label "Test - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/test-case-1012-2016-069b5b3d9ee07f30> a owl:Class ;
+    rdfs:label "Test case - IEEE 1012" .
+
+<https://www.3se.info/3se-onto/terms/test-run-istqb-069b5b3d9ef27c4c> a owl:Class ;
+    rdfs:label "Test run - ISTQB" .
+
+<https://www.3se.info/3se-onto/terms/test-suite-istqb-069b5b3d9efa7549> a owl:Class ;
+    rdfs:label "Test suite - ISTQB" .
+
+<https://www.3se.info/3se-onto/terms/thesaurus-25964-1-2011-06ad6497edeb7452> a owl:Class ;
+    rdfs:label "Thesaurus - ISO 25964" .
+
+<https://www.3se.info/3se-onto/terms/thesaurus-3se-06ad652e5f2573f4> a owl:Class ;
+    rdfs:label "Thesaurus - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/thing-3se-06ad9ee61fdb7a73> a owl:Class ;
+    rdfs:label "Thing - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/threat-analysis-and-risk-assessment-21434-2021-069c1ab34bb77d01> a owl:Class ;
+    rdfs:label "Threat analysis and risk assessment - ISO/SAE 21434" .
+
+<https://www.3se.info/3se-onto/terms/threat-scenario-21434-2021-069c1784755d744a> a owl:Class ;
+    rdfs:label "Threat scenario - ISO/SAE 21434" .
+
+<https://www.3se.info/3se-onto/terms/threatening-situation-3se-069c1784758674a5> a owl:Class ;
+    rdfs:label "Threatening situation - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/situation-3se-069c1b6f06b27ce9> .
+
+<https://www.3se.info/3se-onto/terms/top-level-ontology-21838-1-2021-06af0c1737027278> a owl:Class ;
+    rdfs:label "Top-level ontology - ISO/IEC 21838-1" .
+
+<https://www.3se.info/3se-onto/terms/top-level-ontology-3se-06af0c17370c7695> a owl:Class ;
+    rdfs:label "Top-level ontology - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/ontology-3se-06a494b0a17f7071> .
+
+<https://www.3se.info/3se-onto/terms/transition-24765-2017-06a087faa7ea72f0> a owl:Class ;
+    rdfs:label "Transition - ISO/IEC/IEEE 24765" .
+
+<https://www.3se.info/3se-onto/terms/transition-3se-06a087faa8137596> a owl:Class ;
+    rdfs:label "Transition - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/understanding-3se-06b0b3c6d027736a> a owl:Class ;
+    rdfs:label "Understanding - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/validation-1012-2016-069ac9d90bb97a07> a owl:Class ;
+    rdfs:label "Validation - IEEE 1012" .
+
+<https://www.3se.info/3se-onto/terms/validation-run-3se-069b5b3d9eec7efa> a owl:Class ;
+    rdfs:label "Validation run - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/value-12973-2020-069d52ba2c3376a8> a owl:Class ;
+    rdfs:label "Value - EN 12973" .
+
+<https://www.3se.info/3se-onto/terms/value-3se-069d52ba2c5171d4> a owl:Class ;
+    rdfs:label "Value - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/value-analysis-3se-069d52ba2c597844> a owl:Class ;
+    rdfs:label "Value analysis - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/analysis-3se-069b5a9129c37ebe> .
+
+<https://www.3se.info/3se-onto/terms/value-breakdown-structure-3se-069d6aadc05c7722> a owl:Class ;
+    rdfs:label "Value breakdown structure - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/breakdown-structure-3se-069d166fa9037b67> .
+
+<https://www.3se.info/3se-onto/terms/value-model-3se-069d6aadc065744f> a owl:Class ;
+    rdfs:label "Value model - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/conceptual-model-3se-069d3d5560bf7635> .
+
+<https://www.3se.info/3se-onto/terms/variability-analysis-3se-06a888a0c0817f9b> a owl:Class ;
+    rdfs:label "Variability analysis - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/analysis-3se-069b5a9129c37ebe> .
+
+<https://www.3se.info/3se-onto/terms/variant-26558-2017-06a8873e391f7368> a owl:Class ;
+    rdfs:label "Variant - ISO/IEC 26558" .
+
+<https://www.3se.info/3se-onto/terms/variant-3se-06a8873e39297fe5> a owl:Class ;
+    rdfs:label "Variant - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/verification-1012-2016-069ac9d90bc27d0b> a owl:Class ;
+    rdfs:label "Verification - IEEE 1012" .
+
+<https://www.3se.info/3se-onto/terms/view-24765-2017-06a0993aed0d7f96> a owl:Class ;
+    rdfs:label "View - ISO/IEC/IEEE 24765" .
+
+<https://www.3se.info/3se-onto/terms/view-3se-06a0993aed6d7ad2> a owl:Class ;
+    rdfs:label "View - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/vulnerability-21434-2021-069c1a2fb8ea7298> a owl:Class ;
+    rdfs:label "Vulnerability - ISO/SAE 21434" .
+
+<https://www.3se.info/3se-onto/terms/vulnerability-3se-069c1a2fb8f177a4> a owl:Class ;
+    rdfs:label "Vulnerability - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/weakness-21434-2021-069c1a2fb8f87251> a owl:Class ;
+    rdfs:label "Weakness - ISO/SAE 21434" .
+
+<https://www.3se.info/3se-onto/terms/weakness-and-effect-analysis-3se-06a42cbd0c0d70a2> a owl:Class ;
+    rdfs:label "Weakness and effect analysis - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/risk-analysis-3se-069bda7c99d17d32> .
+
+<https://www.3se.info/3se-onto/terms/work-product-24765-2017-06a35018275a793c> a owl:Class ;
+    rdfs:label "Work product - ISO/IEC/IEEE 24765" .
+
+<https://www.3se.info/3se-onto/terms/work-product-3se-06a35018276471ea> a owl:Class ;
+    rdfs:label "Work product - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/information-3se-069bc4ea53337e0e> .
+
+<https://www.3se.info/3se-onto/terms/entity-bfo-2-0-06ad9ee61fc17fa6> a owl:Class ;
+    rdfs:label "Entity - BFO 2.0" .
+
+<https://www.3se.info/3se-onto/terms/exchange-3se-069bc4ea5316749f> a owl:Class ;
+    rdfs:label "Exchange - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/generically-dependent-continuant-bfo-2-0-069f666ab52177b6> .
+
+<https://www.3se.info/3se-onto/terms/fiat-object-part-bfo-2-0-069f666ab50e7980> a owl:Class ;
+    rdfs:label "Fiat object part - BFO 2.0" .
+
+<https://www.3se.info/3se-onto/terms/function-bfo-2-0-069f666ab51873aa> a owl:Class ;
+    rdfs:label "Function - BFO 2.0" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/disposition-bfo-2-0-069f666ab4e77a92> .
+
+<https://www.3se.info/3se-onto/terms/information-3se-069bc4ea53337e0e> a owl:Class ;
+    rdfs:label "Information - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/exchange-3se-069bc4ea5316749f> .
+
+<https://www.3se.info/3se-onto/terms/material-entity-bfo-2-0-06a95dbad588717a> a owl:Class ;
+    rdfs:label "Material entity - BFO 2.0" .
+
+<https://www.3se.info/3se-onto/terms/object-bfo-2-0-069f666ab52b7003> a owl:Class ;
+    rdfs:label "Object - BFO 2.0" .
+
+<https://www.3se.info/3se-onto/terms/quality-bfo-2-0-069f666ab53474a9> a owl:Class ;
+    rdfs:label "Quality - BFO 2.0" .
+
+<https://www.3se.info/3se-onto/terms/site-bfo-2-0-06a95dbad5b07e7a> a owl:Class ;
+    rdfs:label "Site - BFO 2.0" .
+
+<https://www.3se.info/3se-onto/terms/system-attribute-3se-069dcf9369b672e3> a owl:Class ;
+    rdfs:label "System attribute - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/attribute-3se-069b72bee1327dcf> .
+
+<https://www.3se.info/3se-onto/terms/two-dimensional-continuant-fiat-boundary-bfo-2-0-069f666ab5477991> a owl:Class ;
+    rdfs:label "Two-dimensional continuant fiat boundary - BFO 2.0" .
+
+<https://www.3se.info/3se-onto/terms/verification-3se-069b5a912a2372d7> a owl:Class ;
+    rdfs:label "Verification - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/fault-3se-069bb0f6e7f77cb3> a owl:Class ;
+    rdfs:label "Fault - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/functional-element-3se-069b9d2c8d9d7504> a owl:Class ;
+    rdfs:label "Functional element - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/fiat-object-part-bfo-2-0-069f666ab50e7980> .
+
+<https://www.3se.info/3se-onto/terms/functional-validation-3se-06a27237d360762c> a owl:Class ;
+    rdfs:label "Functional validation - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/requirement-validation-3se-069b5a912a1a7945> .
+
+<https://www.3se.info/3se-onto/terms/functional-validation-case-3se-06a270455cae75d2> a owl:Class ;
+    rdfs:label "Functional validation case - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/requirement-validation-case-3se-069b5b3d9ee67de5> .
+
+<https://www.3se.info/3se-onto/terms/generically-dependent-continuant-bfo-2-0-069f666ab52177b6> a owl:Class ;
+    rdfs:label "Generically dependent continuant - BFO 2.0" .
+
+<https://www.3se.info/3se-onto/terms/goal-3se-069b48ef5d2171ed> a owl:Class ;
+    rdfs:label "Goal - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/hardware-3se-069bb0a752d57cb1> a owl:Class ;
+    rdfs:label "Hardware - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/physical-element-3se-069b9d2c8dce7f9b> .
+
+<https://www.3se.info/3se-onto/terms/hardware-constraint-3se-069be64e18377cf1> a owl:Class ;
+    rdfs:label "Hardware constraint - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/constraint-3se-069b8843802f7569> .
+
+<https://www.3se.info/3se-onto/terms/hardware-feature-3se-069c058ef4b77346> a owl:Class ;
+    rdfs:label "Hardware feature - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/feature-3se-069b48ef5d0f7505> .
+
+<https://www.3se.info/3se-onto/terms/hardware-functional-req-3se-069be64e18587020> a owl:Class ;
+    rdfs:label "Hardware functional requirement - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/functional-req-3se-069b88438050789a>,
+        <https://www.3se.info/3se-onto/terms/hardware-req-3se-069ee5005a3d7e34> .
+
+<https://www.3se.info/3se-onto/terms/hardware-non-functional-req-3se-069be64e186075ed> a owl:Class ;
+    rdfs:label "Hardware non-functional requirement - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/hardware-req-3se-069ee5005a3d7e34>,
+        <https://www.3se.info/3se-onto/terms/non-functional-req-3se-069b88438059727d> .
+
+<https://www.3se.info/3se-onto/terms/hardware-product-3se-069c058ef4de7a0a> a owl:Class ;
+    rdfs:label "Hardware product - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/product-3se-069b48ef5d4e7ef8> .
+
+<https://www.3se.info/3se-onto/terms/hardware-req-3se-069ee5005a3d7e34> a owl:Class ;
+    rdfs:label "Hardware requirement - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/requirement-3se-069b48ef5d727ceb> .
+
+<https://www.3se.info/3se-onto/terms/non-functional-validation-3se-06a27237d38c7197> a owl:Class ;
+    rdfs:label "Non-functional validation - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/requirement-validation-3se-069b5a912a1a7945> .
+
+<https://www.3se.info/3se-onto/terms/non-functional-validation-case-3se-06a2708d05e87078> a owl:Class ;
+    rdfs:label "Non-functional validation case - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/requirement-validation-case-3se-069b5b3d9ee67de5> .
+
+<https://www.3se.info/3se-onto/terms/parameter-flow-3se-06a8df23e0387c43> a owl:Class ;
+    rdfs:label "Parameter flow - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933> .
+
+<https://www.3se.info/3se-onto/terms/physical-element-3se-069b9d2c8dce7f9b> a owl:Class ;
+    rdfs:label "Physical element - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/object-bfo-2-0-069f666ab52b7003> .
+
+<https://www.3se.info/3se-onto/terms/process-bfo-2-0-06a3501827217997> a owl:Class ;
+    rdfs:label "Process - BFO 2.0" .
+
+<https://www.3se.info/3se-onto/terms/requirement-validation-3se-069b5a912a1a7945> a owl:Class ;
+    rdfs:label "Requirement validation - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945> .
+
+<https://www.3se.info/3se-onto/terms/software-3se-069bb0a752e7712e> a owl:Class ;
+    rdfs:label "Software - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/physical-element-3se-069b9d2c8dce7f9b> .
+
+<https://www.3se.info/3se-onto/terms/software-constraint-3se-069be64e18697419> a owl:Class ;
+    rdfs:label "Software constraint - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/constraint-3se-069b8843802f7569> .
+
+<https://www.3se.info/3se-onto/terms/software-feature-3se-069c058ef5187d78> a owl:Class ;
+    rdfs:label "Software feature - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/feature-3se-069b48ef5d0f7505> .
+
+<https://www.3se.info/3se-onto/terms/software-functional-req-3se-069be64e18797e1b> a owl:Class ;
+    rdfs:label "Software functional requirement - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/functional-req-3se-069b88438050789a>,
+        <https://www.3se.info/3se-onto/terms/software-req-3se-069c3bf770ff7fa3> .
+
+<https://www.3se.info/3se-onto/terms/software-non-functional-req-3se-069be64e18827c2c> a owl:Class ;
+    rdfs:label "Software non-functional requirement - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/non-functional-req-3se-069b88438059727d>,
+        <https://www.3se.info/3se-onto/terms/software-req-3se-069c3bf770ff7fa3> .
+
+<https://www.3se.info/3se-onto/terms/software-product-3se-069c058ef51e7f93> a owl:Class ;
+    rdfs:label "Software product - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/product-3se-069b48ef5d4e7ef8> .
+
+<https://www.3se.info/3se-onto/terms/software-req-3se-069c3bf770ff7fa3> a owl:Class ;
+    rdfs:label "Software requirement - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/requirement-3se-069b48ef5d727ceb> .
+
+<https://www.3se.info/3se-onto/terms/stakeholder-req-3se-069da425d07f73e2> a owl:Class ;
+    rdfs:label "Stakeholder requirement - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/requirement-3se-069b48ef5d727ceb> .
+
+<https://www.3se.info/3se-onto/terms/stakeholder-req-validation-3se-06ac91123b6d79dc> a owl:Class ;
+    rdfs:label "Stakeholder requirement validation - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945> .
+
+<https://www.3se.info/3se-onto/terms/stakeholder-req-validation-case-3se-06ab8e37569b7c91> a owl:Class ;
+    rdfs:label "Stakeholder requirement validation case - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/requirement-validation-case-3se-069b5b3d9ee67de5> .
+
+<https://www.3se.info/3se-onto/terms/stakeholder-validation-case-3se-06ab8e37569b7c91> a owl:Class ;
+    rdfs:label "Stakeholder validation case - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/validation-case-3se-069b5b3d9ee67de5> .
+
+<https://www.3se.info/3se-onto/terms/system-3se-069b85f238f3792d> a owl:Class ;
+    rdfs:label "System - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/role-bfo-2-0-069f666ab53d7732> .
+
+<https://www.3se.info/3se-onto/terms/system-architecture-constraint-3se-069c957ec9bf7e49> a owl:Class ;
+    rdfs:label "System architecture constraint - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/constraint-3se-069b8843802f7569> .
+
+<https://www.3se.info/3se-onto/terms/system-constraint-3se-069be64e188b7d26> a owl:Class ;
+    rdfs:label "System constraint - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/constraint-3se-069b8843802f7569> .
+
+<https://www.3se.info/3se-onto/terms/system-element-architecture-constraint-3se-06aac05ed9c4742e> a owl:Class ;
+    rdfs:label "System element architecture constraint - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/constraint-3se-069b8843802f7569> .
+
+<https://www.3se.info/3se-onto/terms/system-element-req-3se-069c3bf771277d2d> a owl:Class ;
+    rdfs:label "System element requirement - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/requirement-3se-069b48ef5d727ceb> .
+
+<https://www.3se.info/3se-onto/terms/system-functional-req-3se-069be64e189d7ee9> a owl:Class ;
+    rdfs:label "System functional requirement - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/functional-req-3se-069b88438050789a>,
+        <https://www.3se.info/3se-onto/terms/system-req-3se-069c3bf7714e7351> .
+
+<https://www.3se.info/3se-onto/terms/system-non-functional-req-3se-069be64e18a67d6e> a owl:Class ;
+    rdfs:label "System non-functional requirement - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/non-functional-req-3se-069b88438059727d>,
+        <https://www.3se.info/3se-onto/terms/system-req-3se-069c3bf7714e7351> .
+
+<https://www.3se.info/3se-onto/terms/system-req-3se-069c3bf7714e7351> a owl:Class ;
+    rdfs:label "System requirement - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/requirement-3se-069b48ef5d727ceb> .
+
+<https://www.3se.info/3se-onto/terms/system-req-validation-3se-06ac91123ba37b2b> a owl:Class ;
+    rdfs:label "System requirement validation - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945> .
+
+<https://www.3se.info/3se-onto/terms/system-req-validation-case-3se-06ac90d4d3e17951> a owl:Class ;
+    rdfs:label "System requirement validation case - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/requirement-validation-case-3se-069b5b3d9ee67de5> .
+
+<https://www.3se.info/3se-onto/terms/abstract-model-3se-069d3d55609a75e1> a owl:Class ;
+    rdfs:label "Abstract model - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/model-3se-069d3d5560f07cc9> .
+
+<https://www.3se.info/3se-onto/terms/disposition-bfo-2-0-069f666ab4e77a92> a owl:Class ;
+    rdfs:label "Disposition - BFO 2.0" .
+
+<https://www.3se.info/3se-onto/terms/event-3se-06aad5b3725471a1> a owl:Class ;
+    rdfs:label "Event - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/process-bfo-2-0-06a3501827217997> .
+
+<https://www.3se.info/3se-onto/terms/failure-3se-069bb0f6e7e675e8> a owl:Class ;
+    rdfs:label "Failure - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/feature-3se-069b48ef5d0f7505> a owl:Class ;
+    rdfs:label "Feature - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/disposition-bfo-2-0-069f666ab4e77a92> .
+
+<https://www.3se.info/3se-onto/terms/integration-3se-069b5a9129ef793b> a owl:Class ;
+    rdfs:label "Integration testing - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/ontology-3se-06a494b0a17f7071> a owl:Class ;
+    rdfs:label "Ontology - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/product-3se-069b48ef5d4e7ef8> a owl:Class ;
+    rdfs:label "Product - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/safety-function-3se-06a8df23e04a79c0> a owl:Class ;
+    rdfs:label "Safety function - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/security-function-3se-06a8f2fcfdeb7848> a owl:Class ;
+    rdfs:label "Security function - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/service-3se-069c5aee69f47c9d> a owl:Class ;
+    rdfs:label "Service - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/situation-3se-069c1b6f06b27ce9> a owl:Class ;
+    rdfs:label "Situation - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/stakeholder-validation-3se-06ab8e3756a37932> a owl:Class ;
+    rdfs:label "Stakeholder validation - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945> .
+
+<https://www.3se.info/3se-onto/terms/system-activity-3se-069b48ef5cd47253> a owl:Class ;
+    rdfs:label "System activity - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/activity-3se-069fdd89b39575e6> .
+
+<https://www.3se.info/3se-onto/terms/system-feature-3se-069da52308aa7bcf> a owl:Class ;
+    rdfs:label "System feature - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/feature-3se-069b48ef5d0f7505> .
+
+<https://www.3se.info/3se-onto/terms/system-validation-3se-069c3bf77159739b> a owl:Class ;
+    rdfs:label "System validation - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945> .
+
+<https://www.3se.info/3se-onto/terms/system-validation-case-3se-069b5b3d9ee67de5> a owl:Class ;
+    rdfs:label "System validation case - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/validation-case-3se-069b5b3d9ee67de5> .
+
+<https://www.3se.info/3se-onto/terms/weakness-3se-069c1a2fb90073ea> a owl:Class ;
+    rdfs:label "Weakness - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/model-3se-069d3d5560f07cc9> a owl:Class ;
+    rdfs:label "Model - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/opportunity-3se-06ae784110037f2e> a owl:Class ;
+    rdfs:label "Opportunity - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/physical-interface-3se-069bd66fb639714a> a owl:Class ;
+    rdfs:label "Physical interface - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/two-dimensional-continuant-fiat-boundary-bfo-2-0-069f666ab5477991> .
+
+<https://www.3se.info/3se-onto/terms/requirement-validation-case-3se-069b5b3d9ee67de5> a owl:Class ;
+    rdfs:label "Requirement validation case - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/validation-case-3se-069b5b3d9ee67de5> .
+
+<https://www.3se.info/3se-onto/terms/risk-analysis-3se-069bda7c99d17d32> a owl:Class ;
+    rdfs:label "Risk analysis - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/analysis-3se-069b5a9129c37ebe> .
+
+<https://www.3se.info/3se-onto/terms/activity-3se-069fdd89b39575e6> a owl:Class ;
+    rdfs:label "Activity - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/process-bfo-2-0-06a3501827217997> .
+
+<https://www.3se.info/3se-onto/terms/constraint-validation-3se-06a2726feffc7e13> a owl:Class ;
+    rdfs:label "Constraint validation - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945> .
+
+<https://www.3se.info/3se-onto/terms/constraint-validation-case-3se-06a270c85e5671eb> a owl:Class ;
+    rdfs:label "Constraint validation case - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/validation-case-3se-069b5b3d9ee67de5> .
+
+<https://www.3se.info/3se-onto/terms/functional-req-3se-069b88438050789a> a owl:Class ;
+    rdfs:label "Functional Requirement - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/requirement-3se-069b48ef5d727ceb> .
+
+<https://www.3se.info/3se-onto/terms/non-functional-req-3se-069b88438059727d> a owl:Class ;
+    rdfs:label "Non-functional requirement - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/requirement-3se-069b48ef5d727ceb> .
+
+<https://www.3se.info/3se-onto/terms/role-bfo-2-0-069f666ab53d7732> a owl:Class ;
+    rdfs:label "Role - BFO 2.0" .
+
+<https://www.3se.info/3se-onto/terms/validation-case-3se-069b5b3d9ee67de5> a owl:Class ;
+    rdfs:label "Validation case - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/risk-3se-069b5b3d9eda7fcf> a owl:Class ;
+    rdfs:label "Risk - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/constraint-3se-069b8843802f7569> a owl:Class ;
+    rdfs:label "Constraint - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/requirement-3se-069b48ef5d727ceb> .
+
+<https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933> a owl:Class ;
+    rdfs:label "Flow - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/generically-dependent-continuant-bfo-2-0-069f666ab52177b6> .
+
+<https://www.3se.info/3se-onto/terms/role-3se-069c451bef157773> a owl:Class ;
+    rdfs:label "Role - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/state-3se-069b48ef5d787fea> a owl:Class ;
+    rdfs:label "State - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/disposition-bfo-2-0-069f666ab4e77a92> .
+
+<https://www.3se.info/3se-onto/terms/requirement-3se-069b48ef5d727ceb> a owl:Class ;
+    rdfs:label "Requirement - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/validation-3se-069b5a912a1a7945> a owl:Class ;
+    rdfs:label "Validation - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/function-3se-069b48ef5d187435> a owl:Class ;
+    rdfs:label "Function - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/function-bfo-2-0-069f666ab51873aa> .
+
+<https://www.3se.info/3se-onto/terms/conceptual-model-3se-069d3d5560bf7635> a owl:Class ;
+    rdfs:label "Conceptual model - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/abstract-model-3se-069d3d55609a75e1> .
+
+<https://www.3se.info/3se-onto/terms/attribute-3se-069b72bee1327dcf> a owl:Class ;
+    rdfs:label "Attribute - 3SE" ;
+    rdfs:subClassOf <https://www.3se.info/3se-onto/terms/quality-bfo-2-0-069f666ab53474a9> .
+
+<https://www.3se.info/3se-onto/terms/breakdown-structure-3se-069d166fa9037b67> a owl:Class ;
+    rdfs:label "Breakdown structure - 3SE" .
+
+<https://www.3se.info/3se-onto/terms/analysis-3se-069b5a9129c37ebe> a owl:Class ;
+    rdfs:label "Analysis - 3SE" .
+

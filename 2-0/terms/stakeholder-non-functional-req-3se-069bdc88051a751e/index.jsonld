@@ -1,0 +1,91 @@
+{
+  "@context": "https://www.3se.info/3se-onto/contexts/term.context.jsonld",
+  "@type": "skos:Concept",
+  "title": "Stakeholder non-functional requirement - 3SE",
+  "description": "Stakeholder's non-functional requirement.",
+  "status": "approved",
+  "subClassOf": [
+    "https://www.3se.info/3se-onto/terms/non-functional-req-3se-069b88438059727d",
+    "https://www.3se.info/3se-onto/terms/stakeholder-req-3se-069da425d07f73e2"
+  ],
+  "@id": "https://www.3se.info/3se-onto/terms/stakeholder-non-functional-req-3se-069bdc88051a751e",
+  "related": [
+    "https://www.3se.info/3se-onto/terms/stakeholder-3se-069bc40b97d97d03",
+    "https://www.3se.info/3se-onto/terms/stakeholder-req-breakdown-structure-3se-069da425d0607787"
+  ],
+  "isComposedOf": [
+    "https://www.3se.info/3se-onto/terms/system-non-functional-req-3se-069be64e18a67d6e"
+  ],
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/stakeholder-non-functional-req-3se-069bdc88051a751e#system-non-functional-req-composition-06b01e0fa0377d6e",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/stakeholder-non-functional-req-3se-069bdc88051a751e"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/is-composed-of-3se-069c8410612d7439"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-non-functional-req-3se-069be64e18a67d6e"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A stakeholder non-functional requirement is composed of at least one system non-functional requirement."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/stakeholder-non-functional-req-3se-069bdc88051a751e#stakeholder-non-functional-validation-case-evaluation-06b27e6bf87d72dd",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/stakeholder-non-functional-req-3se-069bdc88051a751e"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/evaluates-3se-069f38ad07327be8"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/stakeholder-non-functional-validation-case-3se-06ac90d4d3d973a8"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A stakeholder non-functional requirement is evaluated by a stakeholder non-functional validation case."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/stakeholder-non-functional-req-3se-069bdc88051a751e#stakeholder-non-functional-validation-validation-06b2d43f348e70a9",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/stakeholder-non-functional-req-3se-069bdc88051a751e"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/validates-3se-06b2d3e8ebc17dcc"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/stakeholder-non-functional-validation-3se-06abfeeeb9ea7517"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A stakeholder non-functional requirement is validated by a stakeholder non-functional validation."
+    }
+  ],
+  "entryCreated": "2026-03-20",
+  "entryModified": "2026-12-24",
+  "entryCreator": {
+    "@type": "foaf:Person",
+    "name": "@rcasteran"
+  }
+}

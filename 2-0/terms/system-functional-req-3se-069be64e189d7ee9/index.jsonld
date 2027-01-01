@@ -1,0 +1,93 @@
+{
+  "@context": "https://www.3se.info/3se-onto/contexts/term.context.jsonld",
+  "@type": "skos:Concept",
+  "title": "System functional requirement - 3SE",
+  "description": "Functional requirement about a system.",
+  "status": "approved",
+  "subClassOf": [
+    "https://www.3se.info/3se-onto/terms/functional-req-3se-069b88438050789a",
+    "https://www.3se.info/3se-onto/terms/system-req-3se-069c3bf7714e7351"
+  ],
+  "@id": "https://www.3se.info/3se-onto/terms/system-functional-req-3se-069be64e189d7ee9",
+  "related": [
+    "https://www.3se.info/3se-onto/terms/system-3se-069b85f238f3792d",
+    "https://www.3se.info/3se-onto/terms/stakeholder-req-breakdown-structure-3se-069da425d0607787",
+    "https://www.3se.info/3se-onto/terms/system-req-breakdown-structure-3se-069ee3cda6097bec",
+    "https://www.3se.info/3se-onto/terms/opportunity-analysis-3se-06ae7841100d7f9d"
+  ],
+  "isComposedOf": [
+    "https://www.3se.info/3se-onto/terms/system-element-functional-req-3se-069ee425ebb17241"
+  ],
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-functional-req-3se-069be64e189d7ee9#system-element-functional-req-composition-06b01e0fa0647ac7",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-functional-req-3se-069be64e189d7ee9"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/is-composed-of-3se-069c8410612d7439"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-element-functional-req-3se-069ee425ebb17241"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A system functional requirement is composed of at least one system element functional requirement."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-functional-req-3se-069be64e189d7ee9#system-functional-validation-case-evaluation-06b27e6bf896754e",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-functional-req-3se-069be64e189d7ee9"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/evaluates-3se-069f38ad07327be8"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-functional-validation-case-3se-06a270455cbb7fa4"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system functional requirement is evaluated by a system functional validation case."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/system-functional-req-3se-069be64e189d7ee9#system-functional-validation-validation-06b2d43f34a47dfb",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/system-functional-req-3se-069be64e189d7ee9"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/validates-3se-06b2d3e8ebc17dcc"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/system-functional-validation-3se-06a27237d3977414"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A system functional requirement is validated by a system functional validation."
+    }
+  ],
+  "entryCreated": "2026-03-21",
+  "entryModified": "2026-12-24",
+  "entryCreator": {
+    "@type": "foaf:Person",
+    "name": "@rcasteran"
+  }
+}

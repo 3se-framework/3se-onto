@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>3SE — Ontology — Software constraint - 3SE</title>
+  <meta name="description" content="Constraint about a software.">
+  <style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --white:     #ffffff;
+  --bg:        #f4f7fb;
+  --bg2:       #e8f0f9;
+  --border:    #c5d5e8;
+  --border2:   #b0c4de;
+  --text:      #0d1b2a;
+  --text2:     #2e4057;
+  --muted:     #6b7f96;
+  --muted2:    #9ca3af;
+  --accent:    #1a5faa;
+  --link:      #1a5faa;
+  --link-h:    #134d8c;
+  --green:     #059669;
+  --amber:     #d97706;
+  --mono:      'JetBrains Mono', 'Courier New', monospace;
+  --sans:      'DM Sans', system-ui, sans-serif;
+  --radius:    4px;
+  --max-w:     1080px;
+  --ink:       #0d1b2a;
+  --ink-mid:   #2e4057;
+  --ink-light: #6b7f96;
+  --rule:      #c5d5e8;
+}
+
+html { font-size: 16px; scroll-behavior: smooth; }
+
+body {
+  background: var(--white);
+  color: var(--text);
+  font-family: var(--sans);
+  font-weight: 400;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: var(--link); text-decoration: none; }
+a:hover { color: var(--link-h); text-decoration: underline; }
+
+/* ── Nav — matches www.3se.info exactly ── */
+header {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 4rem;
+  background: rgba(244, 247, 251, 0.92);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--rule);
+}
+.header-inner { display: contents; }
+.brand { display: flex; align-items: center; gap: 1rem; }
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  text-decoration: none !important;
+  align-items: center;
+}
+.logo span { color: var(--accent); }
+header nav {
+  display: flex;
+  gap: 2.5rem;
+  list-style: none;
+  align-items: center;
+}
+header nav a {
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-mid);
+  transition: color 0.2s;
+}
+header nav a:hover { color: var(--accent); text-decoration: none; }
+
+.version-switcher {
+  background: var(--white);
+  border: 1px solid var(--border2);
+  border-radius: var(--radius);
+  padding: .3rem .55rem;
+  font-family: var(--mono);
+  font-size: .72rem;
+  color: var(--text2);
+  cursor: pointer;
+  outline: none;
+}
+.version-switcher:focus { border-color: var(--text); }
+
+/* ── Main ── */
+main {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 5rem 2rem 5rem;
+}
+
+@media (max-width: 900px) {
+  header { padding: 1rem 1.5rem; }
+  header nav { display: none; }
+}
+
+/* ── Breadcrumb ── */
+.breadcrumb {
+  font-size: .8rem;
+  color: var(--muted);
+  margin-bottom: 2rem;
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+}
+.breadcrumb a { color: var(--muted); }
+.breadcrumb a:hover { color: var(--text); text-decoration: none; }
+.breadcrumb span { color: var(--muted2); }
+
+/* ── Typography ── */
+h1 { font-family: 'Playfair Display', serif; font-size: 2rem; font-weight: 700; letter-spacing: -.02em; line-height: 1.2; }
+h2 { font-size: 1.1rem; font-weight: 600; letter-spacing: -.01em; }
+h3 { font-size: .75rem; font-weight: 600; text-transform: uppercase;
+     letter-spacing: .08em; color: var(--muted); }
+
+/* ── Badge ── */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: .15rem .55rem;
+  border-radius: 999px;
+  font-family: var(--mono);
+  font-size: .68rem;
+  font-weight: 500;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  border: 1px solid currentColor;
+}
+
+/* ── Section divider ── */
+.section-label {
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 1.2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+.section-label::before {
+  content: '';
+  display: inline-block;
+  width: 1.5rem;
+  height: 1px;
+  background: var(--accent);
+}
+
+/* ── Blockquote definition ── */
+.definition {
+  font-size: 1.1rem;
+  line-height: 1.75;
+  color: var(--text2);
+  border-left: 3px solid var(--text);
+  padding-left: 1.25rem;
+  margin: 1.5rem 0;
+}
+
+/* ── Relations table ── */
+.relations-table { width: 100%; border-collapse: collapse; }
+.relations-table td {
+  padding: .5rem .75rem;
+  border-bottom: 1px solid var(--border);
+  font-size: .9rem;
+  vertical-align: top;
+}
+.relations-table td:first-child {
+  font-family: var(--mono);
+  font-size: .75rem;
+  color: var(--muted);
+  white-space: nowrap;
+  width: 130px;
+  padding-top: .6rem;
+}
+.relations-table tr:last-child td { border-bottom: none; }
+
+/* ── Bib table ── */
+.bib-table { width: 100%; border-collapse: collapse; }
+.bib-table td {
+  padding: .45rem .75rem;
+  border-bottom: 1px solid var(--border);
+  font-size: .88rem;
+  vertical-align: top;
+}
+.bib-table td:first-child {
+  font-family: var(--mono);
+  font-size: .72rem;
+  color: var(--muted);
+  white-space: nowrap;
+  width: 110px;
+  padding-top: .55rem;
+}
+.bib-table tr:last-child td { border-bottom: none; }
+
+/* ── Code block ── */
+.code-block {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.25rem 1.5rem;
+  overflow-x: auto;
+  font-family: var(--mono);
+  font-size: .78rem;
+  line-height: 1.7;
+  color: var(--text2);
+}
+
+/* ── Card ── */
+.card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem 1.75rem;
+  margin-top: 1.5rem;
+}
+
+/* ── Search / filter bar ── */
+.filter-bar {
+  display: flex;
+  gap: .75rem;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+.filter-bar input,
+.filter-bar select {
+  background: var(--white);
+  border: 1px solid var(--border2);
+  border-radius: var(--radius);
+  padding: .5rem .85rem;
+  font-family: var(--sans);
+  font-size: .88rem;
+  color: var(--text);
+  outline: none;
+  transition: border-color .15s;
+}
+.filter-bar input { flex: 1; min-width: 220px; }
+.filter-bar input:focus,
+.filter-bar select:focus { border-color: var(--text); }
+.filter-bar select { cursor: pointer; }
+
+/* ── Index table ── */
+.index-table { width: 100%; border-collapse: collapse; }
+.index-table thead tr {
+  border-bottom: 2px solid var(--text);
+}
+.index-table thead th {
+  text-align: left;
+  padding: .5rem .75rem;
+  font-family: var(--mono);
+  font-size: .7rem;
+  font-weight: 600;
+  color: var(--muted);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.index-table tbody tr {
+  border-bottom: 1px solid var(--border);
+  transition: background .1s;
+}
+.index-table tbody tr:hover { background: var(--bg); }
+.index-table tbody td {
+  padding: .65rem .75rem;
+  font-size: .9rem;
+  vertical-align: top;
+}
+.index-table tbody td.desc {
+  color: var(--muted);
+  font-size: .83rem;
+  max-width: 360px;
+}
+
+/* ── Entry listing ── */
+.entry-list { list-style: none; }
+.entry-list li {
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--border);
+}
+.entry-list li:last-child { border-bottom: none; }
+.entry-list .entry-title { font-weight: 500; font-size: .95rem; }
+.entry-list .entry-desc {
+  color: var(--muted);
+  font-size: .85rem;
+  margin-top: .15rem;
+}
+
+/* ── Provenance ── */
+.provenance {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+  font-family: var(--mono);
+  font-size: .73rem;
+  color: var(--muted2);
+}
+
+/* ── Footer — matches www.3se.info ── */
+footer {
+  background: var(--ink);
+  color: rgba(255,255,255,0.4);
+  text-align: center;
+  padding: 2rem 4rem;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+}
+footer a { color: rgba(255,255,255,0.5); text-decoration: none; }
+footer a:hover { color: var(--white); text-decoration: none; }
+</style>
+  <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+  <script>mermaid.initialize({startOnLoad:true, theme:'neutral'});</script>
+  <script type="application/ld+json">{"@context": "https://www.3se.info/3se-onto/contexts/term.context.jsonld", "@type": "skos:Concept", "title": "Software constraint - 3SE", "description": "Constraint about a software.", "status": "approved", "subClassOf": ["https://www.3se.info/3se-onto/terms/constraint-3se-069b8843802f7569"], "@id": "https://www.3se.info/3se-onto/terms/software-constraint-3se-069be64e18697419", "related": ["https://www.3se.info/3se-onto/terms/software-3se-069bb0a752e7712e", "https://www.3se.info/3se-onto/terms/system-element-req-breakdown-structure-3se-06aac05ed9f178ce"], "entryCreated": "2026-03-21", "entryModified": "2026-09-17", "entryCreator": {"@type": "foaf:Person", "name": "@rcasteran"}}</script>
+</head>
+<body>
+
+<script>
+(function() {
+  var ua = (navigator && navigator.userAgent) ? navigator.userAgent : '';
+  if (ua && !ua.includes('Mozilla') && !ua.includes('AppleWebKit')) {
+    window.location.replace('./index.jsonld');
+  }
+})();
+</script>
+
+<header>
+  <div class="header-inner">
+    <div class="brand">
+      <a class="logo" href="https://www.3se.info/index.html">
+        <svg width="28" height="28" viewBox="0 0 340 340" fill="none" xmlns="http://www.w3.org/2000/svg" style="display:inline-block;vertical-align:middle;margin-right:8px;">
+            <!-- Outer edges -->
+            <g stroke="#1a5faa" stroke-width="14" stroke-linejoin="round">
+              <line x1="170" y1="30" x2="50"  y2="270"/>
+              <line x1="170" y1="30" x2="290" y2="270"/>
+              <line x1="170" y1="30" x2="170" y2="220"/>
+              <line x1="50"  y1="270" x2="290" y2="270"/>
+              <line x1="50"  y1="270" x2="170" y2="220"/>
+              <line x1="290" y1="270" x2="170" y2="220"/>
+            </g>
+            <!-- Inner depth edges (dashed) -->
+            <g stroke="#1a5faa" stroke-width="8" stroke-dasharray="18 12" opacity="0.45">
+              <line x1="170" y1="148" x2="50"  y2="270"/>
+              <line x1="170" y1="148" x2="290" y2="270"/>
+              <line x1="170" y1="148" x2="170" y2="220"/>
+            </g>
+            <!-- Nodes -->
+            <circle cx="170" cy="30"  r="14" fill="#1a5faa"/>
+            <circle cx="50"  cy="270" r="10" fill="#1a5faa" opacity="0.7"/>
+            <circle cx="290" cy="270" r="10" fill="#1a5faa" opacity="0.7"/>
+            <circle cx="170" cy="220" r="10" fill="#1a5faa" opacity="0.7"/>
+          </svg>3<span>SE</span>
+      </a>
+      <select class="version-switcher" onchange="if (this.value) window.location.href = this.value;" aria-label="Select ontology release version">
+      <option value="/3se-onto/">Latest</option>
+      <option value="/3se-onto/2-0/" selected>2.0</option>
+      <option value="/3se-onto/1-4/">1.4</option>
+      <option value="/3se-onto/1-3/">1.3</option>
+      <option value="/3se-onto/1-2/">1.2</option>
+      <option value="/3se-onto/1-1/">1.1</option>
+      <option value="/3se-onto/1-0/">1.0</option>
+    </select>
+    </div>
+    <nav>
+      <a href="/3se-onto/2-0/">Index</a>
+      <a href="/3se-onto/2-0/shapes/">Shapes</a>
+      <a href="/3se-onto/2-0/domains/">Domains</a>
+      <a href="/3se-onto/2-0/terms/">Terms</a>
+      <a href="/3se-onto/2-0/references/">References</a>
+      <a href="/3se-onto/2-0/properties/">Properties</a>
+    </nav>
+  </div>
+</header>
+<main>
+<div style="background:#fff7ed;border:1px solid #fde68a;border-radius:var(--radius);padding:.6rem 1rem;text-align:center;font-size:.82rem;color:#92400e;margin-bottom:2rem">You are viewing archived release <strong>2.0</strong> — this snapshot is frozen and will not change. <a href="/3se-onto/" style="color:#92400e;text-decoration:underline">Go to latest</a></div>
+
+<nav class="breadcrumb">
+  <a href="/3se-onto/2-0/">Index</a>
+  <span>/</span>
+  <a href="/3se-onto/2-0/terms/">Terms</a>
+  <span>/</span>
+  <span>Software constraint - 3SE</span>
+</nav>
+
+<div style="margin-bottom:2rem">
+  <div style="display:flex;align-items:baseline;gap:.75rem;flex-wrap:wrap">
+    <h1>Software constraint - 3SE</h1><span class="badge" style="color:#10b981;border-color:#10b981;margin-left:.75rem">Approved</span>
+  </div>
+  <p style="margin-top:.35rem;font-family:var(--mono);font-size:.72rem;color:var(--muted2)">https://www.3se.info/3se-onto/terms/software-constraint-3se-069be64e18697419</p>
+  
+  
+  <blockquote class="definition">Constraint about a software.</blockquote>
+</div>
+
+
+<div class="card" style="margin-bottom:1.5rem">
+  <h3 style="margin-bottom:.75rem">Shapes</h3>
+  <p style="font-size:.88rem;color:var(--muted);margin-bottom:1rem">
+    The constraints on models that involve this class. A solid link needs at least one value, a dashed link documents a relation without requiring it, a hollow arrow is a subClassOf.
+    <a href="/3se-onto/2-0/shapes/">All shapes</a>.
+  </p>
+  <style>
+.shapes-layout { display:grid; grid-template-columns:200px minmax(0,1fr) 280px; gap:1rem; align-items:start; }
+@media (max-width:1100px) { .shapes-layout { grid-template-columns:1fr; } }
+.shapes-box { background:#fff; border:1px solid var(--border); border-radius:var(--radius); padding:.8rem; font-size:.85rem; }
+.shapes-box h2 { font-size:.8rem; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); margin:0 0 .5rem; }
+.shapes-box + .shapes-box { margin-top:1rem; }
+#shapes-search { width:100%; box-sizing:border-box; padding:.4rem .5rem; border:1px solid var(--border2); border-radius:var(--radius); }
+.rel-row { display:flex; align-items:center; gap:.4rem; padding:.1rem 0; cursor:pointer; }
+.rel-row .swatch { width:14px; height:3px; display:inline-block; }
+.rel-row small { color:var(--muted); margin-left:auto; }
+#shapes-wrap { position:relative; }
+.shapes-zoom { position:absolute; top:.6rem; right:.6rem; display:flex; flex-direction:column; gap:.3rem; }
+.shapes-zoom button { width:2rem; height:2rem; background:var(--white); border:1px solid var(--border2); border-radius:var(--radius);
+  font-family:var(--sans); font-size:1rem; line-height:1; color:var(--text); cursor:pointer; transition:border-color .15s; }
+.shapes-zoom button:hover { border-color:var(--text); }
+.filter-bar label.check input { flex:none; min-width:0; padding:0; }
+.filter-bar label.check { display:flex; align-items:center; gap:.4rem; font-size:.88rem; color:var(--text2); cursor:pointer; white-space:nowrap; }
+#shapes-canvas { background:#fff; border:1px solid var(--border); border-radius:var(--radius); height:78vh; min-height:420px; }
+.shapes-compact #shapes-canvas { height:60vh; }
+#shapes-canvas svg { width:100%; height:100%; display:block; cursor:grab; }
+#shapes-panel .shape-item { border-top:1px solid var(--border); padding:.5rem 0; }
+#shapes-panel .shape-item:first-of-type { border-top:0; }
+#shapes-panel .meta { color:var(--muted); font-size:.75rem; }
+.node-label { font-size:10px; fill:var(--text); pointer-events:none; paint-order:stroke; stroke:#fff; stroke-width:3px; }
+</style>
+<div class="shapes-compact">
+<div class="filter-bar">
+  <input id="shapes-search" type="search" list="shapes-terms" placeholder="Search a class…" autocomplete="off">
+  <datalist id="shapes-terms"></datalist>
+  <label class="check"><input type="checkbox" id="shapes-min"> min 1 only</label>
+  <span id="shapes-count" style="font-family:var(--mono);font-size:.75rem;
+        color:var(--muted);white-space:nowrap"></span>
+</div>
+
+<div class="shapes-layout">
+  <div class="shapes-box">
+    <h2>Relations</h2>
+    <p style="margin:0 0 .4rem"><a href="#" onclick="return false" id="shapes-all">all</a> · <a href="#" onclick="return false" id="shapes-none">none</a></p>
+    <div id="shapes-rels"></div>
+  </div>
+  <div id="shapes-wrap">
+    <div id="shapes-canvas"><svg></svg></div>
+    <div class="shapes-zoom">
+      <button type="button" id="shapes-zin" title="Zoom in" aria-label="Zoom in">+</button>
+      <button type="button" id="shapes-zout" title="Zoom out" aria-label="Zoom out">&minus;</button>
+      <button type="button" id="shapes-fit" title="Fit the whole graph" aria-label="Fit the whole graph">&#x2922;</button>
+    </div>
+  </div>
+  <div class="shapes-box" id="shapes-panel"><p class="meta">Click a class to list its shapes.</p></div>
+</div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/d3@7" onerror="document.getElementById('shapes-canvas').innerHTML='<p style=&quot;padding:1rem;color:var(--muted)&quot;>The graph library (d3) could not be loaded: reload the page.</p>'"></script>
+<script>
+const data = {"nodes": [{"id": "https://www.3se.info/3se-onto/terms/constraint-3se-069b8843802f7569", "label": "Constraint", "href": "/3se-onto/2-0/terms/constraint-3se-069b8843802f7569/", "external": false}, {"id": "https://www.3se.info/3se-onto/terms/safety-software-constraint-3se-069bdc3120c37bc8", "label": "Safety software constraint", "href": "/3se-onto/2-0/terms/safety-software-constraint-3se-069bdc3120c37bc8/", "external": false}, {"id": "https://www.3se.info/3se-onto/terms/security-software-constraint-3se-069bdc31211a740f", "label": "Security software constraint", "href": "/3se-onto/2-0/terms/security-software-constraint-3se-069bdc31211a740f/", "external": false}, {"id": "https://www.3se.info/3se-onto/terms/software-constraint-3se-069be64e18697419", "label": "Software constraint", "href": "/3se-onto/2-0/terms/software-constraint-3se-069be64e18697419/", "external": false}, {"id": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68", "label": "System architect", "href": "/3se-onto/2-0/terms/system-architect-3se-069c451bef267e68/", "external": false}, {"id": "https://www.3se.info/3se-onto/terms/system-element-constraint-3se-069ee425eb8a748f", "label": "System element constraint", "href": "/3se-onto/2-0/terms/system-element-constraint-3se-069ee425eb8a748f/", "external": false}], "edges": [{"source": "https://www.3se.info/3se-onto/terms/system-element-constraint-3se-069ee425eb8a748f", "target": "https://www.3se.info/3se-onto/terms/software-constraint-3se-069be64e18697419", "rel": "isComposedOf", "focus": "https://www.3se.info/3se-onto/terms/system-element-constraint-3se-069ee425eb8a748f", "min": 1, "max": null, "message": "A system element constraint is composed of at least one software constraint or hardware constraint.", "owner": "System element constraint", "exempt": [], "except": []}, {"source": "https://www.3se.info/3se-onto/terms/system-architect-3se-069c451bef267e68", "target": "https://www.3se.info/3se-onto/terms/software-constraint-3se-069be64e18697419", "rel": "isResponsibleFor", "focus": "https://www.3se.info/3se-onto/terms/software-constraint-3se-069be64e18697419", "min": 0, "max": null, "message": "A software constraint is the responsibility of a system architect.", "owner": "System architect", "exempt": [], "except": []}, {"source": "https://www.3se.info/3se-onto/terms/safety-software-constraint-3se-069bdc3120c37bc8", "target": "https://www.3se.info/3se-onto/terms/software-constraint-3se-069be64e18697419", "rel": "subClassOf"}, {"source": "https://www.3se.info/3se-onto/terms/security-software-constraint-3se-069bdc31211a740f", "target": "https://www.3se.info/3se-onto/terms/software-constraint-3se-069be64e18697419", "rel": "subClassOf"}, {"source": "https://www.3se.info/3se-onto/terms/software-constraint-3se-069be64e18697419", "target": "https://www.3se.info/3se-onto/terms/constraint-3se-069b8843802f7569", "rel": "subClassOf"}]};
+const palette = ['#1a5faa','#c2410c','#15803d','#7e22ce','#b91c1c','#0e7490','#a16207','#be185d','#4d7c0f','#334155','#0369a1','#9a3412','#6d28d9','#047857'];
+const rels = [...new Set(data.edges.map(e => e.rel))].sort();
+const color = Object.fromEntries(rels.map((r, i) => [r, palette[i % palette.length]]));
+const isSub = e => e.rel === 'subClassOf';
+color.subClassOf = '#6b7280';
+const nodeById = Object.fromEntries(data.nodes.map(n => [n.id, n]));
+const state = {hidden: new Set(), minOnly: false, selected: null};
+const svg = d3.select('#shapes-canvas svg');
+const root = svg.append('g');
+let scale = 1;
+const zoom = d3.zoom().scaleExtent([0.1, 6]).on('zoom', ev => { scale = ev.transform.k; root.attr('transform', ev.transform); if (!state.selected) labels.attr('display', scale > 1.4 ? null : 'none'); });
+svg.call(zoom);
+const defs = svg.append('defs');
+rels.forEach(r => defs.append('marker').attr('id', 'arrow-' + r).attr('viewBox', '0 -4 8 8').attr('refX', 16).attr('refY', 0)
+  .attr('markerWidth', r === 'subClassOf' ? 9 : 6).attr('markerHeight', r === 'subClassOf' ? 9 : 6).attr('orient', 'auto').append('path')
+  .attr('d', r === 'subClassOf' ? 'M0,-3.5L7,0L0,3.5Z' : 'M0,-4L8,0L0,4').attr('fill', r === 'subClassOf' ? '#fff' : color[r])
+  .attr('stroke', r === 'subClassOf' ? color[r] : null));
+let link = root.append('g').selectAll('line'), node = root.append('g').selectAll('circle'), labels = root.append('g').selectAll('text');
+let sim = null;
+const counts = {};
+data.edges.forEach(e => counts[e.rel] = (counts[e.rel] || 0) + 1);
+
+const relBox = document.getElementById('shapes-rels');
+rels.forEach(r => {
+  const row = document.createElement('label'); row.className = 'rel-row';
+  row.innerHTML = '<input type="checkbox" checked> <span class="swatch" style="background:' + color[r] + '"></span> ' + r + ' <small>' + counts[r] + '</small>';
+  row.querySelector('input').addEventListener('change', ev => { ev.target.checked ? state.hidden.delete(r) : state.hidden.add(r); draw(); });
+  relBox.appendChild(row);
+});
+document.getElementById('shapes-min').addEventListener('change', ev => { state.minOnly = ev.target.checked; draw(); });
+document.getElementById('shapes-all').addEventListener('click', () => { state.hidden.clear(); relBox.querySelectorAll('input').forEach(i => i.checked = true); draw(); });
+document.getElementById('shapes-none').addEventListener('click', () => { rels.forEach(r => state.hidden.add(r)); relBox.querySelectorAll('input').forEach(i => i.checked = false); draw(); });
+const list = document.getElementById('shapes-terms');
+data.nodes.forEach(n => { const o = document.createElement('option'); o.value = n.label; list.appendChild(o); });
+document.getElementById('shapes-search').addEventListener('change', ev => {
+  const n = data.nodes.find(x => x.label.toLowerCase() === ev.target.value.trim().toLowerCase());
+  if (n) select(n.id);
+});
+
+function visibleEdges() { return data.edges.filter(e => !state.hidden.has(e.rel) && (!state.minOnly || isSub(e) || e.min >= 1)); }
+function neighbours(id) {
+  const s = new Set([id]);
+  visibleEdges().forEach(e => { if (e.source === id || e.source.id === id) s.add(e.target.id || e.target); if (e.target === id || e.target.id === id) s.add(e.source.id || e.source); });
+  return s;
+}
+function ends(e) { return [e.source.id || e.source, e.target.id || e.target]; }
+
+function draw() {
+  const edges = visibleEdges().map(e => ({...e}));
+  const ids = new Set(edges.flatMap(e => [e.source, e.target]));
+  const nodes = data.nodes.filter(n => ids.has(n.id) || n.id === state.selected).map(n => ({...n}));
+  const degree = {}; edges.forEach(e => { degree[e.source] = (degree[e.source] || 0) + 1; degree[e.target] = (degree[e.target] || 0) + 1; });
+  const nSub = edges.filter(isSub).length;
+  document.getElementById('shapes-count').textContent = nodes.length + ' classes, ' + (edges.length - nSub) + ' constraints and ' + nSub + ' subClassOf shown';
+  link = link.data(edges, e => e.source + e.target + e.rel + e.focus + e.min + e.max).join('line')
+    .attr('stroke', e => color[e.rel]).attr('stroke-width', e => e.min >= 1 ? 1.8 : 1)
+    .attr('stroke-dasharray', e => isSub(e) || e.min >= 1 ? null : '4 3').attr('marker-end', e => 'url(#arrow-' + e.rel + ')');
+  link.selectAll('title').remove();
+  link.append('title').text(e => isSub(e) ? nodeById[e.source.id || e.source].label + ' subClassOf ' + nodeById[e.target.id || e.target].label : e.message);
+  node = node.data(nodes, n => n.id).join('circle')
+    .attr('r', n => 4 + Math.min(10, Math.sqrt(degree[n.id] || 1) * 1.6))
+    .attr('fill', n => n.external ? '#9ca3af' : '#1a5faa').attr('stroke', '#fff').attr('stroke-width', 1.5).style('cursor', 'pointer')
+    .on('click', (ev, n) => { ev.stopPropagation(); select(n.id); })
+    .call(d3.drag().on('start', (ev, n) => { if (!ev.active) sim.alphaTarget(.3).restart(); n.fx = n.x; n.fy = n.y; })
+      .on('drag', (ev, n) => { n.fx = ev.x; n.fy = ev.y; }).on('end', (ev, n) => { if (!ev.active) sim.alphaTarget(0); n.fx = null; n.fy = null; }));
+  node.selectAll('title').remove();
+  node.append('title').text(n => n.label);
+  labels = labels.data(nodes, n => n.id).join('text').attr('class', 'node-label').attr('dx', 9).attr('dy', 3).text(n => n.label);
+  if (sim) sim.stop();
+  const box = document.getElementById('shapes-canvas').getBoundingClientRect();
+  sim = d3.forceSimulation(nodes).force('link', d3.forceLink(edges).id(n => n.id).distance(70).strength(.4))
+    .force('charge', d3.forceManyBody().strength(-160)).force('center', d3.forceCenter(box.width / 2, box.height / 2))
+    .force('x', d3.forceX(box.width / 2).strength(.05)).force('y', d3.forceY(box.height / 2).strength(.05))
+    .force('collide', d3.forceCollide(12)).on('tick', () => {
+      link.attr('x1', e => e.source.x).attr('y1', e => e.source.y).attr('x2', e => e.target.x).attr('y2', e => e.target.y);
+      node.attr('cx', n => n.x).attr('cy', n => n.y); labels.attr('x', n => n.x).attr('y', n => n.y);
+    });
+  highlight();
+}
+
+function highlight() {
+  if (!state.selected) { node.attr('opacity', 1).attr('stroke', '#fff'); link.attr('opacity', .7); labels.attr('opacity', 1).attr('display', scale > 1.4 ? null : 'none'); return; }
+  const near = neighbours(state.selected);
+  node.attr('opacity', n => near.has(n.id) ? 1 : .08).attr('stroke', n => n.id === state.selected ? '#0d1b2a' : '#fff');
+  labels.attr('opacity', n => near.has(n.id) ? 1 : 0).attr('display', null);
+  link.attr('opacity', e => { const [a, b] = ends(e); return a === state.selected || b === state.selected ? 1 : .05; });
+}
+
+function fit(ids) {
+  const pts = node.data().filter(n => ids.has(n.id));
+  if (!pts.length) return;
+  const box = document.getElementById('shapes-canvas').getBoundingClientRect();
+  const x0 = d3.min(pts, n => n.x), x1 = d3.max(pts, n => n.x), y0 = d3.min(pts, n => n.y), y1 = d3.max(pts, n => n.y);
+  const k = Math.min(3, 0.85 / Math.max((x1 - x0) / box.width, (y1 - y0) / box.height, 0.05));
+  svg.transition().duration(500).call(zoom.transform, d3.zoomIdentity.translate(box.width / 2, box.height / 2).scale(k).translate(-(x0 + x1) / 2, -(y0 + y1) / 2));
+}
+
+function select(id) {
+  state.selected = id;
+  if (!svg.selectAll('circle').filter(n => n.id === id).size()) draw(); else highlight();
+  setTimeout(() => fit(neighbours(id)), 900);
+  const n = nodeById[id], panel = document.getElementById('shapes-panel');
+  const mine = data.edges.filter(e => e.source === id || e.target === id);
+  const card = e => {
+    const out = e.source === id;
+    const other = nodeById[out ? e.target : e.source].label;
+    if (isSub(e)) return '<div class="shape-item"><b style="color:' + color[e.rel] + '">' + e.rel + '</b> ' + (out ? '&rarr; ' : '&larr; ') + other + '</div>';
+    const card = e.max == null ? (e.min >= 1 ? 'at least ' + e.min : 'any number') : (e.min === e.max ? 'exactly ' + e.min : e.min + ' to ' + e.max);
+    return '<div class="shape-item"><b style="color:' + color[e.rel] + '">' + e.rel + '</b> ' + (out ? '&rarr; ' : '&larr; ') + other +
+      '<div>' + e.message + '</div><div class="meta">' + card + ' on ' + nodeById[e.focus].label +
+      (e.exempt.length ? ' · except ' + e.exempt.join(', ') : '') + (e.except.length ? ' · not ' + e.except.join(', ') : '') + ' · declared in ' + e.owner + '</div></div>';
+  };
+  panel.innerHTML = '<h2>' + (n.href ? '<a href="' + n.href + '">' + n.label + '</a>' : n.label) + '</h2>' +
+    '<p class="meta">' + mine.filter(e => !isSub(e)).length + ' shape(s) involve this class</p>' + mine.map(card).join('');
+}
+const zoomBy = k => svg.transition().duration(250).call(zoom.scaleBy, k);
+document.getElementById('shapes-zin').addEventListener('click', () => zoomBy(1.5));
+document.getElementById('shapes-zout').addEventListener('click', () => zoomBy(1 / 1.5));
+document.getElementById('shapes-fit').addEventListener('click', () => fit(new Set(node.data().map(n => n.id))));
+svg.on('click', () => { state.selected = null; document.getElementById('shapes-panel').innerHTML = '<p class="meta">Click a class to list its shapes.</p>'; highlight(); });
+draw();
+const focus = "https://www.3se.info/3se-onto/terms/software-constraint-3se-069be64e18697419";
+if (focus) select(focus);
+</script>
+
+</div>
+<div class="card" style="margin-top:1.5rem"><h3 style="margin-bottom:1rem">Classification</h3><div class="mermaid">flowchart TD
+    N1["Software constraint"]:::current
+    N2["Constraint"]
+    N3["Requirement"]
+    N4["Safety software constraint"]
+    N5["Security software constraint"]
+
+    N1 -->|subclass of| N2
+    N2 -->|subclass of| N3
+    N4 -->|subclass of| N1
+    N5 -->|subclass of| N1
+    classDef current fill:#e8f4f8,stroke:#2980b9,stroke-width:2px</div></div>
+
+
+
+
+
+
+
+
+        <div class="card" style="margin-top:1.5rem">
+          <h3 style="margin-bottom:1rem">Relations</h3>
+          <table class="relations-table"><tr><td>Related</td><td><a href="/3se-onto/2-0/terms/software-3se-069bb0a752e7712e/">software-3se-069bb0a752e7712e</a> &nbsp;&middot;&nbsp; <a href="/3se-onto/2-0/terms/system-element-req-breakdown-structure-3se-06aac05ed9f178ce/">system-element-req-breakdown-structure-3se-06aac05ed9f178ce</a></td></tr><tr><td colspan="2" style="padding:.25rem 0"></td></tr><tr><td>Subclass of</td><td><a href="/3se-onto/2-0/terms/constraint-3se-069b8843802f7569/">constraint-3se-069b8843802f7569</a></td></tr><tr><td>Superclass of</td><td><a href="/3se-onto/2-0/terms/safety-software-constraint-3se-069bdc3120c37bc8/">safety-software-constraint-3se-069bdc3120c37bc8</a> &nbsp;&middot;&nbsp; <a href="/3se-onto/2-0/terms/security-software-constraint-3se-069bdc31211a740f/">security-software-constraint-3se-069bdc31211a740f</a></td></tr><tr><td colspan="2" style="padding:.25rem 0"></td></tr><tr><td>Responsible role</td><td><a href="/3se-onto/2-0/terms/system-architect-3se-069c451bef267e68/">system-architect-3se-069c451bef267e68</a></td></tr></table>
+        </div>
+
+
+<div class="card" style="margin-top:1.5rem">
+  <h3 style="margin-bottom:.75rem">JSON-LD</h3>
+  <pre class="code-block">{
+  "@context": "https://www.3se.info/3se-onto/contexts/term.context.jsonld",
+  "@type": "skos:Concept",
+  "title": "Software constraint - 3SE",
+  "description": "Constraint about a software.",
+  "status": "approved",
+  "subClassOf": [
+    "https://www.3se.info/3se-onto/terms/constraint-3se-069b8843802f7569"
+  ],
+  "@id": "https://www.3se.info/3se-onto/terms/software-constraint-3se-069be64e18697419",
+  "related": [
+    "https://www.3se.info/3se-onto/terms/software-3se-069bb0a752e7712e",
+    "https://www.3se.info/3se-onto/terms/system-element-req-breakdown-structure-3se-06aac05ed9f178ce"
+  ],
+  "entryCreated": "2026-03-21",
+  "entryModified": "2026-09-17",
+  "entryCreator": {
+    "@type": "foaf:Person",
+    "name": "@rcasteran"
+  }
+}</pre>
+  <p style="margin-top:.75rem;font-size:.8rem;color:var(--muted)">
+    Raw JSON-LD: <a href="./index.jsonld">index.jsonld</a>
+  </p>
+</div>
+
+<div class="provenance">Created 2026-03-21 &nbsp;&middot;&nbsp; Modified 2026-09-17 &nbsp;&middot;&nbsp; by @rcasteran</div>
+
+</main>
+<footer>
+  <p>
+    © 2022 3SE — System, Safety &amp; Security Engineering &nbsp;·&nbsp;
+    <a href="https://www.3se.info/">www.3se.info</a> &nbsp;·&nbsp;
+    Generated 2027-01-01 14:24 UTC
+  </p>
+</footer>
+</body>
+</html>

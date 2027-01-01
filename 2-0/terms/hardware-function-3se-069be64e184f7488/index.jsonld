@@ -1,0 +1,213 @@
+{
+  "@context": "https://www.3se.info/3se-onto/contexts/term.context.jsonld",
+  "@type": "skos:Concept",
+  "title": "Hardware function - 3SE",
+  "description": "Function of a hardware.",
+  "status": "approved",
+  "subClassOf": [
+    "https://www.3se.info/3se-onto/terms/function-3se-069b48ef5d187435"
+  ],
+  "@id": "https://www.3se.info/3se-onto/terms/hardware-function-3se-069be64e184f7488",
+  "produces": [
+    "https://www.3se.info/3se-onto/terms/hardware-failure-3se-069f11b2ff6b7e63",
+    "https://www.3se.info/3se-onto/terms/hardware-weakness-3se-069f11b2ff977ed6"
+  ],
+  "consumes": [
+    "https://www.3se.info/3se-onto/terms/software-failure-3se-069f11b2ffa17964",
+    "https://www.3se.info/3se-onto/terms/hardware-failure-3se-069f11b2ff6b7e63",
+    "https://www.3se.info/3se-onto/terms/software-weakness-3se-069f11b2ffb2798c",
+    "https://www.3se.info/3se-onto/terms/hardware-weakness-3se-069f11b2ff977ed6"
+  ],
+  "related": [
+    "https://www.3se.info/3se-onto/terms/hardware-3se-069bb0a752d57cb1",
+    "https://www.3se.info/3se-onto/terms/hardware-state-breakdown-structure-3se-069dc15cd10e7f98",
+    "https://www.3se.info/3se-onto/terms/system-element-architecture-constraint-3se-06aac05ed9c4742e",
+    "https://www.3se.info/3se-onto/terms/system-element-req-breakdown-structure-3se-06aac05ed9f178ce"
+  ],
+  "isComposedOf": [
+    "https://www.3se.info/3se-onto/terms/hardware-block-function-3se-069dc0c1181373be"
+  ],
+  "allocates": [
+    "https://www.3se.info/3se-onto/terms/hardware-feature-3se-069c058ef4b77346"
+  ],
+  "entryCreated": "2026-03-21",
+  "entryModified": "2026-12-20",
+  "entryCreator": {
+    "@type": "foaf:Person",
+    "name": "@rcasteran"
+  },
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/hardware-function-3se-069be64e184f7488#hardware-feature-allocation-06b27e6bf84a74a0",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/hardware-function-3se-069be64e184f7488"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/hardware-feature-3se-069c058ef4b77346"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A hardware function allocates at least one hardware feature."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/hardware-function-3se-069be64e184f7488#hardware-block-function-composition-06b27e6bf84a753b",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/hardware-function-3se-069be64e184f7488"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/is-composed-of-3se-069c8410612d7439"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/hardware-block-function-3se-069dc0c1181373be"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "A hardware function is composed of at least one hardware block function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/hardware-function-3se-069be64e184f7488#hardware-failure-production-06b27e9f5786726a",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/hardware-failure-3se-069f11b2ff6b7e63"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/produces-3se-069efa20ebe573ff"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/hardware-function-3se-069be64e184f7488"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A hardware failure is produced by a hardware function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/hardware-function-3se-069be64e184f7488#hardware-weakness-production-06b27e9f578672ea",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/hardware-weakness-3se-069f11b2ff977ed6"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/produces-3se-069efa20ebe573ff"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/hardware-function-3se-069be64e184f7488"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A hardware weakness is produced by a hardware function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/hardware-function-3se-069be64e184f7488#software-failure-consumption-06b27e9f57867334",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/software-failure-3se-069f11b2ffa17964"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/consumes-3se-069efa20ebc17ef1"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/hardware-function-3se-069be64e184f7488"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A software failure is consumed by a hardware function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/hardware-function-3se-069be64e184f7488#hardware-failure-consumption-06b27e9f57867388",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/hardware-failure-3se-069f11b2ff6b7e63"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/consumes-3se-069efa20ebc17ef1"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/hardware-function-3se-069be64e184f7488"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A hardware failure is consumed by a hardware function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/hardware-function-3se-069be64e184f7488#software-weakness-consumption-06b27e9f578673c5",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/software-weakness-3se-069f11b2ffb2798c"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/consumes-3se-069efa20ebc17ef1"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/hardware-function-3se-069be64e184f7488"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A software weakness is consumed by a hardware function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/hardware-function-3se-069be64e184f7488#hardware-weakness-consumption-06b27e9f578673fe",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/hardware-weakness-3se-069f11b2ff977ed6"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/consumes-3se-069efa20ebc17ef1"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/hardware-function-3se-069be64e184f7488"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A hardware weakness is consumed by a hardware function."
+    }
+  ]
+}

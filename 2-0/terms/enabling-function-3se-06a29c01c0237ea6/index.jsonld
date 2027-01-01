@@ -1,0 +1,96 @@
+{
+  "@context": "https://www.3se.info/3se-onto/contexts/term.context.jsonld",
+  "@type": "skos:Concept",
+  "title": "Enabling function - 3SE",
+  "description": "Function devolved to an actor.",
+  "status": "approved",
+  "subClassOf": [
+    "https://www.3se.info/3se-onto/terms/function-3se-069b48ef5d187435"
+  ],
+  "produces": [
+    "https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933"
+  ],
+  "consumes": [
+    "https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933"
+  ],
+  "allocates": [
+    "https://www.3se.info/3se-onto/terms/enabling-activity-3se-06a049901cae7607"
+  ],
+  "@id": "https://www.3se.info/3se-onto/terms/enabling-function-3se-06a29c01c0237ea6",
+  "related": [
+    "https://www.3se.info/3se-onto/terms/actor-3se-069c1a2fb8cb746f",
+    "https://www.3se.info/3se-onto/terms/functional-actor-3se-06a29c01c06975a6"
+  ],
+  "entryCreated": "2026-03-22",
+  "entryModified": "2026-12-20",
+  "entryCreator": {
+    "@type": "foaf:Person",
+    "name": "@rcasteran"
+  },
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/enabling-function-3se-06a29c01c0237ea6#enabling-activity-allocation-06b27e6bf8377778",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/enabling-function-3se-06a29c01c0237ea6"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/allocates-3se-069c8410610d7a32"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/enabling-activity-3se-06a049901cae7607"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "An enabling function allocates at least one enabling activity."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/enabling-function-3se-06a29c01c0237ea6#flow-production-06b27e9f577a718d",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/produces-3se-069efa20ebe573ff"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/enabling-function-3se-06a29c01c0237ea6"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A flow is produced by an enabling function."
+    },
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/enabling-function-3se-06a29c01c0237ea6#flow-consumption-06b27e9f577a7217",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/flow-3se-069bc4ea53207933"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "sh:inversePath": {
+            "@id": "https://www.3se.info/3se-onto/properties/consumes-3se-069efa20ebc17ef1"
+          }
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/enabling-function-3se-06a29c01c0237ea6"
+          }
+        },
+        "sh:qualifiedMinCount": 0
+      },
+      "sh:message": "A flow is consumed by an enabling function."
+    }
+  ]
+}

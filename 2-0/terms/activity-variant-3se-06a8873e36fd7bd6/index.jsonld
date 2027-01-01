@@ -1,0 +1,45 @@
+{
+  "@context": "https://www.3se.info/3se-onto/contexts/term.context.jsonld",
+  "@type": "skos:Concept",
+  "title": "Activity variant - 3SE",
+  "description": "Set of cohesive functions or function variants to be performed to achieve a goal, which transforms incoming exchanges into outgoing exchanges.",
+  "status": "approved",
+  "isVariantOf": [
+    "https://www.3se.info/3se-onto/terms/activity-3se-069fdd89b39575e6"
+  ],
+  "@id": "https://www.3se.info/3se-onto/terms/activity-variant-3se-06a8873e36fd7bd6",
+  "related": [
+    "https://www.3se.info/3se-onto/terms/exchange-3se-069bc4ea5316749f",
+    "https://www.3se.info/3se-onto/terms/function-3se-069b48ef5d187435",
+    "https://www.3se.info/3se-onto/terms/function-variant-3se-06a8873e375174a4",
+    "https://www.3se.info/3se-onto/terms/goal-3se-069b48ef5d2171ed"
+  ],
+  "entryCreated": "2026-08-21",
+  "entryModified": "2026-12-20",
+  "entryCreator": {
+    "@type": "foaf:Person",
+    "name": "@rcasteran"
+  },
+  "hasShape": [
+    {
+      "@id": "https://www.3se.info/3se-onto/terms/activity-variant-3se-06a8873e36fd7bd6#activity-variant-of-06b27e9f57727c97",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "https://www.3se.info/3se-onto/terms/activity-variant-3se-06a8873e36fd7bd6"
+      },
+      "sh:property": {
+        "@type": "sh:PropertyShape",
+        "sh:path": {
+          "@id": "https://www.3se.info/3se-onto/properties/is-variant-of-3se-06a8842c30427ccf"
+        },
+        "sh:qualifiedValueShape": {
+          "sh:class": {
+            "@id": "https://www.3se.info/3se-onto/terms/activity-3se-069fdd89b39575e6"
+          }
+        },
+        "sh:qualifiedMinCount": 1
+      },
+      "sh:message": "An activity variant is a variant of at least one activity."
+    }
+  ]
+}
